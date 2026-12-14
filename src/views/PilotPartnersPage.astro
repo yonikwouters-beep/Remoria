@@ -1,0 +1,1405 @@
+---
+/**
+ * Niet-gelinkte pagina voor de outreach naar uitvaartondernemingen (/pilootpartners).
+ * Wordt meegestuurd met de mail en de flyer; staat niet in het menu of de sitemap
+ * en heeft noindex. Teksten in src/i18n/pilot.ts.
+ *
+ * Toon hier nooit inkoopprijzen of marges: de pagina is openbaar bereikbaar.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import PartnerSignupForm from '../components/PartnerSignupForm.astro';
+import { getLocale, t, localizePath } from '../i18n/utils';
+import { pilot, pilotSignupSource } from '../i18n/pilot';
+
+const locale = getLocale(Astro.currentLocale);
+const c = pilot[locale];
+const sectorUrl = localizePath(locale, '/voor-uitvaartsector');
+
+const calPrompt = {
+  title: t(locale, 'cookies.calPromptTitle'),
+  text: t(locale, 'cookies.calPromptText'),
+  accept: t(locale, 'cookies.calPromptAccept'),
+  cancel: t(locale, 'cookies.calPromptCancel'),
+};
+
+// Lijn-iconen voor de drie kleinere aanbodkaarten (begeleiding, mee vormgeven, geen verplichtingen).
+const offerIcons = [
+  `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
+  `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><path d="M12 8.5c.6 2.2 1.3 2.9 3.5 3.5-2.2.6-2.9 1.3-3.5 3.5-.6-2.2-1.3-2.9-3.5-3.5 2.2-.6 2.9-1.3 3.5-3.5z"/></svg>`,
+  `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>`,
+];
+
+// Vier-puntige ster, zoals in de lanceringsbeelden.
+const star = 'M0 -14 C1.2 -4 4 -1.2 14 0 C4 1.2 1.2 4 0 14 C-1.2 4 -4 1.2 -14 0 C-4 -1.2 -1.2 -4 0 -14Z';
+
+// Eenvoudig QR-achtig patroon voor de mini-affiche (decoratief).
+const qrCells: [number, number][] = [];
+for (let y = 0; y < 9; y++) {
+  for (let x = 0; x < 9; x++) {
+    const inFinder = (x < 3 && y < 3) || (x > 5 && y < 3) || (x < 3 && y > 5);
+    if (!inFinder && (x * 7 + y * 3 + x * y) % 3 === 0) qrCells.push([x, y]);
+  }
+}
+const [offerFeatured, ...offerCards] = c.offer.cards;
+---
+
+<BaseLayout title={c.meta.title} description={c.meta.description} noindex>
+  <Navbar />
+
+  <main class="pilot">
+    <!-- ═════════ 1. HERO ═════════ -->
+    <section class="hero">
+      <div class="hero__sky" aria-hidden="true">
+        <span class="spark" style="left:8%;top:22%"></span>
+        <span class="spark spark--s" style="left:18%;top:70%"></span>
+        <span class="spark spark--s" style="left:44%;top:12%"></span>
+        <span class="spark" style="left:52%;top:84%"></span>
+        <span class="spark spark--s" style="left:92%;top:18%"></span>
+      </div>
+
+      <div class="wrap hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light" data-reveal>{c.hero.eyebrow}</p>
+          <h1 class="hero__title" data-reveal data-reveal-delay="60">
+            {c.hero.titleBefore} <em>{c.hero.titleAccent}</em>{c.hero.titleAfter}
+          </h1>
+          <p class="hero__body" data-reveal data-reveal-delay="120">{c.hero.body}</p>
+
+          <div class="hero__actions" data-reveal data-reveal-delay="180">
+            <a href="#aanmelden" class="btn btn--gold">
+              {c.hero.ctaSignup}
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button type="button" class="btn btn--ghost" data-cal-open data-prompt-title={calPrompt.title} data-prompt-text={calPrompt.text} data-prompt-accept={calPrompt.accept} data-prompt-cancel={calPrompt.cancel}>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              {c.hero.ctaMeet}
+            </button>
+          </div>
+
+          <ul class="hero__checks" data-reveal data-reveal-delay="240">
+            {c.hero.checks.map((item) => (
+              <li><span class="hero__check" aria-hidden="true">&#10003;</span>{item}</li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="hero__gate" aria-hidden="true">
+          <svg viewBox="0 0 560 600" class="gate">
+            <defs>
+              <linearGradient id="pg-in" x1="0" y1="120" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#1E2C47"/>
+                <stop offset=".38" stop-color="#2A3450"/>
+                <stop offset=".66" stop-color="#6B5D5A"/>
+                <stop offset=".86" stop-color="#CFA464"/>
+                <stop offset="1" stop-color="#F2D7A0"/>
+              </linearGradient>
+              <radialGradient id="pg-sun" cx="300" cy="610" r="250" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#FFF1D2" stop-opacity=".95"/>
+                <stop offset=".5" stop-color="#F0C77E" stop-opacity=".45"/>
+                <stop offset="1" stop-color="#F0C77E" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="pg-fade" x1="0" y1="0" x2="0" y2="1">
+                <stop offset=".78" stop-color="#fff"/>
+                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+              <mask id="pg-mask"><rect width="560" height="600" fill="url(#pg-fade)"/></mask>
+              <filter id="pg-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+              <filter id="pg-blur2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
+            </defs>
+            <g mask="url(#pg-mask)">
+              <path class="gate__halo" d="M160 600 V290 A140 140 0 0 1 440 290 V600 Z" fill="#D9963F" opacity=".32" filter="url(#pg-blur2)"/>
+              <path d="M160 600 V290 A140 140 0 0 1 440 290 V600 Z" fill="url(#pg-in)"/>
+              <path d="M160 600 V290 A140 140 0 0 1 440 290 V600 Z" fill="url(#pg-sun)"/>
+              <path d="M160 600 V290 A140 140 0 0 1 440 290 V600" fill="none" stroke="#F0C77E" stroke-width="9" opacity=".42" filter="url(#pg-blur)"/>
+              <path d="M160 600 V290 A140 140 0 0 1 440 290 V600" fill="none" stroke="#E8CD95" stroke-width="3.5"/>
+              <path d="M124 600 V290 A176 176 0 0 1 476 290 V600" fill="none" stroke="#D9B36A" stroke-width="1.5" opacity=".55"/>
+              <path class="gate__path" pathLength="1" d="M-20 560 C 90 548, 200 570, 250 548 C 300 526, 300 470, 300 430" fill="none" stroke="#F0C77E" stroke-width="8" stroke-linecap="round" opacity=".35" filter="url(#pg-blur)"/>
+              <path class="gate__path" pathLength="1" d="M-20 560 C 90 548, 200 570, 250 548 C 300 526, 300 470, 300 430" fill="none" stroke="#E8CD95" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g fill="#E8CD95">
+              <path class="twinkle" style="animation-delay:0s" transform="translate(262 300) scale(1.2)" d={star}/>
+              <path class="twinkle" style="animation-delay:1.1s" transform="translate(330 262) scale(.62)" d={star}/>
+              <path class="twinkle" style="animation-delay:2.2s" transform="translate(352 336) scale(.46)" d={star}/>
+              <path class="twinkle" style="animation-delay:.6s" transform="translate(292 384) scale(.5)" d={star}/>
+            </g>
+            <circle class="gate__light" cx="300" cy="430" r="22" fill="#FFF1D2" opacity=".5" filter="url(#pg-blur)"/>
+            <path fill="#FFF7E6" transform="translate(300 430) scale(1.05)" d={star}/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════ 2. PILOOTAANBOD ═════════ -->
+    <section class="offer">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">{c.offer.eyebrow}</p>
+          <h2 class="section-title">{c.offer.title}</h2>
+          <p class="section-intro">{c.offer.intro}</p>
+        </header>
+
+        <div class="offer__grid">
+          <article class="offer-feature" data-reveal>
+            <svg class="offer-feature__arch" viewBox="0 0 200 260" aria-hidden="true">
+              <path d="M20 260 V100 A80 80 0 0 1 180 100 V260" fill="none" stroke="#D9B36A" stroke-width="1.5" opacity=".55"/>
+              <path d="M38 260 V104 A62 62 0 0 1 162 104 V260" fill="none" stroke="#E8CD95" stroke-width="1" opacity=".35"/>
+            </svg>
+            <p class="offer-feature__num">{c.offer.bigNumber}</p>
+            <p class="offer-feature__label">{c.offer.bigLabel}</p>
+            <h3 class="offer-feature__title">{offerFeatured.title}</h3>
+            <p class="offer-feature__text">{offerFeatured.text}</p>
+          </article>
+
+          <div class="offer__cards">
+            {offerCards.map((card, i) => (
+              <article class="offer-card" data-reveal data-reveal-delay={String((i + 1) * 80)}>
+                <span class="offer-card__icon" set:html={offerIcons[i]} />
+                <div>
+                  <h3 class="offer-card__title">{card.title}</h3>
+                  <p class="offer-card__text">{card.text}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        <aside class="offer-ask" data-reveal>
+          <span class="offer-ask__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <p><strong>{c.offer.askTitle}</strong> {c.offer.askText}</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ═════════ 3. WAT EEN GEDENKPLEK BRENGT (gouden pad) ═════════ -->
+    <section class="value">
+      <div class="wrap">
+        <header class="section-head section-head--light" data-reveal>
+          <p class="eyebrow eyebrow--light">{c.value.eyebrow}</p>
+          <h2 class="section-title">{c.value.title}</h2>
+          <p class="value__chip">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            {c.value.chip}
+          </p>
+        </header>
+
+        <ol class="journey">
+          <svg class="journey__path" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M50 0 C 50 120, 30 180, 50 330 S 70 520, 50 660 S 34 880, 50 1000" fill="none" stroke="#D9B36A" stroke-width="2" vector-effect="non-scaling-stroke" opacity=".8"/>
+          </svg>
+
+          {c.value.stations.map((station, i) => (
+            <li class={`station station--${i % 2 === 0 ? 'left' : 'right'}`} data-reveal>
+              <span class="station__node" aria-hidden="true">
+                <svg viewBox="-16 -16 32 32" width="30" height="30"><path fill="#FFF1D2" d={star}/></svg>
+              </span>
+              <div class="station__card">
+                <div class={`station__visual station__visual--${i + 1}`} aria-hidden="true">
+                  {i === 0 && (
+                    <div class="mini-photos">
+                      <img src="/features/photo-01.webp" alt="" loading="lazy" />
+                      <img src="/features/photo-03.webp" alt="" loading="lazy" />
+                      <img src="/features/photo-05.webp" alt="" loading="lazy" />
+                      <img src="/features/photo-06.webp" alt="" loading="lazy" />
+                      <span class="mini-photos__dl">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+                        ZIP
+                      </span>
+                    </div>
+                  )}
+                  {i === 1 && (
+                    <div class="mini-poster">
+                      <svg viewBox="0 0 120 150" class="mini-poster__sheet">
+                        <rect x="0" y="0" width="120" height="150" rx="4" fill="#FBF6EC"/>
+                        <path d="M38 64 V40 A22 22 0 0 1 82 40 V64" fill="none" stroke="#C9A86B" stroke-width="1.5"/>
+                        <rect x="34" y="72" width="52" height="3" rx="1.5" fill="#1C2A43" opacity=".75"/>
+                        <rect x="44" y="79" width="32" height="2" rx="1" fill="#B8934A" opacity=".7"/>
+                        <g transform="translate(42 88)">
+                          <rect x="0" y="0" width="36" height="36" fill="#fff"/>
+                          <rect x="1" y="1" width="11" height="11" fill="none" stroke="#1C2A43" stroke-width="2"/>
+                          <rect x="24" y="1" width="11" height="11" fill="none" stroke="#1C2A43" stroke-width="2"/>
+                          <rect x="1" y="24" width="11" height="11" fill="none" stroke="#1C2A43" stroke-width="2"/>
+                          {qrCells.map(([x, y]) => (
+                            <rect x={x * 4} y={y * 4} width="3.4" height="3.4" fill="#1C2A43"/>
+                          ))}
+                        </g>
+                        <rect x="46" y="134" width="28" height="7" rx="2" fill="#E7DFD2"/>
+                      </svg>
+                      <span class="mini-poster__scan">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+                      </span>
+                    </div>
+                  )}
+                  {i === 2 && (
+                    <div class="mini-chat">
+                      <span class="mini-chat__bubble mini-chat__bubble--in"><i></i><i></i></span>
+                      <span class="mini-chat__bubble mini-chat__bubble--out"><i></i></span>
+                      <span class="mini-chat__bubble mini-chat__bubble--in"><i></i><i class="short"></i></span>
+                    </div>
+                  )}
+                </div>
+                <p class="station__kicker">{station.kicker}</p>
+                <h3 class="station__title">{station.title}</h3>
+                <p class="station__text">{station.text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═════════ 4. ZO VERLOOPT DE PILOT ═════════ -->
+    <section class="steps">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">{c.steps.eyebrow}</p>
+          <h2 class="section-title">{c.steps.title}</h2>
+        </header>
+
+        <ol class="steps__list">
+          {c.steps.items.map((step, i) => (
+            <li class="step" data-reveal data-reveal-delay={String(i * 90)}>
+              <div class="step__top">
+                <span class="step__num">{i + 1}</span>
+                <span class="step__line" aria-hidden="true"></span>
+              </div>
+              <h3 class="step__title">{step.title}</h3>
+              <p class="step__text">{step.text}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═════════ 5. AANMELDEN + AFSPRAAK ═════════ -->
+    <section class="join" id="aanmelden">
+      <div class="wrap join__grid">
+        <div class="join__left" data-reveal>
+          <p class="eyebrow">{c.signup.eyebrow}</p>
+          <h2 class="section-title section-title--left">{c.signup.title}</h2>
+          <p class="join__intro">{c.signup.intro}</p>
+
+          <div class="meet-card">
+            <svg class="meet-card__arch" viewBox="0 0 200 240" aria-hidden="true">
+              <path d="M30 240 V100 A70 70 0 0 1 170 100 V240" fill="none" stroke="#D9B36A" stroke-width="1.2" opacity=".5"/>
+            </svg>
+            <span class="meet-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </span>
+            <h3 class="meet-card__title">{c.signup.meetTitle}</h3>
+            <p class="meet-card__text">{c.signup.meetText}</p>
+            <button type="button" class="btn btn--gold" data-cal-open data-prompt-title={calPrompt.title} data-prompt-text={calPrompt.text} data-prompt-accept={calPrompt.accept} data-prompt-cancel={calPrompt.cancel}>
+              {c.signup.meetCta}
+            </button>
+            <p class="meet-card__note">{c.signup.meetNote}</p>
+            <p class="meet-card__mail">{c.signup.mailBefore} <a href="mailto:hello@remoria.eu">hello@remoria.eu</a></p>
+          </div>
+        </div>
+
+        <div class="join__form" data-reveal data-reveal-delay="100">
+          <PartnerSignupForm source={pilotSignupSource} title={c.signup.formTitle} sub={c.signup.formSub} submitLabel={c.signup.formSubmit} />
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════ 6. AFSLUITER ═════════ -->
+    <section class="closing">
+      <div class="wrap closing__inner">
+        <svg class="closing__gate" viewBox="0 0 120 150" aria-hidden="true">
+          <defs>
+            <linearGradient id="pc-in" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#22304D"/>
+              <stop offset=".7" stop-color="#8A7259"/>
+              <stop offset="1" stop-color="#F2D7A0"/>
+            </linearGradient>
+          </defs>
+          <path d="M30 150 V62 A30 30 0 0 1 90 62 V150 Z" fill="url(#pc-in)"/>
+          <path d="M30 150 V62 A30 30 0 0 1 90 62 V150" fill="none" stroke="#E8CD95" stroke-width="1.8"/>
+          <path d="M20 150 V62 A40 40 0 0 1 100 62 V150" fill="none" stroke="#D9B36A" stroke-width="1" opacity=".5"/>
+          <path fill="#FFF1D2" transform="translate(60 92) scale(.55)" d={star}/>
+        </svg>
+        <p class="closing__line">{c.closing.line}</p>
+        <a class="closing__link" href={sectorUrl}>{c.closing.link} &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<script is:inline>
+  // Cal.com is een externe dienst: het script laadt pas na toestemming (zie CookieConsent).
+  (function () {
+    function loadCal() {
+      if (window.Cal && window.Cal.ns && window.Cal.ns["30min"]) return;
+      (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.eu/embed/embed.js", "init");
+      Cal("init", "30min", {origin:"https://app.cal.eu"});
+      Cal.config = Cal.config || {};
+      Cal.config.forwardQueryParams = true;
+      Cal.ns["30min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+    }
+
+    function openCal() {
+      loadCal();
+      Cal.ns["30min"]("modal", { calLink: "remoria/30min", config: { layout: "month_view", useSlotsViewOnSmallScreen: "true" } });
+    }
+
+    // CookieConsent is een module-script en staat pas klaar bij DOMContentLoaded.
+    document.addEventListener("DOMContentLoaded", function () {
+      const consent = window.RemoriaConsent && window.RemoriaConsent.get();
+      if (consent && consent.external) loadCal();
+    });
+    window.addEventListener("remoria-consent", function (e) {
+      if (e.detail && e.detail.external) loadCal();
+    });
+
+    document.querySelectorAll("[data-cal-open]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (!window.RemoriaConsent) return;
+        window.RemoriaConsent.request({
+          title: btn.dataset.promptTitle,
+          text: btn.dataset.promptText,
+          accept: btn.dataset.promptAccept,
+          cancel: btn.dataset.promptCancel,
+        }).then(function (ok) { if (ok) openCal(); });
+      });
+    });
+  })();
+</script>
+
+<script>
+  (function () {
+    const elements = document.querySelectorAll<HTMLElement>('[data-reveal]');
+    if (!('IntersectionObserver' in window)) {
+      elements.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const el = entry.target as HTMLElement;
+            const delay = el.dataset.revealDelay ? parseInt(el.dataset.revealDelay) : 0;
+            setTimeout(() => el.classList.add('is-visible'), delay);
+            observer.unobserve(el);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    elements.forEach((el) => observer.observe(el));
+  })();
+</script>
+
+<style>
+  .pilot {
+    --navy: #1C2A43;
+    --navy-deep: #121A2C;
+    --cream: #F6F1E8;
+    --cream-2: #F1E9D9;
+    --gold: #D9B36A;
+    --gold-soft: #E8CD95;
+    --gold-text: #96742F;
+    --ink: #4A4438;
+    --muted: #7A7263;
+    font-family: 'Nunito Sans', sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+  }
+
+  .wrap {
+    max-width: 1140px;
+    margin-inline: auto;
+    padding-inline: 24px;
+  }
+
+  /* Titels nooit midden in een woord afbreken (de site breekt lange woorden standaard wel af). */
+  .pilot h1,
+  .pilot h2,
+  .pilot h3 {
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    text-wrap: balance;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #B8934A;
+    margin: 0 0 16px;
+  }
+
+  .eyebrow--light {
+    color: var(--gold);
+  }
+
+  /* ── Knoppen ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 14px 28px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn--gold {
+    background: var(--gold);
+    color: var(--navy);
+  }
+
+  .btn--gold:hover {
+    background: #E3C285;
+  }
+
+  .btn--ghost {
+    background: rgba(255, 255, 255, 0.04);
+    color: #FBF6EC;
+    border-color: rgba(232, 205, 149, 0.45);
+  }
+
+  .btn--ghost:hover {
+    border-color: var(--gold-soft);
+    background: rgba(232, 205, 149, 0.08);
+  }
+
+  /* ── 1. Hero ── */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse 60% 70% at 78% 100%, rgba(217, 150, 63, 0.18), transparent 70%),
+      linear-gradient(180deg, #18223A 0%, var(--navy-deep) 100%);
+    color: #FBF6EC;
+  }
+
+  .hero__sky {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .spark {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: var(--gold-soft);
+    clip-path: path('M5 0 C5.5 3.2 6.8 4.5 10 5 C6.8 5.5 5.5 6.8 5 10 C4.5 6.8 3.2 5.5 0 5 C3.2 4.5 4.5 3.2 5 0Z');
+    opacity: 0.55;
+    animation: twinkle 5s ease-in-out infinite;
+  }
+
+  .spark--s {
+    transform: scale(0.6);
+    animation-delay: 2s;
+  }
+
+  .hero__grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: 40px;
+    align-items: center;
+    min-height: 600px;
+    padding-top: 72px;
+  }
+
+  .hero__content {
+    padding-bottom: 72px;
+  }
+
+  .hero__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(2.4rem, 5vw, 62px);
+    line-height: 1.06;
+    color: #FBF6EC;
+    margin: 0 0 22px;
+  }
+
+  .hero__title em {
+    font-style: italic;
+    color: var(--gold-soft);
+  }
+
+  .hero__body {
+    font-size: 18px;
+    line-height: 1.65;
+    color: #D5D9E0;
+    max-width: 520px;
+    margin: 0 0 32px;
+  }
+
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 30px;
+  }
+
+  .hero__checks {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    font-size: 14.5px;
+    color: #C9CFDA;
+  }
+
+  .hero__checks li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .hero__check {
+    color: var(--gold);
+    font-weight: 800;
+  }
+
+  .hero__gate {
+    align-self: end;
+    display: flex;
+    justify-content: center;
+  }
+
+  .gate {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    overflow: visible;
+  }
+
+  .gate__path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw-path 2.6s 0.4s cubic-bezier(0.45, 0, 0.2, 1) forwards;
+  }
+
+  .gate__halo {
+    animation: glow 6s ease-in-out infinite;
+  }
+
+  .gate__light {
+    animation: glow 4s ease-in-out infinite;
+  }
+
+  .twinkle {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: twinkle 4.5s ease-in-out infinite;
+  }
+
+  @keyframes draw-path {
+    to { stroke-dashoffset: 0; }
+  }
+
+  @keyframes glow {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.55; }
+  }
+
+  @keyframes twinkle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.35; }
+  }
+
+  /* ── Sectiekoppen ── */
+  .section-head {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 52px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(1.9rem, 3.6vw, 44px);
+    line-height: 1.12;
+    color: var(--navy);
+    margin: 0 0 16px;
+  }
+
+  .section-title--left {
+    text-align: left;
+  }
+
+  .section-intro {
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+
+  .section-head--light .section-title {
+    color: #FBF6EC;
+  }
+
+  /* ── 2. Aanbod ── */
+  .offer {
+    padding: 96px 0 88px;
+    background:
+      linear-gradient(180deg, var(--cream-2), rgba(241, 233, 217, 0) 360px),
+      var(--cream);
+  }
+
+  .offer__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .offer-feature {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(160deg, #22304D 0%, var(--navy-deep) 100%);
+    border-radius: 24px;
+    padding: 44px 40px 40px;
+    color: #FBF6EC;
+    box-shadow: 0 30px 60px -30px rgba(18, 26, 44, 0.55);
+  }
+
+  .offer-feature {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .offer-feature__arch {
+    position: absolute;
+    right: -56px;
+    top: -24px;
+    width: 200px;
+    height: auto;
+    opacity: 0.7;
+    pointer-events: none;
+  }
+
+  .offer-feature__num {
+    position: relative;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 132px;
+    line-height: 0.9;
+    color: var(--gold-soft);
+    text-shadow: 0 0 40px rgba(240, 199, 126, 0.35);
+  }
+
+  .offer-feature__label {
+    position: relative;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-size: 28px;
+    color: var(--gold-soft);
+    margin: 4px 0 28px;
+  }
+
+  .offer-feature__title {
+    position: relative;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .offer-feature__text {
+    position: relative;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #D5D9E0;
+    max-width: 360px;
+  }
+
+  .offer__cards {
+    display: grid;
+    gap: 16px;
+  }
+
+  .offer-card {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background: #FDFBF7;
+    border: 1px solid #E7DFD2;
+    border-radius: 18px;
+    padding: 26px 28px;
+  }
+
+  .offer-card__icon {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #F3E7CF;
+    color: var(--gold-text);
+  }
+
+  .offer-card__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+
+  .offer-card__text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .offer-ask {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 20px 26px;
+    border: 1px dashed #D8C49A;
+    border-radius: 16px;
+    background: rgba(243, 231, 207, 0.4);
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+
+  .offer-ask strong {
+    color: var(--navy);
+    font-weight: 800;
+  }
+
+  .offer-ask__icon {
+    flex-shrink: 0;
+    color: var(--gold-text);
+    display: inline-flex;
+  }
+
+  /* ── 3. Gouden pad ── */
+  .value {
+    position: relative;
+    padding: 100px 0 110px;
+    background:
+      radial-gradient(ellipse 50% 40% at 50% 0%, rgba(217, 150, 63, 0.12), transparent 70%),
+      var(--navy-deep);
+    color: #FBF6EC;
+  }
+
+  .value__chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 6px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(232, 205, 149, 0.35);
+    background: rgba(232, 205, 149, 0.07);
+    color: var(--gold-soft);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.45;
+    text-align: left;
+  }
+
+  .value__chip svg {
+    flex-shrink: 0;
+  }
+
+  .journey {
+    position: relative;
+    list-style: none;
+    max-width: 980px;
+    margin: 0 auto;
+    display: grid;
+  }
+
+  .journey__path {
+    position: absolute;
+    left: calc(50% - 50px);
+    top: -30px;
+    width: 100px;
+    height: calc(100% + 60px);
+    pointer-events: none;
+    filter: drop-shadow(0 0 6px rgba(240, 199, 126, 0.45));
+  }
+
+  /* Kaarten links en rechts schuiven in elkaar, zodat het pad zigzagt zonder lege vlakken. */
+  .station + .station {
+    margin-top: -150px;
+  }
+
+  .station {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 80px 1fr;
+    align-items: center;
+  }
+
+  .station__node {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(240, 199, 126, 0.55) 0%, rgba(240, 199, 126, 0.08) 60%, transparent 72%);
+  }
+
+  .station__card {
+    grid-row: 1;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.025));
+    border: 1px solid rgba(232, 205, 149, 0.22);
+    border-radius: 20px;
+    padding: 26px 28px 28px;
+    backdrop-filter: blur(2px);
+  }
+
+  .station--left .station__card {
+    grid-column: 1;
+  }
+
+  .station--right .station__card {
+    grid-column: 3;
+  }
+
+  .station__kicker {
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 18px 0 8px;
+  }
+
+  .station__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #FBF6EC;
+    margin-bottom: 8px;
+  }
+
+  .station__text {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #C9CFDA;
+  }
+
+  .station__visual {
+    height: 112px;
+    border-radius: 14px;
+    background: rgba(18, 26, 44, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .mini-photos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .mini-photos img {
+    width: 58px;
+    height: 58px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.6);
+  }
+
+  .mini-photos img:nth-child(odd) {
+    transform: rotate(-3deg);
+  }
+
+  .mini-photos img:nth-child(even) {
+    transform: rotate(2.5deg) translateY(4px);
+  }
+
+  .mini-photos__dl {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 6px;
+    padding: 7px 11px;
+    border-radius: 999px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+  }
+
+  .mini-poster {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .mini-poster__sheet {
+    width: 70px;
+    height: 88px;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45));
+    transform: rotate(-2deg);
+  }
+
+  .mini-poster__scan {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(232, 205, 149, 0.5);
+    color: var(--gold-soft);
+    background: rgba(232, 205, 149, 0.08);
+  }
+
+  .mini-chat {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 72%;
+  }
+
+  .mini-chat__bubble {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 9px 12px;
+    border-radius: 12px;
+    max-width: 70%;
+  }
+
+  .mini-chat__bubble i {
+    display: block;
+    height: 5px;
+    width: 110px;
+    max-width: 100%;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.35);
+  }
+
+  .mini-chat__bubble i.short {
+    width: 64px;
+  }
+
+  .mini-chat__bubble--in {
+    align-self: flex-start;
+    background: rgba(255, 255, 255, 0.08);
+    border-bottom-left-radius: 4px;
+  }
+
+  .mini-chat__bubble--out {
+    align-self: flex-end;
+    background: var(--gold);
+    border-bottom-right-radius: 4px;
+  }
+
+  .mini-chat__bubble--out i {
+    width: 80px;
+    background: rgba(28, 42, 67, 0.45);
+  }
+
+  /* ── 4. Stappen ── */
+  .steps {
+    padding: 96px 0 90px;
+    background: var(--cream);
+  }
+
+  .steps__list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .step__top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  /* Nummer in een poortje, zoals op de flyer. */
+  .step__num {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 48px;
+    border: 1.5px solid var(--gold);
+    border-radius: 20px 20px 4px 4px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 19px;
+    color: var(--gold-text);
+    background: #FDFBF7;
+  }
+
+  .step__line {
+    flex: 1;
+    border-top: 1.5px dashed #D8C49A;
+  }
+
+  .step:last-child .step__line {
+    visibility: hidden;
+  }
+
+  .step__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+
+  .step__text {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--muted);
+    max-width: 320px;
+  }
+
+  /* ── 5. Aanmelden ── */
+  .join {
+    padding: 96px 0 104px;
+    background:
+      linear-gradient(180deg, var(--cream-2), rgba(241, 233, 217, 0) 420px),
+      url('/flowers-background.webp') left bottom / 520px auto no-repeat,
+      var(--cream);
+    scroll-margin-top: calc(var(--nav-height, 100px) - 40px);
+  }
+
+  .join__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 56px;
+    align-items: start;
+  }
+
+  .join__intro {
+    font-size: 16.5px;
+    line-height: 1.65;
+    color: var(--muted);
+    margin: 0 0 32px;
+    max-width: 440px;
+  }
+
+  .meet-card {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(160deg, #22304D 0%, var(--navy-deep) 100%);
+    color: #FBF6EC;
+    border-radius: 22px;
+    padding: 32px 32px 28px;
+    max-width: 440px;
+    box-shadow: 0 26px 50px -28px rgba(18, 26, 44, 0.55);
+  }
+
+  .meet-card__arch {
+    position: absolute;
+    right: -26px;
+    bottom: -20px;
+    width: 170px;
+    opacity: 0.6;
+    pointer-events: none;
+  }
+
+  /* Inhoud boven het decoratieve poortje. */
+  .meet-card > :not(.meet-card__arch) {
+    position: relative;
+  }
+
+  .meet-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(232, 205, 149, 0.12);
+    color: var(--gold-soft);
+    margin-bottom: 16px;
+  }
+
+  .meet-card__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .meet-card__text {
+    position: relative;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #C9CFDA;
+    margin-bottom: 22px;
+  }
+
+  .meet-card__note {
+    position: relative;
+    font-size: 12.5px;
+    color: #8F98A8;
+    margin-top: 12px;
+  }
+
+  .meet-card__mail {
+    position: relative;
+    font-size: 14px;
+    color: #C9CFDA;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .meet-card__mail a {
+    color: var(--gold-soft);
+    font-weight: 700;
+  }
+
+  .meet-card__mail a:hover {
+    text-decoration: underline;
+  }
+
+  /* ── 6. Afsluiter ── */
+  .closing {
+    background: linear-gradient(180deg, var(--navy-deep), #1a2235);
+    padding: 64px 0 56px;
+    text-align: center;
+  }
+
+  .closing__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .closing__gate {
+    width: 64px;
+    height: 80px;
+    margin-bottom: 18px;
+    filter: drop-shadow(0 0 18px rgba(240, 199, 126, 0.35));
+  }
+
+  .closing__line {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-size: clamp(1.5rem, 3vw, 32px);
+    color: var(--gold-soft);
+    margin-bottom: 14px;
+  }
+
+  .closing__link {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #C9CFDA;
+  }
+
+  .closing__link:hover {
+    color: #FBF6EC;
+  }
+
+  /* ── Verschijnen bij scrollen ── */
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* ── Responsief ── */
+  @media (max-width: 960px) {
+    .hero__grid {
+      grid-template-columns: 1fr;
+      min-height: 0;
+      gap: 0;
+      padding-top: 56px;
+    }
+
+    .hero__content {
+      padding-bottom: 8px;
+    }
+
+    .spark {
+      display: none;
+    }
+
+    .hero__gate .gate {
+      max-width: 340px;
+    }
+
+    .offer__grid,
+    .join__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .join__grid {
+      gap: 40px;
+    }
+
+    .meet-card,
+    .join__intro {
+      max-width: none;
+    }
+
+    .journey__path {
+      left: -22px;
+    }
+
+    .station {
+      grid-template-columns: 56px 1fr;
+      align-items: start;
+    }
+
+    .station + .station {
+      margin-top: 28px;
+    }
+
+    .station__node {
+      grid-column: 1;
+      margin-top: 18px;
+    }
+
+    .station--left .station__card,
+    .station--right .station__card {
+      grid-column: 2;
+    }
+
+    .steps__list {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    .step__line {
+      display: none;
+    }
+
+    .step__top {
+      margin-bottom: 12px;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .wrap {
+      padding-inline: 18px;
+    }
+
+    .hero__title {
+      font-size: 2.2rem;
+    }
+
+    .hero__body {
+      font-size: 16.5px;
+    }
+
+    .hero__actions .btn {
+      width: 100%;
+    }
+
+    .offer,
+    .value,
+    .steps,
+    .join {
+      padding-top: 72px;
+      padding-bottom: 72px;
+    }
+
+    .offer-feature {
+      padding: 36px 28px 32px;
+    }
+
+    .offer-feature__num {
+      font-size: 104px;
+    }
+
+    .offer-card {
+      padding: 22px 20px;
+    }
+
+    .offer-ask {
+      align-items: flex-start;
+    }
+
+    .station__card {
+      padding: 20px 20px 22px;
+    }
+
+    .mini-photos img {
+      width: 46px;
+      height: 46px;
+    }
+
+    .mini-photos img:nth-child(4) {
+      display: none;
+    }
+
+    .meet-card__arch {
+      display: none;
+    }
+
+    .meet-card {
+      padding: 28px 22px 24px;
+    }
+
+    .meet-card .btn {
+      width: 100%;
+    }
+
+    .btn {
+      white-space: normal;
+      text-align: center;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-reveal] {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+
+    .gate__path {
+      animation: none;
+      stroke-dashoffset: 0;
+    }
+
+    .spark,
+    .twinkle,
+    .gate__halo,
+    .gate__light {
+      animation: none;
+    }
+  }
+</style>
