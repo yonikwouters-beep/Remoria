@@ -34,14 +34,6 @@ const offerIcons = [
 // Vier-puntige ster, zoals in de lanceringsbeelden.
 const star = 'M0 -14 C1.2 -4 4 -1.2 14 0 C4 1.2 1.2 4 0 14 C-1.2 4 -4 1.2 -14 0 C-4 -1.2 -1.2 -4 0 -14Z';
 
-// Eenvoudig QR-achtig patroon voor de mini-affiche (decoratief).
-const qrCells: [number, number][] = [];
-for (let y = 0; y < 9; y++) {
-  for (let x = 0; x < 9; x++) {
-    const inFinder = (x < 3 && y < 3) || (x > 5 && y < 3) || (x < 3 && y > 5);
-    if (!inFinder && (x * 7 + y * 3 + x * y) % 3 === 0) qrCells.push([x, y]);
-  }
-}
 const [offerFeatured, ...offerCards] = c.offer.cards;
 ---
 
@@ -212,25 +204,20 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
                   )}
                   {i === 1 && (
                     <div class="mini-poster">
-                      <svg viewBox="0 0 120 150" class="mini-poster__sheet">
-                        <rect x="0" y="0" width="120" height="150" rx="4" fill="#FBF6EC"/>
-                        <path d="M38 64 V40 A22 22 0 0 1 82 40 V64" fill="none" stroke="#C9A86B" stroke-width="1.5"/>
-                        <rect x="34" y="72" width="52" height="3" rx="1.5" fill="#1C2A43" opacity=".75"/>
-                        <rect x="44" y="79" width="32" height="2" rx="1" fill="#B8934A" opacity=".7"/>
-                        <g transform="translate(42 88)">
-                          <rect x="0" y="0" width="36" height="36" fill="#fff"/>
-                          <rect x="1" y="1" width="11" height="11" fill="none" stroke="#1C2A43" stroke-width="2"/>
-                          <rect x="24" y="1" width="11" height="11" fill="none" stroke="#1C2A43" stroke-width="2"/>
-                          <rect x="1" y="24" width="11" height="11" fill="none" stroke="#1C2A43" stroke-width="2"/>
-                          {qrCells.map(([x, y]) => (
-                            <rect x={x * 4} y={y * 4} width="3.4" height="3.4" fill="#1C2A43"/>
-                          ))}
-                        </g>
-                        <rect x="46" y="134" width="28" height="7" rx="2" fill="#E7DFD2"/>
-                      </svg>
-                      <span class="mini-poster__scan">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-                      </span>
+                      <div class="mini-poster__sheet">
+                        <span class="mini-poster__arch"></span>
+                        <span class="mini-poster__line"></span>
+                        <span class="mini-poster__line mini-poster__line--gold"></span>
+                        <img class="mini-poster__qr" src="/pilootpartners/qr-voorbeeld.svg" alt="" loading="lazy" />
+                        <span class="mini-poster__logo"></span>
+                      </div>
+                      <span class="mini-poster__beam"></span>
+                      <div class="mini-phone">
+                        <img src="/features/photo-02.webp" alt="" loading="lazy" />
+                        <span class="mini-phone__heart">
+                          <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg>
+                        </span>
+                      </div>
                     </div>
                   )}
                   {i === 2 && (
@@ -955,30 +942,102 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
     letter-spacing: 0.5px;
   }
 
-  .mini-poster {
-    position: relative;
-    display: flex;
-    align-items: center;
-    gap: 14px;
+  .station__visual--2 {
+    height: 150px;
   }
 
+  .mini-poster {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  /* Affiche met een echte QR-code, zoals uit de ceremoniekit. */
   .mini-poster__sheet {
-    width: 70px;
-    height: 88px;
-    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45));
+    width: 96px;
+    padding: 10px 10px 8px;
+    border-radius: 5px;
+    background: #FBF6EC;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    box-shadow: 0 10px 22px -8px rgba(0, 0, 0, 0.6);
     transform: rotate(-2deg);
   }
 
-  .mini-poster__scan {
+  .mini-poster__arch {
+    width: 22px;
+    height: 16px;
+    border: 1.5px solid #C9A86B;
+    border-bottom: none;
+    border-radius: 11px 11px 0 0;
+  }
+
+  .mini-poster__line {
+    width: 56px;
+    height: 3px;
+    border-radius: 2px;
+    background: #1C2A43;
+    opacity: 0.75;
+  }
+
+  .mini-poster__line--gold {
+    width: 36px;
+    height: 2px;
+    background: #B8934A;
+  }
+
+  .mini-poster__qr {
+    width: 62px;
+    height: 62px;
+    margin-top: 3px;
+    image-rendering: pixelated;
+  }
+
+  .mini-poster__logo {
+    width: 30px;
+    height: 6px;
+    border-radius: 2px;
+    background: #E7DFD2;
+  }
+
+  .mini-poster__beam {
+    width: 34px;
+    border-top: 2px dotted var(--gold);
+    opacity: 0.8;
+  }
+
+  .mini-phone {
+    position: relative;
+    width: 58px;
+    height: 104px;
+    padding: 6px 4px;
+    border-radius: 12px;
+    border: 2px solid rgba(232, 205, 149, 0.6);
+    background: #0E1424;
+  }
+
+  .mini-phone img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 7px;
+  }
+
+  .mini-phone__heart {
+    position: absolute;
+    right: -9px;
+    bottom: 12px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 44px;
-    height: 44px;
+    width: 24px;
+    height: 24px;
     border-radius: 50%;
-    border: 1px solid rgba(232, 205, 149, 0.5);
-    color: var(--gold-soft);
-    background: rgba(232, 205, 149, 0.08);
+    background: var(--gold);
+    color: var(--navy);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
   }
 
   .mini-chat {
