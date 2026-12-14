@@ -22,6 +22,8 @@ export interface Props {
   description?: string;
   /** Eigen taalversies (pad per taal) voor pagina's met andere paden per taal, zoals het help center. */
   alternates?: Partial<Record<Locale, string>>;
+  /** Niet-gelinkte pagina's (zoals /pilootpartners): niet in Google tonen. */
+  noindex?: boolean;
 }
 
 const locale = getLocale(Astro.currentLocale);
@@ -29,6 +31,7 @@ const {
   title = t(locale, 'meta.defaultTitle'),
   description = t(locale, 'meta.defaultDescription'),
   alternates,
+  noindex = false,
 } = Astro.props;
 
 const pathname = stripLocalePrefix(Astro.url.pathname);
@@ -61,6 +64,7 @@ const xDefaultPath = alternates
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
     <title>{title}</title>
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
 

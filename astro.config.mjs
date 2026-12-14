@@ -21,6 +21,8 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      // Niet-gelinkte pagina's (noindex) horen niet in de sitemap.
+      filter: (page) => !new URL(page).pathname.includes('/pilootpartners'),
       i18n: {
         defaultLocale: 'nl',
         locales: { nl: 'nl', en: 'en', fr: 'fr' },
