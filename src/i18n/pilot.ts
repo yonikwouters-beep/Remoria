@@ -100,7 +100,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
       ],
       askTitle: 'Wat we in ruil vragen',
-      askText: 'Eerlijke feedback. Een kort gesprek per maand over wat goed werkt en wat beter kan.',
+      askText: 'Eerlijke feedback, op drie momenten: een telefoontje na je eerste gedenkplekken, een paar vragen halfweg (per mail of telefoon, wat jij verkiest) en aan het einde een gesprek, bij jou of online.',
     },
     value: {
       eyebrow: 'Wat een gedenkplek je brengt',
@@ -202,7 +202,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
       ],
       askTitle: 'What we ask in return',
-      askText: 'Honest feedback. A short conversation each month about what works well and what could be better.',
+      askText: 'Honest feedback, at three moments: a phone call after your first memorials, a few questions halfway (by email or phone, as you prefer) and a conversation at the end, at your place or online.',
     },
     value: {
       eyebrow: 'What a memorial brings you',
@@ -304,7 +304,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
       ],
       askTitle: 'Ce que nous demandons en retour',
-      askText: 'Un retour honnête. Un court échange chaque mois sur ce qui fonctionne bien et ce qui peut être amélioré.',
+      askText: 'Un retour honnête, à trois moments : un appel après vos premiers mémoriaux, quelques questions à mi-parcours (par e-mail ou par téléphone, comme vous préférez) et un échange à la fin, chez vous ou en ligne.',
     },
     value: {
       eyebrow: 'Ce qu’un mémorial vous apporte',
