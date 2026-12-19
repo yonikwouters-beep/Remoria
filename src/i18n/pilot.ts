@@ -63,27 +63,27 @@ export const pilot: Record<Locale, PilotCopy> = {
     meta: {
       title: 'Pilootpartners gezocht | Remoria voor uitvaartondernemingen',
       description:
-        'Remoria zoekt een beperkt aantal uitvaartondernemingen als pilootpartner: drie maanden zonder inkoopkosten voor je onderneming, met persoonlijke begeleiding.',
+        'Remoria zoekt een beperkt aantal uitvaartondernemingen als pilootpartner: drie maanden kosteloos voor je kantoor, met persoonlijke begeleiding.',
     },
     hero: {
       eyebrow: 'Pilootpartners gezocht',
       titleBefore: 'Word een van onze eerste',
       titleAccent: 'partners',
       titleAfter: '.',
-      body: 'We zoeken een beperkt aantal uitvaartondernemingen die Remoria als eersten aan hun families aanbieden. Drie maanden zonder inkoopkosten, met persoonlijke begeleiding vanaf de eerste dag.',
+      body: 'We zoeken een beperkt aantal uitvaartondernemingen die Remoria als eersten aan hun families aanbieden. Drie maanden kosteloos voor je kantoor, met persoonlijke begeleiding vanaf de eerste dag.',
       ctaSignup: 'Meld je aan',
       ctaMeet: 'Plan een kennismaking',
-      checks: ['Drie maanden zonder inkoopkosten', 'Persoonlijke begeleiding', 'Geen verplichtingen'],
+      checks: ['Drie maanden kosteloos voor je kantoor', 'Persoonlijke begeleiding', 'Geen verplichtingen'],
     },
     offer: {
       eyebrow: 'Het pilootaanbod',
       title: 'Wat je krijgt als pilootpartner',
       bigNumber: '3',
-      bigLabel: 'maanden zonder inkoopkosten',
+      bigLabel: 'maanden kosteloos voor je kantoor',
       intro: 'Een gedenkplek is het sterkst als elke familie ze krijgt. Daarom betaal je tijdens de pilot niets voor Samen verzamelen, zodat je rustig kan zien hoe je families de gedenkplek gebruiken.',
       cards: [
         {
-          title: 'Drie maanden zonder inkoopkosten',
+          title: 'Drie maanden kosteloos voor je kantoor',
           text: 'Voor elke gedenkplek met Samen verzamelen (4 maanden) betaal je ons niets, tot 30 gedenkplekken. Langere plannen gelden aan het gewone partnertarief.',
         },
         {
@@ -165,27 +165,27 @@ export const pilot: Record<Locale, PilotCopy> = {
     meta: {
       title: 'Pilot partners wanted | Remoria for funeral directors',
       description:
-        'Remoria is looking for a small number of funeral homes as pilot partners: three months without purchase costs for your business, with personal guidance.',
+        'Remoria is looking for a small number of funeral homes as pilot partners: three months at no cost to your funeral home, with personal guidance.',
     },
     hero: {
       eyebrow: 'Pilot partners wanted',
       titleBefore: 'Become one of our first',
       titleAccent: 'partners',
       titleAfter: '.',
-      body: 'We are looking for a small number of funeral homes to be the first to offer Remoria to their families. Three months without purchase costs, with personal guidance from day one.',
+      body: 'We are looking for a small number of funeral homes to be the first to offer Remoria to their families. Three months at no cost to your funeral home, with personal guidance from day one.',
       ctaSignup: 'Sign up',
       ctaMeet: 'Book an introduction',
-      checks: ['Three months without purchase costs', 'Personal guidance', 'No obligations'],
+      checks: ['Three months at no cost to your funeral home', 'Personal guidance', 'No obligations'],
     },
     offer: {
       eyebrow: 'The pilot offer',
       title: 'What you get as a pilot partner',
       bigNumber: '3',
-      bigLabel: 'months without purchase costs',
+      bigLabel: 'months at no cost to your funeral home',
       intro: 'A memorial works best when every family receives one. That is why you pay nothing for Samen verzamelen during the pilot, so you can see at your own pace how your families use their memorial.',
       cards: [
         {
-          title: 'Three months without purchase costs',
+          title: 'Three months at no cost to your funeral home',
           text: 'For every memorial with Samen verzamelen (4 months) you pay us nothing, up to 30 memorials. Longer plans are at the standard partner rate.',
         },
         {
@@ -267,27 +267,27 @@ export const pilot: Record<Locale, PilotCopy> = {
     meta: {
       title: 'Partenaires pilotes recherchés | Remoria pour les entreprises funéraires',
       description:
-        'Remoria recherche un nombre limité d’entreprises funéraires comme partenaires pilotes : trois mois sans frais d’achat pour votre entreprise, avec un accompagnement personnel.',
+        'Remoria recherche un nombre limité d’entreprises funéraires comme partenaires pilotes : trois mois sans frais pour votre entreprise, avec un accompagnement personnel.',
     },
     hero: {
       eyebrow: 'Partenaires pilotes recherchés',
       titleBefore: 'Devenez l’un de nos premiers',
       titleAccent: 'partenaires',
       titleAfter: '.',
-      body: 'Nous recherchons un nombre limité d’entreprises funéraires qui proposeront Remoria en premier à leurs familles. Trois mois sans frais d’achat, avec un accompagnement personnel dès le premier jour.',
+      body: 'Nous recherchons un nombre limité d’entreprises funéraires qui proposeront Remoria en premier à leurs familles. Trois mois sans frais pour votre entreprise, avec un accompagnement personnel dès le premier jour.',
       ctaSignup: 'Inscrivez-vous',
       ctaMeet: 'Planifiez un premier échange',
-      checks: ['Trois mois sans frais d’achat', 'Accompagnement personnel', 'Sans engagement'],
+      checks: ['Trois mois sans frais pour votre entreprise', 'Accompagnement personnel', 'Sans engagement'],
     },
     offer: {
       eyebrow: 'L’offre pilote',
       title: 'Ce que vous recevez comme partenaire pilote',
       bigNumber: '3',
-      bigLabel: 'mois sans frais d’achat',
+      bigLabel: 'mois sans frais pour votre entreprise',
       intro: 'Un mémorial prend tout son sens quand chaque famille en reçoit un. C’est pourquoi vous ne payez rien pour Samen verzamelen pendant le pilote : vous voyez sereinement comment vos familles l’utilisent.',
       cards: [
         {
-          title: 'Trois mois sans frais d’achat',
+          title: 'Trois mois sans frais pour votre entreprise',
           text: 'Pour chaque mémorial Samen verzamelen (4 mois), vous ne nous payez rien, jusqu’à 30 mémoriaux. Les plans plus longs sont au tarif partenaire habituel.',
         },
         {
