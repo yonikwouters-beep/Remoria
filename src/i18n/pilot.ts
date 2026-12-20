@@ -70,7 +70,7 @@ export const pilot: Record<Locale, PilotCopy> = {
       titleBefore: 'Word een van onze eerste',
       titleAccent: 'partners',
       titleAfter: '.',
-      body: 'We zoeken een beperkt aantal uitvaartondernemingen die Remoria als eersten aan hun families aanbieden. Drie maanden kosteloos voor je kantoor, met persoonlijke begeleiding vanaf de eerste dag.',
+      body: 'We zoeken een beperkt aantal uitvaartondernemingen die Remoria als eerste aan hun families aanbieden. Drie maanden kosteloos voor je kantoor, met persoonlijke begeleiding vanaf de eerste dag.',
       ctaSignup: 'Meld je aan',
       ctaMeet: 'Plan een kennismaking',
       checks: ['Drie maanden kosteloos voor je kantoor', 'Persoonlijke begeleiding', 'Geen verplichtingen'],
@@ -80,7 +80,7 @@ export const pilot: Record<Locale, PilotCopy> = {
       title: 'Wat je krijgt als pilootpartner',
       bigNumber: '3',
       bigLabel: 'maanden kosteloos voor je kantoor',
-      intro: 'Een gedenkplek is het sterkst als elke familie ze krijgt. Daarom betaal je tijdens de pilot niets voor Samen verzamelen, zodat je rustig kan zien hoe je families de gedenkplek gebruiken.',
+      intro: 'Een gedenkplek is het sterkst als elke familie ze krijgt. Daarom betaal je tijdens de pilot niets voor het plan Samen verzamelen, zodat je rustig kan zien hoe je families de gedenkplek gebruiken.',
       cards: [
         {
           title: 'Drie maanden kosteloos voor je kantoor',
@@ -92,7 +92,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
         {
           title: 'Mee vormgeven',
-          text: 'Jouw ervaring bepaalt mee hoe Remoria verder groeit. Je vragen en ideeën komen rechtstreeks bij ons terecht.',
+          text: 'Jouw ervaring bepaalt mee hoe Remoria verder groeit. Deel je vragen en ideeën met ons, zodat we het platform nog beter kunnen maken.',
         },
         {
           title: 'Geen verplichtingen',
@@ -182,7 +182,7 @@ export const pilot: Record<Locale, PilotCopy> = {
       title: 'What you get as a pilot partner',
       bigNumber: '3',
       bigLabel: 'months at no cost to your funeral home',
-      intro: 'A memorial works best when every family receives one. That is why you pay nothing for Samen verzamelen during the pilot, so you can see at your own pace how your families use their memorial.',
+      intro: 'A memorial works best when every family receives one. That is why you pay nothing for the Samen verzamelen plan during the pilot, so you can see at your own pace how your families use their memorial.',
       cards: [
         {
           title: 'Three months at no cost to your funeral home',
@@ -194,7 +194,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
         {
           title: 'Help shape it',
-          text: 'Your experience helps shape how Remoria grows. Your questions and ideas come straight to us.',
+          text: 'Your experience helps shape how Remoria grows. Share your questions and ideas with us, so we can make the platform even better.',
         },
         {
           title: 'No obligations',
@@ -284,7 +284,7 @@ export const pilot: Record<Locale, PilotCopy> = {
       title: 'Ce que vous recevez comme partenaire pilote',
       bigNumber: '3',
       bigLabel: 'mois sans frais pour votre entreprise',
-      intro: 'Un mémorial prend tout son sens quand chaque famille en reçoit un. C’est pourquoi vous ne payez rien pour Samen verzamelen pendant le pilote : vous voyez sereinement comment vos familles l’utilisent.',
+      intro: 'Un mémorial prend tout son sens quand chaque famille en reçoit un. C’est pourquoi vous ne payez rien pour le plan Samen verzamelen pendant le pilote : vous voyez sereinement comment vos familles l’utilisent.',
       cards: [
         {
           title: 'Trois mois sans frais pour votre entreprise',
@@ -296,7 +296,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
         {
           title: 'Participez à son évolution',
-          text: 'Votre expérience oriente l’évolution de Remoria. Vos questions et vos idées nous parviennent directement.',
+          text: 'Votre expérience oriente l’évolution de Remoria. Partagez vos questions et vos idées avec nous, pour que nous puissions encore améliorer la plateforme.',
         },
         {
           title: 'Sans engagement',

@@ -733,17 +733,17 @@ export const nl = {
 
   uitvaartsector: {
     meta: {
-      title: 'Remoria voor de uitvaartsector — nazorg die families verbindt',
+      title: 'Remoria voor de uitvaartsector: nazorg die families verbindt',
       description:
         'Bied families een serene digitale gedenkplek als onderdeel van jouw nazorg. Gratis portaal, vaste winst per plan, klaar in enkele seconden per dossier.',
     },
     hero: {
       eyebrow: 'Remoria voor de uitvaartsector',
-      title: 'Nazorg die families verbindt — en jouw onderneming onderscheidt',
-      body: 'Geef elke familie een digitale gedenkplek als vast onderdeel van je dienstverlening. Waardevolle troost voor hen, een blijvende band met jouw onderneming — zonder extra werklast.',
+      title: 'Nazorg die families verbindt en jouw onderneming onderscheidt',
+      body: 'Geef elke familie een digitale gedenkplek als vast onderdeel van je dienstverlening. Waardevolle troost voor hen en een blijvende band met jouw onderneming. Zonder extra werklast.',
       ctaPrimary: 'Word partner',
       ctaSecondary: 'Plan een demo',
-      imageAlt: 'Digitale gedenkplek — lichtgevende boog als symbool van verbinding',
+      imageAlt: 'Digitale gedenkplek: lichtgevende boog als symbool van verbinding',
       checks: ['Gratis partnerportaal', 'Geen verplichtingen', 'Vaste winst per plan'],
     },
     how: {
@@ -756,7 +756,7 @@ export const nl = {
         },
         {
           title: 'Maak een gedenkplek aan in seconden',
-          desc: 'Voor elke uitvaart die je verzorgt, maak je een nieuwe, beveiligde gedenkplek aan — tegen een vaste inkoopprijs, met een vaste winst per plan.',
+          desc: 'Voor elke uitvaart die je verzorgt, maak je een nieuwe, beveiligde gedenkplek aan. Je betaalt een vaste inkoopprijs en verdient een vaste winst per plan.',
         },
         {
           title: 'De familie neemt het over',
@@ -764,7 +764,7 @@ export const nl = {
         },
         {
           title: 'Gebruik het voor de ceremonie',
-          desc: "Download geüploade foto's in hoge kwaliteit rechtstreeks uit je dashboard — klaar voor de afscheidsbijeenkomst.",
+          desc: "Download geüploade foto's in hoge kwaliteit rechtstreeks uit je dashboard, klaar voor de afscheidsbijeenkomst.",
         },
       ],
     },
@@ -805,7 +805,7 @@ export const nl = {
       cards: [
         {
           title: 'Een gedeelde mediacollectie',
-          desc: "Eén centrale plek voor foto's, video's en audio — ook de beelden die de familie zelf nog nooit zag.",
+          desc: "Eén centrale plek voor foto's, video's en audio. Ook voor de beelden die de familie zelf nog nooit zag.",
         },
         {
           title: 'Een besloten community',
