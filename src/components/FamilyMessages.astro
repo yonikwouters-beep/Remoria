@@ -1,7 +1,7 @@
 ---
 /**
- * Privégesprek tussen familie en uitvaartonderneming, met foto's uit de
- * gedenkplek als bijlage. Copy volgt de berichten in app.remoria.eu.
+ * Foto's voor de afscheidsdienst: het kantoor vraagt ze aan in het privégesprek,
+ * de familie deelt ze in volgorde. Copy volgt de berichten in app.remoria.eu.
  */
 import { getLocale, t, tp } from '../i18n/utils';
 
@@ -35,12 +35,21 @@ const points = tp<Point[]>(locale, 'familyMessages.points');
         <span>{t(locale, 'familyMessages.mock.private')}</span>
       </div>
 
-      <div class="bubble bubble--out">{t(locale, 'familyMessages.mock.question')}</div>
+      <div class="bubble bubble--out">
+        {t(locale, 'familyMessages.mock.question')}
+        <span class="bubble__deadline">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          {t(locale, 'familyMessages.mock.deadline')}
+        </span>
+      </div>
 
       <div class="bubble bubble--in">
         {t(locale, 'familyMessages.mock.answer')}
         <div class="bubble__photos">
-          <span></span><span></span><span></span><span class="more">+9</span>
+          <span class="is-main"><b>1</b><i>{t(locale, 'familyMessages.mock.main')}</i></span>
+          <span><b>2</b></span>
+          <span><b>3</b></span>
+          <span class="more">+9</span>
         </div>
       </div>
 
@@ -181,10 +190,60 @@ const points = tp<Point[]>(locale, 'familyMessages.points');
     margin-top: 10px;
   }
 
+  .bubble__deadline {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #D9B36A;
+  }
+
   .bubble__photos span {
+    position: relative;
     aspect-ratio: 1;
     border-radius: 8px;
     background: linear-gradient(135deg, #EFE6D5, #D8C8A4);
+  }
+
+  .bubble__photos b {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: rgba(28, 42, 67, 0.85);
+    color: #fff;
+    font-size: 10.5px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .bubble__photos .is-main {
+    outline: 2px solid #B8934A;
+    outline-offset: 2px;
+  }
+
+  .bubble__photos i {
+    position: absolute;
+    left: 4px;
+    right: 4px;
+    bottom: 4px;
+    padding: 1px 0;
+    border-radius: 5px;
+    background: #B8934A;
+    color: #fff;
+    font-style: normal;
+    font-size: 9.5px;
+    font-weight: 800;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
   }
 
   .bubble__photos .more {

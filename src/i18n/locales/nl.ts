@@ -112,7 +112,7 @@ export const nl = {
       "Na een afscheid raken foto's en verhalen verspreid over telefoons, dozen en gedachten. Remoria brengt ze samen op één veilige, serene plek.",
     primaryCta: 'Start een gedenkplek →',
     secondaryCta: 'Bekijk een voorbeeld',
-    partnerLabel: 'Voor uitvaartondernemingen',
+    partnerLabel: 'Uitvaartonderneming?',
     partnerText: 'Bied Remoria aan je families aan',
   },
 
@@ -306,33 +306,23 @@ export const nl = {
   },
 
   familyMessages: {
-    eyebrow: 'Berichten · Familie en uitvaartonderneming',
-    title: 'Eenvoudig contact met de familie',
-    body: "Stel de familie een vraag of vraag foto's voor de afscheidsdienst, rechtstreeks vanuit je partnerportaal. De familie antwoordt vanuit de gedenkplek en stuurt de foto's mee die ze daar al verzameld heeft.",
+    eyebrow: "Foto's voor de afscheidsdienst",
+    title: "De foto's voor de dienst, rechtstreeks van de familie",
+    body: "Geen foto's meer bijeenzoeken uit WhatsApp, mails en USB-sticks. Je vraagt de foto's aan vanuit je portaal. De familie kiest ze op de gedenkplek, legt de volgorde vast en deelt ze met jouw kantoor.",
     points: [
-      {
-        title: 'Eén privégesprek per gedenkplek',
-        text: 'Enkel de beheerders van de gedenkplek en jouw team zien het gesprek. Gasten zien dit niet.',
-      },
-      {
-        title: "Foto's in volle kwaliteit",
-        text: "De familie stuurt foto's rechtstreeks uit de gedenkplek door, voor de diavoorstelling of de rouwkaart. Je downloadt ze per bericht of alles tegelijk als ZIP.",
-      },
-      {
-        title: 'Alles op één plek',
-        text: "Geen losse mails of WhatsApp-berichten meer: vragen, afspraken en foto's staan samen bij de gedenkplek.",
-      },
-      {
-        title: 'Niets missen',
-        text: 'Nieuwe berichten verschijnen meteen, met een melding in het portaal en hoogstens één mail per uur per gesprek.',
-      },
+      { title: 'Jij vraagt, de familie kiest', text: "Vraag de foto's aan met een deadline. De familie kiest uit alles wat ze op de gedenkplek al verzameld heeft." },
+      { title: 'In volgorde en in volle kwaliteit', text: 'Je downloadt alles als genummerde ZIP, klaar voor de diavoorstelling of de rouwkaart. De hoofdfoto is aangeduid.' },
+      { title: 'Altijd de laatste versie', text: 'Past de familie nog iets aan voor de dienst, dan zie je dat meteen in je portaal.' },
+      { title: 'Eén privégesprek per gedenkplek', text: "Vragen, afspraken en foto's staan samen bij de gedenkplek. Enkel de beheerders en jouw team zien het gesprek, gasten niet." },
     ],
     mock: {
       header: 'Familie van Marie Peeters',
       private: 'Privégesprek · gasten zien dit niet',
-      question: "Mogen we een paar foto's ontvangen voor de diavoorstelling tijdens de afscheidsdienst?",
-      answer: "Dit zijn de foto's voor de diavoorstelling, de eerste mag op de rouwkaart.",
-      download: "Alle foto's (12) · Download (ZIP)",
+      question: "Mogen we de foto's voor de diavoorstelling tijdens de afscheidsdienst ontvangen?",
+      deadline: 'Graag tegen donderdag 14:00',
+      answer: "Dit zijn de foto's in de volgorde van de dienst. De eerste mag op de rouwkaart.",
+      main: 'Hoofdfoto',
+      download: "Download in volgorde (ZIP) · 12 foto's",
     },
   },
 
@@ -785,24 +775,6 @@ export const nl = {
         },
       ],
     },
-    farewell: {
-      eyebrow: "Foto's voor de afscheidsdienst",
-      title: "De foto's voor de dienst, in de juiste volgorde",
-      body: "Geen foto's meer bijeenzoeken uit WhatsApp, mails en USB-sticks. De familie kiest op de gedenkplek de foto's voor de afscheidsdienst, legt de volgorde vast en deelt de selectie met jouw kantoor.",
-      points: [
-        { title: 'Jij vraagt, de familie kiest', desc: "Vraag de foto's aan vanuit je portaal, met een deadline. De familie kiest uit alles wat ze op de gedenkplek al verzameld heeft." },
-        { title: 'In volgorde en in volle kwaliteit', desc: 'Je downloadt alles als genummerde ZIP, klaar voor de diavoorstelling of de rouwkaart. De hoofdfoto is aangeduid.' },
-        { title: 'Altijd de laatste versie', desc: 'Past de familie nog iets aan voor de dienst, dan zie je dat meteen in je overzicht.' },
-      ],
-      mock: {
-        title: "Foto's voor de afscheidsdienst",
-        family: 'Familie van Marie Peeters',
-        status: 'Gedeeld',
-        main: 'Hoofdfoto',
-        count: "8 foto's · volgorde vastgelegd",
-        download: 'Download in volgorde',
-      },
-    },
     dashboard: {
       chip: 'Jouw portaal',
       title: 'Alles in één oogopslag, alles onder controle',
@@ -856,7 +828,7 @@ export const nl = {
     },
     ctaBanner: {
       title: 'Klaar om Remoria aan je families aan te bieden?',
-      sub: 'Meld je kantoor aan. Binnen twee werkdagen nemen we contact op om je portaal samen klaar te zetten.',
+      sub: 'Meld je kantoor aan. We nemen contact met je op om je portaal samen klaar te zetten.',
       ctaPrimary: 'Word partner',
       ctaSecondary: 'Neem contact op',
       legal: 'Verwerkersovereenkomst inbegrepen (bijlage bij de algemene voorwaarden)',

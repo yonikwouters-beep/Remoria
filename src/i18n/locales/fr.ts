@@ -113,7 +113,7 @@ export const fr = {
       "Après un adieu, photos et histoires se dispersent entre téléphones, boîtes et pensées. Remoria les réunit dans un seul endroit sûr et serein.",
     primaryCta: 'Créer un espace du souvenir →',
     secondaryCta: 'Voir un exemple',
-    partnerLabel: 'Pour les entreprises funéraires',
+    partnerLabel: 'Entreprise funéraire ?',
     partnerText: 'Proposez Remoria à vos familles',
   },
 
@@ -300,33 +300,23 @@ export const fr = {
   },
 
   familyMessages: {
-    eyebrow: 'Messages · Famille et maison funéraire',
-    title: 'Un contact simple avec la famille',
-    body: 'Posez une question à la famille ou demandez des photos pour la cérémonie, directement depuis votre portail partenaire. La famille répond depuis l’espace mémorial et joint les photos qu’elle y a déjà rassemblées.',
+    eyebrow: 'Photos pour la cérémonie d’adieu',
+    title: 'Les photos de la cérémonie, directement de la famille',
+    body: 'Fini de rassembler des photos via WhatsApp, e-mails et clés USB. Vous demandez les photos depuis votre portail. La famille les choisit sur l’espace mémorial, fixe l’ordre et les partage avec votre maison funéraire.',
     points: [
-      {
-        title: 'Une conversation privée par espace mémorial',
-        text: 'Seuls les gestionnaires de l’espace mémorial et votre équipe voient la conversation. Les invités ne la voient pas.',
-      },
-      {
-        title: 'Des photos en pleine qualité',
-        text: 'La famille transfère les photos directement depuis l’espace mémorial, pour le diaporama ou le souvenir mortuaire. Vous les téléchargez par message ou toutes à la fois en ZIP.',
-      },
-      {
-        title: 'Tout au même endroit',
-        text: 'Fini les e-mails et messages WhatsApp éparpillés : questions, accords et photos restent ensemble avec l’espace mémorial.',
-      },
-      {
-        title: 'Ne rien manquer',
-        text: 'Les nouveaux messages apparaissent aussitôt, avec une notification dans le portail et au plus un e-mail par heure et par conversation.',
-      },
+      { title: 'Vous demandez, la famille choisit', text: 'Demandez les photos avec une échéance. La famille choisit parmi tout ce qu’elle a déjà rassemblé sur l’espace mémorial.' },
+      { title: 'Dans l’ordre et en pleine qualité', text: 'Vous téléchargez le tout en ZIP numéroté, prêt pour le diaporama ou le faire-part. La photo principale est indiquée.' },
+      { title: 'Toujours la dernière version', text: 'Si la famille modifie encore quelque chose avant la cérémonie, vous le voyez immédiatement dans votre portail.' },
+      { title: 'Une conversation privée par espace mémorial', text: 'Questions, accords et photos restent ensemble avec l’espace mémorial. Seuls les gestionnaires et votre équipe voient la conversation, pas les invités.' },
     ],
     mock: {
       header: 'Famille de Marie Peeters',
-      private: 'Conversation privée · invisible pour les invités',
-      question: 'Pourrions-nous recevoir quelques photos pour le diaporama de la cérémonie ?',
-      answer: 'Voici les photos pour le diaporama ; la première peut aller sur le souvenir mortuaire.',
-      download: 'Toutes les photos (12) · Télécharger (ZIP)',
+      private: 'Conversation privée · les invités ne la voient pas',
+      question: 'Pourrions-nous recevoir les photos pour le diaporama de la cérémonie d’adieu ?',
+      deadline: 'Idéalement pour jeudi 14 h',
+      answer: 'Voici les photos dans l’ordre de la cérémonie. La première peut aller sur le faire-part.',
+      main: 'Photo principale',
+      download: 'Télécharger dans l’ordre (ZIP) · 12 photos',
     },
   },
 
@@ -779,24 +769,6 @@ export const fr = {
         },
       ],
     },
-    farewell: {
-      eyebrow: 'Photos pour la cérémonie d’adieu',
-      title: 'Les photos de la cérémonie, dans le bon ordre',
-      body: 'Fini de rassembler des photos via WhatsApp, e-mails et clés USB. Sur l’espace mémorial, la famille choisit les photos pour la cérémonie d’adieu, fixe l’ordre et partage la sélection avec votre maison funéraire.',
-      points: [
-        { title: 'Vous demandez, la famille choisit', desc: 'Demandez les photos depuis votre portail, avec une échéance. La famille choisit parmi tout ce qu’elle a déjà rassemblé sur l’espace mémorial.' },
-        { title: 'Dans l’ordre et en pleine qualité', desc: 'Vous téléchargez le tout en ZIP numéroté, prêt pour le diaporama ou le faire-part. La photo principale est indiquée.' },
-        { title: 'Toujours la dernière version', desc: 'Si la famille modifie encore quelque chose avant la cérémonie, vous le voyez immédiatement dans votre aperçu.' },
-      ],
-      mock: {
-        title: 'Photos pour la cérémonie d’adieu',
-        family: 'Famille de Marie Peeters',
-        status: 'Partagé',
-        main: 'Photo principale',
-        count: '8 photos · ordre fixé',
-        download: 'Télécharger dans l’ordre',
-      },
-    },
     dashboard: {
       chip: 'Votre tableau de bord',
       title: "Tout en un coup d'œil, tout sous contrôle",
@@ -850,7 +822,7 @@ export const fr = {
     },
     ctaBanner: {
       title: 'Prêt à proposer Remoria à vos familles ?',
-      sub: 'Inscrivez votre maison funéraire. Dans les deux jours ouvrables, nous vous contactons pour préparer votre portail ensemble.',
+      sub: 'Inscrivez votre maison funéraire. Nous vous contactons pour préparer votre portail ensemble.',
       ctaPrimary: 'Devenir partenaire',
       ctaSecondary: 'Nous contacter',
       legal: 'Accord de traitement des données inclus (annexe aux conditions générales)',

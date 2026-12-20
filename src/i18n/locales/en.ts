@@ -112,7 +112,7 @@ export const en = {
       'After a farewell, photos and stories scatter across phones, boxes and thoughts. Remoria brings them together in one safe, serene place.',
     primaryCta: 'Start a memorial →',
     secondaryCta: 'View an example',
-    partnerLabel: 'For funeral homes',
+    partnerLabel: 'Funeral home?',
     partnerText: 'Offer Remoria to your families',
   },
 
@@ -306,33 +306,23 @@ export const en = {
   },
 
   familyMessages: {
-    eyebrow: 'Messages · Family and funeral home',
-    title: 'Easy contact with the family',
-    body: "Ask the family a question or request photos for the farewell service, straight from your partner portal. The family replies from the memorial and sends along the photos already collected there.",
+    eyebrow: 'Photos for the farewell service',
+    title: 'The photos for the service, straight from the family',
+    body: 'No more gathering photos from WhatsApp, emails and USB sticks. You request the photos from your portal. The family chooses them on the memorial, sets the order and shares them with your funeral home.',
     points: [
-      {
-        title: 'One private conversation per memorial',
-        text: "Only the memorial's administrators and your team see the conversation. Guests can't see it.",
-      },
-      {
-        title: 'Photos in full quality',
-        text: 'The family forwards photos straight from the memorial, for the slideshow or the memorial card. You download them per message or all at once as a ZIP.',
-      },
-      {
-        title: 'Everything in one place',
-        text: 'No more scattered emails or WhatsApp messages: questions, arrangements and photos sit together with the memorial.',
-      },
-      {
-        title: 'Never miss a thing',
-        text: 'New messages appear instantly, with a notification in the portal and at most one email per hour per conversation.',
-      },
+      { title: 'You ask, the family chooses', text: 'Request the photos with a deadline. The family chooses from everything they have already gathered on the memorial.' },
+      { title: 'In order and in full quality', text: 'You download everything as a numbered ZIP, ready for the slideshow or the funeral card. The main photo is marked.' },
+      { title: 'Always the latest version', text: 'If the family changes something before the service, you see it straight away in your portal.' },
+      { title: 'One private conversation per memorial', text: 'Questions, arrangements and photos stay together with the memorial. Only the family administrators and your team see the conversation, guests do not.' },
     ],
     mock: {
       header: 'Family of Marie Peeters',
-      private: "Private conversation · guests can't see this",
-      question: 'Could we receive a few photos for the slideshow at the farewell service?',
-      answer: 'These are the photos for the slideshow; the first one can go on the memorial card.',
-      download: 'All photos (12) · Download (ZIP)',
+      private: 'Private conversation · guests cannot see this',
+      question: 'Could we receive the photos for the slideshow during the farewell service?',
+      deadline: 'Ideally by Thursday 2 pm',
+      answer: 'Here are the photos in the order of the service. The first one can go on the funeral card.',
+      main: 'Main photo',
+      download: 'Download in order (ZIP) · 12 photos',
     },
   },
 
@@ -785,24 +775,6 @@ export const en = {
         },
       ],
     },
-    farewell: {
-      eyebrow: 'Photos for the farewell service',
-      title: 'The photos for the service, in the right order',
-      body: 'No more gathering photos from WhatsApp, emails and USB sticks. On the memorial, the family chooses the photos for the farewell service, sets the order and shares the selection with your funeral home.',
-      points: [
-        { title: 'You ask, the family chooses', desc: 'Request the photos from your portal, with a deadline. The family chooses from everything they have already gathered on the memorial.' },
-        { title: 'In order and in full quality', desc: 'You download everything as a numbered ZIP, ready for the slideshow or the funeral card. The main photo is marked.' },
-        { title: 'Always the latest version', desc: 'If the family changes something before the service, you see it straight away in your overview.' },
-      ],
-      mock: {
-        title: 'Photos for the farewell service',
-        family: 'Family of Marie Peeters',
-        status: 'Shared',
-        main: 'Main photo',
-        count: '8 photos · order set',
-        download: 'Download in order',
-      },
-    },
     dashboard: {
       chip: 'Your dashboard',
       title: 'Everything at a glance, everything under control',
@@ -856,7 +828,7 @@ export const en = {
     },
     ctaBanner: {
       title: 'Ready to offer Remoria to your families?',
-      sub: 'Sign up your funeral home. Within two working days we will get in touch to set up your portal together.',
+      sub: 'Sign up your funeral home. We will get in touch to set up your portal together.',
       ctaPrimary: 'Become a partner',
       ctaSecondary: 'Get in touch',
       legal: 'Data processing agreement included (annex to the general terms and conditions)',
