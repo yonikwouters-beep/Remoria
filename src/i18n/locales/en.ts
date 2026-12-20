@@ -341,14 +341,26 @@ export const en = {
       { title: 'Restore', cost: '2 credits per photo', text: 'Remove scratches, stains and fading from old prints.' },
       { title: '3D effect', cost: '3 credits per photo', text: 'A moving depth view of the photo, as if you could step into it for a moment.' },
     ],
+    included: {
+      title: 'Included in your plan',
+      sub: 'Every memorial starts with credits in its wallet. The longer the plan, the more you get.',
+      unit: 'credits',
+    },
     plans: [
-      { credits: '1000', label: 'credits with Preserve together' },
-      { credits: '500', label: 'credits with Remember together' },
-      { credits: '25', label: 'credits to try with Gather together' },
+      { name: 'Gather together', credits: 25, example: 'To try it out, e.g. colourise 25 photos.' },
+      { name: 'Remember together', credits: 500, example: 'E.g. sharpen 500 photos or restore 250 old prints.' },
+      { name: 'Preserve together', credits: 1000, example: 'E.g. sharpen 1000 photos or restore 500 old prints.' },
     ],
-    packsIntro: 'Need more credits? Top up your wallet per memorial:',
-    packs: ['100 for €8', '300 for €15', '500 for €20', '1000 for €35'],
-    packsNote: 'incl. VAT',
+    packsTitle: 'Need more? Top up your wallet',
+    packsSub: 'Buy extra credits per memorial, whenever you need them. No subscription.',
+    packs: [
+      { credits: '100', price: '€8', per: '€0.08 per credit' },
+      { credits: '300', price: '€15', per: '€0.05 per credit' },
+      { credits: '500', price: '€20', per: '€0.04 per credit' },
+      { credits: '1000', price: '€35', per: '€0.035 per credit' },
+    ],
+    packsBest: 'Best value',
+    packsNote: 'Prices incl. VAT. You top up in the settings of the memorial.',
   },
 
   prijzen: {

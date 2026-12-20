@@ -335,14 +335,26 @@ export const fr = {
       { title: 'Restaurer', cost: '2 crédits par photo', text: 'Supprimer rayures, taches et décoloration sur les anciens tirages.' },
       { title: 'Effet 3D', cost: '3 crédits par photo', text: 'Une vue en profondeur animée de la photo, comme si tu pouvais y entrer un instant.' },
     ],
+    included: {
+      title: 'Inclus dans ton plan',
+      sub: 'Chaque espace mémorial démarre avec des crédits dans son portefeuille. Plus le plan est long, plus il y en a.',
+      unit: 'crédits',
+    },
     plans: [
-      { credits: '1000', label: 'crédits avec Préserver ensemble' },
-      { credits: '500', label: 'crédits avec Commémorer ensemble' },
-      { credits: '25', label: 'crédits pour essayer avec Recueillir ensemble' },
+      { name: 'Recueillir ensemble', credits: 25, example: 'Pour essayer, p. ex. coloriser 25 photos.' },
+      { name: 'Commémorer ensemble', credits: 500, example: 'P. ex. rendre 500 photos plus nettes ou restaurer 250 anciens tirages.' },
+      { name: 'Préserver ensemble', credits: 1000, example: 'P. ex. rendre 1000 photos plus nettes ou restaurer 500 anciens tirages.' },
     ],
-    packsIntro: 'Besoin de plus de crédits ? Recharge ton portefeuille par espace mémorial :',
-    packs: ['100 pour 8 €', '300 pour 15 €', '500 pour 20 €', '1000 pour 35 €'],
-    packsNote: 'TVA incl.',
+    packsTitle: 'Besoin de plus ? Recharge ton portefeuille',
+    packsSub: 'Tu achètes des crédits supplémentaires par espace mémorial, quand tu en as besoin. Sans abonnement.',
+    packs: [
+      { credits: '100', price: '8 €', per: '0,08 € par crédit' },
+      { credits: '300', price: '15 €', per: '0,05 € par crédit' },
+      { credits: '500', price: '20 €', per: '0,04 € par crédit' },
+      { credits: '1000', price: '35 €', per: '0,035 € par crédit' },
+    ],
+    packsBest: 'Le plus avantageux',
+    packsNote: 'Prix TVA incluse. La recharge se fait dans les paramètres de l’espace mémorial.',
   },
 
   prijzen: {

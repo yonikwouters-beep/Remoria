@@ -1,6 +1,6 @@
 ---
 /**
- * AI-wallet — credits per gedenkplek voor fotobewerkingen. Kosten, pakketten en
+ * AI-wallet: credits per gedenkplek voor fotobewerkingen. Kosten, pakketten en
  * credits per plan volgen src/lib/aiCredits.ts en aiCreditPackPricing.ts in de app.
  */
 import { getLocale, t, tp } from '../i18n/utils';
@@ -14,11 +14,13 @@ const { showPacks = false } = Astro.props;
 const locale = getLocale(Astro.currentLocale);
 
 type Tool = { title: string; cost: string; text: string };
-type PlanCredits = { credits: string; label: string };
+type PlanCredits = { name: string; credits: number; example: string };
+type Pack = { credits: string; price: string; per: string };
 
 const tools = tp<Tool[]>(locale, 'aiWallet.tools');
 const plans = tp<PlanCredits[]>(locale, 'aiWallet.plans');
-const packs = tp<string[]>(locale, 'aiWallet.packs');
+const packs = tp<Pack[]>(locale, 'aiWallet.packs');
+const maxCredits = Math.max(...plans.map((p) => p.credits));
 
 const toolIcons = [
   `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>`,
@@ -45,19 +47,46 @@ const toolIcons = [
       ))}
     </div>
 
-    <div class="ai__plans">
-      {plans.map((p) => (
-        <div><strong>{p.credits}</strong><span>{p.label}</span></div>
-      ))}
-    </div>
+    <div class:list={['ai-wallet', { 'ai-wallet--packs': showPacks }]}>
+      <div class="ai-wallet__part">
+        <h3 class="ai-wallet__title">{t(locale, 'aiWallet.included.title')}</h3>
+        <p class="ai-wallet__sub">{t(locale, 'aiWallet.included.sub')}</p>
+        <ul class="ai-plans">
+          {plans.map((p) => (
+            <li class="ai-plan">
+              <div class="ai-plan__head">
+                <span class="ai-plan__name">{p.name}</span>
+                <span class="ai-plan__credits">
+                  <strong>{p.credits}</strong> {t(locale, 'aiWallet.included.unit')}
+                </span>
+              </div>
+              <span class="ai-plan__bar" aria-hidden="true">
+                <span style={`width: ${Math.max(3, (p.credits / maxCredits) * 100)}%`} />
+              </span>
+              <p class="ai-plan__example">{p.example}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
 
-    {showPacks && (
-      <p class="ai__packs">
-        {t(locale, 'aiWallet.packsIntro')}
-        {packs.map((p) => <span class="ai__pack">{p}</span>)}
-        <span class="ai__packs-note">{t(locale, 'aiWallet.packsNote')}</span>
-      </p>
-    )}
+      {showPacks && (
+        <div class="ai-wallet__part ai-wallet__part--packs">
+          <h3 class="ai-wallet__title">{t(locale, 'aiWallet.packsTitle')}</h3>
+          <p class="ai-wallet__sub">{t(locale, 'aiWallet.packsSub')}</p>
+          <ul class="ai-packs">
+            {packs.map((p, i) => (
+              <li class:list={['ai-pack', { 'ai-pack--best': i === packs.length - 1 }]}>
+                {i === packs.length - 1 && <span class="ai-pack__badge">{t(locale, 'aiWallet.packsBest')}</span>}
+                <span class="ai-pack__credits"><strong>{p.credits}</strong> {t(locale, 'aiWallet.included.unit')}</span>
+                <span class="ai-pack__price">{p.price}</span>
+                <span class="ai-pack__per">{p.per}</span>
+              </li>
+            ))}
+          </ul>
+          <p class="ai-wallet__note">{t(locale, 'aiWallet.packsNote')}</p>
+        </div>
+      )}
+    </div>
   </div>
 </section>
 
@@ -150,64 +179,188 @@ const toolIcons = [
     margin: 0;
   }
 
-  .ai__plans {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
+  .ai-wallet {
     margin-top: 28px;
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: left;
+    background: #FDFBF7;
+    border: 1px solid #E7DFD2;
+    border-radius: 20px;
+    overflow: hidden;
   }
 
-  .ai__plans div {
+  .ai-wallet--packs {
+    grid-template-columns: 1.05fr 1fr;
+  }
+
+  .ai-wallet__part {
+    padding: clamp(24px, 3.5vw, 36px);
+  }
+
+  .ai-wallet__part--packs {
+    background: #F7F1E6;
+    border-left: 1px solid #E7DFD2;
+  }
+
+  .ai-wallet__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    font-size: 1.35rem;
+    color: #1C2A43;
+    margin: 0;
+  }
+
+  .ai-wallet__sub {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #7A7263;
+    margin: 6px 0 22px;
+  }
+
+  .ai-plans,
+  .ai-packs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .ai-plans {
+    display: grid;
+    gap: 20px;
+  }
+
+  .ai-wallet:not(.ai-wallet--packs) .ai-plans {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .ai-plan__head {
     display: flex;
     align-items: baseline;
-    justify-content: center;
-    gap: 10px;
-    padding: 16px;
-    border-radius: 14px;
-    border: 1px solid rgba(184, 147, 74, 0.4);
+    justify-content: space-between;
+    gap: 12px;
     font-family: 'Nunito Sans', sans-serif;
-    font-size: 14px;
-    color: #5C5548;
   }
 
-  .ai__plans strong {
+  .ai-plan__name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1C2A43;
+  }
+
+  .ai-plan__credits {
+    font-size: 13px;
+    color: #7A7263;
+    white-space: nowrap;
+  }
+
+  .ai-plan__credits strong {
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: 26px;
+    font-size: 24px;
     font-weight: 600;
     color: #1C2A43;
   }
 
-  .ai__packs {
-    font-family: 'Nunito Sans', sans-serif;
-    font-size: 14px;
-    color: #7A7263;
-    margin: 24px 0 0;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-  }
-
-  .ai__pack {
-    padding: 4px 12px;
+  .ai-plan__bar {
+    display: block;
+    height: 6px;
+    margin: 8px 0 8px;
     border-radius: 999px;
-    background: #FDFBF7;
-    border: 1px solid #E7DFD2;
-    color: #1C2A43;
-    font-weight: 700;
+    background: #EFE6D5;
+    overflow: hidden;
   }
 
-  .ai__packs-note {
+  .ai-plan__bar span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #C9A75E, #96742F);
+  }
+
+  .ai-plan__example {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #7A7263;
+    margin: 0;
+  }
+
+  .ai-packs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .ai-pack {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    background: #FFFFFF;
+    border: 1px solid #E7DFD2;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+
+  .ai-pack--best {
+    border-color: #B8934A;
+    box-shadow: 0 0 0 1px #B8934A inset;
+  }
+
+  .ai-pack__badge {
+    position: absolute;
+    top: -10px;
+    right: 14px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #B8934A;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+  }
+
+  .ai-pack__credits {
+    font-size: 13px;
+    color: #7A7263;
+  }
+
+  .ai-pack__credits strong {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #1C2A43;
+  }
+
+  .ai-pack__price {
+    font-size: 17px;
+    font-weight: 800;
+    color: #96742F;
+  }
+
+  .ai-pack__per {
     font-size: 12.5px;
+    color: #9A917F;
+  }
+
+  .ai-wallet__note {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 12.5px;
+    color: #9A917F;
+    margin: 16px 0 0;
   }
 
   @media (max-width: 1024px) {
     .ai__grid { grid-template-columns: repeat(2, 1fr); }
   }
 
-  @media (max-width: 720px) {
-    .ai__plans { grid-template-columns: 1fr; }
+  @media (max-width: 860px) {
+    .ai-wallet--packs { grid-template-columns: 1fr; }
+    .ai-wallet__part--packs { border-left: 0; border-top: 1px solid #E7DFD2; }
+    .ai-wallet:not(.ai-wallet--packs) .ai-plans { grid-template-columns: 1fr; gap: 20px; }
   }
 
   @media (max-width: 540px) {

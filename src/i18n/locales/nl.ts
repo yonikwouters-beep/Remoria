@@ -341,14 +341,26 @@ export const nl = {
       { title: 'Herstellen', cost: '2 credits per foto', text: 'Krassen, vlekken en vervaging wegwerken op oude afdrukken.' },
       { title: '3D-effect', cost: '3 credits per foto', text: 'Een bewegend dieptebeeld van de foto, alsof je er even in kan stappen.' },
     ],
+    included: {
+      title: 'Inbegrepen in je plan',
+      sub: 'Elke gedenkplek start met credits in de wallet. Hoe langer het plan, hoe meer.',
+      unit: 'credits',
+    },
     plans: [
-      { credits: '1000', label: 'credits bij Samen bewaren' },
-      { credits: '500', label: 'credits bij Samen herdenken' },
-      { credits: '25', label: 'credits om te proberen bij Samen verzamelen' },
+      { name: 'Samen verzamelen', credits: 25, example: "Om rustig te proberen, bv. 25 foto's inkleuren." },
+      { name: 'Samen herdenken', credits: 500, example: "Bv. 500 foto's scherper maken of 250 oude afdrukken herstellen." },
+      { name: 'Samen bewaren', credits: 1000, example: "Bv. 1000 foto's scherper maken of 500 oude afdrukken herstellen." },
     ],
-    packsIntro: 'Extra credits nodig? Vul je wallet aan per gedenkplek:',
-    packs: ['100 voor €8', '300 voor €15', '500 voor €20', '1000 voor €35'],
-    packsNote: 'incl. btw',
+    packsTitle: 'Meer nodig? Vul je wallet aan',
+    packsSub: 'Extra credits koop je per gedenkplek, wanneer je ze nodig hebt. Geen abonnement.',
+    packs: [
+      { credits: '100', price: '€8', per: '€0,08 per credit' },
+      { credits: '300', price: '€15', per: '€0,05 per credit' },
+      { credits: '500', price: '€20', per: '€0,04 per credit' },
+      { credits: '1000', price: '€35', per: '€0,035 per credit' },
+    ],
+    packsBest: 'Voordeligst',
+    packsNote: 'Prijzen incl. btw. Aanvullen doe je in de instellingen van de gedenkplek.',
   },
 
   prijzen: {
