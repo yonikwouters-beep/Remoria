@@ -52,7 +52,7 @@ export const fr = {
     newsletterError: "L'inscription a échoué. Réessayez plus tard.",
     newsletterInvalid: 'Veuillez entrer une adresse e-mail valide.',
     newsletterNoteBefore:
-      'Maximum un e-mail par mois. Désabonnement possible à tout moment — voir notre ',
+      'Maximum un e-mail par mois. Désabonnement possible à tout moment, voir notre ',
     privacyLink: 'politique de confidentialité',
     newsletterNoteAfter: '.',
     copyright: 'Remoria. Tous droits réservés.',
@@ -144,7 +144,7 @@ export const fr = {
       label: 'Pour les proches',
       heading: 'Se souvenir ensemble, guérir ensemble',
       intro:
-        'Un endroit sûr où famille et amis partagent photos, histoires et soutien — à votre rythme.',
+        'Un endroit sûr où famille et amis partagent photos, histoires et soutien, à votre rythme.',
       items: [
         'Tout au même endroit sûr',
         'Choisis avec qui tu partages',
@@ -157,7 +157,7 @@ export const fr = {
       label: 'Pour le secteur funéraire',
       heading: 'Un suivi qui distingue ton cabinet',
       intro:
-        'Offre aux familles un espace du souvenir numérique comme partie intégrante de ton service — sans charge de travail supplémentaire.',
+        'Offre aux familles un espace du souvenir numérique comme partie intégrante de ton service, sans charge de travail supplémentaire.',
       items: [
         'Espace créé en quelques secondes',
         "Prix d'achat fixe, marge fixe par formule",
@@ -177,7 +177,7 @@ export const fr = {
   },
 
   guarantee: {
-    text: 'Pas satisfait dans les 14 jours ? Remboursement complet — sans tracas',
+    text: 'Pas satisfait dans les 14 jours ? Remboursement complet, sans tracas',
   },
 
   pricingCard: {
@@ -347,7 +347,7 @@ export const fr = {
 
   prijzen: {
     meta: {
-      title: 'Tarifs — Remoria',
+      title: 'Tarifs | Remoria',
       description:
         "Choisis le plan qui vous convient. Tu paies une seule fois pour l'espace mémorial ; famille et amis contribuent gratuitement.",
     },
@@ -355,22 +355,22 @@ export const fr = {
       eyebrow: 'Tarifs',
       title: 'Choisis le plan qui vous convient',
       sub: "Tu paies une seule fois, pour l'espace mémorial lui-même. Inviter famille et amis et les laisser contribuer est toujours entièrement gratuit.",
-      note: 'Chaque plan contient toutes les fonctionnalités — seuls la durée et le nombre de crédits IA diffèrent.',
+      note: 'Chaque plan contient toutes les fonctionnalités. Seuls la durée et le nombre de crédits IA diffèrent.',
     },
     plans: [
       {
-        imageAlt: 'Petite graine — plan Recueillir ensemble',
+        imageAlt: 'Petite graine : plan Recueillir ensemble',
         title: 'Recueillir ensemble',
         duration: 'Actif pendant 4 mois',
         price: '€85',
         monthlyPrice: 'paiement unique · sans abonnement',
         description:
-          "Quatre mois — largement le temps d'inviter tout le monde et de rassembler toutes les photos et histoires qui seraient autrement perdues. Les photos que tu n'aurais jamais vues, pour un montant fixe.",
+          "Quatre mois : largement le temps d'inviter tout le monde et de rassembler toutes les photos et histoires qui seraient autrement perdues. Les photos que tu n'aurais jamais vues, pour un montant fixe.",
         credits: '<strong>25</strong> crédits IA pour essayer',
         featured: false,
       },
       {
-        imageAlt: 'Jeune arbre — plan Commémorer ensemble',
+        imageAlt: 'Jeune arbre : plan Commémorer ensemble',
         title: 'Commémorer ensemble',
         duration: 'Actif pendant 1 an',
         price: '€129',
@@ -381,13 +381,13 @@ export const fr = {
         featured: true,
       },
       {
-        imageAlt: 'Arbre mature — plan Préserver ensemble',
+        imageAlt: 'Arbre mature : plan Préserver ensemble',
         title: 'Préserver ensemble',
         duration: 'Actif pendant 3 ans',
         price: '€239',
         monthlyPrice: 'paiement unique · ≈ €6,64 par mois',
         description:
-          "Trois ans de sérénité : l'espace mémorial reste et grandit avec vous — pour ceux qui sont là aujourd'hui, et pour ceux qui voudront en savoir plus plus tard.",
+          "Trois ans de sérénité : l'espace mémorial reste et grandit avec vous, pour ceux qui sont là aujourd'hui, et pour ceux qui voudront en savoir plus plus tard.",
         credits: '<strong>1000</strong> crédits IA inclus',
         featured: false,
       },
@@ -396,13 +396,13 @@ export const fr = {
     trust: [
       'Pas satisfait sous 14 jours ? Remboursé',
       'Pas de prolongation automatique',
-      'Prix total — aucun frais caché',
+      'Prix total, aucun frais caché',
       'Famille et amis contribuent gratuitement',
     ],
     extensions: {
       title: 'Prolonger ? Tout le monde peut contribuer',
       subHtml:
-        "L'espace mémorial perdure aussi longtemps que la communauté le souhaite. Pas seulement l'acheteur — <strong>toute personne ayant accès</strong> peut contribuer à une prolongation. Plus tu choisis longtemps, plus c'est avantageux.",
+        "L'espace mémorial perdure aussi longtemps que la communauté le souhaite. Pas seulement l'acheteur, mais <strong>toute personne ayant accès</strong> peut contribuer à une prolongation. Plus tu choisis longtemps, plus c'est avantageux.",
       note: 'Ensemble, nous veillons à ce que les souvenirs soient préservés',
       items: [
         { period: '1 mois', price: '€6,50' },
@@ -449,17 +449,17 @@ export const fr = {
         {
           question: 'Y a-t-il une différence de fonctionnalités entre les plans ?',
           answer:
-            "Non — chaque plan inclut tout : la Médiathèque, le Community chat, les hommages et la possibilité de composer un livre photo. La différence tient à la durée pendant laquelle l'espace mémorial reste actif et au nombre de crédits IA inclus : 25 pour essayer, 500 avec Commémorer ensemble et 1000 avec Préserver ensemble.",
+            "Non, chaque plan inclut tout : la Médiathèque, le Community chat, les hommages et la possibilité de composer un livre photo. La différence tient à la durée pendant laquelle l'espace mémorial reste actif et au nombre de crédits IA inclus : 25 pour essayer, 500 avec Commémorer ensemble et 1000 avec Préserver ensemble.",
         },
         {
           question: 'Comment fonctionne la garantie 14 jours ?',
           answer:
-            "Si tu n'es pas satisfait dans les 14 jours suivant la création de l'espace mémorial, tu es remboursé — sans tracas. Tes photos et histoires restent téléchargeables quelque temps après, afin que tu ne perdes jamais rien.",
+            "Si tu n'es pas satisfait dans les 14 jours suivant la création de l'espace mémorial, tu es remboursé, sans tracas. Tes photos et histoires restent téléchargeables quelque temps après, afin que tu ne perdes jamais rien.",
         },
         {
           question: 'Le livre photo est-il inclus dans le prix ?',
           answer:
-            "La composition de ton livre photo est incluse dans chaque plan. L'exemplaire imprimé est commandé séparément, quand vous êtes prêts — tu vois le prix à l'avance, et tu décides toi-même si et quand.",
+            "La composition de ton livre photo est incluse dans chaque plan. L'exemplaire imprimé est commandé séparément, quand vous êtes prêts. Tu vois le prix à l'avance, et tu décides toi-même si et quand.",
         },
         {
           question: "Seul l'acheteur peut-il prolonger ?",
@@ -469,7 +469,7 @@ export const fr = {
         {
           question: "S'agit-il d'un abonnement qui se renouvelle automatiquement ?",
           answer:
-            "Non. Tu paies une seule fois pour la période choisie. Lorsqu'elle expire, vous décidez ensemble de renouveler ou non — rien n'est jamais prélevé automatiquement.",
+            "Non. Tu paies une seule fois pour la période choisie. Lorsqu'elle expire, vous décidez ensemble de renouveler ou non. Rien n'est jamais prélevé automatiquement.",
         },
         {
           question: "L'espace mémorial est-il privé ?",
@@ -481,7 +481,7 @@ export const fr = {
     referral: {
       badge: 'Reçois 20 € en remerciement',
       title: "Aide quelqu'un d'autre à chérir des souvenirs",
-      sub: "Les photos racontent des histoires qui méritent d'être partagées. Connais-tu quelqu'un pour qui un espace mémorial pourrait être un réconfort ? Partage ton lien personnel — et aide-les à garder vivant un souvenir précieux.",
+      sub: "Les photos racontent des histoires qui méritent d'être partagées. Connais-tu quelqu'un pour qui un espace mémorial pourrait être un réconfort ? Partage ton lien personnel et aide-les à garder vivant un souvenir précieux.",
       cta: 'Devenir creator →',
       imageAlt: 'Enveloppe avec une photo, des fleurs et un cœur doré',
     },
@@ -489,7 +489,7 @@ export const fr = {
 
   nabestaanden: {
     meta: {
-      title: 'Remoria pour les proches — Un lieu durable pour chaque moment précieux',
+      title: 'Remoria pour les proches : un lieu durable pour chaque moment précieux',
       description:
         "Remoria permet de réunir facilement tous les souvenirs dans un seul endroit sûr et serein. Crée dès aujourd'hui un espace du souvenir numérique pour ton être cher.",
     },
@@ -529,7 +529,7 @@ export const fr = {
       media: {
         chip: 'Photos, vidéos & audio',
         headline: "Les photos que personne n'avait encore vues",
-        body: "Chacun garde quelque part une boîte ou un téléphone plein de moments que le reste de la famille n'a jamais vus. Dans l'espace du souvenir, chacun ajoute ses propres photos, vidéos et messages vocaux — ainsi se dessine peu à peu le portrait d'une vie entière, racontée par tous ceux qui étaient là.",
+        body: "Chacun garde quelque part une boîte ou un téléphone plein de moments que le reste de la famille n'a jamais vus. Dans l'espace du souvenir, chacun ajoute ses propres photos, vidéos et messages vocaux. Ainsi se dessine peu à peu le portrait d'une vie entière, racontée par tous ceux qui étaient là.",
         points: [
           'Toute personne invitée peut contribuer',
           'Aussi des vidéos et des messages vocaux',
@@ -550,9 +550,9 @@ export const fr = {
       chat: {
         chip: 'Chat communautaire',
         headline: 'Des histoires qui sinon ne seraient jamais racontées',
-        body: "Dans le chat privé, famille, amis et anciens collègues se remémorent ensemble. Le collègue de l'atelier, la voisine d'autrefois — chacun connaît une facette que tu ne connaissais pas encore. Et chaque histoire en appelle une autre.",
+        body: "Dans le chat privé, famille, amis et anciens collègues se remémorent ensemble. Le collègue de l'atelier, la voisine d'autrefois : chacun connaît une facette que tu ne connaissais pas encore. Et chaque histoire en appelle une autre.",
         points: [
-          'Entièrement privé — seulement les personnes que tu invites',
+          'Entièrement privé : seulement les personnes que tu invites',
           'Assez simple pour tous les âges',
         ],
         mock: {
@@ -584,7 +584,7 @@ export const fr = {
       tribute: {
         chip: 'En mémoire',
         headline: 'Des mots qui restent',
-        body: "Les cartes de condoléances finissent dans une boîte. Ici, les mots trouvent une place durable : des messages personnels de tous ceux qui ont dit adieu, à relire aux moments où tu en as besoin — le mois prochain, ou dans dix ans.",
+        body: "Les cartes de condoléances finissent dans une boîte. Ici, les mots trouvent une place durable : des messages personnels de tous ceux qui ont dit adieu, à relire aux moments où tu en as besoin, le mois prochain, ou dans dix ans.",
         points: [
           'Un registre de condoléances durable',
           "Aussi pour ceux qui n'ont pas pu assister aux funérailles",
@@ -598,7 +598,7 @@ export const fr = {
               name: 'Roger Calleem',
               date: '22 juillet',
               quote:
-                '"Des garnements à la ferme jusqu\'à deux vieux au comptoir — tu étais toujours là, grand frère. Salut, Vince."',
+                '"Des garnements à la ferme jusqu\'à deux vieux au comptoir, tu étais toujours là, grand frère. Salut, Vince."',
               likes: '7',
             },
             {
@@ -615,7 +615,7 @@ export const fr = {
       photobook: {
         chip: 'Le livre photo',
         headline: 'Et puis tu le tiens, entre tes mains',
-        body: "Quand votre espace est bien rempli, tu réunis les plus belles photos et histoires dans un livre photo imprimé. Un souvenir tangible qui trouve sa place sur la table du salon plutôt que dans le cloud — pour toi, ou à offrir à ceux que tu aimes.",
+        body: "Quand votre espace est bien rempli, tu réunis les plus belles photos et histoires dans un livre photo imprimé. Un souvenir tangible qui trouve sa place sur la table du salon plutôt que dans le cloud. Pour toi, ou à offrir à ceux que tu aimes.",
         alt: 'Livre photo Remoria imprimé',
         steps: [
           {
@@ -635,8 +635,8 @@ export const fr = {
       pricing: {
         eyebrow: 'Combien ça coûte ?',
         title: "Des photos que tu n'aurais jamais vues. Pour €85.",
-        p1: "Un seul montant, pas d'abonnement qui continue en silence. Tu reçois <strong>quatre mois complets</strong> — largement le temps d'inviter tout le monde et de rassembler toutes les photos et histoires, à votre rythme.",
-        p2: "Ensuite, c'est toi qui décides : prolonger si l'espace vit encore, ou conclure — par exemple avec un livre photo comme conclusion tangible.",
+        p1: "Un seul montant, pas d'abonnement qui continue en silence. Tu reçois <strong>quatre mois complets</strong>, largement le temps d'inviter tout le monde et de rassembler toutes les photos et histoires, à votre rythme.",
+        p2: "Ensuite, c'est toi qui décides : prolonger si l'espace vit encore, ou conclure, par exemple avec un livre photo comme conclusion tangible.",
         price: '€85',
         priceMeta: 'paiement unique · 4 mois',
         checks: [
@@ -699,12 +699,12 @@ export const fr = {
         {
           question: "Est-ce que ça coûte quelque chose aux personnes que j'invite ?",
           answer:
-            "Non, rien. Inviter, partager et lire est toujours entièrement gratuit pour la famille et les amis — peu importe le nombre de personnes que tu invites.",
+            "Non, rien. Inviter, partager et lire est toujours entièrement gratuit pour la famille et les amis, peu importe le nombre de personnes que tu invites.",
         },
         {
           question: 'Est-ce que je garde le contrôle sur ce qui est publié ?',
           answer:
-            "Oui. En tant qu'administrateur, tu décides qui a accès, et tu peux organiser ou supprimer des contributions si quelque chose ne convient pas. En pratique, c'est rarement nécessaire — mais le contrôle reste entre tes mains.",
+            "Oui. En tant qu'administrateur, tu décides qui a accès, et tu peux organiser ou supprimer des contributions si quelque chose ne convient pas. En pratique, c'est rarement nécessaire, mais le contrôle reste entre tes mains.",
         },
         {
           question: 'Est-ce que je perds mes photos quand le plan expire ?',
@@ -712,14 +712,14 @@ export const fr = {
             "Non. À l'expiration, l'espace du souvenir est archivé, mais tout reste conservé en sécurité pendant encore 6 mois. Pendant cette période, tu peux tout télécharger ou prolonger le plan. Rien ne disparaît jamais sans que tu le saches.",
         },
         {
-          question: 'Est-ce trop tôt — ou trop tard — pour créer un espace du souvenir ?',
+          question: 'Est-ce trop tôt (ou trop tard) pour créer un espace du souvenir ?',
           answer:
             "Non. Certaines familles commencent la semaine de l'adieu, pour que les photos soient réunies avant la cérémonie. D'autres commencent des mois ou des années plus tard, quand il y a de la place pour cela. Chaque moment est le bon moment.",
         },
         {
           question: 'Notre entreprise de pompes funèbres peut-elle s\'en occuper pour nous ?',
           answer:
-            "Oui. Remoria travaille avec des entreprises de pompes funèbres qui préparent l'espace du souvenir pour toi, pour que tu n'aies à t'occuper de rien. Demande-le à ton entreprise de pompes funèbres — ou crée-en un toi-même.",
+            "Oui. Remoria travaille avec des entreprises de pompes funèbres qui préparent l'espace du souvenir pour toi, pour que tu n'aies à t'occuper de rien. Demande-le à ton entreprise de pompes funèbres, ou crée-en un toi-même.",
         },
       ],
     },
@@ -727,17 +727,17 @@ export const fr = {
 
   uitvaartsector: {
     meta: {
-      title: 'Remoria pour le secteur funéraire — un suivi qui connecte les familles',
+      title: 'Remoria pour le secteur funéraire : un suivi qui connecte les familles',
       description:
         'Offrez aux familles un espace mémorial numérique serein dans le cadre de votre suivi. Portail gratuit, bénéfice fixe par plan, prêt en quelques secondes par dossier.',
     },
     hero: {
       eyebrow: 'Remoria pour le secteur funéraire',
-      title: 'Un suivi qui connecte les familles — et distingue votre maison funéraire',
-      body: 'Offrez à chaque famille un espace mémorial numérique comme partie intégrante de votre service. Un réconfort précieux pour elles, un lien durable avec votre maison — sans charge de travail supplémentaire.',
+      title: 'Un suivi qui connecte les familles et distingue votre maison funéraire',
+      body: 'Offrez à chaque famille un espace mémorial numérique comme partie intégrante de votre service. Un réconfort précieux pour elles et un lien durable avec votre maison. Sans charge de travail supplémentaire.',
       ctaPrimary: 'Devenir partenaire',
       ctaSecondary: 'Planifier une démo',
-      imageAlt: 'Espace mémorial numérique — arc lumineux comme symbole de connexion',
+      imageAlt: 'Espace mémorial numérique : arc lumineux comme symbole de connexion',
       checks: ['Portail partenaire gratuit', 'Aucun engagement', 'Bénéfice fixe par plan'],
     },
     how: {
@@ -750,7 +750,7 @@ export const fr = {
         },
         {
           title: 'Créez un espace mémorial en quelques secondes',
-          desc: "Pour chaque funéraille que vous organisez, vous créez un nouvel espace mémorial sécurisé — à un prix d'achat fixe, avec un bénéfice fixe par plan.",
+          desc: "Pour chaque funéraille que vous organisez, vous créez un nouvel espace mémorial sécurisé. Vous payez un prix d'achat fixe et gagnez un bénéfice fixe par plan.",
         },
         {
           title: 'La famille prend le relais',
@@ -758,7 +758,7 @@ export const fr = {
         },
         {
           title: 'Utilisez-le pour la cérémonie',
-          desc: "Téléchargez les photos uploadées en haute qualité directement depuis votre tableau de bord — prêtes pour la cérémonie d'adieu.",
+          desc: "Téléchargez les photos uploadées en haute qualité directement depuis votre tableau de bord, prêtes pour la cérémonie d'adieu.",
         },
       ],
     },
@@ -799,7 +799,7 @@ export const fr = {
       cards: [
         {
           title: 'Une médiathèque partagée',
-          desc: "Un espace central pour les photos, vidéos et enregistrements audio — y compris des images que la famille n'avait jamais vues.",
+          desc: "Un espace central pour les photos, vidéos et enregistrements audio, y compris des images que la famille n'avait jamais vues.",
         },
         {
           title: 'Une communauté privée',
@@ -822,7 +822,7 @@ export const fr = {
 
   partnerSignup: {
     meta: {
-      title: 'Devenir partenaire Remoria — inscription pour les entreprises funéraires',
+      title: 'Devenir partenaire Remoria : inscription pour les entreprises funéraires',
       description:
         'Inscrivez votre entreprise funéraire comme partenaire Remoria. Nous préparons votre portail partenaire gratuit et vous contactons dans les deux jours ouvrables.',
     },
@@ -889,9 +889,9 @@ export const fr = {
 
   overOns: {
     meta: {
-      title: "À propos de Remoria — l'histoire derrière les espaces mémoriaux",
+      title: "À propos de Remoria : l'histoire derrière les espaces mémoriaux",
       description:
-        "Pourquoi Remoria existe : les plus belles photos et histoires n'atteignent souvent jamais la famille. Nous construisons l'endroit où elles arrivent — privé, serein et pour chaque génération.",
+        "Pourquoi Remoria existe : les plus belles photos et histoires n'atteignent souvent jamais la famille. Nous construisons l'endroit où elles arrivent : privé, serein et pour chaque génération.",
     },
     hero: {
       eyebrow: 'À propos de Remoria',
@@ -905,10 +905,10 @@ export const fr = {
       paragraphs: [
         "Quand quelqu'un décède, les souvenirs sont partout. Dans de vieux albums photos au grenier, sur les téléphones des collègues, des compagnons de voyage et des amis d'enfance. Dans des histoires qui ne sont racontées que lorsque les bonnes personnes se retrouvent par hasard autour d'une table.",
         "La plupart de tout cela n'atteint jamais la famille. Non par mauvaise volonté, mais parce que la barrière est trop haute : on n'envoie pas simplement un message avec des photos à quelqu'un en deuil.",
-        "Remoria supprime cette barrière. Un endroit serein et privé où toute personne ayant connu quelqu'un peut partager son bout de l'histoire. Pour que tu voies soudain cette photo d'il y a vingt ans — ton oncle sur une planche de surf, quelque part au loin, plus aventurier que tu ne l'avais jamais connu.",
+        "Remoria supprime cette barrière. Un endroit serein et privé où toute personne ayant connu quelqu'un peut partager son bout de l'histoire. Pour que tu voies soudain cette photo d'il y a vingt ans : ton oncle sur une planche de surf, quelque part au loin, plus aventurier que tu ne l'avais jamais connu.",
       ],
       closing: "Les souvenirs sont là pour être partagés. Nous veillons à ce qu'ils arrivent.",
-      signature: '— Yonik, fondateur de Remoria',
+      signature: 'Yonik, fondateur de Remoria',
     },
     values: {
       eyebrow: 'Valeurs fondamentales',
@@ -917,7 +917,7 @@ export const fr = {
       cards: [
         {
           title: 'Accessible à tous',
-          desc: "Les plus beaux souvenirs viennent de personnes inattendues : le vieil ami de voyage, le collègue, la voisine. Remoria rend la contribution si simple que personne ne ressent de barrière — de ta mère à l'ami qui connaissait ton être cher il y a quarante ans.",
+          desc: "Les plus beaux souvenirs viennent de personnes inattendues : le vieil ami de voyage, le collègue, la voisine. Remoria rend la contribution si simple que personne ne ressent de barrière, de ta mère à l'ami qui connaissait ton être cher il y a quarante ans.",
         },
         {
           title: 'Sûr et discret',
@@ -929,13 +929,13 @@ export const fr = {
         },
         {
           title: 'À garder entre les mains',
-          desc: "Conservé numériquement, mais raconté de façon tangible. Transforme la collection en ligne en un magnifique livre photo physique — un souvenir toujours à portée de main.",
+          desc: "Conservé numériquement, mais raconté de façon tangible. Transforme la collection en ligne en un magnifique livre photo physique. Un souvenir toujours à portée de main.",
         },
       ],
     },
     cta: {
       title: 'Les souvenirs méritent un endroit durable',
-      sub: "Chaque jour, de précieux souvenirs sont perdus — des photos qui n'arrivent jamais, des histoires qui ne sont plus racontées. Remoria est là pour changer ça. Pour chaque famille, et pour chaque génération à venir.",
+      sub: "Chaque jour, de précieux souvenirs sont perdus : des photos qui n'arrivent jamais, des histoires qui ne sont plus racontées. Remoria est là pour changer ça. Pour chaque famille, et pour chaque génération à venir.",
       primary: 'Créer un espace mémorial →',
       secondary: 'Voir un exemple',
     },
@@ -944,7 +944,7 @@ export const fr = {
       {
         eyebrow: 'Pour les familles & les proches',
         title: 'Se souvenir ensemble, à votre rythme',
-        body: "Un seul endroit pour rassembler ce que ton être cher a donné non seulement à toi, mais à tout le monde — et pour le partager, le regarder et le commémorer.",
+        body: "Un seul endroit pour rassembler ce que ton être cher a donné non seulement à toi, mais à tout le monde, et pour le partager, le regarder et le commémorer.",
         cta: 'Découvrir Remoria pour les familles',
       },
       {
@@ -958,7 +958,7 @@ export const fr = {
 
   contact: {
     meta: {
-      title: 'Contact — Remoria',
+      title: 'Contact | Remoria',
       description: "Contacte Remoria. Nous sommes heureux de t'aider.",
     },
     hero: {

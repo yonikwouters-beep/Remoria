@@ -51,7 +51,7 @@ export const en = {
     newsletterSuccess: "Thanks! You're subscribed.",
     newsletterError: 'Subscription failed. Please try again later.',
     newsletterInvalid: 'Please enter a valid email address.',
-    newsletterNoteBefore: 'At most one email per month. Unsubscribe any time — see our ',
+    newsletterNoteBefore: 'At most one email per month. Unsubscribe any time, see our ',
     privacyLink: 'privacy policy',
     newsletterNoteAfter: '.',
     copyright: 'Remoria. All rights reserved.',
@@ -143,7 +143,7 @@ export const en = {
       label: 'For the bereaved',
       heading: 'Remember together, heal together',
       intro:
-        'One safe place where family and friends share photos, stories and support — at your own pace.',
+        'One safe place where family and friends share photos, stories and support, at your own pace.',
       items: [
         'Everything in one safe place',
         'Choose who you share with',
@@ -156,7 +156,7 @@ export const en = {
       label: 'For funeral professionals',
       heading: 'Aftercare that sets your firm apart',
       intro:
-        'Offer families a digital memorial as a fixed part of your service — without extra workload.',
+        'Offer families a digital memorial as a fixed part of your service, without extra workload.',
       items: [
         'Memorial created in seconds',
         'Fixed purchase price, fixed profit per plan',
@@ -175,7 +175,7 @@ export const en = {
   },
 
   guarantee: {
-    text: 'Not satisfied within 14 days? Full refund — no hassle',
+    text: 'Not satisfied within 14 days? Full refund, no hassle',
   },
 
   pricingCard: {
@@ -353,7 +353,7 @@ export const en = {
 
   prijzen: {
     meta: {
-      title: 'Pricing — Remoria',
+      title: 'Pricing | Remoria',
       description:
         'Choose the plan that suits you. You pay once for the memorial; family and friends contribute for free.',
     },
@@ -361,22 +361,22 @@ export const en = {
       eyebrow: 'Pricing',
       title: 'Choose the plan that suits you',
       sub: 'You pay once, for the memorial itself. Inviting family and friends and letting them contribute is always completely free.',
-      note: 'Every plan includes all features — only the duration and the number of AI credits differ.',
+      note: 'Every plan includes all features. Only the duration and the number of AI credits differ.',
     },
     plans: [
       {
-        imageAlt: 'Seedling — Gather together plan',
+        imageAlt: 'Seedling: Gather together plan',
         title: 'Gather together',
         duration: 'Active for 4 months',
         price: '€85',
         monthlyPrice: 'one-time · no subscription',
         description:
-          'Four months — plenty of time to invite everyone and gather all the photos and stories that would otherwise be lost. The photos you would never have seen, for one fixed amount.',
+          'Four months: plenty of time to invite everyone and gather all the photos and stories that would otherwise be lost. The photos you would never have seen, for one fixed amount.',
         credits: '<strong>25</strong> AI credits to try',
         featured: false,
       },
       {
-        imageAlt: 'Young tree — Remember together plan',
+        imageAlt: 'Young tree: Remember together plan',
         title: 'Remember together',
         duration: 'Active for 1 year',
         price: '€129',
@@ -387,13 +387,13 @@ export const en = {
         featured: true,
       },
       {
-        imageAlt: 'Mature tree — Preserve together plan',
+        imageAlt: 'Mature tree: Preserve together plan',
         title: 'Preserve together',
         duration: 'Active for 3 years',
         price: '€239',
         monthlyPrice: 'one-time · ≈ €6.64 per month',
         description:
-          'Three years of peace: the memorial remains and grows with you — for those who are here today, and for those who want to know more later.',
+          'Three years of peace: the memorial remains and grows with you, for those who are here today, and for those who want to know more later.',
         credits: '<strong>1000</strong> AI credits included',
         featured: false,
       },
@@ -402,13 +402,13 @@ export const en = {
     trust: [
       'Not satisfied within 14 days? Money back',
       'No automatic renewal',
-      'Total price — no hidden costs',
+      'Total price, no hidden costs',
       'Family and friends contribute for free',
     ],
     extensions: {
       title: 'Extend? Everyone can contribute',
       subHtml:
-        'The memorial lives on as long as the community wants. Not only the purchaser — <strong>anyone with access</strong> can contribute an extension. The longer you choose, the better the value.',
+        'The memorial lives on as long as the community wants. Not only the purchaser, but <strong>anyone with access</strong> can contribute an extension. The longer you choose, the better the value.',
       note: 'Together we make sure memories are preserved',
       items: [
         { period: '1 month', price: '€6.50' },
@@ -455,17 +455,17 @@ export const en = {
         {
           question: 'Is there a difference in features between plans?',
           answer:
-            'No — every plan includes everything: the Media collection, the Community chat, the tributes and the ability to compile a photo book. The difference is how long the memorial remains active and how many AI credits come with it: 25 to try, 500 with Remember together and 1000 with Preserve together.',
+            'No, every plan includes everything: the Media collection, the Community chat, the tributes and the ability to compile a photo book. The difference is how long the memorial remains active and how many AI credits come with it: 25 to try, 500 with Remember together and 1000 with Preserve together.',
         },
         {
           question: 'How does the 14-day guarantee work?',
           answer:
-            'If you are not satisfied within 14 days of creating the memorial, you get your money back — no hassle. Your photos and stories remain downloadable for a while after, so you never lose anything.',
+            'If you are not satisfied within 14 days of creating the memorial, you get your money back, no hassle. Your photos and stories remain downloadable for a while after, so you never lose anything.',
         },
         {
           question: 'Is the photo book included in the price?',
           answer:
-            'Creating your photo book is included in every plan. The printed copy is ordered separately, whenever you are ready — you see the price upfront, and you decide if and when.',
+            'Creating your photo book is included in every plan. The printed copy is ordered separately, whenever you are ready. You see the price upfront, and you decide if and when.',
         },
         {
           question: 'Can only the purchaser extend?',
@@ -475,7 +475,7 @@ export const en = {
         {
           question: 'Is this a subscription that renews automatically?',
           answer:
-            'No. You pay once for the chosen period. When it expires, you decide together whether to renew — nothing is ever charged automatically.',
+            'No. You pay once for the chosen period. When it expires, you decide together whether to renew. Nothing is ever charged automatically.',
         },
         {
           question: 'Is the memorial private?',
@@ -487,7 +487,7 @@ export const en = {
     referral: {
       badge: 'Receive €20 as a thank-you',
       title: 'Help someone else cherish memories',
-      sub: 'Photos tell stories that deserve to be shared. Do you know someone for whom a memorial could bring comfort? Share your personal link — and help them keep a special memory alive.',
+      sub: 'Photos tell stories that deserve to be shared. Do you know someone for whom a memorial could bring comfort? Share your personal link and help them keep a special memory alive.',
       cta: 'Become a creator →',
       imageAlt: 'Envelope with a photo, flowers and a golden heart',
     },
@@ -495,7 +495,7 @@ export const en = {
 
   nabestaanden: {
     meta: {
-      title: 'Remoria for the bereaved — A lasting place for every precious moment',
+      title: 'Remoria for the bereaved: a lasting place for every precious moment',
       description:
         'Remoria makes it easy to bring all memories together in one safe, serene place. Start a digital memorial for your loved one today.',
     },
@@ -535,7 +535,7 @@ export const en = {
       media: {
         chip: 'Photos, videos & audio',
         headline: 'The photos no one had seen from each other',
-        body: 'Everyone keeps a box or a phone full of moments the rest of the family never saw. On the memorial, each person adds their own photos, videos and voice recordings — and gradually a portrait of a whole life takes shape, told by everyone who was there.',
+        body: 'Everyone keeps a box or a phone full of moments the rest of the family never saw. On the memorial, each person adds their own photos, videos and voice recordings, and gradually a portrait of a whole life takes shape, told by everyone who was there.',
         points: [
           'Everyone you invite can contribute',
           'Videos and voice recordings too',
@@ -556,9 +556,9 @@ export const en = {
       chat: {
         chip: 'Community chat',
         headline: 'Stories that would never have been told',
-        body: 'In the private chat, family, friends and former colleagues bring memories back together. The colleague from the workshop, the neighbour from years ago — everyone knows a side you had not heard. And every story draws out the next.',
+        body: 'In the private chat, family, friends and former colleagues bring memories back together. The colleague from the workshop, the neighbour from years ago: everyone knows a side you had not heard. And every story draws out the next.',
         points: [
-          'Fully private — only who you invite',
+          'Fully private: only who you invite',
           'Simple enough for every age',
         ],
         mock: {
@@ -590,7 +590,7 @@ export const en = {
       tribute: {
         chip: 'In remembrance',
         headline: 'Words that stay where they belong',
-        body: 'Sympathy cards disappear into a box. Here the words get a lasting place: personal messages from everyone who said goodbye, to reread when you need them — next month, or ten years from now.',
+        body: 'Sympathy cards disappear into a box. Here the words get a lasting place: personal messages from everyone who said goodbye, to reread when you need them, next month, or ten years from now.',
         points: [
           'A lasting book of condolences',
           'Also for those who could not attend the funeral',
@@ -604,7 +604,7 @@ export const en = {
               name: 'Roger Calleem',
               date: '22 July',
               quote:
-                '"From rascals on the farm to two old men at the bar — you were always there, big brother. Farewell, Vince."',
+                '"From rascals on the farm to two old men at the bar, you were always there, big brother. Farewell, Vince."',
               likes: '7',
             },
             {
@@ -621,7 +621,7 @@ export const en = {
       photobook: {
         chip: 'The photo book',
         headline: 'And then you hold it in your hands',
-        body: 'When your space is filled, you gather the finest photos and stories into a printed photo book. A tangible keepsake that lives on the coffee table instead of in the cloud — for yourself, or as a gift to someone you love.',
+        body: 'When your space is filled, you gather the finest photos and stories into a printed photo book. A tangible keepsake that lives on the coffee table instead of in the cloud. For yourself, or as a gift to someone you love.',
         alt: 'Printed Remoria photo book',
         steps: [
           {
@@ -641,8 +641,8 @@ export const en = {
       pricing: {
         eyebrow: 'What does it cost?',
         title: 'Photos you otherwise never would have seen. For €85.',
-        p1: 'One amount, no subscription that quietly continues. You get <strong>four full months</strong> — plenty of time to invite everyone and gather all the photos and stories, at your own pace.',
-        p2: 'After that you decide: renew if the place is still alive, or wrap up — for example with a photo book as a tangible close.',
+        p1: 'One amount, no subscription that quietly continues. You get <strong>four full months</strong>, plenty of time to invite everyone and gather all the photos and stories, at your own pace.',
+        p2: 'After that you decide: renew if the place is still alive, or wrap up, for example with a photo book as a tangible close.',
         price: '€85',
         priceMeta: 'one-off · 4 months',
         checks: [
@@ -705,12 +705,12 @@ export const en = {
         {
           question: 'Does it cost anything for the people I invite?',
           answer:
-            'No, nothing. Inviting, sharing and reading along is always completely free for family and friends — no matter how many people you invite.',
+            'No, nothing. Inviting, sharing and reading along is always completely free for family and friends, no matter how many people you invite.',
         },
         {
           question: 'Do I keep control over what is posted?',
           answer:
-            'Yes. As administrator you decide who gets access, and you can organise or remove contributions if something is not appropriate. In practice this is rarely needed — but control stays with you.',
+            'Yes. As administrator you decide who gets access, and you can organise or remove contributions if something is not appropriate. In practice this is rarely needed, but control stays with you.',
         },
         {
           question: 'Will I lose my photos when the plan expires?',
@@ -718,14 +718,14 @@ export const en = {
             'No. After expiry the memorial is archived, but everything remains safely stored for 6 more months. During that period you can download everything or renew the plan. Nothing ever disappears without you knowing.',
         },
         {
-          question: 'Is it too early — or too late — to create a memorial?',
+          question: 'Is it too early (or too late) to create a memorial?',
           answer:
             'No. Some families start in the week of the funeral so photos come together before the service. Others start months or years later, when there is space for it. Every moment is the right moment.',
         },
         {
           question: 'Can our funeral director arrange this for us?',
           answer:
-            'Yes. Remoria works with funeral directors who set up the memorial for you, so you do not have to worry about it. Ask at your funeral home — or create one yourself.',
+            'Yes. Remoria works with funeral directors who set up the memorial for you, so you do not have to worry about it. Ask at your funeral home, or create one yourself.',
         },
       ],
     },
@@ -733,17 +733,17 @@ export const en = {
 
   uitvaartsector: {
     meta: {
-      title: 'Remoria for the funeral sector — aftercare that connects families',
+      title: 'Remoria for the funeral sector: aftercare that connects families',
       description:
         'Offer families a serene digital memorial as part of your aftercare. Free portal, fixed profit per plan, ready in seconds per file.',
     },
     hero: {
       eyebrow: 'Remoria for the funeral sector',
-      title: 'Aftercare that connects families — and sets your firm apart',
-      body: 'Give every family a digital memorial as a standard part of your service. Meaningful comfort for them, a lasting bond with your firm — without extra workload.',
+      title: 'Aftercare that connects families and sets your firm apart',
+      body: 'Give every family a digital memorial as a standard part of your service. Meaningful comfort for them and a lasting bond with your firm. Without extra workload.',
       ctaPrimary: 'Become a partner',
       ctaSecondary: 'Schedule a demo',
-      imageAlt: 'Digital memorial — glowing arch as a symbol of connection',
+      imageAlt: 'Digital memorial: glowing arch as a symbol of connection',
       checks: ['Free partner portal', 'No obligations', 'Fixed profit per plan'],
     },
     how: {
@@ -756,7 +756,7 @@ export const en = {
         },
         {
           title: 'Create a memorial in seconds',
-          desc: 'For every funeral you arrange, you create a new, secure memorial — at a fixed purchase price, with a fixed profit per plan.',
+          desc: 'For every funeral you arrange, you create a new, secure memorial. You pay a fixed purchase price and earn a fixed profit per plan.',
         },
         {
           title: 'The family takes it from there',
@@ -764,7 +764,7 @@ export const en = {
         },
         {
           title: 'Use it for the ceremony',
-          desc: 'Download uploaded photos in high quality directly from your dashboard — ready for the farewell service.',
+          desc: 'Download uploaded photos in high quality directly from your dashboard, ready for the farewell service.',
         },
       ],
     },
@@ -805,7 +805,7 @@ export const en = {
       cards: [
         {
           title: 'A shared media collection',
-          desc: 'One central place for photos, videos and audio — including footage the family has never seen before.',
+          desc: 'One central place for photos, videos and audio, including footage the family has never seen before.',
         },
         {
           title: 'A private community',
@@ -828,7 +828,7 @@ export const en = {
 
   partnerSignup: {
     meta: {
-      title: 'Become a Remoria partner — sign-up for funeral homes',
+      title: 'Become a Remoria partner: sign-up for funeral homes',
       description:
         'Sign up your funeral home as a Remoria partner. We set up your free partner portal and get in touch within two working days.',
     },
@@ -895,9 +895,9 @@ export const en = {
 
   overOns: {
     meta: {
-      title: 'About Remoria — the story behind the memorials',
+      title: 'About Remoria: the story behind the memorials',
       description:
-        'Why Remoria exists: the most beautiful photos and stories rarely reach the family. We build the place where they do — private, serene and for every generation.',
+        'Why Remoria exists: the most beautiful photos and stories rarely reach the family. We build the place where they do: private, serene and for every generation.',
     },
     hero: {
       eyebrow: 'About Remoria',
@@ -911,10 +911,10 @@ export const en = {
       paragraphs: [
         'When someone passes away, memories are everywhere. In old photo albums in the attic, on the phones of colleagues, travel companions and childhood friends. In stories that are only told when the right people happen to sit together at the table.',
         'Most of that never reaches the family. Not out of reluctance, but because the barrier is too high: you do not just send a message with photos to someone who is grieving.',
-        'Remoria removes that barrier. One serene, private place where everyone who knew someone can share their piece of the story. So that you suddenly see that photo from twenty years ago — your uncle on a surfboard, somewhere far away, more adventurous than you had ever known him.',
+        'Remoria removes that barrier. One serene, private place where everyone who knew someone can share their piece of the story. So that you suddenly see that photo from twenty years ago: your uncle on a surfboard, somewhere far away, more adventurous than you had ever known him.',
       ],
       closing: 'Memories are there to be shared. We make sure they arrive.',
-      signature: '— Yonik, founder of Remoria',
+      signature: 'Yonik, founder of Remoria',
     },
     values: {
       eyebrow: 'Core values',
@@ -923,7 +923,7 @@ export const en = {
       cards: [
         {
           title: 'Accessible to everyone',
-          desc: 'The most beautiful memories come from unexpected people: the old travel companion, the colleague, the neighbour. Remoria makes contributing so simple that no one feels a barrier — from your mother to the friend who knew your loved one forty years ago.',
+          desc: 'The most beautiful memories come from unexpected people: the old travel companion, the colleague, the neighbour. Remoria makes contributing so simple that no one feels a barrier, from your mother to the friend who knew your loved one forty years ago.',
         },
         {
           title: 'Safe and discreet',
@@ -935,13 +935,13 @@ export const en = {
         },
         {
           title: 'Something to hold',
-          desc: 'Preserved digitally, but told tangibly. Turn the online collection into a beautiful, physical photo book — a keepsake that always stays within reach.',
+          desc: 'Preserved digitally, but told tangibly. Turn the online collection into a beautiful, physical photo book. A keepsake that always stays within reach.',
         },
       ],
     },
     cta: {
       title: 'Memories deserve a lasting place',
-      sub: 'Every day precious memories are lost — photos that never arrive, stories that are no longer told. Remoria is here to change that. For every family, and for every generation yet to come.',
+      sub: 'Every day precious memories are lost: photos that never arrive, stories that are no longer told. Remoria is here to change that. For every family, and for every generation yet to come.',
       primary: 'Start a memorial →',
       secondary: 'View an example',
     },
@@ -950,7 +950,7 @@ export const en = {
       {
         eyebrow: 'For families & the bereaved',
         title: 'Remember together, at your own pace',
-        body: 'One place to gather together what your loved one gave not only to you, but to everyone — and to share, view and remember it.',
+        body: 'One place to gather together what your loved one gave not only to you, but to everyone, and to share, view and remember it.',
         cta: 'Discover Remoria for families',
       },
       {
@@ -964,7 +964,7 @@ export const en = {
 
   contact: {
     meta: {
-      title: 'Contact — Remoria',
+      title: 'Contact | Remoria',
       description: 'Get in touch with Remoria. We are happy to help.',
     },
     hero: {

@@ -3,7 +3,7 @@ import type { LegalDoc } from './types';
 export const privacyEn: LegalDoc = {
   metaTitle: "Privacy Policy · Remoria",
   metaDescription:
-    "How Remoria handles your personal data: what we process, why, for how long, and the rights you have — written to be clear even without a legal background.",
+    "How Remoria handles your personal data: what we process, why, for how long, and the rights you have, written to be clear even without a legal background.",
   title: "Privacy Policy",
   brand: "Remoria",
   updated: "Last updated on 28 September 2026",
@@ -64,12 +64,12 @@ export const privacyEn: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Providing the service (creating memorials, showing Content to invitees, processing photo books) — performance of the contract;",
-            "Invoicing and accounting — legal obligation;",
-            "Service emails (invitations, reminders when a plan is about to expire, important changes) — performance of the contract or legitimate interest;",
-            "The newsletter — your consent, which you can withdraw at any time via the unsubscribe link in every email;",
-            "Security and abuse prevention — legitimate interest;",
-            "Answering questions via the contact form — legitimate interest or pre-contractual steps.",
+            "Providing the service (creating memorials, showing Content to invitees, processing photo books): performance of the contract;",
+            "Invoicing and accounting: legal obligation;",
+            "Service emails (invitations, reminders when a plan is about to expire, important changes): performance of the contract or legitimate interest;",
+            "The newsletter: your consent, which you can withdraw at any time via the unsubscribe link in every email;",
+            "Security and abuse prevention: legitimate interest;",
+            "Answering questions via the contact form: legitimate interest or pre-contractual steps.",
           ],
         },
         {
@@ -83,7 +83,7 @@ export const privacyEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "The GDPR protects the data of living persons. Even so, we treat the data and images of the deceased with the same care and discretion as those of the living — out of respect for them and for those who love them. Next of kin can always contact us with questions or objections about their loved one's memorial, for example on the basis of the right to one's own image, which in Belgium rests with the next of kin for up to twenty years after death.",
+          text: "The GDPR protects the data of living persons. Even so, we treat the data and images of the deceased with the same care and discretion as those of the living, out of respect for them and for those who love them. Next of kin can always contact us with questions or objections about their loved one's memorial, for example on the basis of the right to one's own image, which in Belgium rests with the next of kin for up to twenty years after death.",
         },
       ],
     },
@@ -92,7 +92,7 @@ export const privacyEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Anyone who posts Content featuring other (living) people who are identifiable is themselves responsible for ensuring this is allowed — see also our terms and conditions. Are you identifiable on a memorial and would you rather not be? Let us know via hello@remoria.eu; we'll review it together with the administrator and remove images where that is justified. Memorials are, incidentally, entirely private: only invitees have access, and search engines cannot read along.",
+          text: "Anyone who posts Content featuring other (living) people who are identifiable is themselves responsible for ensuring this is allowed (see also our terms and conditions). Are you identifiable on a memorial and would you rather not be? Let us know via hello@remoria.eu; we'll review it together with the administrator and remove images where that is justified. Memorials are, incidentally, entirely private: only invitees have access, and search engines cannot read along.",
         },
       ],
     },
@@ -105,7 +105,7 @@ export const privacyEn: LegalDoc = {
         },
         {
           type: "p",
-          text: "If your memorial runs through a funeral director, they only receive what is needed for their services (such as the status of the memorial) — never the content of conversations between invitees.",
+          text: "If your memorial runs through a funeral director, they only receive what is needed for their services (such as the status of the memorial), but never the content of conversations between invitees.",
         },
       ],
     },
@@ -229,9 +229,9 @@ export const termsEn: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Part A — for professional partners (funeral directors and other B2B customers) who purchase the Platform and offer it to their clients;",
-            "Part B — for consumers who purchase a memorial directly from Remoria;",
-            "Part C — for next of kin and invitees who use a memorial without entering into a paid agreement themselves, or who only pay for a renewal.",
+            "Part A: for professional partners (funeral directors and other B2B customers) who purchase the Platform and offer it to their clients;",
+            "Part B: for consumers who purchase a memorial directly from Remoria;",
+            "Part C: for next of kin and invitees who use a memorial without entering into a paid agreement themselves, or who only pay for a renewal.",
           ],
         },
         {
@@ -429,7 +429,7 @@ export const termsEn: LegalDoc = {
       ],
     },
     {
-      heading: "Part A — Special terms for professional partners (B2B)",
+      heading: "Part A: Special terms for professional partners (B2B)",
       blocks: [],
     },
     {
@@ -487,7 +487,7 @@ export const termsEn: LegalDoc = {
       ],
     },
     {
-      heading: "Part B — Special terms for consumers (direct purchase)",
+      heading: "Part B: Special terms for consumers (direct purchase)",
       blocks: [],
     },
     {
@@ -518,7 +518,7 @@ export const termsEn: LegalDoc = {
       ],
     },
     {
-      heading: "Part C — Terms for next of kin and invitees",
+      heading: "Part C: Terms for next of kin and invitees",
       blocks: [],
     },
     {

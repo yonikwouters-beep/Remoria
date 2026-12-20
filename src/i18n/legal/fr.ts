@@ -3,7 +3,7 @@ import type { LegalDoc } from './types';
 export const privacyFr: LegalDoc = {
   metaTitle: "Déclaration de confidentialité · Remoria",
   metaDescription:
-    "Comment Remoria traite vos données personnelles : ce que nous traitons, pourquoi, pendant combien de temps et les droits dont vous disposez — rédigé pour être compréhensible même sans formation juridique.",
+    "Comment Remoria traite vos données personnelles : ce que nous traitons, pourquoi, pendant combien de temps et les droits dont vous disposez, rédigé pour être compréhensible même sans formation juridique.",
   title: "Déclaration de confidentialité",
   brand: "Remoria",
   updated: "Dernière mise à jour le 28 septembre 2026",
@@ -64,12 +64,12 @@ export const privacyFr: LegalDoc = {
         {
           type: "ul",
           items: [
-            "La fourniture du service (créer des lieux de mémoire, montrer le Contenu aux invités, traiter les livres photo) — exécution du contrat ;",
-            "La facturation et la comptabilité — obligation légale ;",
-            "Les e-mails de service (invitations, rappels à l'approche de l'échéance d'un plan, modifications importantes) — exécution du contrat ou intérêt légitime ;",
-            "La newsletter — votre consentement, que vous pouvez retirer à tout moment via le lien de désinscription figurant dans chaque e-mail ;",
-            "La sécurité et la prévention des abus — intérêt légitime ;",
-            "La réponse aux questions posées via le formulaire de contact — intérêt légitime ou démarches précontractuelles.",
+            "La fourniture du service (créer des lieux de mémoire, montrer le Contenu aux invités, traiter les livres photo) : exécution du contrat ;",
+            "La facturation et la comptabilité : obligation légale ;",
+            "Les e-mails de service (invitations, rappels à l'approche de l'échéance d'un plan, modifications importantes) : exécution du contrat ou intérêt légitime ;",
+            "La newsletter : votre consentement, que vous pouvez retirer à tout moment via le lien de désinscription figurant dans chaque e-mail ;",
+            "La sécurité et la prévention des abus : intérêt légitime ;",
+            "La réponse aux questions posées via le formulaire de contact : intérêt légitime ou démarches précontractuelles.",
           ],
         },
         {
@@ -83,7 +83,7 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Le RGPD protège les données des personnes vivantes. Nous traitons néanmoins les données et les images des personnes décédées avec le même soin et la même discrétion que celles des vivants — par respect pour elles et pour ceux qui les aiment. Les proches peuvent toujours nous contacter pour toute question ou objection concernant le lieu de mémoire de leur être cher, par exemple sur la base du droit à l'image qui, en Belgique, appartient aux proches jusqu'à vingt ans après le décès.",
+          text: "Le RGPD protège les données des personnes vivantes. Nous traitons néanmoins les données et les images des personnes décédées avec le même soin et la même discrétion que celles des vivants, par respect pour elles et pour ceux qui les aiment. Les proches peuvent toujours nous contacter pour toute question ou objection concernant le lieu de mémoire de leur être cher, par exemple sur la base du droit à l'image qui, en Belgique, appartient aux proches jusqu'à vingt ans après le décès.",
         },
       ],
     },
@@ -92,7 +92,7 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Toute personne qui publie un Contenu sur lequel d'autres personnes (vivantes) sont reconnaissables est elle-même responsable de s'assurer que cela est autorisé — voir aussi nos conditions générales. Êtes-vous reconnaissable sur un lieu de mémoire et préféreriez-vous ne pas l'être ? Faites-le-nous savoir à l'adresse hello@remoria.eu ; nous examinerons la situation avec l'administrateur et retirerons les images lorsque cela se justifie. Les lieux de mémoire sont d'ailleurs entièrement privés : seuls les invités y ont accès et les moteurs de recherche ne peuvent pas les consulter.",
+          text: "Toute personne qui publie un Contenu sur lequel d'autres personnes (vivantes) sont reconnaissables est elle-même responsable de s'assurer que cela est autorisé (voir aussi nos conditions générales). Êtes-vous reconnaissable sur un lieu de mémoire et préféreriez-vous ne pas l'être ? Faites-le-nous savoir à l'adresse hello@remoria.eu ; nous examinerons la situation avec l'administrateur et retirerons les images lorsque cela se justifie. Les lieux de mémoire sont d'ailleurs entièrement privés : seuls les invités y ont accès et les moteurs de recherche ne peuvent pas les consulter.",
         },
       ],
     },
@@ -105,7 +105,7 @@ export const privacyFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Si votre lieu de mémoire passe par une entreprise de pompes funèbres, celle-ci ne reçoit que ce qui est nécessaire à sa prestation (comme le statut du lieu de mémoire) — jamais le contenu des échanges entre invités.",
+          text: "Si votre lieu de mémoire passe par une entreprise de pompes funèbres, celle-ci ne reçoit que ce qui est nécessaire à sa prestation (comme le statut du lieu de mémoire), mais jamais le contenu des échanges entre invités.",
         },
       ],
     },
@@ -229,9 +229,9 @@ export const termsFr: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Partie A — pour les partenaires professionnels (entreprises de pompes funèbres et autres clients B2B) qui achètent la Plateforme et la proposent à leurs clients ;",
-            "Partie B — pour les consommateurs qui achètent un lieu de mémoire directement auprès de Remoria ;",
-            "Partie C — pour les proches et invités qui utilisent un lieu de mémoire sans conclure eux-mêmes de contrat payant, ou qui paient uniquement une prolongation.",
+            "Partie A : pour les partenaires professionnels (entreprises de pompes funèbres et autres clients B2B) qui achètent la Plateforme et la proposent à leurs clients ;",
+            "Partie B : pour les consommateurs qui achètent un lieu de mémoire directement auprès de Remoria ;",
+            "Partie C : pour les proches et invités qui utilisent un lieu de mémoire sans conclure eux-mêmes de contrat payant, ou qui paient uniquement une prolongation.",
           ],
         },
         {
@@ -429,7 +429,7 @@ export const termsFr: LegalDoc = {
       ],
     },
     {
-      heading: "Partie A — Conditions particulières pour les partenaires professionnels (B2B)",
+      heading: "Partie A : Conditions particulières pour les partenaires professionnels (B2B)",
       blocks: [],
     },
     {
@@ -487,7 +487,7 @@ export const termsFr: LegalDoc = {
       ],
     },
     {
-      heading: "Partie B — Conditions particulières pour les consommateurs (achat direct)",
+      heading: "Partie B : Conditions particulières pour les consommateurs (achat direct)",
       blocks: [],
     },
     {
@@ -518,7 +518,7 @@ export const termsFr: LegalDoc = {
       ],
     },
     {
-      heading: "Partie C — Conditions pour les proches et invités",
+      heading: "Partie C : Conditions pour les proches et invités",
       blocks: [],
     },
     {

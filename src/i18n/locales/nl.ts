@@ -51,7 +51,7 @@ export const nl = {
     newsletterSuccess: 'Bedankt! Je bent ingeschreven.',
     newsletterError: 'Inschrijven lukte niet. Probeer het later opnieuw.',
     newsletterInvalid: 'Vul een geldig e-mailadres in.',
-    newsletterNoteBefore: 'Maximaal één mail per maand. Uitschrijven kan altijd — zie onze ',
+    newsletterNoteBefore: 'Maximaal één mail per maand. Uitschrijven kan altijd, zie onze ',
     privacyLink: 'privacyverklaring',
     newsletterNoteAfter: '.',
     copyright: 'Remoria. Alle rechten voorbehouden.',
@@ -143,7 +143,7 @@ export const nl = {
       label: 'Voor nabestaanden',
       heading: 'Samen herinneren, samen helen',
       intro:
-        "Eén veilige plek waar familie en vrienden foto's, verhalen en steun met elkaar delen — in jullie eigen tempo.",
+        "Eén veilige plek waar familie en vrienden foto's, verhalen en steun met elkaar delen, in jullie eigen tempo.",
       items: [
         'Alles op één veilige plek',
         'Kies met wie jij deelt',
@@ -156,7 +156,7 @@ export const nl = {
       label: 'Voor de uitvaartsector',
       heading: 'Nazorg die je uitvaartonderneming onderscheidt',
       intro:
-        'Bied families een digitale gedenkplek aan als vast onderdeel van je dienstverlening — zonder extra werklast.',
+        'Bied families een digitale gedenkplek aan als vast onderdeel van je dienstverlening. Zonder extra werklast.',
       items: [
         'Gedenkplek aangemaakt in enkele seconden',
         'Vaste inkoopprijs, vaste winst per plan',
@@ -175,7 +175,7 @@ export const nl = {
   },
 
   guarantee: {
-    text: '14 dagen niet tevreden? Geld terug — zonder gedoe',
+    text: '14 dagen niet tevreden? Geld terug, zonder gedoe',
   },
 
   pricingCard: {
@@ -353,7 +353,7 @@ export const nl = {
 
   prijzen: {
     meta: {
-      title: 'Prijzen — Remoria',
+      title: 'Prijzen | Remoria',
       description:
         'Kies het plan dat bij jullie past. Je betaalt één keer voor de gedenkplek; familie en vrienden dragen gratis bij.',
     },
@@ -361,22 +361,22 @@ export const nl = {
       eyebrow: 'Prijzen',
       title: 'Kies het plan dat bij jullie past',
       sub: 'Je betaalt één keer, voor de gedenkplek zelf. Familie en vrienden uitnodigen en laten bijdragen is altijd volledig kosteloos.',
-      note: 'Elk plan bevat álle functies — alleen de looptijd en het aantal AI-credits verschillen.',
+      note: 'Elk plan bevat álle functies. Alleen de looptijd en het aantal AI-credits verschillen.',
     },
     plans: [
       {
-        imageAlt: 'Kiempje — Samen verzamelen plan',
+        imageAlt: 'Kiempje: Samen verzamelen plan',
         title: 'Samen verzamelen',
         duration: '4 maanden actief',
         price: '€85',
         monthlyPrice: 'eenmalig · geen abonnement',
         description:
-          "Vier maanden — ruim de tijd om iedereen uit te nodigen en alle foto's en verhalen te verzamelen die anders verloren gaan. De foto's die je anders nooit had gezien, voor één vast bedrag.",
+          "Vier maanden: ruim de tijd om iedereen uit te nodigen en alle foto's en verhalen te verzamelen die anders verloren gaan. De foto's die je anders nooit had gezien, voor één vast bedrag.",
         credits: '<strong>25</strong> AI-credits om te proberen',
         featured: false,
       },
       {
-        imageAlt: 'Jonge boom — Samen herdenken plan',
+        imageAlt: 'Jonge boom: Samen herdenken plan',
         title: 'Samen herdenken',
         duration: '1 jaar actief',
         price: '€129',
@@ -387,13 +387,13 @@ export const nl = {
         featured: true,
       },
       {
-        imageAlt: 'Volgroeide boom — Samen bewaren plan',
+        imageAlt: 'Volgroeide boom: Samen bewaren plan',
         title: 'Samen bewaren',
         duration: '3 jaar actief',
         price: '€239',
         monthlyPrice: 'eenmalig · ≈ €6,64 per maand',
         description:
-          'Drie jaar rust: de gedenkplek blijft bestaan en groeit met jullie mee — voor wie er vandaag is, en voor wie later meer wil weten.',
+          'Drie jaar rust: de gedenkplek blijft bestaan en groeit met jullie mee, voor wie er vandaag is, en voor wie later meer wil weten.',
         credits: '<strong>1000</strong> AI-credits inbegrepen',
         featured: false,
       },
@@ -402,13 +402,13 @@ export const nl = {
     trust: [
       '14 dagen niet tevreden? Geld terug',
       'Geen automatische verlenging',
-      'Totaalprijs — geen verborgen kosten',
+      'Totaalprijs, geen verborgen kosten',
       'Familie en vrienden dragen gratis bij',
     ],
     extensions: {
       title: 'Verlengen? Iedereen kan bijdragen',
       subHtml:
-        'De gedenkplek blijft bestaan zolang de community dat wil. Niet alleen de koper — <strong>iedereen met toegang</strong> kan een verlenging bijdragen. Hoe langer je kiest, hoe voordeliger.',
+        'De gedenkplek blijft bestaan zolang de community dat wil. Niet alleen de koper, maar <strong>iedereen met toegang</strong> kan een verlenging bijdragen. Hoe langer je kiest, hoe voordeliger.',
       note: 'Samen zorgen we dat herinneringen bewaard blijven',
       items: [
         { period: '1 maand', price: '€6,50' },
@@ -455,17 +455,17 @@ export const nl = {
         {
           question: 'Is er verschil in functies tussen de plannen?',
           answer:
-            'Nee — elk plan bevat alles: de Mediacollectie, de Community chat, de eerbetonen en de mogelijkheid om een fotoboek samen te stellen. Het verschil zit in hoe lang de gedenkplek actief blijft en hoeveel AI-credits erbij zitten: 25 om te proberen, 500 bij Samen herdenken en 1000 bij Samen bewaren.',
+            'Nee, elk plan bevat alles: de Mediacollectie, de Community chat, de eerbetonen en de mogelijkheid om een fotoboek samen te stellen. Het verschil zit in hoe lang de gedenkplek actief blijft en hoeveel AI-credits erbij zitten: 25 om te proberen, 500 bij Samen herdenken en 1000 bij Samen bewaren.',
         },
         {
           question: 'Hoe werkt de 14-dagen-garantie?',
           answer:
-            "Ben je binnen 14 dagen na het aanmaken van de gedenkplek niet tevreden, dan krijg je je aankoop terug — zonder gedoe. Je foto's en verhalen blijven daarna nog even downloadbaar, zodat je nooit iets kwijtraakt.",
+            "Ben je binnen 14 dagen na het aanmaken van de gedenkplek niet tevreden, dan krijg je je aankoop terug, zonder gedoe. Je foto's en verhalen blijven daarna nog even downloadbaar, zodat je nooit iets kwijtraakt.",
         },
         {
           question: 'Is het fotoboek inbegrepen in de prijs?',
           answer:
-            'Het samenstellen van je fotoboek zit in elk plan. Het gedrukte exemplaar bestel je apart, wanneer jullie er klaar voor zijn — je ziet de prijs vooraf, en je beslist zelf of en wanneer.',
+            'Het samenstellen van je fotoboek zit in elk plan. Het gedrukte exemplaar bestel je apart, wanneer jullie er klaar voor zijn. Je ziet de prijs vooraf, en je beslist zelf of en wanneer.',
         },
         {
           question: 'Kan alleen de koper verlengen?',
@@ -475,7 +475,7 @@ export const nl = {
         {
           question: 'Is dit een abonnement dat automatisch verlengt?',
           answer:
-            'Nee. Je betaalt eenmalig voor de gekozen periode. Loopt die af, dan beslissen jullie zelf of je verlengt — er wordt nooit automatisch iets afgeschreven.',
+            'Nee. Je betaalt eenmalig voor de gekozen periode. Loopt die af, dan beslissen jullie zelf of je verlengt. Er wordt nooit automatisch iets afgeschreven.',
         },
         {
           question: 'Is de gedenkplek privé?',
@@ -487,7 +487,7 @@ export const nl = {
     referral: {
       badge: 'Ontvang €20 als dank',
       title: 'Help een ander herinneringen koesteren',
-      sub: "Foto's vertellen verhalen die het verdienen om gedeeld te worden. Ken jij iemand voor wie een gedenkplek een troost zou kunnen zijn? Deel jouw persoonlijke link — en help je hen een bijzondere herinnering levend te houden.",
+      sub: "Foto's vertellen verhalen die het verdienen om gedeeld te worden. Ken jij iemand voor wie een gedenkplek een troost zou kunnen zijn? Deel jouw persoonlijke link en help hen een bijzondere herinnering levend te houden.",
       cta: 'Word creator →',
       imageAlt: 'Envelop met foto, bloemen en gouden hart',
     },
@@ -495,7 +495,7 @@ export const nl = {
 
   nabestaanden: {
     meta: {
-      title: 'Remoria voor nabestaanden — Een blijvende plek voor elk kostbaar moment',
+      title: 'Remoria voor nabestaanden: een blijvende plek voor elk kostbaar moment',
       description:
         'Remoria maakt het toegankelijk om alle herinneringen samen te brengen op één veilige, serene plek. Start vandaag een digitale gedenkplek voor je dierbare.',
     },
@@ -535,7 +535,7 @@ export const nl = {
       media: {
         chip: "Foto's, video's & audio",
         headline: "De foto's die niemand nog van elkaar had gezien",
-        body: "Iedereen bewaart ergens een doos of een telefoon vol momenten die de rest van de familie nooit zag. Op de gedenkplek voegt ieder zijn eigen foto's, video's en spraakopnames toe — zo groeit er vanzelf een beeld van een heel leven, verteld door iedereen die erbij was.",
+        body: "Iedereen bewaart ergens een doos of een telefoon vol momenten die de rest van de familie nooit zag. Op de gedenkplek voegt ieder zijn eigen foto's, video's en spraakopnames toe. Zo groeit er vanzelf een beeld van een heel leven, verteld door iedereen die erbij was.",
         points: [
           'Iedereen die je uitnodigt kan bijdragen',
           "Ook video's en spraakopnames",
@@ -556,9 +556,9 @@ export const nl = {
       chat: {
         chip: 'Community chat',
         headline: 'Verhalen die anders nooit verteld waren',
-        body: 'In de besloten chat halen familie, vrienden en oud-collega\u2019s samen herinneringen op. De collega uit het atelier, de buurvrouw van vroeger — iedereen kent een kant die jij nog niet kende. En elk verhaal lokt het volgende uit.',
+        body: 'In de besloten chat halen familie, vrienden en oud-collega\u2019s samen herinneringen op. De collega uit het atelier, de buurvrouw van vroeger: iedereen kent een kant die jij nog niet kende. En elk verhaal lokt het volgende uit.',
         points: [
-          'Volledig besloten — alleen wie jij uitnodigt',
+          'Volledig besloten: alleen wie jij uitnodigt',
           'Eenvoudig genoeg voor elke leeftijd',
         ],
         mock: {
@@ -590,7 +590,7 @@ export const nl = {
       tribute: {
         chip: 'Ter Nagedachtenis',
         headline: 'Woorden die blijven staan',
-        body: 'Condoleancekaartjes verdwijnen in een doos. Hier krijgen de woorden een blijvende plek: persoonlijke boodschappen van iedereen die afscheid nam, om te herlezen op de momenten dat je ze nodig hebt — volgende maand, of over tien jaar.',
+        body: 'Condoleancekaartjes verdwijnen in een doos. Hier krijgen de woorden een blijvende plek: persoonlijke boodschappen van iedereen die afscheid nam, om te herlezen op de momenten dat je ze nodig hebt, volgende maand, of over tien jaar.',
         points: [
           'Een blijvend condoleanceregister',
           'Ook voor wie niet op de uitvaart kon zijn',
@@ -604,7 +604,7 @@ export const nl = {
               name: 'Roger Calleem',
               date: '22 juli',
               quote:
-                '"Van deugnieten op de boerderij tot twee oude mannen aan de toog — jij was er altijd, grote broer. Salut, Vince."',
+                '"Van deugnieten op de boerderij tot twee oude mannen aan de toog, jij was er altijd, grote broer. Salut, Vince."',
               likes: '7',
             },
             {
@@ -621,7 +621,7 @@ export const nl = {
       photobook: {
         chip: 'Het fotoboek',
         headline: 'En dan houd je het vast, in je handen',
-        body: 'Wanneer jullie plek gevuld is, bundel je de mooiste foto\u2019s en verhalen tot een gedrukt fotoboek. Een tastbare herinnering die op de salontafel ligt in plaats van in de cloud — voor jezelf, of als geschenk aan wie je lief is.',
+        body: 'Wanneer jullie plek gevuld is, bundel je de mooiste foto\u2019s en verhalen tot een gedrukt fotoboek. Een tastbare herinnering die op de salontafel ligt in plaats van in de cloud. Voor jezelf, of als geschenk aan wie je lief is.',
         alt: 'Gedrukt Remoria-fotoboek',
         steps: [
           {
@@ -641,8 +641,8 @@ export const nl = {
       pricing: {
         eyebrow: 'Wat kost het?',
         title: "Foto's die je anders nooit had gezien. Voor €85.",
-        p1: 'Eén bedrag, geen abonnement dat stilletjes doorloopt. Je krijgt <strong>vier volle maanden</strong> — ruim de tijd om iedereen uit te nodigen en alle foto\u2019s en verhalen te verzamelen, in jullie eigen tempo.',
-        p2: 'Daarna beslis je zelf: verlengen als de plek nog leeft, of afronden — bijvoorbeeld met een fotoboek als tastbare afsluiting.',
+        p1: 'Eén bedrag, geen abonnement dat stilletjes doorloopt. Je krijgt <strong>vier volle maanden</strong>, ruim de tijd om iedereen uit te nodigen en alle foto\u2019s en verhalen te verzamelen, in jullie eigen tempo.',
+        p2: 'Daarna beslis je zelf: verlengen als de plek nog leeft, of afronden, bijvoorbeeld met een fotoboek als tastbare afsluiting.',
         price: '€85',
         priceMeta: 'eenmalig · 4 maanden',
         checks: [
@@ -705,12 +705,12 @@ export const nl = {
         {
           question: 'Kost het iets voor de mensen die ik uitnodig?',
           answer:
-            'Nee, niets. Uitnodigen, delen en meelezen is voor familie en vrienden altijd volledig gratis — hoeveel mensen je ook uitnodigt.',
+            'Nee, niets. Uitnodigen, delen en meelezen is voor familie en vrienden altijd volledig gratis, hoeveel mensen je ook uitnodigt.',
         },
         {
           question: 'Houd ik controle over wat er geplaatst wordt?',
           answer:
-            'Ja. Als beheerder bepaal jij wie toegang krijgt, en je kunt bijdragen ordenen of verwijderen als iets niet past. In de praktijk is dat zelden nodig — maar de controle ligt bij jou.',
+            'Ja. Als beheerder bepaal jij wie toegang krijgt, en je kunt bijdragen ordenen of verwijderen als iets niet past. In de praktijk is dat zelden nodig, maar de controle ligt bij jou.',
         },
         {
           question: "Ben ik mijn foto's kwijt als het plan afloopt?",
@@ -718,14 +718,14 @@ export const nl = {
             'Nee. Na afloop wordt de gedenkplek gearchiveerd, maar alles blijft nog 6 maanden veilig bewaard. Je kunt in die periode alles downloaden of het plan verlengen. Er verdwijnt nooit iets zonder dat je het weet.',
         },
         {
-          question: 'Is het te vroeg — of te laat — om een gedenkplek te maken?',
+          question: 'Is het te vroeg (of te laat) om een gedenkplek te maken?',
           answer:
             "Nee. Sommige families starten in de week van het afscheid, zodat de foto's voor de dienst samenkomen. Anderen beginnen maanden of jaren later, als er ruimte voor is. Elk moment is het juiste moment.",
         },
         {
           question: 'Kan onze uitvaartondernemer dit voor ons regelen?',
           answer:
-            'Ja. Remoria werkt samen met uitvaartondernemers die de gedenkplek voor jou klaarzetten, zodat jij er geen omkijken naar hebt. Vraag ernaar bij je uitvaartondernemer — of maak er zelf één aan.',
+            'Ja. Remoria werkt samen met uitvaartondernemers die de gedenkplek voor jou klaarzetten, zodat jij er geen omkijken naar hebt. Vraag ernaar bij je uitvaartondernemer of maak er zelf één aan.',
         },
       ],
     },
@@ -828,7 +828,7 @@ export const nl = {
 
   partnerSignup: {
     meta: {
-      title: 'Word Remoria-partner — aanmelden voor uitvaartondernemingen',
+      title: 'Word Remoria-partner: aanmelden voor uitvaartondernemingen',
       description:
         'Meld je uitvaartonderneming aan als Remoria-partner. We zetten je gratis partnerportaal klaar en nemen binnen twee werkdagen contact op.',
     },
@@ -895,9 +895,9 @@ export const nl = {
 
   overOns: {
     meta: {
-      title: 'Over Remoria — het verhaal achter de gedenkplekken',
+      title: 'Over Remoria: het verhaal achter de gedenkplekken',
       description:
-        "Waarom Remoria bestaat: de mooiste foto's en verhalen bereiken de familie vaak nooit. Wij bouwen de plek waar ze wél aankomen — besloten, sereen en voor elke generatie.",
+        "Waarom Remoria bestaat: de mooiste foto's en verhalen bereiken de familie vaak nooit. Wij bouwen de plek waar ze wél aankomen: besloten, sereen en voor elke generatie.",
     },
     hero: {
       eyebrow: 'Over Remoria',
@@ -911,10 +911,10 @@ export const nl = {
       paragraphs: [
         "Als iemand overlijdt, zitten de herinneringen overal. In oude fotoalbums op zolder, op de telefoons van collega's, reisgenoten en jeugdvrienden. In verhalen die alleen verteld worden als de juiste mensen toevallig samen aan tafel zitten.",
         "Het grootste deel daarvan bereikt de familie nooit. Niet uit onwil, maar omdat de drempel te hoog is: je stuurt niet zomaar een berichtje met foto's naar iemand in rouw.",
-        "Remoria neemt die drempel weg. Eén serene, besloten plek waar iedereen die iemand gekend heeft zijn stukje van het verhaal kwijt kan. Zodat je plots de foto ziet van twintig jaar geleden — je oom op een surfplank, ergens ver weg, avontuurlijker dan je hem ooit had gekend.",
+        "Remoria neemt die drempel weg. Eén serene, besloten plek waar iedereen die iemand gekend heeft zijn stukje van het verhaal kwijt kan. Zodat je plots de foto ziet van twintig jaar geleden: je oom op een surfplank, ergens ver weg, avontuurlijker dan je hem ooit had gekend.",
       ],
       closing: 'Herinneringen zijn er om te delen. Wij zorgen dat ze aankomen.',
-      signature: '— Yonik, oprichter van Remoria',
+      signature: 'Yonik, oprichter van Remoria',
     },
     values: {
       eyebrow: 'Kernwaarden',
@@ -923,7 +923,7 @@ export const nl = {
       cards: [
         {
           title: 'Toegankelijk voor iedereen',
-          desc: 'De mooiste herinneringen komen van onverwachte mensen: de oude reisgenoot, de collega, de buurvrouw. Remoria maakt bijdragen zo eenvoudig dat niemand een drempel voelt — van je moeder tot de vriend die je dierbare veertig jaar geleden kende.',
+          desc: 'De mooiste herinneringen komen van onverwachte mensen: de oude reisgenoot, de collega, de buurvrouw. Remoria maakt bijdragen zo eenvoudig dat niemand een drempel voelt, van je moeder tot de vriend die je dierbare veertig jaar geleden kende.',
         },
         {
           title: 'Veilig en discreet',
@@ -935,13 +935,13 @@ export const nl = {
         },
         {
           title: 'Om vast te houden',
-          desc: 'Digitaal bewaard, maar tastbaar verteld. Zet de online collectie om in een prachtig, fysiek fotoboek — een aandenken dat altijd bij de hand blijft.',
+          desc: 'Digitaal bewaard, maar tastbaar verteld. Zet de online collectie om in een prachtig, fysiek fotoboek. Een aandenken dat altijd bij de hand blijft.',
         },
       ],
     },
     cta: {
       title: 'Herinneringen verdienen een blijvende plek',
-      sub: "Elke dag gaan kostbare herinneringen verloren — foto's die nooit aankomen, verhalen die niet meer verteld worden. Remoria is er om dat te veranderen. Voor elke familie, en voor elke generatie die nog komt.",
+      sub: "Elke dag gaan kostbare herinneringen verloren: foto's die nooit aankomen, verhalen die niet meer verteld worden. Remoria is er om dat te veranderen. Voor elke familie, en voor elke generatie die nog komt.",
       primary: 'Start een gedenkplek →',
       secondary: 'Bekijk een voorbeeld',
     },
@@ -950,7 +950,7 @@ export const nl = {
       {
         eyebrow: 'Voor families & nabestaanden',
         title: 'Samen herinneren, in jullie tempo',
-        body: 'Eén plek om samen te verzamelen wat je dierbare niet alleen jou, maar iedereen heeft gegeven — en het te delen, te bekijken en te herdenken.',
+        body: 'Eén plek om samen te verzamelen wat je dierbare niet alleen jou, maar iedereen heeft gegeven, en het te delen, te bekijken en te herdenken.',
         cta: 'Ontdek Remoria voor families',
       },
       {
@@ -964,7 +964,7 @@ export const nl = {
 
   contact: {
     meta: {
-      title: 'Contact — Remoria',
+      title: 'Contact | Remoria',
       description: 'Neem contact op met Remoria. We helpen je graag verder.',
     },
     hero: {

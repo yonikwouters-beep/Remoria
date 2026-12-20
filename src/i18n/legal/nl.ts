@@ -67,12 +67,12 @@ export const privacyNl: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Het leveren van de dienst (gedenkplekken aanmaken, Inhoud tonen aan genodigden, fotoboeken verwerken) — uitvoering van de overeenkomst;",
-            "Facturatie en boekhouding — wettelijke verplichting;",
-            "Service-e-mails (uitnodigingen, herinneringen bij het aflopen van een plan, belangrijke wijzigingen) — uitvoering van de overeenkomst of gerechtvaardigd belang;",
-            "De nieuwsbrief — jouw toestemming, die je op elk moment kunt intrekken via de uitschrijflink in elke e-mail;",
-            "Beveiliging en misbruikpreventie — gerechtvaardigd belang;",
-            "Het beantwoorden van vragen via het contactformulier — gerechtvaardigd belang of precontractuele stappen.",
+            "Het leveren van de dienst (gedenkplekken aanmaken, Inhoud tonen aan genodigden, fotoboeken verwerken): uitvoering van de overeenkomst;",
+            "Facturatie en boekhouding: wettelijke verplichting;",
+            "Service-e-mails (uitnodigingen, herinneringen bij het aflopen van een plan, belangrijke wijzigingen): uitvoering van de overeenkomst of gerechtvaardigd belang;",
+            "De nieuwsbrief: jouw toestemming, die je op elk moment kunt intrekken via de uitschrijflink in elke e-mail;",
+            "Beveiliging en misbruikpreventie: gerechtvaardigd belang;",
+            "Het beantwoorden van vragen via het contactformulier: gerechtvaardigd belang of precontractuele stappen.",
           ],
         },
         {
@@ -86,7 +86,7 @@ export const privacyNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "De AVG beschermt gegevens van levende personen. Toch behandelen we de gegevens en beelden van overledenen met dezelfde zorg en discretie als die van levenden — uit respect voor hen en voor wie van hen houdt. Nabestaanden kunnen ons altijd contacteren met vragen of bezwaren over de gedenkplek van hun dierbare, bijvoorbeeld op grond van het portretrecht, dat in België tot twintig jaar na het overlijden bij de nabestaanden rust.",
+          text: "De AVG beschermt gegevens van levende personen. Toch behandelen we de gegevens en beelden van overledenen met dezelfde zorg en discretie als die van levenden, uit respect voor hen en voor wie van hen houdt. Nabestaanden kunnen ons altijd contacteren met vragen of bezwaren over de gedenkplek van hun dierbare, bijvoorbeeld op grond van het portretrecht, dat in België tot twintig jaar na het overlijden bij de nabestaanden rust.",
         },
       ],
     },
@@ -95,7 +95,7 @@ export const privacyNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Wie Inhoud plaatst waarop andere (levende) personen herkenbaar zijn, is er zelf voor verantwoordelijk dat dit mag — zie ook onze algemene voorwaarden. Sta je herkenbaar op een gedenkplek en wil je dat niet? Laat het ons weten via hello@remoria.eu; we bekijken het samen met de beheerder en halen beelden weg waar dat gerechtvaardigd is. Gedenkplekken zijn overigens volledig besloten: enkel genodigden hebben toegang, en zoekmachines kunnen niet meelezen.",
+          text: "Wie Inhoud plaatst waarop andere (levende) personen herkenbaar zijn, is er zelf voor verantwoordelijk dat dit mag (zie ook onze algemene voorwaarden). Sta je herkenbaar op een gedenkplek en wil je dat niet? Laat het ons weten via hello@remoria.eu; we bekijken het samen met de beheerder en halen beelden weg waar dat gerechtvaardigd is. Gedenkplekken zijn overigens volledig besloten: enkel genodigden hebben toegang, en zoekmachines kunnen niet meelezen.",
         },
       ],
     },
@@ -108,7 +108,7 @@ export const privacyNl: LegalDoc = {
         },
         {
           type: "p",
-          text: "Werkt jouw gedenkplek via een uitvaartondernemer, dan ontvangt die enkel wat nodig is voor zijn dienstverlening (zoals de status van de gedenkplek) — nooit de inhoud van gesprekken tussen genodigden.",
+          text: "Werkt jouw gedenkplek via een uitvaartondernemer, dan ontvangt die enkel wat nodig is voor zijn dienstverlening (zoals de status van de gedenkplek), maar nooit de inhoud van gesprekken tussen genodigden.",
         },
       ],
     },
@@ -231,9 +231,9 @@ export const termsNl: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Deel A — voor professionele partners (uitvaartondernemingen en andere B2B-afnemers) die het Platform aankopen en aan hun cliënten aanbieden;",
-            "Deel B — voor consumenten die rechtstreeks bij Remoria een gedenkplek aankopen;",
-            "Deel C — voor nabestaanden en genodigden die een gedenkplek gebruiken zonder zelf een betalende overeenkomst te sluiten, of die enkel voor een verlenging betalen.",
+            "Deel A: voor professionele partners (uitvaartondernemingen en andere B2B-afnemers) die het Platform aankopen en aan hun cliënten aanbieden;",
+            "Deel B: voor consumenten die rechtstreeks bij Remoria een gedenkplek aankopen;",
+            "Deel C: voor nabestaanden en genodigden die een gedenkplek gebruiken zonder zelf een betalende overeenkomst te sluiten, of die enkel voor een verlenging betalen.",
           ],
         },
         {
@@ -431,7 +431,7 @@ export const termsNl: LegalDoc = {
       ],
     },
     {
-      heading: "Deel A — Bijzondere voorwaarden voor professionele partners (B2B)",
+      heading: "Deel A: Bijzondere voorwaarden voor professionele partners (B2B)",
       blocks: [],
     },
     {
@@ -489,7 +489,7 @@ export const termsNl: LegalDoc = {
       ],
     },
     {
-      heading: "Deel B — Bijzondere voorwaarden voor consumenten (rechtstreekse aankoop)",
+      heading: "Deel B: Bijzondere voorwaarden voor consumenten (rechtstreekse aankoop)",
       blocks: [],
     },
     {
@@ -520,7 +520,7 @@ export const termsNl: LegalDoc = {
       ],
     },
     {
-      heading: "Deel C — Voorwaarden voor nabestaanden en genodigden",
+      heading: "Deel C: Voorwaarden voor nabestaanden en genodigden",
       blocks: [],
     },
     {
