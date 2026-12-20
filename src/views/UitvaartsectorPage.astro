@@ -17,6 +17,9 @@ const howSteps = tp<Step[]>(locale, 'uitvaartsector.how.steps');
 const dashboardChecks = tp<string[]>(locale, 'uitvaartsector.dashboard.checks');
 const partnerCards = tp<Card[]>(locale, 'uitvaartsector.partner.cards');
 const familyCards = tp<Card[]>(locale, 'uitvaartsector.familyOffer.cards');
+const farewellPoints = tp<Card[]>(locale, 'uitvaartsector.farewell.points');
+// Tinten voor de voorbeeldfoto's: oude afdrukken, zwart-wit en kleur door elkaar.
+const farewellTiles = ['#D8C6A4', '#B9B2A6', '#E3CFA8', '#8F8576', '#CDB48A', '#D9D2C5', '#A89371', '#E8DCC4'];
 
 const contactUrl = localizePath(locale, '/contact');
 const contactMeetUrl = localizePath(locale, '/contact#plan-een-gesprek');
@@ -117,6 +120,57 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
   </section>
 
   <!-- ══════════════════════════════════════════════
+       FOTO'S VOOR DE AFSCHEIDSDIENST
+  ══════════════════════════════════════════════ -->
+  <section class="farewell">
+    <div class="container farewell__grid">
+      <div class="farewell__content" data-reveal>
+        <p class="eyebrow">{t(locale, 'uitvaartsector.farewell.eyebrow')}</p>
+        <h2 class="farewell__title">{t(locale, 'uitvaartsector.farewell.title')}</h2>
+        <p class="farewell__body">{t(locale, 'uitvaartsector.farewell.body')}</p>
+        <ol class="farewell__points">
+          {farewellPoints.map((point, i) => (
+            <li class="farewell__point">
+              <span class="farewell__num" aria-hidden="true">{i + 1}</span>
+              <div>
+                <h3>{point.title}</h3>
+                <p>{point.desc}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+
+      <div class="farewell__visual" data-reveal data-reveal-delay="100" aria-hidden="true">
+        <div class="fw-mock">
+          <div class="fw-mock__head">
+            <div>
+              <p class="fw-mock__title">{t(locale, 'uitvaartsector.farewell.mock.title')}</p>
+              <p class="fw-mock__family">{t(locale, 'uitvaartsector.farewell.mock.family')}</p>
+            </div>
+            <span class="fw-mock__status">{t(locale, 'uitvaartsector.farewell.mock.status')}</span>
+          </div>
+          <div class="fw-mock__grid">
+            {farewellTiles.map((tint, i) => (
+              <div class:list={['fw-tile', { 'fw-tile--main': i === 0 }]} style={`--tint: ${tint}`}>
+                <span class="fw-tile__num">{i + 1}</span>
+                {i === 0 && <span class="fw-tile__main">{t(locale, 'uitvaartsector.farewell.mock.main')}</span>}
+              </div>
+            ))}
+          </div>
+          <div class="fw-mock__foot">
+            <span class="fw-mock__count">{t(locale, 'uitvaartsector.farewell.mock.count')}</span>
+            <span class="fw-mock__download">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              {t(locale, 'uitvaartsector.farewell.mock.download')}
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
        3. DASHBOARD
   ══════════════════════════════════════════════ -->
   <section class="dashboard">
@@ -175,6 +229,11 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
         ))}
       </div>
 
+      <div class="startperiode" data-reveal>
+        <span class="startperiode__label">{t(locale, 'uitvaartsector.partner.startLabel')}</span>
+        <p class="startperiode__text">{t(locale, 'uitvaartsector.partner.startText')}</p>
+      </div>
+
       <p class="partner__link" data-reveal>
         {t(locale, 'uitvaartsector.partner.linkBefore')}
         <a href={contactMeetUrl}>{t(locale, 'uitvaartsector.partner.linkCta')}</a>
@@ -212,9 +271,10 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
       <div class="cta-banner__card">
         <div class="cta-banner__overlay" aria-hidden="true"></div>
         <div class="cta-banner__inner" data-reveal>
-          <blockquote class="cta-banner__quote">
-            {t(locale, 'uitvaartsector.ctaBanner.quote')}
-          </blockquote>
+          <div>
+            <h2 class="cta-banner__quote">{t(locale, 'uitvaartsector.ctaBanner.title')}</h2>
+            <p class="cta-banner__sub">{t(locale, 'uitvaartsector.ctaBanner.sub')}</p>
+          </div>
           <div class="cta-banner__cta-block">
             <div class="cta-banner__actions">
               <a href={partnerSignupUrl} class="btn btn--gold">
@@ -886,6 +946,260 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
     gap: clamp(24px, 5vw, 48px);
     align-items: center;
     padding: clamp(40px, 6vw, 64px) clamp(28px, 5vw, 60px);
+  }
+
+  .cta-banner__sub {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.78);
+    margin: 12px 0 0;
+    max-width: 460px;
+  }
+
+  /* ─────────────────────────────────────────────
+     FOTO'S VOOR DE AFSCHEIDSDIENST
+  ───────────────────────────────────────────── */
+  .farewell {
+    padding: clamp(64px, 9vw, 104px) 0;
+    background: var(--uv-card);
+    border-bottom: 1px solid var(--uv-line);
+  }
+
+  .farewell__grid {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: clamp(32px, 6vw, 72px);
+    align-items: center;
+  }
+
+  .farewell__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+    line-height: 1.15;
+    color: var(--uv-navy);
+    margin: 0 0 18px;
+  }
+
+  .farewell__body {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 16.5px;
+    line-height: 1.7;
+    color: #5C5548;
+    margin: 0 0 28px;
+  }
+
+  .farewell__points {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 20px;
+  }
+
+  .farewell__point {
+    display: flex;
+    gap: 14px;
+  }
+
+  .farewell__num {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--uv-navy);
+    color: #fff;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+  .farewell__point h3 {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 15.5px;
+    font-weight: 800;
+    color: var(--uv-navy);
+    margin: 3px 0 4px;
+  }
+
+  .farewell__point p {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--uv-muted);
+    margin: 0;
+  }
+
+  .fw-mock {
+    background: #fff;
+    border: 1px solid var(--uv-line);
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 24px 60px -28px rgba(28, 42, 67, 0.28);
+    font-family: 'Nunito Sans', sans-serif;
+  }
+
+  .fw-mock__head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--uv-line);
+  }
+
+  .fw-mock__title {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--uv-navy);
+    margin: 0;
+  }
+
+  .fw-mock__family {
+    font-size: 13px;
+    color: var(--uv-muted);
+    margin: 2px 0 0;
+  }
+
+  .fw-mock__status {
+    flex-shrink: 0;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #E6EFE4;
+    color: #3F6B45;
+    font-size: 12px;
+    font-weight: 800;
+  }
+
+  .fw-mock__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 18px 0;
+  }
+
+  .fw-tile {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    border-radius: 10px;
+    background:
+      radial-gradient(circle at 50% 38%, rgba(255, 255, 255, 0.35) 0 18%, transparent 19%),
+      radial-gradient(ellipse at 50% 100%, rgba(0, 0, 0, 0.14) 0 42%, transparent 43%),
+      linear-gradient(160deg, var(--tint), color-mix(in srgb, var(--tint) 70%, #5C5548));
+  }
+
+  .fw-tile--main {
+    outline: 2px solid var(--uv-gold);
+    outline-offset: 2px;
+  }
+
+  .fw-tile__num {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    border-radius: 999px;
+    background: rgba(28, 42, 67, 0.85);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .fw-tile__main {
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    bottom: 6px;
+    padding: 2px 0;
+    border-radius: 6px;
+    background: var(--uv-gold);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    text-align: center;
+  }
+
+  .fw-mock__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .fw-mock__count {
+    font-size: 13px;
+    color: var(--uv-muted);
+  }
+
+  .fw-mock__download {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: var(--uv-navy);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+  @media (max-width: 900px) {
+    .farewell__grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 480px) {
+    .fw-mock { padding: 16px; }
+    .fw-mock__grid { gap: 7px; }
+  }
+
+  /* ─────────────────────────────────────────────
+     STARTPERIODE
+  ───────────────────────────────────────────── */
+  .startperiode {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: 860px;
+    margin: 28px auto 0;
+    padding: 18px 22px;
+    border-radius: 16px;
+    border: 1px solid rgba(184, 147, 74, 0.5);
+    background: #FBF6EC;
+  }
+
+  .startperiode__label {
+    flex-shrink: 0;
+    padding: 4px 11px;
+    border-radius: 999px;
+    background: var(--uv-gold);
+    color: #fff;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .startperiode__text {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4A4438;
+    margin: 0;
+  }
+
+  @media (max-width: 600px) {
+    .startperiode { flex-direction: column; align-items: flex-start; gap: 10px; }
   }
 
   .cta-banner__quote {

@@ -60,7 +60,10 @@ export const nl = {
     legalAria: 'Juridische links',
     privacy: 'Privacy',
     terms: 'Voorwaarden',
-    affiliate: 'Creators',
+    affiliate: 'Remoria Creators',
+    bookCall: 'Plan een kennismaking',
+    pricing: 'Prijzen',
+    becomePartner: 'Word partner',
     cookieSettings: 'Cookievoorkeuren',
   },
 
@@ -109,6 +112,8 @@ export const nl = {
       "Na een afscheid raken foto's en verhalen verspreid over telefoons, dozen en gedachten. Remoria brengt ze samen op één veilige, serene plek.",
     primaryCta: 'Start een gedenkplek →',
     secondaryCta: 'Bekijk een voorbeeld',
+    partnerLabel: 'Voor uitvaartondernemingen',
+    partnerText: 'Bied Remoria aan je families aan',
   },
 
   features: {
@@ -160,10 +165,10 @@ export const nl = {
       items: [
         'Gedenkplek aangemaakt in enkele seconden',
         'Vaste inkoopprijs, vaste winst per plan',
-        'Alles beheerd vanuit één dashboard',
+        'Alles beheerd vanuit één portaal',
       ],
-      cta: 'Meer voor uitvaartorganisaties',
-      imageAlt: 'Remoria partnerdashboard',
+      cta: 'Meer voor uitvaartondernemingen',
+      imageAlt: 'Remoria-partnerportaal',
     },
   },
 
@@ -202,7 +207,7 @@ export const nl = {
       tabHome: 'Home',
       tabMedia: 'Media',
       tabTributes: 'Eerbetonen',
-      tabChat: 'Community Chat',
+      tabChat: 'Chat',
       tabBook: 'Fotoboek',
     },
     dashboard: {
@@ -224,7 +229,7 @@ export const nl = {
       stat1Label: 'Gedenkplekken',
       stat1LabelFull: 'Actieve gedenkplekken',
       stat2Num: '812',
-      stat2Label: 'Communityleden',
+      stat2Label: 'Leden',
       stat3Num: '946',
       stat3Label: 'Herinneringen',
       stat3LabelFull: 'Gedeelde herinneringen',
@@ -332,9 +337,9 @@ export const nl = {
   },
 
   aiWallet: {
-    eyebrow: 'AI-wallet',
+    eyebrow: 'AI-credits',
     title: "Geef oude foto's een nieuw leven",
-    body: "Elke gedenkplek heeft een eigen AI-wallet. Met je credits maak je foto's scherper, kleur je zwart-witfoto's in, herstel je beschadigde afdrukken of maak je er een 3D-beeld van.",
+    body: "Elke gedenkplek krijgt AI-credits. Daarmee maak je foto's scherper, kleur je zwart-witfoto's in, herstel je beschadigde afdrukken of maak je er een 3D-beeld van.",
     tools: [
       { title: 'Scherper maken', cost: '1 credit per foto', text: "Meer detail op scherm en in het fotoboek, ook voor oude of kleine foto's." },
       { title: 'Inkleuren', cost: '1 credit per foto', text: "Zwart-wit- en sepiafoto's krijgen weer kleur. Kleurenfoto's worden overgeslagen en niet aangerekend." },
@@ -343,7 +348,7 @@ export const nl = {
     ],
     included: {
       title: 'Inbegrepen in je plan',
-      sub: 'Elke gedenkplek start met credits in de wallet. Hoe langer het plan, hoe meer.',
+      sub: 'Elke gedenkplek start met AI-credits. Hoe langer het plan, hoe meer.',
       unit: 'credits',
     },
     plans: [
@@ -351,7 +356,7 @@ export const nl = {
       { name: 'Samen herdenken', credits: 500, example: "Bv. 500 foto's scherper maken of 250 oude afdrukken herstellen." },
       { name: 'Samen bewaren', credits: 1000, example: "Bv. 1000 foto's scherper maken of 500 oude afdrukken herstellen." },
     ],
-    packsTitle: 'Meer nodig? Vul je wallet aan',
+    packsTitle: 'Meer nodig? Boek credits bij',
     packsSub: 'Extra credits koop je per gedenkplek, wanneer je ze nodig hebt. Geen abonnement.',
     packs: [
       { credits: '100', price: '€8', per: '€0,08 per credit' },
@@ -420,7 +425,7 @@ export const nl = {
     extensions: {
       title: 'Verlengen? Iedereen kan bijdragen',
       subHtml:
-        'De gedenkplek blijft bestaan zolang de community dat wil. Niet alleen de koper, maar <strong>iedereen met toegang</strong> kan een verlenging bijdragen. Hoe langer je kiest, hoe voordeliger.',
+        'De gedenkplek blijft bestaan zolang familie en vrienden dat willen. Niet alleen de koper, maar <strong>iedereen met toegang</strong> kan een verlenging bijdragen. Hoe langer je kiest, hoe voordeliger.',
       note: 'Samen zorgen we dat herinneringen bewaard blijven',
       items: [
         { period: '1 maand', price: '€6,50' },
@@ -438,7 +443,7 @@ export const nl = {
           desc: "Nodig familie, vrienden en kennissen uit en verzamel samen foto's, video's en audio op één veilige plek.",
         },
         {
-          title: 'Community chat',
+          title: 'Besloten chat',
           desc: 'Houd contact, deel verhalen en vind troost bij elkaar in de besloten chat.',
         },
         {
@@ -467,7 +472,7 @@ export const nl = {
         {
           question: 'Is er verschil in functies tussen de plannen?',
           answer:
-            'Nee, elk plan bevat alles: de Mediacollectie, de Community chat, de eerbetonen en de mogelijkheid om een fotoboek samen te stellen. Het verschil zit in hoe lang de gedenkplek actief blijft en hoeveel AI-credits erbij zitten: 25 om te proberen, 500 bij Samen herdenken en 1000 bij Samen bewaren.',
+            'Nee, elk plan bevat alles: de herinneringen, de chat, de eerbetonen en de mogelijkheid om een fotoboek samen te stellen. Het verschil zit in hoe lang de gedenkplek actief blijft en hoeveel AI-credits erbij zitten: 25 om te proberen, 500 bij Samen herdenken en 1000 bij Samen bewaren.',
         },
         {
           question: 'Hoe werkt de 14-dagen-garantie?',
@@ -535,7 +540,7 @@ export const nl = {
         },
         {
           title: 'Deel, verbind en herinner',
-          text: "Zodra je dierbaren zich hebben aangemeld, voegt iedereen zijn eigen foto's, video's en audiofragmenten toe. In de Community chat en via de eerbetonen ontstaan gesprekken, en komen verhalen boven die je misschien nog nooit had gehoord.",
+          text: "Zodra je dierbaren zich hebben aangemeld, voegt iedereen zijn eigen foto's, video's en audiofragmenten toe. In de chat en via de eerbetonen ontstaan gesprekken, en komen verhalen boven die je misschien nog nooit had gehoord.",
         },
       ],
     },
@@ -566,7 +571,7 @@ export const nl = {
         },
       },
       chat: {
-        chip: 'Community chat',
+        chip: 'Besloten chat',
         headline: 'Verhalen die anders nooit verteld waren',
         body: 'In de besloten chat halen familie, vrienden en oud-collega\u2019s samen herinneringen op. De collega uit het atelier, de buurvrouw van vroeger: iedereen kent een kant die jij nog niet kende. En elk verhaal lokt het volgende uit.',
         points: [
@@ -574,7 +579,7 @@ export const nl = {
           'Eenvoudig genoeg voor elke leeftijd',
         ],
         mock: {
-          title: 'Community Chat',
+          title: 'Besloten chat',
           sub: '24 deelnemers',
           pinName: '📌 An Calleem',
           pinText:
@@ -776,14 +781,32 @@ export const nl = {
         },
         {
           title: 'Gebruik het voor de ceremonie',
-          desc: "Download geüploade foto's in hoge kwaliteit rechtstreeks uit je dashboard, klaar voor de afscheidsbijeenkomst.",
+          desc: "Download geüploade foto's in hoge kwaliteit rechtstreeks uit je portaal, klaar voor de afscheidsbijeenkomst.",
         },
       ],
     },
+    farewell: {
+      eyebrow: "Foto's voor de afscheidsdienst",
+      title: "De foto's voor de dienst, in de juiste volgorde",
+      body: "Geen foto's meer bijeenzoeken uit WhatsApp, mails en USB-sticks. De familie kiest op de gedenkplek de foto's voor de afscheidsdienst, legt de volgorde vast en deelt de selectie met jouw kantoor.",
+      points: [
+        { title: 'Jij vraagt, de familie kiest', desc: "Vraag de foto's aan vanuit je portaal, met een deadline. De familie kiest uit alles wat ze op de gedenkplek al verzameld heeft." },
+        { title: 'In volgorde en in volle kwaliteit', desc: 'Je downloadt alles als genummerde ZIP, klaar voor de diavoorstelling of de rouwkaart. De hoofdfoto is aangeduid.' },
+        { title: 'Altijd de laatste versie', desc: 'Past de familie nog iets aan voor de dienst, dan zie je dat meteen in je overzicht.' },
+      ],
+      mock: {
+        title: "Foto's voor de afscheidsdienst",
+        family: 'Familie van Marie Peeters',
+        status: 'Gedeeld',
+        main: 'Hoofdfoto',
+        count: "8 foto's · volgorde vastgelegd",
+        download: 'Download in volgorde',
+      },
+    },
     dashboard: {
-      chip: 'Jouw dashboard',
+      chip: 'Jouw portaal',
       title: 'Alles in één oogopslag, alles onder controle',
-      body: "Je ziet meteen welke gedenkplekken actief zijn, hoe de community's groeien en wat je verdiensten zijn. Beeldmateriaal voor de ceremonie download je in hoge kwaliteit, rechtstreeks uit het dossier.",
+      body: "Je ziet meteen welke gedenkplekken actief zijn, hoeveel mensen er bijdragen en wat je verdiensten zijn. Beeldmateriaal voor de ceremonie download je in hoge kwaliteit, rechtstreeks uit het dossier.",
       checks: [
         'Overzicht per gedenkplek en per familie',
         'Direct inzicht in jouw verdiensten',
@@ -808,6 +831,8 @@ export const nl = {
           desc: 'Geen voorfinanciering of administratie per dossier. Begin elke maand ontvang je één verzamelfactuur voor de voorbije maand.',
         },
       ],
+      startLabel: 'Startperiode',
+      startText: 'Nieuw als partner? De eerste drie maanden is Samen verzamelen kosteloos voor je kantoor, voor maximaal 30 families. Daarna geldt het gewone tarief.',
       linkBefore: 'Benieuwd naar de concrete partnervoorwaarden? ',
       linkCta: 'Plan een vrijblijvende kennismaking →',
     },
@@ -820,7 +845,7 @@ export const nl = {
           desc: "Eén centrale plek voor foto's, video's en audio. Ook voor de beelden die de familie zelf nog nooit zag.",
         },
         {
-          title: 'Een besloten community',
+          title: 'Een besloten kring',
           desc: 'Via de chat en het condoleanceregister rouwen familie en vrienden samen, in een veilige omgeving.',
         },
         {
@@ -830,8 +855,8 @@ export const nl = {
       ],
     },
     ctaBanner: {
-      quote:
-        '"Onderscheid je uitvaartonderneming en bied Remoria aan als blijvende plek voor troost en herinnering."',
+      title: 'Klaar om Remoria aan je families aan te bieden?',
+      sub: 'Meld je kantoor aan. Binnen twee werkdagen nemen we contact op om je portaal samen klaar te zetten.',
       ctaPrimary: 'Word partner',
       ctaSecondary: 'Neem contact op',
       legal: 'Verwerkersovereenkomst inbegrepen (bijlage bij de algemene voorwaarden)',
@@ -966,7 +991,7 @@ export const nl = {
         cta: 'Ontdek Remoria voor families',
       },
       {
-        eyebrow: 'Voor uitvaartprofessionals',
+        eyebrow: 'Voor uitvaartondernemingen',
         title: 'Meer dan een dienstverlener',
         body: 'Word een gids in de moeilijkste momenten van het leven. Remoria versterkt je nazorg met een platform dat families ook ná de uitvaart blijft ondersteunen.',
         cta: 'Ontdek Remoria voor professionals',
@@ -988,7 +1013,7 @@ export const nl = {
     info: {
       emailLabel: 'E-mail',
       meetingLabel: 'Plan een gesprek',
-      meetingTitle: 'Voor uitvaartprofessionals',
+      meetingTitle: 'Voor uitvaartondernemingen',
       meetingDesc:
         'Wil je Remoria ontdekken voor je uitvaartonderneming? Plan een vrijblijvende kennismaking van 30 minuten.',
       meetingCta: 'Bekijk beschikbaarheid →',

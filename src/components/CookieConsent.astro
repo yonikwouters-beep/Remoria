@@ -20,12 +20,10 @@ const privacyUrl = localizePath(locale, '/privacy');
 
 <div class="cc" id="cc-banner" role="region" aria-label={c('dialogAria')} hidden>
   <div class="cc__card">
-    <div class="cc__head">
-      <img src="/favicon+footer/favicon-96-transparant.png" alt="" class="cc__logo" width="32" height="32" />
-      <p class="cc__title">{c('title')}</p>
-    </div>
+    <img src="/favicon+footer/favicon-96-transparant.png" alt="" class="cc__logo cc__logo--bar" width="32" height="32" />
     <div class="cc__body">
       <p class="cc__text">
+        <strong class="cc__title cc__title--inline">{c('title')}</strong>
         {c('text')} <a href={privacyUrl}>{c('privacyLink')}</a>
       </p>
       <div class="cc__actions">
@@ -182,13 +180,15 @@ const privacyUrl = localizePath(locale, '/privacy');
 </script>
 
 <style>
+  /* Een smalle balk onderaan: de pagina blijft zichtbaar bij het eerste bezoek. */
   .cc {
     position: fixed;
-    left: 24px;
-    bottom: 24px;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
     z-index: 1000;
-    max-width: 400px;
-    width: calc(100% - 48px);
+    max-width: 1040px;
+    margin: 0 auto;
     animation: cc-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
@@ -202,10 +202,13 @@ const privacyUrl = localizePath(locale, '/privacy');
   }
 
   .cc__card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
     background: #FDFBF7;
     border: 1px solid #E7DFD2;
     border-radius: 16px;
-    padding: 18px 20px 14px;
+    padding: 12px 14px 12px 18px;
     box-shadow: 0 12px 32px -18px rgba(28, 42, 67, 0.28);
     font-family: 'Nunito Sans', sans-serif;
   }
@@ -233,11 +236,26 @@ const privacyUrl = localizePath(locale, '/privacy');
     margin: 0;
   }
 
+  .cc__body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+
   .cc__text {
+    flex: 1;
+    min-width: 0;
     font-size: 13px;
-    line-height: 1.6;
+    line-height: 1.55;
     color: #6B6353;
-    margin: 0 0 14px;
+    margin: 0;
+  }
+
+  .cc__title--inline {
+    font-size: 14px;
+    margin-right: 4px;
   }
 
   .cc__text a,
@@ -254,14 +272,18 @@ const privacyUrl = localizePath(locale, '/privacy');
     gap: 8px;
   }
 
+  .cc__actions {
+    flex-shrink: 0;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+
   .cc__actions .cc__btn {
-    flex: 1 1 0;
     min-width: max-content;
   }
 
   .cc__actions .cc__link {
-    flex-basis: 100%;
-    text-align: center;
+    padding: 8px 6px;
   }
 
   .cc-modal__actions--grid {
@@ -489,26 +511,39 @@ const privacyUrl = localizePath(locale, '/privacy');
     text-align: center;
   }
 
-  @media (max-width: 560px) {
+  @media (max-width: 820px) {
     .cc {
-      left: 12px;
-      right: 12px;
-      bottom: 12px;
-      width: auto;
-      max-width: none;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
     }
 
     .cc__card {
-      padding: 16px 16px 10px;
+      padding: 12px 14px;
+    }
+
+    .cc__logo--bar {
+      display: none;
+    }
+
+    .cc__body {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .cc__text {
+      font-size: 12.5px;
     }
 
     .cc__actions .cc__btn {
-      padding: 10px 8px;
-      min-width: 0;
+      flex: 1 1 0;
+      padding: 9px 12px;
+      font-size: 13px;
     }
 
-    .cc-modal__inner {
-      padding: 22px 18px 18px;
+    .cc__actions .cc__link {
+      flex-shrink: 0;
     }
   }
 

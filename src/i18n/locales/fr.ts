@@ -61,7 +61,10 @@ export const fr = {
     legalAria: 'Liens légaux',
     privacy: 'Confidentialité',
     terms: 'Conditions',
-    affiliate: 'Creators',
+    affiliate: 'Remoria Creators',
+    bookCall: 'Planifier un échange',
+    pricing: 'Tarifs',
+    becomePartner: 'Devenir partenaire',
     cookieSettings: 'Préférences cookies',
   },
 
@@ -110,6 +113,8 @@ export const fr = {
       "Après un adieu, photos et histoires se dispersent entre téléphones, boîtes et pensées. Remoria les réunit dans un seul endroit sûr et serein.",
     primaryCta: 'Créer un espace du souvenir →',
     secondaryCta: 'Voir un exemple',
+    partnerLabel: 'Pour les entreprises funéraires',
+    partnerText: 'Proposez Remoria à vos familles',
   },
 
   features: {
@@ -774,6 +779,24 @@ export const fr = {
         },
       ],
     },
+    farewell: {
+      eyebrow: 'Photos pour la cérémonie d’adieu',
+      title: 'Les photos de la cérémonie, dans le bon ordre',
+      body: 'Fini de rassembler des photos via WhatsApp, e-mails et clés USB. Sur l’espace mémorial, la famille choisit les photos pour la cérémonie d’adieu, fixe l’ordre et partage la sélection avec votre maison funéraire.',
+      points: [
+        { title: 'Vous demandez, la famille choisit', desc: 'Demandez les photos depuis votre portail, avec une échéance. La famille choisit parmi tout ce qu’elle a déjà rassemblé sur l’espace mémorial.' },
+        { title: 'Dans l’ordre et en pleine qualité', desc: 'Vous téléchargez le tout en ZIP numéroté, prêt pour le diaporama ou le faire-part. La photo principale est indiquée.' },
+        { title: 'Toujours la dernière version', desc: 'Si la famille modifie encore quelque chose avant la cérémonie, vous le voyez immédiatement dans votre aperçu.' },
+      ],
+      mock: {
+        title: 'Photos pour la cérémonie d’adieu',
+        family: 'Famille de Marie Peeters',
+        status: 'Partagé',
+        main: 'Photo principale',
+        count: '8 photos · ordre fixé',
+        download: 'Télécharger dans l’ordre',
+      },
+    },
     dashboard: {
       chip: 'Votre tableau de bord',
       title: "Tout en un coup d'œil, tout sous contrôle",
@@ -802,6 +825,8 @@ export const fr = {
           desc: 'Pas de préfinancement ni d\'administration par dossier. Chaque début de mois, vous recevez une facture groupée pour le mois écoulé.',
         },
       ],
+      startLabel: 'Période de démarrage',
+      startText: 'Nouveau partenaire ? Pendant les trois premiers mois, Samen verzamelen ne coûte rien à votre maison funéraire, pour 30 familles maximum. Ensuite, le tarif habituel s’applique.',
       linkBefore: 'Curieux des conditions partenaires concrètes ? ',
       linkCta: 'Planifier une prise de contact sans engagement →',
     },
@@ -824,8 +849,8 @@ export const fr = {
       ],
     },
     ctaBanner: {
-      quote:
-        '"Démarquez votre centre funéraire et proposez Remoria comme espace durable de réconfort et de souvenir."',
+      title: 'Prêt à proposer Remoria à vos familles ?',
+      sub: 'Inscrivez votre maison funéraire. Dans les deux jours ouvrables, nous vous contactons pour préparer votre portail ensemble.',
       ctaPrimary: 'Devenir partenaire',
       ctaSecondary: 'Nous contacter',
       legal: 'Accord de traitement des données inclus (annexe aux conditions générales)',

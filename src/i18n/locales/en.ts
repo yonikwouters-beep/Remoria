@@ -60,7 +60,10 @@ export const en = {
     legalAria: 'Legal links',
     privacy: 'Privacy',
     terms: 'Terms',
-    affiliate: 'Creators',
+    affiliate: 'Remoria Creators',
+    bookCall: 'Book an introduction',
+    pricing: 'Pricing',
+    becomePartner: 'Become a partner',
     cookieSettings: 'Cookie preferences',
   },
 
@@ -109,6 +112,8 @@ export const en = {
       'After a farewell, photos and stories scatter across phones, boxes and thoughts. Remoria brings them together in one safe, serene place.',
     primaryCta: 'Start a memorial →',
     secondaryCta: 'View an example',
+    partnerLabel: 'For funeral homes',
+    partnerText: 'Offer Remoria to your families',
   },
 
   features: {
@@ -780,6 +785,24 @@ export const en = {
         },
       ],
     },
+    farewell: {
+      eyebrow: 'Photos for the farewell service',
+      title: 'The photos for the service, in the right order',
+      body: 'No more gathering photos from WhatsApp, emails and USB sticks. On the memorial, the family chooses the photos for the farewell service, sets the order and shares the selection with your funeral home.',
+      points: [
+        { title: 'You ask, the family chooses', desc: 'Request the photos from your portal, with a deadline. The family chooses from everything they have already gathered on the memorial.' },
+        { title: 'In order and in full quality', desc: 'You download everything as a numbered ZIP, ready for the slideshow or the funeral card. The main photo is marked.' },
+        { title: 'Always the latest version', desc: 'If the family changes something before the service, you see it straight away in your overview.' },
+      ],
+      mock: {
+        title: 'Photos for the farewell service',
+        family: 'Family of Marie Peeters',
+        status: 'Shared',
+        main: 'Main photo',
+        count: '8 photos · order set',
+        download: 'Download in order',
+      },
+    },
     dashboard: {
       chip: 'Your dashboard',
       title: 'Everything at a glance, everything under control',
@@ -808,6 +831,8 @@ export const en = {
           desc: 'No pre-financing or per-file administration. At the start of each month you receive one consolidated invoice for the past month.',
         },
       ],
+      startLabel: 'Start period',
+      startText: 'New as a partner? For the first three months, Samen verzamelen costs your funeral home nothing, for up to 30 families. After that, the standard rate applies.',
       linkBefore: 'Curious about the specific partner terms? ',
       linkCta: 'Schedule a no-obligation introduction →',
     },
@@ -830,8 +855,8 @@ export const en = {
       ],
     },
     ctaBanner: {
-      quote:
-        '"Distinguish your funeral home and offer Remoria as a lasting place for comfort and remembrance."',
+      title: 'Ready to offer Remoria to your families?',
+      sub: 'Sign up your funeral home. Within two working days we will get in touch to set up your portal together.',
       ctaPrimary: 'Become a partner',
       ctaSecondary: 'Get in touch',
       legal: 'Data processing agreement included (annex to the general terms and conditions)',
