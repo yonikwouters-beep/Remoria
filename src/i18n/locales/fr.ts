@@ -114,7 +114,7 @@ export const fr = {
     primaryCta: 'Créer un espace du souvenir →',
     secondaryCta: 'Voir un exemple',
     partnerLabel: 'Entreprise funéraire ?',
-    partnerText: 'Proposez Remoria à vos familles',
+    partnerText: 'Découvrez comment cela fonctionne',
   },
 
   features: {

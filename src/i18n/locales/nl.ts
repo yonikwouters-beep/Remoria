@@ -113,7 +113,7 @@ export const nl = {
     primaryCta: 'Start een gedenkplek →',
     secondaryCta: 'Bekijk een voorbeeld',
     partnerLabel: 'Uitvaartonderneming?',
-    partnerText: 'Bied Remoria aan je families aan',
+    partnerText: 'Zo werkt het voor jouw kantoor',
   },
 
   features: {

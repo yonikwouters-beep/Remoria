@@ -113,7 +113,7 @@ export const en = {
     primaryCta: 'Start a memorial →',
     secondaryCta: 'View an example',
     partnerLabel: 'Funeral home?',
-    partnerText: 'Offer Remoria to your families',
+    partnerText: 'See how it works for your funeral home',
   },
 
   features: {
