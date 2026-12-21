@@ -103,6 +103,10 @@ export const nl = {
     calPromptCancel: 'Annuleren',
   },
 
+  trust: {
+    belgian: 'Belgisch bedrijf',
+    europe: "Foto's en gegevens bewaard in Europa",
+  },
   hero: {
     heading: 'Een plek waar herinneringen samenkomen',
     headingLine1: 'Een plek waar',

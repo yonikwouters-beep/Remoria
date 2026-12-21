@@ -1,0 +1,68 @@
+---
+/**
+ * Twee vertrouwenssignalen voor uitvaartondernemingen. Bewust enkel wat klopt:
+ * Belgisch bedrijf (KBO 0774.952.893) en opslag in Europa (databank in Parijs,
+ * foto's bij Cloudflare R2 met locatie West-Europa). Niet "in de EU": R2 zonder
+ * EU-jurisdictie garandeert dat juridisch niet.
+ */
+import { getLocale, t } from '../i18n/utils';
+
+export interface Props {
+  /** Licht op een donkere achtergrond (pilootpagina). */
+  tone?: 'dark' | 'light';
+}
+
+const { tone = 'dark' } = Astro.props;
+const locale = getLocale(Astro.currentLocale);
+---
+
+<ul class:list={['trust', `trust--${tone}`]}>
+  <li>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+    {t(locale, 'trust.belgian')}
+  </li>
+  <li>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    {t(locale, 'trust.europe')}
+  </li>
+</ul>
+
+<style>
+  .trust {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+
+  .trust li {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .trust--dark li {
+    background: rgba(28, 42, 67, 0.06);
+    color: #1C2A43;
+  }
+
+  .trust--dark svg {
+    color: #96742F;
+  }
+
+  .trust--light li {
+    background: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.92);
+  }
+
+  .trust--light svg {
+    color: #E8CD95;
+  }
+</style>
