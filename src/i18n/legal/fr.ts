@@ -29,8 +29,8 @@ export const privacyFr: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Administrateurs et acheteurs : toute personne qui crée ou achète un lieu de mémoire ;",
-            "Invités : les proches et amis invités à contribuer ou à consulter le lieu de mémoire ;",
+            "Administrateurs et acheteurs : toute personne qui crée ou achète un espace du souvenir ;",
+            "Invités : les proches et amis invités à contribuer ou à consulter l’espace du souvenir ;",
             "Partenaires professionnels : les entreprises de pompes funèbres et leurs collaborateurs ;",
             "Visiteurs du site : toute personne qui visite remoria.eu ou utilise le formulaire de contact ou la newsletter.",
           ],
@@ -44,7 +44,7 @@ export const privacyFr: LegalDoc = {
           type: "ul",
           items: [
             "Données de compte : nom, adresse e-mail, préférence linguistique, identifiants de connexion ;",
-            "Données relatives au lieu de mémoire : le nom et les informations concernant la personne décédée, les photos, vidéos, fichiers audio, récits, hommages et messages que les utilisateurs publient (« Contenu ») ;",
+            "Données relatives à l’espace du souvenir : le nom et les informations concernant la personne décédée, les photos, vidéos, fichiers audio, récits, hommages et messages que les utilisateurs publient (« Contenu ») ;",
             "Données de paiement et de facturation : le plan choisi, le statut de paiement et les données de facturation. Vos données de carte ou de compte sont traitées par notre prestataire de paiement et n'atteignent jamais nos serveurs ;",
             "Données de commande de livre photo : l'adresse de livraison et le contenu de la commande lorsque vous commandez un livre photo imprimé ;",
             "Données de partenaires : les données d'entreprise, les personnes de contact et les données de facturation des partenaires ;",
@@ -64,7 +64,7 @@ export const privacyFr: LegalDoc = {
         {
           type: "ul",
           items: [
-            "La fourniture du service (créer des lieux de mémoire, montrer le Contenu aux invités, traiter les livres photo) : exécution du contrat ;",
+            "La fourniture du service (créer des espaces du souvenir, montrer le Contenu aux invités, traiter les livres photo) : exécution du contrat ;",
             "La facturation et la comptabilité : obligation légale ;",
             "Les e-mails de service (invitations, rappels à l'approche de l'échéance d'un plan, modifications importantes) : exécution du contrat ou intérêt légitime ;",
             "La newsletter : votre consentement, que vous pouvez retirer à tout moment via le lien de désinscription figurant dans chaque e-mail ;",
@@ -83,7 +83,7 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Le RGPD protège les données des personnes vivantes. Nous traitons néanmoins les données et les images des personnes décédées avec le même soin et la même discrétion que celles des vivants, par respect pour elles et pour ceux qui les aiment. Les proches peuvent toujours nous contacter pour toute question ou objection concernant le lieu de mémoire de leur être cher, par exemple sur la base du droit à l'image qui, en Belgique, appartient aux proches jusqu'à vingt ans après le décès.",
+          text: "Le RGPD protège les données des personnes vivantes. Nous traitons néanmoins les données et les images des personnes décédées avec le même soin et la même discrétion que celles des vivants, par respect pour elles et pour ceux qui les aiment. Les proches peuvent toujours nous contacter pour toute question ou objection concernant l’espace du souvenir de leur être cher, par exemple sur la base du droit à l'image qui, en Belgique, appartient aux proches jusqu'à vingt ans après le décès.",
         },
       ],
     },
@@ -92,7 +92,7 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Toute personne qui publie un Contenu sur lequel d'autres personnes (vivantes) sont reconnaissables est elle-même responsable de s'assurer que cela est autorisé (voir aussi nos conditions générales). Êtes-vous reconnaissable sur un lieu de mémoire et préféreriez-vous ne pas l'être ? Faites-le-nous savoir à l'adresse hello@remoria.eu ; nous examinerons la situation avec l'administrateur et retirerons les images lorsque cela se justifie. Les lieux de mémoire sont d'ailleurs entièrement privés : seuls les invités y ont accès et les moteurs de recherche ne peuvent pas les consulter.",
+          text: "Toute personne qui publie un Contenu sur lequel d'autres personnes (vivantes) sont reconnaissables est elle-même responsable de s'assurer que cela est autorisé (voir aussi nos conditions générales). Êtes-vous reconnaissable sur un espace du souvenir et préféreriez-vous ne pas l'être ? Faites-le-nous savoir à l'adresse hello@remoria.eu ; nous examinerons la situation avec l'administrateur et retirerons les images lorsque cela se justifie. Les espaces du souvenir sont d'ailleurs entièrement privés : seuls les invités y ont accès et les moteurs de recherche ne peuvent pas les consulter.",
         },
       ],
     },
@@ -105,7 +105,7 @@ export const privacyFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Si votre lieu de mémoire passe par une entreprise de pompes funèbres, celle-ci ne reçoit que ce qui est nécessaire à sa prestation (comme le statut du lieu de mémoire), mais jamais le contenu des échanges entre invités.",
+          text: "Si votre espace du souvenir passe par une entreprise de pompes funèbres, celle-ci ne reçoit que ce qui est nécessaire à sa prestation (comme le statut de l’espace du souvenir), mais jamais le contenu des échanges entre invités.",
         },
       ],
     },
@@ -124,7 +124,7 @@ export const privacyFr: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Contenu d'un lieu de mémoire : tant que le plan est actif. Ensuite, le lieu de mémoire est archivé et le Contenu est encore conservé pendant une période transitoire, afin que l'administrateur puisse tout télécharger ou reprendre le plan. Le Contenu est ensuite définitivement supprimé. Le Contenu ne disparaît jamais sans préavis ;",
+            "Contenu d'un espace du souvenir : tant que le plan est actif. Ensuite, l’espace du souvenir est archivé et le Contenu est encore conservé pendant une période transitoire, afin que l'administrateur puisse tout télécharger ou reprendre le plan. Le Contenu est ensuite définitivement supprimé. Le Contenu ne disparaît jamais sans préavis ;",
             "Données de compte : tant que votre compte existe, puis aussi longtemps que nécessaire à la clôture ;",
             "Données de facturation : sept ans, comme l'exige la législation comptable ;",
             "Données de la newsletter : jusqu'à ce que vous vous désinscriviez ;",
@@ -138,7 +138,7 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Les lieux de mémoire sont des environnements privés : l'accès se fait via des invitations personnelles ou des codes d'accès, et les connexions sont chiffrées. Nous limitons l'accès aux données à ce qui est strictement nécessaire, et nos prestataires de services respectent les normes de sécurité courantes. Aucun système n'est parfait, mais nous traitons vos souvenirs comme nous voudrions que quelqu'un traite les nôtres.",
+          text: "Les espaces du souvenir sont des environnements privés : l'accès se fait via des invitations personnelles ou des codes d'accès, et les connexions sont chiffrées. Nous limitons l'accès aux données à ce qui est strictement nécessaire, et nos prestataires de services respectent les normes de sécurité courantes. Aucun système n'est parfait, mais nous traitons vos souvenirs comme nous voudrions que quelqu'un traite les nôtres.",
         },
       ],
     },
@@ -173,7 +173,7 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Lorsqu'une entreprise de pompes funèbres crée un lieu de mémoire pour ses clients, elle peut, pour certaines données, agir en tant que responsable du traitement et Remoria en tant que sous-traitant. Dans ce cas, nous traitons ces données conformément aux instructions du partenaire et aux dispositions de l'accord de sous-traitance. Pour l'exercice de vos droits, vous pouvez toujours vous adresser à nous ainsi qu'au partenaire concerné.",
+          text: "Lorsqu'une entreprise de pompes funèbres crée un espace du souvenir pour ses clients, elle peut, pour certaines données, agir en tant que responsable du traitement et Remoria en tant que sous-traitant. Dans ce cas, nous traitons ces données conformément aux instructions du partenaire et aux dispositions de l'accord de sous-traitance. Pour l'exercice de vos droits, vous pouvez toujours vous adresser à nous ainsi qu'au partenaire concerné.",
         },
       ],
     },
@@ -220,7 +220,7 @@ export const termsFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Remoria propose une plateforme en ligne (la « Plateforme ») permettant de créer et de gérer des lieux de mémoire pour des personnes décédées, et sur laquelle les proches peuvent partager et conserver des souvenirs, des photos, des vidéos, des récits et des hommages.",
+          text: "Remoria propose une plateforme en ligne (la « Plateforme ») permettant de créer et de gérer des espaces du souvenir pour des personnes décédées, et sur laquelle les proches peuvent partager et conserver des souvenirs, des photos, des vidéos, des récits et des hommages.",
         },
         {
           type: "p",
@@ -230,8 +230,8 @@ export const termsFr: LegalDoc = {
           type: "ul",
           items: [
             "Partie A : pour les partenaires professionnels (entreprises de pompes funèbres et autres clients B2B) qui achètent la Plateforme et la proposent à leurs clients ;",
-            "Partie B : pour les consommateurs qui achètent un lieu de mémoire directement auprès de Remoria ;",
-            "Partie C : pour les proches et invités qui utilisent un lieu de mémoire sans conclure eux-mêmes de contrat payant, ou qui paient uniquement une prolongation.",
+            "Partie B : pour les consommateurs qui achètent un espace du souvenir directement auprès de Remoria ;",
+            "Partie C : pour les proches et invités qui utilisent un espace du souvenir sans conclure eux-mêmes de contrat payant, ou qui paient uniquement une prolongation.",
           ],
         },
         {
@@ -247,13 +247,13 @@ export const termsFr: LegalDoc = {
           type: "ul",
           items: [
             "Plateforme : le site web, l'application et les services sous-jacents de Remoria, accessibles via remoria.eu et les (sous-)domaines associés.",
-            "Lieu de mémoire : une page commémorative individuelle pour une personne décédée, créée via la Plateforme.",
-            "Administrateur : la personne physique qui gère un Lieu de mémoire et peut y inviter d'autres personnes.",
+            "Espace du souvenir : une page commémorative individuelle pour une personne décédée, créée via la Plateforme.",
+            "Administrateur : la personne physique qui gère un Espace du souvenir et peut y inviter d'autres personnes.",
             "Partenaire : un client professionnel (par ex. une entreprise de pompes funèbres) qui achète la Plateforme et la propose à ses propres clients (voir Partie A).",
             "Consommateur : une personne physique qui achète directement auprès de Remoria en dehors de son activité commerciale, industrielle, artisanale ou libérale (voir Partie B).",
-            "Contenu : l'ensemble des données que les utilisateurs publient sur un Lieu de mémoire, notamment les photos, vidéos, fichiers audio, textes, hommages et messages.",
-            "Plan : l'abonnement choisi qui détermine la durée et les fonctionnalités d'un Lieu de mémoire.",
-            "Prolongation : une prolongation payante de la durée d'un Lieu de mémoire existant.",
+            "Contenu : l'ensemble des données que les utilisateurs publient sur un Espace du souvenir, notamment les photos, vidéos, fichiers audio, textes, hommages et messages.",
+            "Plan : l'abonnement choisi qui détermine la durée et les fonctionnalités d'un Espace du souvenir.",
+            "Prolongation : une prolongation payante de la durée d'un Espace du souvenir existant.",
           ],
         },
       ],
@@ -263,11 +263,11 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Un contrat est formé lorsqu'un Lieu de mémoire est créé et que le Plan choisi est confirmé, soit directement auprès de Remoria, soit via un Partenaire. Remoria peut refuser ou supprimer une commande ou un Lieu de mémoire s'il est contraire aux présentes Conditions ou à la loi.",
+          text: "Un contrat est formé lorsqu'un Espace du souvenir est créé et que le Plan choisi est confirmé, soit directement auprès de Remoria, soit via un Partenaire. Remoria peut refuser ou supprimer une commande ou un Espace du souvenir s'il est contraire aux présentes Conditions ou à la loi.",
         },
         {
           type: "p",
-          text: "Les Plans sont proposés pour une durée déterminée (au choix et telle qu'indiquée lors de la commande, par exemple 4 mois, 1 an ou 3 ans). À l'expiration de la durée, le Plan peut être prolongé. À défaut de prolongation, le Lieu de mémoire suit la procédure de conservation et d'archivage décrite à l'article 9.",
+          text: "Les Plans sont proposés pour une durée déterminée (au choix et telle qu'indiquée lors de la commande, par exemple 4 mois, 1 an ou 3 ans). À l'expiration de la durée, le Plan peut être prolongé. À défaut de prolongation, l’espace du souvenir suit la procédure de conservation et d'archivage décrite à l'article 9.",
         },
       ],
     },
@@ -293,11 +293,11 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Afin de maintenir un seuil bas, Remoria offre une garantie de satisfaction volontaire : dans un délai de 14 jours calendaires après la création du Lieu de mémoire, un remboursement du montant payé pour ce Lieu de mémoire peut être demandé. Le Lieu de mémoire est alors archivé (voir article 9), après quoi le Contenu peut encore être téléchargé ou redemandé pendant une courte période avant d'être définitivement supprimé.",
+          text: "Afin de maintenir un seuil bas, Remoria offre une garantie de satisfaction volontaire : dans un délai de 14 jours calendaires après la création de l’espace du souvenir, un remboursement du montant payé pour cet espace du souvenir peut être demandé. L’espace du souvenir est alors archivé (voir article 9), après quoi le Contenu peut encore être téléchargé ou redemandé pendant une courte période avant d'être définitivement supprimé.",
         },
         {
           type: "p",
-          text: "Cette garantie s'applique par Lieu de mémoire et ne peut être invoquée qu'une seule fois par Lieu de mémoire. Elle ne s'applique pas aux Prolongations (voir article 5.3) et est indépendante des droits légaux des Consommateurs exposés ci-dessous.",
+          text: "Cette garantie s'applique par Espace du souvenir et ne peut être invoquée qu'une seule fois par Espace du souvenir. Elle ne s'applique pas aux Prolongations (voir article 5.3) et est indépendante des droits légaux des Consommateurs exposés ci-dessous.",
         },
       ],
     },
@@ -306,7 +306,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Un Consommateur dispose en principe d'un droit légal de rétractation de 14 jours pour les contrats à distance. Toutefois, pour les contenus et services numériques fournis immédiatement avec l'accord exprès du Consommateur, ce droit de rétractation s'éteint dès le début de l'exécution. Lors de la création d'un Lieu de mémoire ou de la commande d'une Prolongation, le Consommateur consent expressément à l'exécution immédiate et reconnaît que le droit légal de rétractation s'éteint de ce fait. La garantie volontaire prévue à l'article 5.1 continue de s'appliquer pleinement à la création d'un Lieu de mémoire et offre donc au Consommateur une protection plus large que ce que la loi exige.",
+          text: "Un Consommateur dispose en principe d'un droit légal de rétractation de 14 jours pour les contrats à distance. Toutefois, pour les contenus et services numériques fournis immédiatement avec l'accord exprès du Consommateur, ce droit de rétractation s'éteint dès le début de l'exécution. Lors de la création d'un Espace du souvenir ou de la commande d'une Prolongation, le Consommateur consent expressément à l'exécution immédiate et reconnaît que le droit légal de rétractation s'éteint de ce fait. La garantie volontaire prévue à l'article 5.1 continue de s'appliquer pleinement à la création d'un Espace du souvenir et offre donc au Consommateur une protection plus large que ce que la loi exige.",
         },
       ],
     },
@@ -315,7 +315,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Une Prolongation est exécutée immédiatement après confirmation, la durée du Lieu de mémoire existant étant aussitôt prolongée. Pour cette raison, les Prolongations ne sont pas remboursables, et la garantie de satisfaction volontaire de l'article 5.1 ne s'y applique pas. Les droits légaux impératifs dont bénéficie un Consommateur en cas de service défectueux ou non conforme restent pleinement applicables.",
+          text: "Une Prolongation est exécutée immédiatement après confirmation, la durée de l’espace du souvenir existant étant aussitôt prolongée. Pour cette raison, les Prolongations ne sont pas remboursables, et la garantie de satisfaction volontaire de l'article 5.1 ne s'y applique pas. Les droits légaux impératifs dont bénéficie un Consommateur en cas de service défectueux ou non conforme restent pleinement applicables.",
         },
       ],
     },
@@ -331,13 +331,13 @@ export const termsFr: LegalDoc = {
           items: [
             "publier un Contenu illégal, offensant, haineux, menaçant ou autrement inapproprié ;",
             "publier un Contenu qui porte atteinte aux droits de tiers, notamment les droits d'auteur, les droits à l'image ou la vie privée ;",
-            "utiliser le Lieu de mémoire ou la Plateforme à des fins commerciales, trompeuses ou frauduleuses ;",
+            "utiliser l’espace du souvenir ou la Plateforme à des fins commerciales, trompeuses ou frauduleuses ;",
             "perturber ou contourner le fonctionnement technique ou la sécurité de la Plateforme.",
           ],
         },
         {
           type: "p",
-          text: "Remoria peut supprimer tout Contenu qui enfreint ces règles et, dans les cas graves, restreindre ou mettre fin à l'accès à un Lieu de mémoire. Remoria n'exerce aucun contrôle préalable sur le Contenu, mais intervient après un signalement ou un constat.",
+          text: "Remoria peut supprimer tout Contenu qui enfreint ces règles et, dans les cas graves, restreindre ou mettre fin à l'accès à un Espace du souvenir. Remoria n'exerce aucun contrôle préalable sur le Contenu, mais intervient après un signalement ou un constat.",
         },
       ],
     },
@@ -380,7 +380,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Tant qu'un Plan est actif, le Lieu de mémoire reste accessible. À l'expiration du Plan sans prolongation, ou après un remboursement conformément à l'article 5, le Lieu de mémoire est archivé : il n'est alors plus accessible au public, mais le Contenu est conservé pendant une période transitoire raisonnable afin que l'Administrateur puisse le télécharger ou reprendre encore le Plan. Passé cette période, le Contenu est définitivement supprimé.",
+          text: "Tant qu'un Plan est actif, l’espace du souvenir reste accessible. À l'expiration du Plan sans prolongation, ou après un remboursement conformément à l'article 5, l’espace du souvenir est archivé : il n'est alors plus accessible au public, mais le Contenu est conservé pendant une période transitoire raisonnable afin que l'Administrateur puisse le télécharger ou reprendre encore le Plan. Passé cette période, le Contenu est définitivement supprimé.",
         },
         {
           type: "p",
@@ -402,7 +402,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria fournit la Plateforme avec le soin nécessaire. Sauf dol ou faute grave, la responsabilité de Remoria est limitée au montant payé pour le Lieu de mémoire concerné au cours des douze mois précédant le fait dommageable. Remoria n'est pas responsable des dommages indirects, des dommages consécutifs, de la perte de données due à l'utilisateur, ou du Contenu publié par les utilisateurs.",
+          text: "Remoria fournit la Plateforme avec le soin nécessaire. Sauf dol ou faute grave, la responsabilité de Remoria est limitée au montant payé pour l’espace du souvenir concerné au cours des douze mois précédant le fait dommageable. Remoria n'est pas responsable des dommages indirects, des dommages consécutifs, de la perte de données due à l'utilisateur, ou du Contenu publié par les utilisateurs.",
         },
         {
           type: "p",
@@ -450,7 +450,7 @@ export const termsFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Remoria facture les Lieux de mémoire et les Prolongations créés par le Partenaire au cours d'un mois calendaire au moyen d'une facture récapitulative, émise dans les premiers jours du mois suivant. Chaque ligne de facture mentionne la date, le sous-domaine et le Plan choisi. Les factures sont payables dans le délai indiqué sur la facture.",
+          text: "Remoria facture les Espaces du souvenir et les Prolongations créés par le Partenaire au cours d'un mois calendaire au moyen d'une facture récapitulative, émise dans les premiers jours du mois suivant. Chaque ligne de facture mentionne la date, le sous-domaine et le Plan choisi. Les factures sont payables dans le délai indiqué sur la facture.",
         },
       ],
     },
@@ -459,7 +459,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Si un client du Partenaire souhaite renoncer à l'achat dans un délai de 14 jours calendaires après la création du Lieu de mémoire, cela s'effectue via le Partenaire. Le Partenaire le signale à Remoria ; Remoria archive alors le Lieu de mémoire concerné et ne facture pas le montant de ce Lieu de mémoire, ou le rembourse s'il a déjà été facturé. Le Partenaire règle la relation avec son propre client. Cette règle ne s'applique pas aux Prolongations, qui ne sont pas remboursables.",
+          text: "Si un client du Partenaire souhaite renoncer à l'achat dans un délai de 14 jours calendaires après la création de l’espace du souvenir, cela s'effectue via le Partenaire. Le Partenaire le signale à Remoria ; Remoria archive alors l’espace du souvenir concerné et ne facture pas le montant de cet espace du souvenir, ou le rembourse s'il a déjà été facturé. Le Partenaire règle la relation avec son propre client. Cette règle ne s'applique pas aux Prolongations, qui ne sont pas remboursables.",
         },
       ],
     },
@@ -495,7 +495,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Les présentes dispositions s'appliquent lorsqu'un Consommateur achète un Lieu de mémoire ou une Prolongation directement auprès de Remoria, et donc pas via un Partenaire. Elles complètent la partie générale et offrent la protection qui s'applique impérativement aux consommateurs.",
+          text: "Les présentes dispositions s'appliquent lorsqu'un Consommateur achète un Espace du souvenir ou une Prolongation directement auprès de Remoria, et donc pas via un Partenaire. Elles complètent la partie générale et offrent la protection qui s'applique impérativement aux consommateurs.",
         },
       ],
     },
@@ -504,7 +504,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "La garantie de satisfaction volontaire de 14 jours (article 5.1) s'applique pleinement au Consommateur lors de la création d'un Lieu de mémoire. L'article 5.2 s'applique au droit légal de rétractation et à l'exécution immédiate des services numériques. Les Prolongations sont exécutées immédiatement et ne sont pas remboursables conformément à l'article 5.3, sans préjudice des droits légaux impératifs du Consommateur.",
+          text: "La garantie de satisfaction volontaire de 14 jours (article 5.1) s'applique pleinement au Consommateur lors de la création d'un Espace du souvenir. L'article 5.2 s'applique au droit légal de rétractation et à l'exécution immédiate des services numériques. Les Prolongations sont exécutées immédiatement et ne sont pas remboursables conformément à l'article 5.3, sans préjudice des droits légaux impératifs du Consommateur.",
         },
       ],
     },
@@ -526,7 +526,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Les proches et invités qui sont invités par un Administrateur à consulter un Lieu de mémoire ou à y contribuer utilisent la Plateforme sans conclure eux-mêmes de contrat payant. Leur utilisation est régie par la partie générale et la présente Partie C.",
+          text: "Les proches et invités qui sont invités par un Administrateur à consulter un Espace du souvenir ou à y contribuer utilisent la Plateforme sans conclure eux-mêmes de contrat payant. Leur utilisation est régie par la partie générale et la présente Partie C.",
         },
       ],
     },
@@ -535,7 +535,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Un proche ou un invité qui n'a pas acheté lui-même le Lieu de mémoire peut néanmoins choisir de payer une Prolongation afin de maintenir le Lieu de mémoire disponible plus longtemps. Une telle Prolongation est exécutée immédiatement après confirmation et n'est pas remboursable, sans préjudice des droits légaux impératifs d'un Consommateur en cas de service défectueux ou non conforme. La garantie de satisfaction volontaire de l'article 5.1 ne s'applique pas aux Prolongations.",
+          text: "Un proche ou un invité qui n'a pas acheté lui-même l’espace du souvenir peut néanmoins choisir de payer une Prolongation afin de maintenir l’espace du souvenir disponible plus longtemps. Une telle Prolongation est exécutée immédiatement après confirmation et n'est pas remboursable, sans préjudice des droits légaux impératifs d'un Consommateur en cas de service défectueux ou non conforme. La garantie de satisfaction volontaire de l'article 5.1 ne s'applique pas aux Prolongations.",
         },
       ],
     },
@@ -544,7 +544,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Toute personne qui ajoute du Contenu à un Lieu de mémoire déclare y être autorisée et respecter les règles de conduite de l'article 6. L'Administrateur du Lieu de mémoire peut gérer, organiser ou supprimer les contributions. Remoria peut supprimer tout Contenu qui enfreint les règles de conduite ou la loi.",
+          text: "Toute personne qui ajoute du Contenu à un Espace du souvenir déclare y être autorisée et respecter les règles de conduite de l'article 6. L'Administrateur de l’espace du souvenir peut gérer, organiser ou supprimer les contributions. Remoria peut supprimer tout Contenu qui enfreint les règles de conduite ou la loi.",
         },
       ],
     },
@@ -553,7 +553,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria traite les données des invités uniquement pour permettre l'accès au Lieu de mémoire et son fonctionnement, conformément à l'article 8 et à la Déclaration de confidentialité.",
+          text: "Remoria traite les données des invités uniquement pour permettre l'accès à l’espace du souvenir et son fonctionnement, conformément à l'article 8 et à la Déclaration de confidentialité.",
         },
       ],
     },

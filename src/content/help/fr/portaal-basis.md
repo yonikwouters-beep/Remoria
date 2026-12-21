@@ -29,7 +29,7 @@ L'**Aperçu** montre d'un coup d'œil vos espaces du souvenir actifs, l'activit�
 À gauche de l'écran (ou en bas sur téléphone), vous trouvez :
 
 - **Aperçu** : votre tableau de bord.
-- **Mémoriaux** : tous les espaces du souvenir que vous gérez. Créer, consulter et prolonger.
+- **Espaces du souvenir** : tous les espaces du souvenir que vous gérez. Créer, consulter et prolonger.
 - **Messages** : vos conversations avec les familles.
 - **Collaborateurs** : inviter des collègues et gérer leurs droits.
 - **Statistiques** : chiffres d'utilisation (visibles selon votre rôle).

@@ -284,11 +284,11 @@ export const pilot: Record<Locale, PilotCopy> = {
       title: 'Ce que vous recevez comme partenaire pilote',
       bigNumber: '3',
       bigLabel: 'mois sans frais pour votre entreprise',
-      intro: 'Un mémorial prend tout son sens quand chaque famille en reçoit un. C’est pourquoi vous ne payez rien pour le plan Samen verzamelen pendant le pilote : vous voyez sereinement comment vos familles l’utilisent.',
+      intro: 'Un espace du souvenir prend tout son sens quand chaque famille en reçoit un. C’est pourquoi vous ne payez rien pour le plan Samen verzamelen pendant le pilote : vous voyez sereinement comment vos familles l’utilisent.',
       cards: [
         {
           title: 'Trois mois sans frais pour votre entreprise',
-          text: 'Pour chaque mémorial Samen verzamelen (4 mois), vous ne nous payez rien, jusqu’à 30 mémoriaux. Les plans plus longs sont au tarif partenaire habituel.',
+          text: 'Pour chaque espace du souvenir Samen verzamelen (4 mois), vous ne nous payez rien, jusqu’à 30 espaces du souvenir. Les plans plus longs sont au tarif partenaire habituel.',
         },
         {
           title: 'Accompagnement personnel',
@@ -304,12 +304,12 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
       ],
       askTitle: 'Ce que nous demandons en retour',
-      askText: 'Un retour honnête, à trois moments : un appel après vos premiers mémoriaux, quelques questions à mi-parcours (par e-mail ou par téléphone, comme vous préférez) et un échange à la fin, chez vous ou en ligne.',
+      askText: 'Un retour honnête, à trois moments : un appel après vos premiers espaces du souvenir, quelques questions à mi-parcours (par e-mail ou par téléphone, comme vous préférez) et un échange à la fin, chez vous ou en ligne.',
     },
     value: {
-      eyebrow: 'Ce qu’un mémorial vous apporte',
+      eyebrow: 'Ce qu’un espace du souvenir vous apporte',
       title: 'Un lieu qui accompagne la famille, de l’adieu au souvenir',
-      chip: 'Aucun travail en plus : un mémorial est prêt en quelques minutes, la famille fait le reste.',
+      chip: 'Aucun travail en plus : un espace du souvenir est prêt en quelques minutes, la famille fait le reste.',
       stations: [
         {
           kicker: 'Avant les funérailles',
@@ -334,7 +334,7 @@ export const pilot: Record<Locale, PilotCopy> = {
       items: [
         {
           title: 'Faire connaissance',
-          text: 'Lors d’un court échange, chez vous ou en ligne, nous vous montrons comment fonctionne un mémorial et répondons à vos questions.',
+          text: 'Lors d’un court échange, chez vous ou en ligne, nous vous montrons comment fonctionne un espace du souvenir et répondons à vos questions.',
         },
         {
           title: 'Votre portail est prêt',
@@ -342,7 +342,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
         {
           title: 'Commencez avec vos prochaines familles',
-          text: 'Vous proposez un mémorial à chaque famille. Nous suivons les premières familles avec vous et regardons ensemble ce qui fonctionne.',
+          text: 'Vous proposez un espace du souvenir à chaque famille. Nous suivons les premières familles avec vous et regardons ensemble ce qui fonctionne.',
         },
       ],
     },

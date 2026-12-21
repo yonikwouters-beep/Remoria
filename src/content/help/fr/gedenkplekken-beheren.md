@@ -10,7 +10,7 @@ updated: 2026-10-07
 
 ## Créer un nouvel espace du souvenir
 
-Allez dans **Mémoriaux** et créez un nouvel espace du souvenir. Vous suivez un court assistant :
+Allez dans **Espaces du souvenir** et créez un nouvel espace du souvenir. Vous suivez un court assistant :
 
 1. Les informations du défunt (nom, dates, photo).
 2. Une adresse web pour l'espace du souvenir.

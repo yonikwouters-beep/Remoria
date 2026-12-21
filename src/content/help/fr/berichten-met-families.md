@@ -18,7 +18,7 @@ Choisissez **Messages** dans le menu. Vous y voyez toutes les conversations avec
 
 ## Démarrer vous-même une conversation
 
-Allez dans **Mémoriaux**, ouvrez le menu de l'espace du souvenir et démarrez-y la conversation. Par exemple pour demander à la famille quelles photos peuvent aller dans le diaporama ou sur l'image mortuaire.
+Allez dans **Espaces du souvenir**, ouvrez le menu de l'espace du souvenir et démarrez-y la conversation. Par exemple pour demander à la famille quelles photos peuvent aller dans le diaporama ou sur l'image mortuaire.
 
 ## Recevoir des photos
 
