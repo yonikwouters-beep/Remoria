@@ -1,35 +1,55 @@
 ---
 /**
- * Demovideo voor uitvaartondernemingen (1 minuut). Enkel in het Nederlands:
- * de video zelf is Nederlandstalig, dus op /fr en /en tonen we hem niet.
+ * Demovideo voor uitvaartondernemingen (1 minuut), per taal een eigen opname
+ * (de app staat in de video in dezelfde taal als de pagina).
  */
 import { getLocale } from '../i18n/utils';
 
 const locale = getLocale(Astro.currentLocale);
+const VIDEO = {
+  nl: {
+    eyebrow: 'In één minuut', title: 'Zo werkt het voor je kantoor',
+    sub: "Van een nieuwe gedenkplek tot de foto's voor de dienst, in de juiste volgorde op je computer.",
+    src: '/video/remoria-demo-uitvaartondernemingen.mp4', poster: '/video/remoria-demo-poster.jpg',
+    play: 'Video afspelen', label: 'Bekijk de video · 1:12',
+  },
+  fr: {
+    eyebrow: 'En une minute', title: 'Comment cela fonctionne pour votre maison funéraire',
+    sub: "D'un nouvel espace du souvenir aux photos de la cérémonie, dans le bon ordre sur votre ordinateur.",
+    src: '/video/remoria-demo-fr.mp4', poster: '/video/remoria-demo-poster-fr.jpg',
+    play: 'Lire la vidéo', label: 'Voir la vidéo · 1:14',
+  },
+  en: {
+    eyebrow: 'In one minute', title: 'How it works for your funeral home',
+    sub: 'From a new memorial to the photos for the service, in the right order on your computer.',
+    src: '/video/remoria-demo-en.mp4', poster: '/video/remoria-demo-poster-en.jpg',
+    play: 'Play video', label: 'Watch the video · 1:12',
+  },
+}[locale];
 ---
 
-{locale === 'nl' && (
+{VIDEO && (
   <section class="demo" id="demo" aria-labelledby="demo-heading">
     <div class="demo__container">
-      <p class="demo__eyebrow">In één minuut</p>
-      <h2 class="demo__title" id="demo-heading">Zo werkt het voor je kantoor</h2>
-      <p class="demo__sub">Van een nieuwe gedenkplek tot de foto's voor de dienst, in de juiste volgorde op je computer.</p>
+      <p class="demo__eyebrow">{VIDEO.eyebrow}</p>
+      <h2 class="demo__title" id="demo-heading">{VIDEO.title}</h2>
+      <p class="demo__sub">{VIDEO.sub}</p>
 
       <div class="demo__frame">
         <video
           class="demo__video"
-          src="/video/remoria-demo-uitvaartondernemingen.mp4"
-          poster="/video/remoria-demo-poster.jpg"
+          src={VIDEO.src}
+          poster={VIDEO.poster}
           preload="none"
           playsinline
           width="1920"
           height="1080"
         ></video>
-        <button type="button" class="demo__play" aria-label="Video afspelen">
+        <button type="button" class="demo__play" aria-label={VIDEO.play}>
           <span class="demo__play-icon" aria-hidden="true">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
           </span>
-          <span class="demo__play-label">Bekijk de video · 1:12</span>
+          <span class="demo__play-label">{VIDEO.label}</span>
         </button>
       </div>
     </div>
