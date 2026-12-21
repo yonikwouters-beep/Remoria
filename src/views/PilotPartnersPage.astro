@@ -6,6 +6,7 @@
  *
  * Toon hier nooit inkoopprijzen of marges: de pagina is openbaar bereikbaar.
  */
+import DemoVideo from '../components/DemoVideo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
@@ -122,6 +123,8 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
         </div>
       </div>
     </section>
+
+    <DemoVideo />
 
     <!-- ═════════ 2. PILOOTAANBOD ═════════ -->
     <section class="offer">

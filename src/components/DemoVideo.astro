@@ -1,0 +1,166 @@
+---
+/**
+ * Demovideo voor uitvaartondernemingen (1 minuut). Enkel in het Nederlands:
+ * de video zelf is Nederlandstalig, dus op /fr en /en tonen we hem niet.
+ */
+import { getLocale } from '../i18n/utils';
+
+const locale = getLocale(Astro.currentLocale);
+---
+
+{locale === 'nl' && (
+  <section class="demo" id="demo" aria-labelledby="demo-heading">
+    <div class="demo__container">
+      <p class="demo__eyebrow">In één minuut</p>
+      <h2 class="demo__title" id="demo-heading">Zo werkt het voor je kantoor</h2>
+      <p class="demo__sub">Van een nieuwe gedenkplek tot de foto's voor de dienst, in de juiste volgorde op je computer.</p>
+
+      <div class="demo__frame">
+        <video
+          class="demo__video"
+          src="/video/remoria-demo-uitvaartondernemingen.mp4"
+          poster="/video/remoria-demo-poster.jpg"
+          preload="none"
+          playsinline
+          width="1920"
+          height="1080"
+        ></video>
+        <button type="button" class="demo__play" aria-label="Video afspelen">
+          <span class="demo__play-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+          <span class="demo__play-label">Bekijk de video · 1:12</span>
+        </button>
+      </div>
+    </div>
+  </section>
+)}
+
+<script>
+  document.querySelectorAll<HTMLElement>('.demo__frame').forEach((frame) => {
+    const video = frame.querySelector('video');
+    const play = frame.querySelector<HTMLButtonElement>('.demo__play');
+    if (!video || !play) return;
+    play.addEventListener('click', () => {
+      video.controls = true;
+      play.hidden = true;
+      void video.play();
+    });
+  });
+</script>
+
+<style>
+  .demo {
+    padding: clamp(56px, 8vw, 96px) clamp(20px, 5vw, 24px);
+  }
+
+  .demo__container {
+    max-width: 1040px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .demo__eyebrow {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.155em;
+    text-transform: uppercase;
+    color: #B8934A;
+    margin: 0 0 18px;
+  }
+
+  .demo__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+    line-height: 1.15;
+    color: #1C2A43;
+    margin: 0;
+  }
+
+  .demo__sub {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 16.5px;
+    line-height: 1.7;
+    color: #5C5548;
+    margin: 16px auto clamp(28px, 4vw, 40px);
+    max-width: 560px;
+  }
+
+  .demo__frame {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #E7DFD2;
+    background: #F3EDE2;
+    box-shadow: 0 30px 70px -34px rgba(28, 42, 67, 0.35);
+  }
+
+  .demo__video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .demo__play {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    border: none;
+    cursor: pointer;
+    background: rgba(28, 42, 67, 0.18);
+    transition: background-color 0.2s ease;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+
+  .demo__play:hover {
+    background: rgba(28, 42, 67, 0.1);
+  }
+
+  .demo__play[hidden] {
+    display: none;
+  }
+
+  .demo__play-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: #1C2A43;
+    color: #fff;
+    padding-left: 4px;
+    box-shadow: 0 10px 30px -8px rgba(28, 42, 67, 0.6);
+    transition: transform 0.2s ease;
+  }
+
+  .demo__play:hover .demo__play-icon {
+    transform: scale(1.06);
+  }
+
+  .demo__play-label {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(253, 251, 247, 0.92);
+    color: #1C2A43;
+    font-size: 14px;
+    font-weight: 800;
+  }
+
+  .demo__play:focus-visible {
+    outline: 3px solid #B8934A;
+    outline-offset: -3px;
+  }
+
+  @media (max-width: 600px) {
+    .demo__play-icon { width: 54px; height: 54px; }
+    .demo__play-label { font-size: 12.5px; }
+  }
+</style>
