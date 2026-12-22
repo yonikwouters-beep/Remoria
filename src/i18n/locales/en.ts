@@ -285,6 +285,7 @@ export const en = {
       funeral:
         "Create posters, table cards and images with the memorial's QR code for every farewell service in a few clicks, with your funeral home's logo on them. Guests scan and share their memory right away.",
     },
+    sampleLink: 'See an example (PDF)',
     points: {
       family: [
         'Three styles: Beige, Dark and White',

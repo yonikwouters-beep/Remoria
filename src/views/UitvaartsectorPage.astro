@@ -221,6 +221,8 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
     </div>
   </section>
 
+  <FaqAccordion title={t(locale, 'uitvaartsector.faqs.title')} items={faqs} id="uitvaartsector-faq" />
+
   <!-- ══════════════════════════════════════════════
        6. CTA BANNER
   ══════════════════════════════════════════════ -->
@@ -961,6 +963,14 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
     line-height: 1.6;
     color: #4A4438;
     margin: 0;
+  }
+
+  .startperiode__text a {
+    color: var(--uv-navy);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--uv-gold);
+    text-underline-offset: 3px;
   }
 
   @media (max-width: 600px) {

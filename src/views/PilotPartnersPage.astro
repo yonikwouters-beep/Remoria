@@ -244,6 +244,9 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
                 <p class="station__kicker">{station.kicker}</p>
                 <h3 class="station__title">{station.title}</h3>
                 <p class="station__text">{station.text}</p>
+                {i === 1 && (
+                  <a class="station__link" href={`/Remoria-voorbeeld-ceremoniekit-${locale}.pdf`} target="_blank" rel="noopener">{t(locale, 'ceremonyKit.sampleLink')} &rarr;</a>
+                )}
               </div>
             </li>
           ))}
@@ -912,6 +915,15 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
 
   .station--right .station__card {
     grid-column: 3;
+  }
+
+  .station__link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #E8CD95;
+    text-underline-offset: 4px;
   }
 
   .station__kicker {

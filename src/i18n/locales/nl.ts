@@ -285,6 +285,7 @@ export const nl = {
       funeral:
         'Maak voor elke afscheidsdienst in een paar klikken affiches, tafelkaartjes en beelden met de QR-code van de gedenkplek, met het logo van jouw onderneming erop. Gasten scannen en delen meteen hun herinnering.',
     },
+    sampleLink: 'Bekijk een voorbeeld (PDF)',
     points: {
       family: [
         'Drie stijlen: Beige, Donker en Wit',

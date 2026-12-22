@@ -57,7 +57,7 @@ export const fr = {
     newsletterNoteAfter: '.',
     copyright: 'Remoria. Tous droits réservés.',
     vatAria: 'Numéro de TVA',
-    vat: 'BTW BE0774.952.893',
+    vat: 'TVA BE0774.952.893',
     legalAria: 'Liens légaux',
     privacy: 'Confidentialité',
     terms: 'Conditions',
@@ -202,7 +202,7 @@ export const fr = {
       title: '✨ Partagez vos souvenirs ♡',
       sub: "Ajoutez photos, vidéos et enregistrements audio pour garder de précieux moments pour toujours et les partager.",
       uploadCta: 'Ajouter vos souvenirs',
-      drop: 'Glisse des souvenirs ici ou clique pour sélectionner',
+      drop: 'Glissez des souvenirs ici ou cliquez pour sélectionner',
       formats: 'JPG, PNG, GIF, MP4, MOV, MP3, WAV · max. 500 Mo par fichier',
       collectionTitle: 'Collection de souvenirs',
       viewAll: 'Tout voir ›',
@@ -279,6 +279,7 @@ export const fr = {
       funeral:
         'Créez en quelques clics, pour chaque cérémonie, des affiches, cartes de table et visuels avec le code QR de l’espace du souvenir, avec le logo de votre maison funéraire. Les invités scannent et partagent aussitôt leur souvenir.',
     },
+    sampleLink: 'Voir un exemple (PDF)',
     points: {
       family: [
         'Trois styles : Beige, Sombre et Blanc',
@@ -327,7 +328,7 @@ export const fr = {
 
   aiWallet: {
     eyebrow: 'Portefeuille IA',
-    title: 'Redonne vie aux anciennes photos',
+    title: 'Redonnez vie aux anciennes photos',
     body: 'Chaque espace du souvenir a son propre portefeuille IA. Avec vos crédits, vous rendez les photos plus nettes, colorisez le noir et blanc, restaurez les tirages abîmés ou en faites une image 3D.',
     tools: [
       { title: 'Rendre plus net', cost: '1 crédit par photo', text: 'Plus de détails à l’écran et dans le livre photo, même pour des photos anciennes ou petites.' },
@@ -982,7 +983,7 @@ export const fr = {
         },
         {
           title: 'À garder entre les mains',
-          desc: "Conservé numériquement, mais raconté de façon tangible. Transforme la collection en ligne en un magnifique livre photo physique. Un souvenir toujours à portée de main.",
+          desc: "Conservé numériquement, mais raconté de façon tangible. Transformez la collection en ligne en un magnifique livre photo physique. Un souvenir toujours à portée de main.",
         },
       ],
     },
