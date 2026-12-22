@@ -1,5 +1,5 @@
 /**
- * Teksten voor de startperiode-pagina (/pilootpartners, ook /fr/ en /en/; niet gelinkt).
+ * Teksten voor de startperiode-pagina (/startperiode, ook /fr/ en /en/; niet gelinkt).
  * Het adres blijft zo, want de mails en de flyer verwijzen ernaar. In de teksten heet dit
  * overal 'startperiode' (fr: période de démarrage, en: start period).
  * Apart van de grote taalbestanden, zodat deze pagina los te wijzigen is.

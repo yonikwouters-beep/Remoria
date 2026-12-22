@@ -35,11 +35,17 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
+  // Oud adres van de startperiode-pagina (stond al in mails en op de flyer).
+  redirects: {
+    '/pilootpartners': '/startperiode/',
+    '/fr/pilootpartners': '/fr/startperiode/',
+    '/en/pilootpartners': '/en/startperiode/',
+  },
   integrations: [
     localized404,
     sitemap({
       // Niet-gelinkte pagina's (noindex) horen niet in de sitemap.
-      filter: (page) => !/\/(pilootpartners|404)(\/|$)/.test(new URL(page).pathname),
+      filter: (page) => !/\/(startperiode|pilootpartners|404)(\/|$)/.test(new URL(page).pathname),
       i18n: {
         defaultLocale: 'nl',
         locales: { nl: 'nl', en: 'en', fr: 'fr' },
