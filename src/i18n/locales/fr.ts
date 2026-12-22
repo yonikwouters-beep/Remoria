@@ -337,7 +337,7 @@ export const fr = {
     ],
     included: {
       title: 'Inclus dans votre plan',
-      sub: 'Chaque espace du souvenir démarre avec des crédits dans son portefeuille. Plus le plan est long, plus il y en a.',
+      sub: 'Chaque espace du souvenir démarre avec des crédits dans son portefeuille. Plus le plan est long, plus il y en a. Si vous prolongez Recueillir ensemble d’un an ou plus pendant les 4 premiers mois, vous en recevez 500 en cadeau, une seule fois.',
       unit: 'crédits',
     },
     plans: [
@@ -419,8 +419,9 @@ export const fr = {
       items: [
         { period: '3 mois', price: '6 € par mois', total: 'soit 18 €' },
         { period: '6 mois', price: '5,50 € par mois', total: 'soit 33 €' },
-        { period: '1 an ou plus', price: '5 € par mois', total: '60 € pour 1 an' },
+        { period: '1 an', price: '5 € par mois', total: 'soit 60 €', gift: 'Avec 500 crédits IA offerts' },
       ],
+      giftNote: 'Vous pouvez aussi prolonger plus longtemps. Les 500 crédits sont offerts une seule fois par espace du souvenir, si vous avez commencé avec Recueillir ensemble et prolongez d’un an ou plus pendant les 4 premiers mois.',
     },
     features: {
       title: 'Tous les avantages de Remoria, dans chaque plan',
@@ -646,7 +647,7 @@ export const fr = {
         eyebrow: 'Combien ça coûte ?',
         title: "Des photos que vous n'auriez jamais vues. Pour €85.",
         p1: "Un seul montant, pas d'abonnement qui continue en silence. Vous recevez <strong>quatre mois complets</strong>, largement le temps d'inviter tout le monde et de rassembler toutes les photos et histoires, à votre rythme.",
-        p2: "Ensuite, c'est vous qui décidez : prolonger si l'espace vit encore, ou conclure, par exemple avec un livre photo comme conclusion tangible.",
+        p2: "Ensuite, c'est vous qui décidez : prolonger si l'espace vit encore, ou conclure, par exemple avec un livre photo comme conclusion tangible. Prolonger d'un an coûte 60 €. Si vous le faites pendant les 4 premiers mois, vous recevez une seule fois 500 crédits IA en cadeau.",
         price: '€85',
         priceMeta: 'paiement unique · 4 mois',
         checks: [
@@ -837,7 +838,7 @@ export const fr = {
         {
           question: 'Et après ces 4 mois ?',
           answer:
-            "La famille choisit. Prolonger d'un an coûte 60 €, avec 500 crédits IA offerts si elle le fait pendant les 4 premiers mois. Plus court, c'est possible aussi, à partir de 3 mois pour 18 €. Rien n'est jamais prolongé ni facturé automatiquement. Si personne ne prolonge, l'espace se ferme et nous gardons tout pendant encore 6 mois. Pendant ce temps, un gestionnaire peut télécharger les photos, vidéos et fichiers audio, ou prolonger. Ensuite, nous effaçons tout. La famille reçoit un e-mail à temps.",
+            "La famille choisit. Prolonger d'un an coûte 60 €, avec 500 crédits IA offerts une seule fois si elle le fait pendant les 4 premiers mois. Plus court, c'est possible aussi, à partir de 3 mois pour 18 €. Rien n'est jamais prolongé ni facturé automatiquement. Si personne ne prolonge, l'espace se ferme et nous gardons tout pendant encore 6 mois. Pendant ce temps, un gestionnaire peut télécharger les photos, vidéos et fichiers audio, ou prolonger. Ensuite, nous effaçons tout. La famille reçoit un e-mail à temps.",
         },
         {
           question: 'Qui voit les photos, et où sont-elles ?',

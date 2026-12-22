@@ -20,7 +20,7 @@ type PlanItem = {
   credits?: string;
 };
 
-type ExtItem = { period: string; price: string; total: string };
+type ExtItem = { period: string; price: string; total: string; gift?: string };
 type FeatItem = { title: string; desc: string };
 type FaqItem = { question: string; answer: string };
 
@@ -134,8 +134,10 @@ const referralUrl = 'https://app.remoria.eu/creators';
                 <p class="ext-item__period">{e.period}</p>
                 <p class="ext-item__price">{e.price}</p>
                 <p class="ext-item__total">{e.total}</p>
+                {e.gift && <p class="ext-item__gift">{e.gift}</p>}
               </div>
             ))}
+            <p class="ext-gift-note">{t(locale, 'prijzen.extensions.giftNote')}</p>
           </div>
         </div>
       </div>
@@ -365,6 +367,21 @@ const referralUrl = 'https://app.remoria.eu/creators';
     font-size: 12.5px;
     color: #7A7263;
     margin: 6px 0 0;
+  }
+
+  .ext-item__gift {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1C2A43;
+    margin: 8px 0 0;
+  }
+
+  .ext-gift-note {
+    grid-column: 1 / -1;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: #7A7263;
+    margin: 0;
   }
 
   .section-feat {

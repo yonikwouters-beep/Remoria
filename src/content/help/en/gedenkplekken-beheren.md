@@ -28,6 +28,7 @@ Every memorial has a period:
 ## Extending and reactivating
 
 - You can extend an active memorial at any time, from 3 months, via the settings of that memorial.
+- If a Gather together memorial is extended by a year or longer during the first 4 months, the family gets 500 AI credits as a gift, once. A year costs €60.
 - You reactivate an archived memorial by extending it by at least 3 months. Everything is then available again straight away.
 - If an archived memorial isn't extended within 6 months, all data is permanently deleted. Managers receive warning emails in good time.
 

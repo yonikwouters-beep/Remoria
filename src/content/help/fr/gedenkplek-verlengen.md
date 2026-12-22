@@ -22,7 +22,11 @@ Plus vous prolongez longtemps en une fois, plus le prix mensuel est avantageux :
 
 - 3 mois : 6 € par mois (18 €)
 - 6 mois : 5,50 € par mois (33 €)
-- 1 an ou plus : 5 € par mois (60 € pour un an)
+- 1 an : 5 € par mois (60 €), avec 500 crédits offerts
+
+Vous pouvez aussi prolonger plus longtemps, au même prix par mois que pour un an.
+
+Les 500 crédits pour votre [AI-wallet](/help/go/ai-wallet?lang=fr) sont offerts une seule fois par espace du souvenir, si vous avez commencé avec Recueillir ensemble et prolongez d'un an ou plus pendant les 4 premiers mois. C'est aussi le cas si votre entreprise de pompes funèbres a créé l'espace.
 
 Trois mois est le minimum. Vous payez une seule fois, rien n'est jamais prolongé automatiquement.
 

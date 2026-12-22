@@ -17,7 +17,7 @@ Chaque espace du souvenir dispose de son propre AI-wallet avec des crédits. Ils
 - **Commémorer ensemble** (1 an) : 500 crédits inclus.
 - **Préserver ensemble** (3 ans) : 1000 crédits inclus.
 
-Votre première période de 4 mois est encore en cours ? Vous pouvez alors passer de Recueillir ensemble à Commémorer ensemble. Vous recevez 500 crédits en plus. Une simple prolongation ne donne pas de crédits supplémentaires.
+**500 crédits offerts si vous prolongez d'un an.** Vous avez commencé avec Recueillir ensemble et les 4 premiers mois sont encore en cours ? Prolongez d'un an (60 €) ou plus et vous recevez 500 crédits en plus. C'est possible une seule fois par espace du souvenir. Une prolongation de 3 ou 6 mois ne donne pas de crédits supplémentaires.
 
 ## Combien coûte une retouche ?
 

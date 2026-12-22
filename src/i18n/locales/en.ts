@@ -343,7 +343,7 @@ export const en = {
     ],
     included: {
       title: 'Included in your plan',
-      sub: 'Every memorial starts with credits in its wallet. The longer the plan, the more you get.',
+      sub: 'Every memorial starts with credits in its wallet. The longer the plan, the more you get. Extend Gather together by a year or longer during the first 4 months and you get 500 more as a gift, once.',
       unit: 'credits',
     },
     plans: [
@@ -425,8 +425,9 @@ export const en = {
       items: [
         { period: '3 months', price: '€6 per month', total: '€18 in total' },
         { period: '6 months', price: '€5.50 per month', total: '€33 in total' },
-        { period: '1 year or longer', price: '€5 per month', total: '€60 for 1 year' },
+        { period: '1 year', price: '€5 per month', total: '€60 in total', gift: 'With 500 AI credits as a gift' },
       ],
+      giftNote: 'You can extend for longer too. You get the 500 credits once per memorial, if you started with Gather together and extend by a year or longer during the first 4 months.',
     },
     features: {
       title: 'All the benefits of Remoria, in every plan',
@@ -652,7 +653,7 @@ export const en = {
         eyebrow: 'What does it cost?',
         title: 'Photos you otherwise never would have seen. For €85.',
         p1: 'One amount, no subscription that quietly continues. You get <strong>four full months</strong>, plenty of time to invite everyone and gather all the photos and stories, at your own pace.',
-        p2: 'After that you decide: renew if the place is still alive, or wrap up, for example with a photo book as a tangible close.',
+        p2: 'After that you decide: renew if the place is still alive, or wrap up, for example with a photo book as a tangible close. Extending by a year costs €60. Do so during the first 4 months and you get 500 AI credits as a gift, once.',
         price: '€85',
         priceMeta: 'one-off · 4 months',
         checks: [
@@ -843,7 +844,7 @@ export const en = {
         {
           question: 'And when those 4 months are over?',
           answer:
-            'The family decides. Extending by a year costs €60, with 500 AI credits as a gift if they do so during the first 4 months. Shorter is possible too, from 3 months for €18. Nothing is ever extended or charged automatically. If nobody extends, the memorial closes and we keep everything for another 6 months. During that time an administrator can download the photos, videos and audio, or still extend. After that we erase everything. The family gets an email in good time.',
+            'The family decides. Extending by a year costs €60, with 500 AI credits as a one-time gift if they do so during the first 4 months. Shorter is possible too, from 3 months for €18. Nothing is ever extended or charged automatically. If nobody extends, the memorial closes and we keep everything for another 6 months. During that time an administrator can download the photos, videos and audio, or still extend. After that we erase everything. The family gets an email in good time.',
         },
         {
           question: 'Who sees the photos, and where are they stored?',

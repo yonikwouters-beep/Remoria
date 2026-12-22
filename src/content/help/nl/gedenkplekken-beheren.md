@@ -27,6 +27,7 @@ Elke gedenkplek heeft een looptijd:
 ## Verlengen en heractiveren
 
 - Een actieve gedenkplek verleng je op elk moment, vanaf 3 maanden, via de instellingen van die gedenkplek.
+- Wordt een gedenkplek met Samen verzamelen tijdens de eerste 4 maanden met een jaar of langer verlengd, dan krijgt de familie één keer 500 AI-credits cadeau. Een jaar kost € 60.
 - Een gearchiveerde gedenkplek activeer je opnieuw door minstens 3 maanden te verlengen. Daarna is alles meteen weer beschikbaar.
 - Wordt een gearchiveerde gedenkplek niet binnen 6 maanden verlengd, dan worden alle gegevens definitief verwijderd. Beheerders krijgen hierover op tijd waarschuwingsmails.
 

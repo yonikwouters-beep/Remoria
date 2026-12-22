@@ -21,7 +21,11 @@ Hoe langer je in één keer verlengt, hoe voordeliger de prijs per maand:
 
 - 3 maanden: € 6 per maand (€ 18)
 - 6 maanden: € 5,50 per maand (€ 33)
-- 1 jaar of langer: € 5 per maand (€ 60 voor een jaar)
+- 1 jaar: € 5 per maand (€ 60), met 500 credits cadeau
+
+Langer verlengen kan ook, aan dezelfde prijs per maand als een jaar.
+
+De 500 credits voor je [AI-wallet](/help/go/ai-wallet?lang=nl) krijg je één keer per gedenkplek, als je met Samen verzamelen begon en tijdens de eerste 4 maanden met een jaar of langer verlengt. Dat geldt ook als je uitvaartonderneming de gedenkplek aanmaakte.
 
 Drie maanden is het minimum. Je betaalt één keer, er wordt nooit automatisch verlengd.
 

@@ -343,7 +343,7 @@ export const nl = {
     ],
     included: {
       title: 'Inbegrepen in je plan',
-      sub: 'Elke gedenkplek start met AI-credits. Hoe langer het plan, hoe meer.',
+      sub: 'Elke gedenkplek start met AI-credits. Hoe langer het plan, hoe meer. Verleng je Samen verzamelen tijdens de eerste 4 maanden met een jaar of langer, dan krijg je er één keer 500 cadeau.',
       unit: 'credits',
     },
     plans: [
@@ -425,8 +425,9 @@ export const nl = {
       items: [
         { period: '3 maanden', price: '€6 per maand', total: 'samen €18' },
         { period: '6 maanden', price: '€5,50 per maand', total: 'samen €33' },
-        { period: '1 jaar of langer', price: '€5 per maand', total: '1 jaar is €60' },
+        { period: '1 jaar', price: '€5 per maand', total: 'samen €60', gift: 'Met 500 AI-credits cadeau' },
       ],
+      giftNote: 'Langer verlengen kan ook. De 500 credits krijg je één keer per gedenkplek, als je met Samen verzamelen begon en tijdens de eerste 4 maanden met een jaar of langer verlengt.',
     },
     features: {
       title: 'Alle voordelen van Remoria, in elk plan',
@@ -652,7 +653,7 @@ export const nl = {
         eyebrow: 'Wat kost het?',
         title: "Foto's die je anders nooit had gezien. Voor €85.",
         p1: 'Eén bedrag, geen abonnement dat stilletjes doorloopt. Je krijgt <strong>vier volle maanden</strong>, ruim de tijd om iedereen uit te nodigen en alle foto\u2019s en verhalen te verzamelen, in jullie eigen tempo.',
-        p2: 'Daarna beslis je zelf: verlengen als de plek nog leeft, of afronden, bijvoorbeeld met een fotoboek als tastbare afsluiting.',
+        p2: 'Daarna beslis je zelf: verlengen als de plek nog leeft, of afronden, bijvoorbeeld met een fotoboek als tastbare afsluiting. Een jaar verlengen kost €60. Doe je dat tijdens de eerste 4 maanden, dan krijg je één keer 500 AI-credits cadeau.',
         price: '€85',
         priceMeta: 'eenmalig · 4 maanden',
         checks: [
@@ -843,7 +844,7 @@ export const nl = {
         {
           question: 'En als die 4 maanden om zijn?',
           answer:
-            "Dan kiest de familie. Een jaar verlengen kost €60, met 500 AI-credits cadeau als ze dat tijdens de eerste 4 maanden doet. Korter kan ook, vanaf 3 maanden voor €18. Er wordt nooit iets vanzelf verlengd of aangerekend. Verlengt niemand, dan gaat de gedenkplek op slot en bewaren we alles nog 6 maanden. In die tijd kan een beheerder de foto's, video's en audio downloaden of alsnog verlengen. Daarna wissen we alles. De familie krijgt op tijd een mail.",
+            "Dan kiest de familie. Een jaar verlengen kost €60, met één keer 500 AI-credits cadeau als ze dat tijdens de eerste 4 maanden doet. Korter kan ook, vanaf 3 maanden voor €18. Er wordt nooit iets vanzelf verlengd of aangerekend. Verlengt niemand, dan gaat de gedenkplek op slot en bewaren we alles nog 6 maanden. In die tijd kan een beheerder de foto's, video's en audio downloaden of alsnog verlengen. Daarna wissen we alles. De familie krijgt op tijd een mail.",
         },
         {
           question: "Wie ziet de foto's, en waar staan ze?",

@@ -17,7 +17,7 @@ Elke gedenkplek heeft een eigen AI-wallet met credits. Daarmee maak je oude of k
 - **Samen herdenken** (1 jaar): 500 credits inbegrepen.
 - **Samen bewaren** (3 jaar): 1000 credits inbegrepen.
 
-Loopt je eerste periode van 4 maanden nog? Dan kun je overstappen van Samen verzamelen op Samen herdenken. Je krijgt er dan 500 credits bij. Bij een gewone verlenging krijg je geen extra credits.
+**500 credits cadeau als je een jaar verlengt.** Begon je met Samen verzamelen en lopen de eerste 4 maanden nog? Verleng dan met een jaar (€ 60) of langer, en je krijgt er 500 credits bij. Dat kan één keer per gedenkplek. Bij een verlenging van 3 of 6 maanden horen geen extra credits.
 
 ## Wat kost een bewerking?
 

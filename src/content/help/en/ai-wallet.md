@@ -17,7 +17,7 @@ Every memorial has its own AI-wallet with credits. Use them to sharpen old or sm
 - **Remember together** (1 year): 500 credits included.
 - **Preserve together** (3 years): 1000 credits included.
 
-Still within your first 4 months? Then you can switch from Gather together to Remember together. That adds 500 credits. A regular extension doesn't come with extra credits.
+**500 credits as a gift when you extend by a year.** Did you start with Gather together, and are the first 4 months still running? Extend by a year (€60) or longer and you get 500 extra credits. This is possible once per memorial. An extension of 3 or 6 months doesn't come with extra credits.
 
 ## What does an edit cost?
 

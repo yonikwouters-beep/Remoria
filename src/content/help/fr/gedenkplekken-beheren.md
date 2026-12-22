@@ -28,6 +28,7 @@ Chaque espace du souvenir a une durée :
 ## Prolonger et réactiver
 
 - Vous prolongez un espace actif à tout moment, à partir de 3 mois, via les paramètres de cet espace.
+- Si un espace Recueillir ensemble est prolongé d'un an ou plus pendant les 4 premiers mois, la famille reçoit une seule fois 500 crédits IA en cadeau. Un an coûte 60 €.
 - Vous réactivez un espace archivé en le prolongeant d'au moins 3 mois. Tout est ensuite immédiatement disponible.
 - Si un espace archivé n'est pas prolongé dans les 6 mois, toutes les données sont définitivement supprimées. Les gestionnaires reçoivent des e-mails d'avertissement à temps.
 

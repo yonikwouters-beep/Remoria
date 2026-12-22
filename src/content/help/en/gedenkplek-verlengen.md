@@ -22,7 +22,11 @@ The longer you extend at once, the better the monthly price:
 
 - 3 months: €6 per month (€18)
 - 6 months: €5.50 per month (€33)
-- 1 year or longer: €5 per month (€60 for a year)
+- 1 year: €5 per month (€60), with 500 credits as a gift
+
+You can extend for longer too, at the same monthly price as a year.
+
+You get the 500 credits for your [AI-wallet](/help/go/ai-wallet?lang=en) once per memorial, if you started with Gather together and extend by a year or longer during the first 4 months. This also applies if your funeral home created the memorial.
 
 Three months is the minimum. You pay once, nothing is ever extended automatically.
 
