@@ -6,7 +6,7 @@ export const privacyFr: LegalDoc = {
     "Comment Remoria traite vos données personnelles : ce que nous traitons, pourquoi, pendant combien de temps et les droits dont vous disposez, rédigé pour être compréhensible même sans formation juridique.",
   title: "Déclaration de confidentialité",
   brand: "Remoria",
-  updated: "Dernière mise à jour le 28 septembre 2026",
+  updated: "Dernière mise à jour le 22 décembre 2026",
   intro:
     "Remoria est conçu pour quelque chose de profondément personnel : les souvenirs de ceux qui vous sont chers. Traiter vos données avec soin n'est donc pas un détail, mais un fondement. Dans cette déclaration, vous découvrez quelles données nous traitons, pourquoi, pendant combien de temps et quels droits vous avez. Nous l'avons rédigée de manière à ce que vous puissiez la comprendre même sans formation juridique.",
   sections: [
@@ -101,11 +101,48 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Nous ne partageons les données qu'avec les prestataires de services dont nous avons besoin pour faire fonctionner Remoria, tels que notre hébergeur, notre prestataire de paiement, notre expéditeur d'e-mails et l'imprimerie qui produit et expédie les livres photo. Avec chacun d'eux, nous concluons un accord de sous-traitance : ils ne peuvent traiter vos données que sur nos instructions et pour la fourniture du service. Par ailleurs, nous ne partageons les données que lorsque la loi nous y oblige.",
+          text: "Nous ne partageons les données qu'avec les prestataires dont nous avons besoin pour faire fonctionner Remoria, ou lorsque la loi nous y oblige. Vous lisez ci-dessous qui ils sont et ce qu'ils reçoivent. Le RGPD exige que nous ayons un accord de sous-traitance avec chaque prestataire qui traite des données personnelles pour notre compte.",
         },
         {
           type: "p",
-          text: "Si votre espace du souvenir passe par une entreprise de pompes funèbres, celle-ci ne reçoit que ce qui est nécessaire à sa prestation (comme le statut de l’espace du souvenir), mais jamais le contenu des échanges entre invités.",
+          text: "Ces services sont nécessaires au fonctionnement de la plateforme :",
+        },
+        {
+          type: "defs",
+          items: [
+            { term: "Supabase", text: "La base de données et la connexion : comptes, données de l'espace du souvenir, hommages et messages." },
+            { term: "Cloudflare", text: "Le stockage des photos, vidéos, fichiers audio et fichiers d'impression des livres photo. Ce site web est aussi hébergé chez Cloudflare." },
+            { term: "Hetzner", text: "Le serveur sur lequel tourne l'application. Nous le gérons via xCloud." },
+            { term: "Resend", text: "L'envoi des e-mails : votre nom, votre adresse e-mail et le contenu de l'e-mail. La newsletter et le formulaire de contact passent aussi par Resend." },
+            { term: "Backblaze et GitHub", text: "La sauvegarde nocturne de la base de données. GitHub la crée et la chiffre, Backblaze conserve la copie chiffrée. Les fichiers photo, vidéo et audio n'en font pas partie." },
+            { term: "Sentry", text: "Les messages d'erreur, pour que nous puissions résoudre les problèmes : ce qui a échoué, sur quelle page et dans quel navigateur. Nous n'envoyons ni photos ni cookies, et nous filtrons les adresses e-mail et les codes d'accès." },
+            { term: "Better Stack", text: "Vérifie que la plateforme est accessible. Nous n'y envoyons aucune donnée d'utilisateur." },
+          ],
+        },
+        {
+          type: "p",
+          text: "Ces services ne reçoivent des données que si vous les utilisez vous-même :",
+        },
+        {
+          type: "defs",
+          items: [
+            { term: "Stripe", text: "Quand vous payez : votre adresse e-mail, le montant et vos données de paiement." },
+            { term: "Peecho", text: "Quand vous faites imprimer un livre photo : votre nom, votre adresse de livraison, votre adresse e-mail et le livre lui-même." },
+            { term: "Replicate", text: "Quand un gestionnaire rend une photo plus nette, la colorise, la restaure ou lui donne un effet 3D avec l'IA : cette seule photo." },
+            { term: "Anthropic", text: "Quand un gestionnaire demande à l'IA d'estimer l'année d'une photo : une copie réduite de cette photo, ainsi que les années de naissance et de décès de la personne défunte." },
+            { term: "AnyChat", text: "Quand vous ouvrez la page Aide & support dans l'application : des données techniques comme la page où vous êtes, et ce que vous écrivez dans le chat. Un assistant IA répond d'abord." },
+            { term: "Google", text: "Si vous choisissez de vous connecter avec Google." },
+            { term: "Cal.com", text: "Quand vous planifiez un entretien via notre site : ce que vous indiquez dans l'agenda." },
+            { term: "Yuki", text: "Notre logiciel de comptabilité, uniquement pour les partenaires : données d'entreprise et de facturation." },
+          ],
+        },
+        {
+          type: "p",
+          text: "Une retouche par IA n'est jamais automatique. Un gestionnaire choisit lui-même les photos et lance la retouche. Nous n'envoyons pas de noms avec la photo, mais les personnes qui y figurent sont bien sûr visibles. L'original est toujours conservé. Si vous ne voulez pas qu'une photo soit envoyée à un service d'IA, n'utilisez pas ces fonctions : tout le reste continue de fonctionner.",
+        },
+        {
+          type: "p",
+          text: "Si votre espace du souvenir passe par une entreprise de pompes funèbres, celle-ci voit les données qu'elle a elle-même saisies, le statut et les chiffres de l'espace (comme le nombre de souvenirs), et ce que vous partagez vous-même avec elle : les photos qu'un gestionnaire choisit pour la cérémonie et les messages que vous lui envoyez. Elle ne voit ni les autres photos, ni les hommages, ni les échanges entre invités.",
         },
       ],
     },
@@ -114,7 +151,7 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Dans la mesure du possible, nous optons pour un traitement au sein de l'EEE. Lorsqu'un prestataire de services traite des données en dehors de l'EEE, cela n'a lieu qu'avec des garanties appropriées telles que les clauses contractuelles types européennes ou une décision d'adéquation de la Commission européenne.",
+          text: "Les espaces du souvenir eux-mêmes, c'est-à-dire la base de données et les photos, vidéos et fichiers audio, sont conservés en Europe. Plusieurs prestataires du point 7 sont toutefois des entreprises américaines, dont Replicate et Anthropic pour les retouches par IA et Resend pour les e-mails. Ils peuvent traiter des données en dehors de l'Espace économique européen. Le RGPD ne l'autorise qu'avec des garanties appropriées, comme les clauses contractuelles types européennes ou une décision d'adéquation de la Commission européenne. Vous voulez savoir quelle garantie s'applique à un service précis ? Demandez-le-nous à l'adresse hello@remoria.eu.",
         },
       ],
     },
@@ -124,11 +161,12 @@ export const privacyFr: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Contenu d'un espace du souvenir : tant que le plan est actif. Ensuite, l’espace du souvenir est archivé et le Contenu est encore conservé pendant une période transitoire, afin que l'administrateur puisse tout télécharger ou reprendre le plan. Le Contenu est ensuite définitivement supprimé. Le Contenu ne disparaît jamais sans préavis ;",
+            "Contenu d'un espace du souvenir : tant que le plan est actif. Ensuite, l’espace du souvenir est archivé et le Contenu est encore conservé pendant six mois. Pendant cette période, un administrateur peut télécharger les photos, vidéos et fichiers audio, ou l'espace peut être prolongé. Le Contenu est ensuite définitivement supprimé. Le Contenu ne disparaît jamais sans préavis ;",
             "Données de compte : tant que votre compte existe, puis aussi longtemps que nécessaire à la clôture ;",
             "Données de facturation : sept ans, comme l'exige la législation comptable ;",
             "Données de la newsletter : jusqu'à ce que vous vous désinscriviez ;",
-            "Messages de contact : aussi longtemps que nécessaire pour traiter votre demande.",
+            "Messages de contact : aussi longtemps que nécessaire pour traiter votre demande ;",
+            "Sauvegardes de la base de données : des données supprimées peuvent encore y figurer un court moment, jusqu'à l'effacement de la sauvegarde elle-même.",
           ],
         },
       ],
@@ -160,11 +198,15 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria n'utilise que des cookies et des techniques similaires qui sont nécessaires au fonctionnement du site et de la plateforme, comme les sessions de connexion, votre préférence linguistique et votre choix en matière de cookies lui-même. Aucun consentement n'est requis pour ces cookies nécessaires. Nous n'utilisons pas de cookies analytiques, publicitaires ou de suivi. Les polices du site sont hébergées par nos soins, de sorte qu'aucune donnée n'est transmise à des tiers à cet effet.",
+          text: "Remoria n'utilise que des cookies et des techniques similaires qui sont nécessaires au fonctionnement du site et de la plateforme, comme les sessions de connexion, votre préférence linguistique et votre choix en matière de cookies lui-même. Aucun consentement n'est requis pour ces cookies nécessaires. Nous n'utilisons ni cookies analytiques, ni cookies publicitaires, ni service de statistiques externe. Nous comptons toutefois nous-mêmes quelques événements sur la plateforme, comme une prolongation payée ou un livre photo commandé. Les polices du site sont hébergées par nos soins, de sorte qu'aucune donnée n'est transmise à des tiers à cet effet.",
         },
         {
           type: "p",
-          text: "Sur la page de contact, vous pouvez planifier un entretien via l'agenda de Cal.com. Cal.com est un service externe qui peut déposer ses propres cookies ; nous ne chargeons donc cet agenda qu'après avoir obtenu votre consentement. Vous pouvez modifier votre choix à tout moment via « Préférences cookies » en bas de chaque page.",
+          text: "Si vous arrivez via le lien personnel d'un Remoria Creator, un cookie retient pendant 60 jours qui vous a envoyé. Cette personne reçoit ainsi sa rémunération si vous achetez un espace du souvenir. Quand vous payez dans l'application, ou quand vous y ouvrez Aide & support, nous chargeons Stripe ou AnyChat. Ces services peuvent déposer leurs propres cookies.",
+        },
+        {
+          type: "p",
+          text: "Sur notre page de contact et sur la page de la période de démarrage, vous pouvez planifier un entretien via l'agenda de Cal.com. Cal.com est un service externe qui peut déposer ses propres cookies ; nous ne chargeons donc cet agenda qu'après avoir obtenu votre consentement. Vous pouvez modifier votre choix à tout moment via « Préférences cookies » en bas de chaque page.",
         },
       ],
     },
@@ -209,7 +251,7 @@ export const termsFr: LegalDoc = {
     "Les conditions générales d'utilisation de Remoria, avec des parties particulières pour les partenaires professionnels, les consommateurs, ainsi que les proches et invités.",
   title: "Conditions générales",
   brand: "Remoria",
-  updated: "Dernière mise à jour le 21 juillet 2026",
+  updated: "Dernière mise à jour le 22 décembre 2026",
   sections: [
     {
       heading: "1. Qui nous sommes et champ d'application des présentes conditions",
@@ -252,7 +294,7 @@ export const termsFr: LegalDoc = {
             "Partenaire : un client professionnel (par ex. une entreprise de pompes funèbres) qui achète la Plateforme et la propose à ses propres clients (voir Partie A).",
             "Consommateur : une personne physique qui achète directement auprès de Remoria en dehors de son activité commerciale, industrielle, artisanale ou libérale (voir Partie B).",
             "Contenu : l'ensemble des données que les utilisateurs publient sur un Espace du souvenir, notamment les photos, vidéos, fichiers audio, textes, hommages et messages.",
-            "Plan : l'abonnement choisi qui détermine la durée et les fonctionnalités d'un Espace du souvenir.",
+            "Plan : la formule choisie, qui détermine la durée pendant laquelle un Espace du souvenir reste actif et le nombre de crédits IA inclus. Un Plan n'est pas un abonnement : il n'est pas prolongé automatiquement.",
             "Prolongation : une prolongation payante de la durée d'un Espace du souvenir existant.",
           ],
         },
@@ -280,7 +322,7 @@ export const termsFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Régime de TVA. Remoria relève du régime particulier de la franchise de taxe pour les petites entreprises (article 56bis du Code de la TVA). Aucune TVA n'est facturée et la TVA n'est pas déductible. En cas de passage au régime normal de TVA, les prix sont majorés de plein droit de la TVA applicable.",
+          text: "Régime de TVA. Remoria relève du régime particulier de la franchise de taxe pour les petites entreprises (article 56bis du Code de la TVA). Aucune TVA n'est donc facturée et il n'y a pas de TVA à déduire. Pour les Consommateurs, le prix indiqué est toujours le prix total. Si Remoria passe plus tard au régime normal de TVA, le Consommateur paie le prix total indiqué au moment de sa commande, et rien ne change à ce qui a déjà été payé. Pour les Partenaires, la TVA applicable s'ajoute dès ce moment au prix d'achat convenu.",
         },
       ],
     },
@@ -380,7 +422,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Tant qu'un Plan est actif, l’espace du souvenir reste accessible. À l'expiration du Plan sans prolongation, ou après un remboursement conformément à l'article 5, l’espace du souvenir est archivé : il n'est alors plus accessible au public, mais le Contenu est conservé pendant une période transitoire raisonnable afin que l'Administrateur puisse le télécharger ou reprendre encore le Plan. Passé cette période, le Contenu est définitivement supprimé.",
+          text: "Tant qu'un Plan est actif, l’espace du souvenir reste accessible. À l'expiration du Plan sans prolongation, ou après un remboursement conformément à l'article 5, l’espace du souvenir est archivé : il n'est alors plus accessible au public, mais le Contenu est encore conservé pendant six mois. Pendant cette période, l'Administrateur peut télécharger les photos, vidéos et fichiers audio, ou l'Espace du souvenir peut être réactivé par une Prolongation d'au moins trois mois. Passé cette période, le Contenu est définitivement supprimé.",
         },
         {
           type: "p",
@@ -424,7 +466,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Les présentes Conditions sont régies par le droit belge. Les litiges sont de préférence réglés à l'amiable. Si aucune solution amiable ne peut être trouvée, les tribunaux de l'arrondissement judiciaire d'Anvers sont compétents, sans préjudice des dispositions impératives qui donnent au Consommateur le droit de saisir le tribunal de son domicile. Les Consommateurs peuvent également s'adresser à la plateforme européenne de règlement en ligne des litiges (RLL).",
+          text: "Les présentes Conditions sont régies par le droit belge. Les litiges sont de préférence réglés à l'amiable. Si aucune solution amiable ne peut être trouvée, les tribunaux de l'arrondissement judiciaire d'Anvers sont compétents, sans préjudice des dispositions impératives qui donnent au Consommateur le droit de saisir le tribunal de son domicile. Si un Consommateur et Remoria ne trouvent pas de solution ensemble, le Consommateur peut aussi s'adresser au Service de médiation pour le consommateur (mediationconsommateur.be).",
         },
       ],
     },
@@ -451,6 +493,19 @@ export const termsFr: LegalDoc = {
         {
           type: "p",
           text: "Remoria facture les Espaces du souvenir et les Prolongations créés par le Partenaire au cours d'un mois calendaire au moyen d'une facture récapitulative, émise dans les premiers jours du mois suivant. Chaque ligne de facture mentionne la date, le sous-domaine et le Plan choisi. Les factures sont payables dans le délai indiqué sur la facture.",
+        },
+      ],
+    },
+    {
+      heading: "A.2bis Période de démarrage pour les nouveaux Partenaires",
+      blocks: [
+        {
+          type: "p",
+          text: "Remoria peut accorder une période de démarrage à un nouveau Partenaire. Pendant cette période, le Partenaire ne paie pas de prix d'achat pour les Espaces du souvenir avec le Plan Recueillir ensemble (4 mois). Sauf accord contraire, la période de démarrage dure trois mois et vaut pour 30 Espaces du souvenir au maximum. La date de fin et le maximum sont visibles dans le portail partenaire.",
+        },
+        {
+          type: "p",
+          text: "Les Plans plus longs sont facturés au prix d'achat habituel, même pendant la période de démarrage. Celle-ci prend fin à la date de fin, ou plus tôt si le maximum est atteint. Les prix d'achat habituels s'appliquent ensuite aux nouveaux Espaces du souvenir. Aucun prix d'achat n'est facturé après coup pour les Espaces du souvenir créés sans frais pendant la période de démarrage. La période de démarrage n'oblige pas le Partenaire à acheter des Espaces du souvenir par la suite.",
         },
       ],
     },

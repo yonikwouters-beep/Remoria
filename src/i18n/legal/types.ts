@@ -1,6 +1,8 @@
 export type LegalBlock =
   | { type: 'p'; text: string }
-  | { type: 'ul'; items: string[] };
+  | { type: 'ul'; items: string[] }
+  /** Naam in het vet met uitleg ernaast, bv. een lijst van dienstverleners. */
+  | { type: 'defs'; items: { term: string; text: string }[] };
 
 export type LegalSection = {
   heading: string;

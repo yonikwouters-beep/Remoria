@@ -13,7 +13,8 @@
     "astro": "astro",
     "help:check": "node scripts/help-check.mjs",
     "help:export": "node scripts/help-export.mjs",
-    "help:nieuw": "node scripts/help-nieuw.mjs"
+    "help:nieuw": "node scripts/help-nieuw.mjs",
+    "legal:pdf": "node scripts/legal-pdf.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

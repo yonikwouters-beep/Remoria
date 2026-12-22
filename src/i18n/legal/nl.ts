@@ -9,7 +9,7 @@ export const privacyNl: LegalDoc = {
     "Lees hoe Remoria met jouw persoonsgegevens omgaat: welke gegevens we verwerken, waarom, hoe lang en welke rechten je hebt onder de AVG.",
   title: "Privacyverklaring",
   brand: "Remoria",
-  updated: "Laatst bijgewerkt op 28 september 2026",
+  updated: "Laatst bijgewerkt op 22 december 2026",
   intro:
     "Remoria is gebouwd voor iets heel persoonlijks: de herinneringen aan wie je dierbaar is. Zorgvuldig omgaan met jouw gegevens is daarom geen bijzaak, maar een fundament. In deze verklaring lees je welke gegevens we verwerken, waarom, hoe lang, en welke rechten je hebt. We hebben ze zo geschreven dat je ze ook zonder juridische achtergrond kunt begrijpen.",
   sections: [
@@ -104,11 +104,48 @@ export const privacyNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "We delen gegevens enkel met dienstverleners die we nodig hebben om Remoria te laten werken, zoals onze hostingprovider, onze betaalprovider, onze e-mailverzender en de drukkerij die fotoboeken produceert en verzendt. Met elk van hen sluiten we een verwerkersovereenkomst: zij mogen jouw gegevens uitsluitend verwerken in onze opdracht en voor het leveren van de dienst. Daarnaast delen we gegevens enkel wanneer de wet ons daartoe verplicht.",
+          text: "We delen gegevens enkel met dienstverleners die we nodig hebben om Remoria te laten werken, of wanneer de wet ons daartoe verplicht. Hieronder lees je wie dat zijn en wat ze krijgen. De AVG vraagt dat we met elke dienstverlener die in onze opdracht persoonsgegevens verwerkt een verwerkersovereenkomst hebben.",
         },
         {
           type: "p",
-          text: "Werkt jouw gedenkplek via een uitvaartondernemer, dan ontvangt die enkel wat nodig is voor zijn dienstverlening (zoals de status van de gedenkplek), maar nooit de inhoud van gesprekken tussen genodigden.",
+          text: "Deze diensten zijn nodig om het platform te laten werken:",
+        },
+        {
+          type: "defs",
+          items: [
+            { term: "Supabase", text: "De databank en het inloggen: accounts, de gegevens van de gedenkplek, eerbetonen en berichten." },
+            { term: "Cloudflare", text: "Opslag van foto’s, video’s, audio en de drukbestanden van fotoboeken. Ook deze website draait bij Cloudflare." },
+            { term: "Hetzner", text: "De server waarop de app draait. We beheren die server via xCloud." },
+            { term: "Resend", text: "Het versturen van e-mails: je naam, je e-mailadres en de inhoud van de mail. Ook de nieuwsbrief en het contactformulier lopen via Resend." },
+            { term: "Backblaze en GitHub", text: "De nachtelijke back-up van de databank. GitHub maakt en versleutelt die, Backblaze bewaart de versleutelde kopie. De bestanden van foto’s, video’s en audio zitten daar niet in." },
+            { term: "Sentry", text: "Foutmeldingen, zodat we problemen kunnen oplossen: wat er misging, op welke pagina en in welke browser. We sturen geen foto’s of cookies mee, en e-mailadressen en toegangscodes filteren we eruit." },
+            { term: "Better Stack", text: "Controleert of het platform bereikbaar is. We sturen er geen gegevens van gebruikers naartoe." },
+          ],
+        },
+        {
+          type: "p",
+          text: "Deze diensten krijgen enkel gegevens als je ze zelf gebruikt:",
+        },
+        {
+          type: "defs",
+          items: [
+            { term: "Stripe", text: "Als je betaalt: je e-mailadres, het bedrag en je betaalgegevens." },
+            { term: "Peecho", text: "Als je een fotoboek laat drukken: je naam, leveringsadres en e-mailadres, en het boek zelf." },
+            { term: "Replicate", text: "Als een beheerder een foto met AI scherper maakt, inkleurt, herstelt of een 3D-effect geeft: die ene foto." },
+            { term: "Anthropic", text: "Als een beheerder AI laat schatten uit welk jaar een foto komt: een verkleinde kopie van die foto, en het geboorte- en overlijdensjaar van de overledene." },
+            { term: "AnyChat", text: "Als je de pagina Help & support in de app opent: technische gegevens zoals de pagina waar je bent, en wat je in de chat typt. Een AI-assistent antwoordt eerst." },
+            { term: "Google", text: "Als je kiest voor inloggen met Google." },
+            { term: "Cal.com", text: "Als je via onze website een gesprek inplant: wat je in de agenda invult." },
+            { term: "Yuki", text: "Ons boekhoudprogramma, enkel voor partners: de ondernemings- en factuurgegevens." },
+          ],
+        },
+        {
+          type: "p",
+          text: "AI-bewerking gebeurt nooit vanzelf. Een beheerder kiest zelf de foto’s en start de bewerking. Met de foto sturen we geen namen mee, maar wie op de foto staat, is natuurlijk wel zichtbaar. Het origineel blijft altijd bewaard. Wil je niet dat een foto naar een AI-dienst gaat, gebruik die functies dan niet: alle andere functies blijven gewoon werken.",
+        },
+        {
+          type: "p",
+          text: "Loopt je gedenkplek via een uitvaartonderneming, dan ziet die de gegevens die ze zelf invulde, de status en de aantallen van de gedenkplek (zoals hoeveel herinneringen er zijn), en wat jullie zelf met haar delen: de foto’s die een beheerder voor de afscheidsdienst kiest en de berichten die jullie haar sturen. De andere foto’s, de eerbetonen en de gesprekken tussen genodigden ziet ze niet.",
         },
       ],
     },
@@ -117,7 +154,7 @@ export const privacyNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "We kiezen waar mogelijk voor verwerking binnen de EER. Waar een dienstverlener gegevens buiten de EER verwerkt, gebeurt dit uitsluitend met passende waarborgen zoals de Europese standaardcontractbepalingen of een adequaatheidsbesluit van de Europese Commissie.",
+          text: "De gedenkplekken zelf, dus de databank en de foto’s, video’s en audio, bewaren we in Europa. Verschillende dienstverleners uit punt 7 zijn wel Amerikaanse bedrijven, waaronder Replicate en Anthropic voor de AI-bewerkingen en Resend voor de e-mails. Zij kunnen gegevens buiten de Europese Economische Ruimte verwerken. De AVG laat dat enkel toe met passende waarborgen, zoals de Europese standaardcontractbepalingen of een adequaatheidsbesluit van de Europese Commissie. Wil je weten welke waarborg voor een bepaalde dienst geldt, vraag het ons via hello@remoria.eu.",
         },
       ],
     },
@@ -127,11 +164,12 @@ export const privacyNl: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Inhoud van een gedenkplek: zolang het plan actief is. Daarna wordt de gedenkplek gearchiveerd en blijft de Inhoud nog gedurende een overgangsperiode bewaard, zodat de beheerder alles kan downloaden of het plan kan hernemen. Daarna wordt de Inhoud definitief verwijderd. Inhoud verdwijnt nooit onaangekondigd;",
+            "Inhoud van een gedenkplek: zolang het plan actief is. Daarna wordt de gedenkplek gearchiveerd en blijft de Inhoud nog zes maanden bewaard. In die tijd kan een beheerder de foto’s, video’s en audio downloaden, of kan de gedenkplek verlengd worden. Daarna wordt de Inhoud definitief verwijderd. Inhoud verdwijnt nooit onaangekondigd;",
             "Accountgegevens: zolang je account bestaat, en daarna zo lang als nodig voor de afwikkeling;",
             "Factuurgegevens: zeven jaar, zoals de boekhoudwetgeving vereist;",
             "Nieuwsbriefgegevens: tot je je uitschrijft;",
-            "Contactberichten: zo lang als nodig om je vraag af te handelen.",
+            "Contactberichten: zo lang als nodig om je vraag af te handelen;",
+            "Back-ups van de databank: verwijderde gegevens kunnen daarin nog korte tijd voorkomen, tot de back-up zelf gewist wordt.",
           ],
         },
       ],
@@ -163,11 +201,15 @@ export const privacyNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria gebruikt enkel cookies en vergelijkbare technieken die noodzakelijk zijn om de website en het platform te laten werken, zoals inlogsessies, je taalvoorkeur en je cookiekeuze zelf. Voor deze noodzakelijke cookies is geen toestemming vereist. We gebruiken geen analytische, advertentie- of trackingcookies. De lettertypes van de website worden door onszelf aangeboden, zodat daarvoor geen gegevens naar derden gaan.",
+          text: "Remoria gebruikt enkel cookies en vergelijkbare technieken die noodzakelijk zijn om de website en het platform te laten werken, zoals inlogsessies, je taalvoorkeur en je cookiekeuze zelf. Voor deze noodzakelijke cookies is geen toestemming vereist. We gebruiken geen analytische cookies of advertentiecookies, en geen externe statistiekdienst. Wel tellen we zelf enkele gebeurtenissen op het platform, zoals een betaalde verlenging of een besteld fotoboek. De lettertypes van de website worden door onszelf aangeboden, zodat daarvoor geen gegevens naar derden gaan.",
         },
         {
           type: "p",
-          text: "Op de contactpagina kun je een gesprek inplannen via de agenda van Cal.com. Cal.com is een externe dienst die eigen cookies kan plaatsen; we laden die agenda daarom pas nadat je daarvoor toestemming geeft. Je kunt je keuze op elk moment wijzigen via \"Cookievoorkeuren\" onderaan elke pagina.",
+          text: "Kom je binnen via de persoonlijke link van een Remoria Creator, dan onthoudt een cookie gedurende 60 dagen via wie je kwam. Zo krijgt die persoon zijn vergoeding als je een gedenkplek koopt. Betaal je in de app, of open je daar Help & support, dan laden we Stripe of AnyChat. Die kunnen eigen cookies plaatsen.",
+        },
+        {
+          type: "p",
+          text: "Op onze contactpagina en op de pagina voor de startperiode kun je een gesprek inplannen via de agenda van Cal.com. Cal.com is een externe dienst die eigen cookies kan plaatsen; we laden die agenda daarom pas nadat je daarvoor toestemming geeft. Je kunt je keuze op elk moment wijzigen via \"Cookievoorkeuren\" onderaan elke pagina.",
         },
       ],
     },
@@ -211,7 +253,7 @@ export const termsNl: LegalDoc = {
     "De algemene voorwaarden van Remoria: gebruik van het platform, prijzen, herroeping, aansprakelijkheid en bijzondere voorwaarden voor partners, consumenten en nabestaanden.",
   title: "Algemene Voorwaarden",
   brand: "Remoria",
-  updated: "Laatst bijgewerkt op 21 juli 2026",
+  updated: "Laatst bijgewerkt op 22 december 2026",
   sections: [
     {
       heading: "1. Wie wij zijn en waarop deze voorwaarden van toepassing zijn",
@@ -254,7 +296,7 @@ export const termsNl: LegalDoc = {
             "Partner: een professionele afnemer (bv. uitvaartonderneming) die het Platform aankoopt en aan eigen cliënten aanbiedt (zie Deel A).",
             "Consument: een natuurlijke persoon die buiten zijn handels-, bedrijfs- of beroepsactiviteit rechtstreeks bij Remoria aankoopt (zie Deel B).",
             "Inhoud: alle gegevens die gebruikers op een Gedenkplek plaatsen, waaronder foto’s, video’s, audio, teksten, eerbetonen en berichten.",
-            "Plan: het gekozen abonnement dat de duur en de functies van een Gedenkplek bepaalt.",
+            "Plan: de gekozen formule, die bepaalt hoe lang een Gedenkplek actief blijft en hoeveel AI-credits erbij horen. Een Plan is geen abonnement: het wordt niet automatisch verlengd.",
             "Verlenging: een betaalde verlenging van de looptijd van een bestaande Gedenkplek.",
           ],
         },
@@ -282,7 +324,7 @@ export const termsNl: LegalDoc = {
         },
         {
           type: "p",
-          text: "Btw-regeling. Remoria valt onder de bijzondere vrijstellingsregeling van belasting voor kleine ondernemingen (artikel 56bis W.BTW). Er wordt geen btw aangerekend en btw is niet aftrekbaar. Bij overgang naar het normale btw-stelsel worden de prijzen van rechtswege met de geldende btw verhoogd.",
+          text: "Btw-regeling. Remoria valt onder de bijzondere vrijstellingsregeling van belasting voor kleine ondernemingen (artikel 56bis W.BTW). Er wordt dus geen btw aangerekend en er is geen btw af te trekken. Voor Consumenten is de vermelde prijs altijd de totaalprijs. Gaat Remoria later over naar het normale btw-stelsel, dan betaalt een Consument de totaalprijs die op het moment van zijn bestelling vermeld staat, en verandert er niets aan wat al betaald is. Voor Partners komt de geldende btw vanaf dan bovenop de overeengekomen inkoopprijs.",
         },
       ],
     },
@@ -382,7 +424,7 @@ export const termsNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Zolang een Plan actief is, blijft de Gedenkplek toegankelijk. Na afloop van het Plan zonder verlenging, of na een terugbetaling volgens artikel 5, wordt de Gedenkplek gearchiveerd: zij is dan niet langer publiek toegankelijk, maar de Inhoud blijft gedurende een redelijke overgangsperiode bewaard zodat de Beheerder ze kan downloaden of het Plan alsnog kan hernemen. Na die periode wordt de Inhoud definitief verwijderd.",
+          text: "Zolang een Plan actief is, blijft de Gedenkplek toegankelijk. Na afloop van het Plan zonder verlenging, of na een terugbetaling volgens artikel 5, wordt de Gedenkplek gearchiveerd: zij is dan niet langer publiek toegankelijk, maar de Inhoud blijft nog zes maanden bewaard. In die periode kan de Beheerder de foto’s, video’s en audio downloaden, of kan de Gedenkplek met een Verlenging van minstens drie maanden weer actief gemaakt worden. Na die periode wordt de Inhoud definitief verwijderd.",
         },
         {
           type: "p",
@@ -426,7 +468,7 @@ export const termsNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Op deze Voorwaarden is het Belgisch recht van toepassing. Geschillen worden bij voorkeur in onderling overleg geregeld. Kan geen minnelijke oplossing worden gevonden, dan zijn de rechtbanken bevoegd van het gerechtelijk arrondissement Antwerpen, onverminderd de dwingende bepalingen die een Consument het recht geven zich tot de rechter van zijn woonplaats te wenden. Consumenten kunnen zich ook wenden tot het Europees ODR-platform voor onlinegeschillenbeslechting.",
+          text: "Op deze Voorwaarden is het Belgisch recht van toepassing. Geschillen worden bij voorkeur in onderling overleg geregeld. Kan geen minnelijke oplossing worden gevonden, dan zijn de rechtbanken bevoegd van het gerechtelijk arrondissement Antwerpen, onverminderd de dwingende bepalingen die een Consument het recht geven zich tot de rechter van zijn woonplaats te wenden. Raken een Consument en Remoria er samen niet uit, dan kan de Consument ook terecht bij de Consumentenombudsdienst (consumentenombudsdienst.be).",
         },
       ],
     },
@@ -453,6 +495,19 @@ export const termsNl: LegalDoc = {
         {
           type: "p",
           text: "Remoria factureert de door de Partner in een kalendermaand aangemaakte Gedenkplekken en Verlengingen via een verzamelfactuur, uitgereikt in de eerste dagen van de daaropvolgende maand. Elke factuurregel vermeldt de datum, het subdomein en het gekozen Plan. Facturen zijn betaalbaar binnen de op de factuur vermelde termijn.",
+        },
+      ],
+    },
+    {
+      heading: "A.2bis Startperiode voor nieuwe Partners",
+      blocks: [
+        {
+          type: "p",
+          text: "Remoria kan een nieuwe Partner een startperiode toekennen. Tijdens de startperiode betaalt de Partner geen inkoopprijs voor Gedenkplekken met het Plan Samen verzamelen (4 maanden). Tenzij anders afgesproken duurt de startperiode drie maanden en geldt ze voor hoogstens 30 Gedenkplekken. De einddatum en het maximum zijn zichtbaar in het partnerportaal.",
+        },
+        {
+          type: "p",
+          text: "Langere Plannen worden ook tijdens de startperiode aan de gewone inkoopprijs gefactureerd. De startperiode eindigt op de einddatum, of vroeger als het maximum bereikt is. Daarna gelden de gewone inkoopprijzen voor nieuwe Gedenkplekken. Voor Gedenkplekken die tijdens de startperiode kosteloos werden aangemaakt, wordt achteraf geen inkoopprijs aangerekend. De startperiode verplicht de Partner niet om nadien Gedenkplekken aan te kopen.",
         },
       ],
     },

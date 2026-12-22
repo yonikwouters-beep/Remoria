@@ -6,7 +6,7 @@ export const privacyEn: LegalDoc = {
     "How Remoria handles your personal data: what we process, why, for how long, and the rights you have, written to be clear even without a legal background.",
   title: "Privacy Policy",
   brand: "Remoria",
-  updated: "Last updated on 28 September 2026",
+  updated: "Last updated on 22 December 2026",
   intro:
     "Remoria is built for something deeply personal: the memories of those you hold dear. Handling your data with care is therefore not an afterthought, but a foundation. In this policy you can read which data we process, why, for how long, and which rights you have. We've written it so you can understand it even without a legal background.",
   sections: [
@@ -101,11 +101,48 @@ export const privacyEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "We only share data with service providers we need to make Remoria work, such as our hosting provider, our payment provider, our email sender and the printing company that produces and ships photo books. With each of them we conclude a data processing agreement: they may only process your data on our instructions and for the purpose of providing the service. Beyond that, we only share data when the law requires us to.",
+          text: "We only share data with service providers we need to make Remoria work, or when the law requires us to. Below you can read who they are and what they receive. The GDPR requires us to have a data processing agreement with every provider that processes personal data on our behalf.",
         },
         {
           type: "p",
-          text: "If your memorial runs through a funeral director, they only receive what is needed for their services (such as the status of the memorial), but never the content of conversations between invitees.",
+          text: "These services are needed to run the platform:",
+        },
+        {
+          type: "defs",
+          items: [
+            { term: "Supabase", text: "The database and login: accounts, the details of the memorial, tributes and messages." },
+            { term: "Cloudflare", text: "Storage of photos, videos, audio and the print files of photo books. This website also runs on Cloudflare." },
+            { term: "Hetzner", text: "The server the app runs on. We manage that server through xCloud." },
+            { term: "Resend", text: "Sending emails: your name, your email address and the content of the email. The newsletter and the contact form also run through Resend." },
+            { term: "Backblaze and GitHub", text: "The nightly backup of the database. GitHub creates and encrypts it, Backblaze keeps the encrypted copy. The photo, video and audio files are not part of it." },
+            { term: "Sentry", text: "Error reports, so we can fix problems: what went wrong, on which page and in which browser. We don't send photos or cookies, and we filter out email addresses and access codes." },
+            { term: "Better Stack", text: "Checks whether the platform is reachable. We don't send any user data to it." },
+          ],
+        },
+        {
+          type: "p",
+          text: "These services only receive data if you use them yourself:",
+        },
+        {
+          type: "defs",
+          items: [
+            { term: "Stripe", text: "When you pay: your email address, the amount and your payment details." },
+            { term: "Peecho", text: "When you have a photo book printed: your name, delivery address and email address, and the book itself." },
+            { term: "Replicate", text: "When an administrator uses AI to sharpen, colorize or restore a photo or give it a 3D effect: that one photo." },
+            { term: "Anthropic", text: "When an administrator asks AI to estimate the year of a photo: a reduced copy of that photo, and the years of birth and death of the person who died." },
+            { term: "AnyChat", text: "When you open the Help & support page in the app: technical data such as the page you are on, and what you type in the chat. An AI assistant answers first." },
+            { term: "Google", text: "If you choose to log in with Google." },
+            { term: "Cal.com", text: "When you book a call through our website: what you enter in the calendar." },
+            { term: "Yuki", text: "Our accounting software, for partners only: company and invoicing details." },
+          ],
+        },
+        {
+          type: "p",
+          text: "AI editing never happens by itself. An administrator chooses the photos and starts the edit. We don't send names along with the photo, but the people in it are of course visible. The original is always kept. If you don't want a photo to go to an AI service, simply don't use those features: everything else keeps working.",
+        },
+        {
+          type: "p",
+          text: "If your memorial runs through a funeral home, it sees the details it entered itself, the status and figures of the memorial (such as how many memories there are), and what you share with it: the photos an administrator chooses for the farewell service and the messages you send it. It does not see the other photos, the tributes or the conversations between invitees.",
         },
       ],
     },
@@ -114,7 +151,7 @@ export const privacyEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Where possible, we choose processing within the EEA. Where a service provider processes data outside the EEA, this only happens with appropriate safeguards such as the European Standard Contractual Clauses or an adequacy decision by the European Commission.",
+          text: "We keep the memorials themselves, meaning the database and the photos, videos and audio, in Europe. Several providers in section 7 are American companies, however, including Replicate and Anthropic for AI editing and Resend for emails. They may process data outside the European Economic Area. The GDPR only allows that with appropriate safeguards, such as the European Standard Contractual Clauses or an adequacy decision by the European Commission. If you want to know which safeguard applies to a particular service, ask us at hello@remoria.eu.",
         },
       ],
     },
@@ -124,11 +161,12 @@ export const privacyEn: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Memorial content: for as long as the plan is active. After that, the memorial is archived and the Content is kept for a transitional period, so the administrator can download everything or resume the plan. After that, the Content is permanently deleted. Content never disappears without notice;",
+            "Memorial content: for as long as the plan is active. The memorial is then archived and the Content is kept for another six months. During that time an administrator can download the photos, videos and audio, or the memorial can be extended. After that, the Content is permanently deleted. Content never disappears without notice;",
             "Account data: for as long as your account exists, and afterwards for as long as needed to wind things down;",
             "Invoicing data: seven years, as required by accounting law;",
             "Newsletter data: until you unsubscribe;",
-            "Contact messages: for as long as needed to handle your question.",
+            "Contact messages: for as long as needed to handle your question;",
+            "Database backups: deleted data can remain in them for a short while, until the backup itself is erased.",
           ],
         },
       ],
@@ -160,11 +198,15 @@ export const privacyEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria only uses cookies and similar techniques that are necessary to make the website and the platform work, such as login sessions, your language preference and your cookie choice itself. No consent is required for these necessary cookies. We do not use analytics, advertising or tracking cookies. The website's fonts are served by ourselves, so no data goes to third parties for them.",
+          text: "Remoria only uses cookies and similar techniques that are necessary to make the website and the platform work, such as login sessions, your language preference and your cookie choice itself. No consent is required for these necessary cookies. We do not use analytics or advertising cookies, nor an external statistics service. We do count a few events on the platform ourselves, such as a paid extension or an ordered photo book. The website's fonts are served by ourselves, so no data goes to third parties for them.",
         },
         {
           type: "p",
-          text: "On the contact page you can schedule a call through the Cal.com calendar. Cal.com is an external service that may set its own cookies, so we only load that calendar after you give your consent. You can change your choice at any time via \"Cookie preferences\" at the bottom of every page.",
+          text: "If you arrive through the personal link of a Remoria Creator, a cookie remembers for 60 days who sent you. That way they receive their fee if you buy a memorial. When you pay in the app, or open Help & support there, we load Stripe or AnyChat. These services may set their own cookies.",
+        },
+        {
+          type: "p",
+          text: "On our contact page and on the start period page you can schedule a call through the Cal.com calendar. Cal.com is an external service that may set its own cookies, so we only load that calendar after you give your consent. You can change your choice at any time via \"Cookie preferences\" at the bottom of every page.",
         },
       ],
     },
@@ -209,7 +251,7 @@ export const termsEn: LegalDoc = {
     "The terms and conditions for using Remoria, including special parts for professional partners, consumers, and next of kin and invitees.",
   title: "Terms and Conditions",
   brand: "Remoria",
-  updated: "Last updated on 21 July 2026",
+  updated: "Last updated on 22 December 2026",
   sections: [
     {
       heading: "1. Who we are and what these Terms apply to",
@@ -252,7 +294,7 @@ export const termsEn: LegalDoc = {
             "Partner: a professional customer (e.g. a funeral director) who purchases the Platform and offers it to their own clients (see Part A).",
             "Consumer: a natural person who purchases directly from Remoria outside their commercial, business or professional activity (see Part B).",
             "Content: all data that users post on a Memorial, including photos, videos, audio, texts, tributes and messages.",
-            "Plan: the chosen subscription that determines the duration and features of a Memorial.",
+            "Plan: the chosen package, which determines how long a Memorial stays active and how many AI credits are included. A Plan is not a subscription: it is not renewed automatically.",
             "Renewal: a paid extension of the term of an existing Memorial.",
           ],
         },
@@ -280,7 +322,7 @@ export const termsEn: LegalDoc = {
         },
         {
           type: "p",
-          text: "VAT scheme. Remoria falls under the special exemption scheme for small enterprises (article 56bis of the Belgian VAT Code). No VAT is charged and VAT is not deductible. Upon transition to the normal VAT regime, prices will be increased by operation of law with the applicable VAT.",
+          text: "VAT scheme. Remoria falls under the special exemption scheme for small enterprises (article 56bis of the Belgian VAT Code). So no VAT is charged and there is no VAT to deduct. For Consumers, the price shown is always the total price. If Remoria later moves to the normal VAT regime, a Consumer pays the total price shown at the time of their order, and nothing changes for what has already been paid. For Partners, the applicable VAT is then added to the agreed purchase price.",
         },
       ],
     },
@@ -380,7 +422,7 @@ export const termsEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "For as long as a Plan is active, the Memorial remains accessible. After the Plan expires without renewal, or after a refund under article 5, the Memorial is archived: it is then no longer publicly accessible, but the Content is kept for a reasonable transitional period so the Administrator can download it or still resume the Plan. After that period, the Content is permanently deleted.",
+          text: "For as long as a Plan is active, the Memorial remains accessible. After the Plan expires without renewal, or after a refund under article 5, the Memorial is archived: it is then no longer publicly accessible, but the Content is kept for another six months. During that period the Administrator can download the photos, videos and audio, or the Memorial can be made active again with a Renewal of at least three months. After that period, the Content is permanently deleted.",
         },
         {
           type: "p",
@@ -424,7 +466,7 @@ export const termsEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "These Terms are governed by Belgian law. Disputes are preferably settled by mutual agreement. If no amicable solution can be found, the courts of the judicial district of Antwerp have jurisdiction, without prejudice to the mandatory provisions that give a Consumer the right to bring the matter before the court of their place of residence. Consumers can also turn to the European ODR platform for online dispute resolution.",
+          text: "These Terms are governed by Belgian law. Disputes are preferably settled by mutual agreement. If no amicable solution can be found, the courts of the judicial district of Antwerp have jurisdiction, without prejudice to the mandatory provisions that give a Consumer the right to bring the matter before the court of their place of residence. If a Consumer and Remoria cannot find a solution together, the Consumer can also turn to the Belgian Consumer Mediation Service (consumerombudsman.be).",
         },
       ],
     },
@@ -451,6 +493,19 @@ export const termsEn: LegalDoc = {
         {
           type: "p",
           text: "Remoria invoices the Memorials and Renewals created by the Partner in a calendar month via a consolidated invoice, issued in the first days of the following month. Each invoice line states the date, the subdomain and the chosen Plan. Invoices are payable within the term stated on the invoice.",
+        },
+      ],
+    },
+    {
+      heading: "A.2bis Start period for new Partners",
+      blocks: [
+        {
+          type: "p",
+          text: "Remoria can grant a new Partner a start period. During the start period the Partner pays no purchase price for Memorials with the Gather together Plan (4 months). Unless agreed otherwise, the start period lasts three months and covers no more than 30 Memorials. The end date and the maximum are shown in the partner portal.",
+        },
+        {
+          type: "p",
+          text: "Longer Plans are invoiced at the regular purchase price, also during the start period. The start period ends on the end date, or earlier if the maximum has been reached. After that, the regular purchase prices apply to new Memorials. No purchase price is charged afterwards for Memorials created at no cost during the start period. The start period does not oblige the Partner to purchase Memorials afterwards.",
         },
       ],
     },
