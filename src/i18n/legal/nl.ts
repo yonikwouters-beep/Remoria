@@ -165,6 +165,7 @@ export const privacyNl: LegalDoc = {
           type: "ul",
           items: [
             "Inhoud van een gedenkplek: zolang het plan actief is. Daarna wordt de gedenkplek gearchiveerd en blijft de Inhoud nog zes maanden bewaard. In die tijd kan een beheerder de foto’s, video’s en audio downloaden, of kan de gedenkplek verlengd worden. Daarna wordt de Inhoud definitief verwijderd. Inhoud verdwijnt nooit onaangekondigd;",
+            "Een foto, video, geluidsopname of document dat je zelf verwijdert: meteen niet meer zichtbaar op de gedenkplek. We bewaren het bestand nog 30 dagen, zodat het teruggezet kan worden. Daarna wissen we het definitief, bij de eerstvolgende dagelijkse opruiming. Wie het rechtstreekse internetadres van het bestand al had, kan het tot dan nog openen. Een beheerder kan een bestand ook meteen definitief verwijderen.",
             "Accountgegevens: zolang je account bestaat, en daarna zo lang als nodig voor de afwikkeling;",
             "Factuurgegevens: zeven jaar, zoals de boekhoudwetgeving vereist;",
             "Nieuwsbriefgegevens: tot je je uitschrijft;",

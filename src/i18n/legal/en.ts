@@ -162,6 +162,7 @@ export const privacyEn: LegalDoc = {
           type: "ul",
           items: [
             "Memorial content: for as long as the plan is active. The memorial is then archived and the Content is kept for another six months. During that time an administrator can download the photos, videos and audio, or the memorial can be extended. After that, the Content is permanently deleted. Content never disappears without notice;",
+            "A photo, video, audio recording or document that you delete yourself: it immediately stops being visible in the memorial. We keep the file for another 30 days so it can be restored. After that we erase it permanently during the next daily cleanup. Anyone who already had the direct internet address of the file can still open it until then. An administrator can also permanently delete a file right away.",
             "Account data: for as long as your account exists, and afterwards for as long as needed to wind things down;",
             "Invoicing data: seven years, as required by accounting law;",
             "Newsletter data: until you unsubscribe;",

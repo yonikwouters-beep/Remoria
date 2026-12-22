@@ -162,6 +162,7 @@ export const privacyFr: LegalDoc = {
           type: "ul",
           items: [
             "Contenu d'un espace du souvenir : tant que le plan est actif. Ensuite, l’espace du souvenir est archivé et le Contenu est encore conservé pendant six mois. Pendant cette période, un administrateur peut télécharger les photos, vidéos et fichiers audio, ou l'espace peut être prolongé. Le Contenu est ensuite définitivement supprimé. Le Contenu ne disparaît jamais sans préavis ;",
+            "Une photo, une vidéo, un enregistrement audio ou un document que vous supprimez vous-même : il n’est immédiatement plus visible dans l’espace du souvenir. Nous conservons encore le fichier pendant 30 jours, afin qu’il puisse être rétabli. Ensuite, nous l’effaçons définitivement lors du nettoyage quotidien suivant. Une personne qui possédait déjà l’adresse internet directe du fichier peut encore l’ouvrir jusque-là. Un administrateur peut aussi supprimer un fichier définitivement tout de suite.",
             "Données de compte : tant que votre compte existe, puis aussi longtemps que nécessaire à la clôture ;",
             "Données de facturation : sept ans, comme l'exige la législation comptable ;",
             "Données de la newsletter : jusqu'à ce que vous vous désinscriviez ;",
