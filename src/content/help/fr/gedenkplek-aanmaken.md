@@ -5,7 +5,7 @@ title: Créer vous-même un espace du souvenir
 description: Comment créer vous-même un espace du souvenir sur remoria.eu, les informations nécessaires et le prix des formules.
 category: aan-de-slag
 order: 3
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Comment créer moi-même un espace du souvenir ?
@@ -30,7 +30,7 @@ L'adresse web est l'adresse personnelle de l'espace du souvenir, par exemple `no
 
 ## Combien coûte un espace du souvenir ?
 
-Il existe trois formules, chacune avec une durée différente. Tous les prix sont TVA comprise :
+Il existe trois formules, chacune avec une durée différente. Le prix affiché est le prix que vous payez, sans supplément :
 
 - **Recueillir ensemble** : 85 €, 4 mois en ligne. La période idéale pour rassembler ensemble photos, vidéos et histoires.
 - **Commémorer ensemble** : 129 €, 1 an en ligne. Prenez le temps de revenir ensemble sur les souvenirs rassemblés.

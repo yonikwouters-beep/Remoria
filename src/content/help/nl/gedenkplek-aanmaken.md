@@ -4,7 +4,7 @@ title: Zelf een gedenkplek aanmaken
 description: Zo maak je zelf een gedenkplek aan op remoria.eu, welke gegevens je nodig hebt en wat de plannen kosten.
 category: aan-de-slag
 order: 3
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Hoe maak ik zelf een gedenkplek aan?
@@ -29,7 +29,7 @@ Het webadres is het persoonlijke adres van de gedenkplek, bijvoorbeeld `naam.rem
 
 ## Hoeveel kost een gedenkplek?
 
-Er zijn drie plannen, met elk een andere looptijd. Alle prijzen zijn inclusief btw:
+Er zijn drie plannen, met elk een andere looptijd. De prijs die je ziet, is wat je betaalt. Er komt niets bij:
 
 - **Samen verzamelen**: € 85, 4 maanden online. De ideale periode om samen foto's, video's en verhalen te verzamelen.
 - **Samen herdenken**: € 129, 1 jaar online. Neem rustig de tijd om samen terug te kijken op de verzamelde herinneringen.

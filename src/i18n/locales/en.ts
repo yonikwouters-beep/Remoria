@@ -105,7 +105,8 @@ export const en = {
 
   trust: {
     belgian: 'Belgian company',
-    europe: 'Photos and data stored in Europe',
+    europe: 'Memorials stored in Europe',
+    link: 'Which service receives what?',
   },
   hero: {
     heading: 'A place where memories come together',
@@ -359,7 +360,7 @@ export const en = {
       { credits: '1000', price: '€35', per: '€0.035 per credit' },
     ],
     packsBest: 'Best value',
-    packsNote: 'Prices incl. VAT. You top up in the settings of the memorial.',
+    packsNote: 'The price you see is the price you pay. You top up in the settings of the memorial.',
   },
 
   prijzen: {
@@ -454,7 +455,7 @@ export const en = {
         {
           question: 'What happens when the plan expires?',
           answer:
-            'The memorial is first archived: it is no longer visible, but all photos and stories remain safely stored for 6 months. During that period you can download everything or renew the plan. Memories are never simply deleted at Remoria.',
+            'The memorial is first archived: it is no longer visible, but all photos and stories remain safely stored for 6 months. During that period the administrator can download all photos, videos and audio, or you can still extend (from 3 months). Everything is then back, including the tributes and the chat. If nobody extends, we delete everything after those 6 months. You get emails about this in good time.',
         },
         {
           question: 'Do family and friends also have to pay?',
@@ -469,7 +470,7 @@ export const en = {
         {
           question: 'How does the 14-day guarantee work?',
           answer:
-            'If you are not satisfied within 14 days of creating the memorial, you get your money back, no hassle. Your photos and stories remain downloadable for a while after, so you never lose anything.',
+            'If you are not satisfied within 14 days of creating the memorial, you get your money back, no hassle. You can still download your photos, videos and audio for a while after, so nothing is lost.',
         },
         {
           question: 'Is the photo book included in the price?',
@@ -724,7 +725,7 @@ export const en = {
         {
           question: 'Will I lose my photos when the plan expires?',
           answer:
-            'No. After expiry the memorial is archived, but everything remains safely stored for 6 more months. During that period you can download everything or renew the plan. Nothing ever disappears without you knowing.',
+            'No. After expiry the memorial is archived and everything remains safely stored for 6 more months. During that period the administrator can download all photos, videos and audio, or you can extend: the tributes and the chat are then back too. Nothing ever disappears without you knowing.',
         },
         {
           question: 'Is it too early (or too late) to create a memorial?',

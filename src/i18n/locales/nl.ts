@@ -105,7 +105,8 @@ export const nl = {
 
   trust: {
     belgian: 'Belgisch bedrijf',
-    europe: "Foto's en gegevens bewaard in Europa",
+    europe: 'Gedenkplekken bewaard in Europa',
+    link: 'Welke dienst krijgt wat?',
   },
   hero: {
     heading: 'Een plek waar herinneringen samenkomen',
@@ -359,7 +360,7 @@ export const nl = {
       { credits: '1000', price: '€35', per: '€0,035 per credit' },
     ],
     packsBest: 'Voordeligst',
-    packsNote: 'Prijzen incl. btw. Aanvullen doe je in de instellingen van de gedenkplek.',
+    packsNote: 'De prijs die je ziet, is wat je betaalt. Aanvullen doe je in de instellingen van de gedenkplek.',
   },
 
   prijzen: {
@@ -454,7 +455,7 @@ export const nl = {
         {
           question: 'Wat gebeurt er als het plan afloopt?',
           answer:
-            "De gedenkplek wordt eerst gearchiveerd: ze is dan niet meer zichtbaar, maar alle foto's en verhalen blijven 6 maanden lang veilig bewaard. In die periode kun je alles downloaden of het plan alsnog verlengen. Herinneringen worden bij Remoria nooit zomaar verwijderd.",
+            "De gedenkplek wordt eerst gearchiveerd: ze is dan niet meer zichtbaar, maar alle foto's en verhalen blijven 6 maanden lang veilig bewaard. In die periode kan de beheerder alle foto's, video's en audio downloaden, of kun je alsnog verlengen (vanaf 3 maanden). Dan is alles er weer, ook de eerbetonen en de chat. Verlengt niemand, dan wissen we alles na die 6 maanden. Je krijgt daar op tijd mails over.",
         },
         {
           question: 'Betalen familie en vrienden ook?',
@@ -469,7 +470,7 @@ export const nl = {
         {
           question: 'Hoe werkt de 14-dagen-garantie?',
           answer:
-            "Ben je binnen 14 dagen na het aanmaken van de gedenkplek niet tevreden, dan krijg je je aankoop terug, zonder gedoe. Je foto's en verhalen blijven daarna nog even downloadbaar, zodat je nooit iets kwijtraakt.",
+            "Ben je binnen 14 dagen na het aanmaken van de gedenkplek niet tevreden, dan krijg je je aankoop terug, zonder gedoe. Je foto's, video's en audio kun je daarna nog even downloaden, zodat je die niet kwijtraakt.",
         },
         {
           question: 'Is het fotoboek inbegrepen in de prijs?',
@@ -724,7 +725,7 @@ export const nl = {
         {
           question: "Ben ik mijn foto's kwijt als het plan afloopt?",
           answer:
-            'Nee. Na afloop wordt de gedenkplek gearchiveerd, maar alles blijft nog 6 maanden veilig bewaard. Je kunt in die periode alles downloaden of het plan verlengen. Er verdwijnt nooit iets zonder dat je het weet.',
+            'Nee. Na afloop wordt de gedenkplek gearchiveerd en blijft alles nog 6 maanden veilig bewaard. In die periode kan de beheerder alle foto’s, video’s en audio downloaden, of kun je verlengen: dan zijn ook de eerbetonen en de chat er weer. Er verdwijnt nooit iets zonder dat je het weet.',
         },
         {
           question: 'Is het te vroeg (of te laat) om een gedenkplek te maken?',

@@ -60,4 +60,4 @@ Plus de crédits ? Allez dans les **Paramètres** de l'espace du souvenir et cho
 - 500 crédits : 20 €
 - 1000 crédits : 35 €
 
-Prix TVA comprise. Les crédits ajoutés restent valables tant que l'espace du souvenir est en ligne.
+Le prix affiché est le prix que vous payez. Les crédits ajoutés restent valables tant que l'espace du souvenir est en ligne.

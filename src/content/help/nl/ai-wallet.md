@@ -60,4 +60,4 @@ Zijn je credits op? Ga naar **Instellingen** van de gedenkplek en kies **Credits
 - 500 credits: € 20
 - 1000 credits: € 35
 
-Prijzen zijn inclusief btw. Bijgeboekte credits blijven geldig zolang de gedenkplek online staat.
+De prijs die je ziet, is wat je betaalt. Bijgeboekte credits blijven geldig zolang de gedenkplek online staat.

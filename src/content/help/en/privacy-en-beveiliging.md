@@ -5,7 +5,7 @@ title: Privacy and security
 description: Who can see your memorial, what happens to photos and data, and how secure payments are.
 category: account-en-privacy
 order: 2
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Who can see my memorial?
@@ -15,6 +15,12 @@ Memorials are private. Only people approved by the manager can view and contribu
 ## What happens to the photos and data?
 
 Memories are kept as long as the memorial is online. If the period ends without an extension, the memorial goes offline and the data is permanently deleted after six months, in line with privacy law (GDPR).
+
+We keep your memorial in Europe. If an administrator has a photo improved or dated by AI, that photo goes to an American AI service. That never happens by itself. Our [privacy policy](https://www.remoria.eu/en/privacy) explains which services we use and what they receive.
+
+## What does the funeral home see?
+
+If a funeral home created the memorial for you, it only sees the photos you share with it for the farewell service, and the messages you send it. The other photos, the tributes and the chat stay with the family.
 
 ## Is my payment secure?
 

@@ -106,7 +106,8 @@ export const fr = {
 
   trust: {
     belgian: 'Entreprise belge',
-    europe: 'Photos et données conservées en Europe',
+    europe: 'Espaces du souvenir conservés en Europe',
+    link: 'Quel service reçoit quoi ?',
   },
   hero: {
     heading: 'Un endroit où les souvenirs se rejoignent',
@@ -353,7 +354,7 @@ export const fr = {
       { credits: '1000', price: '35 €', per: '0,035 € par crédit' },
     ],
     packsBest: 'Le plus avantageux',
-    packsNote: 'Prix TVA incluse. La recharge se fait dans les paramètres de l’espace du souvenir.',
+    packsNote: 'Le prix affiché est le prix que vous payez. La recharge se fait dans les paramètres de l’espace du souvenir.',
   },
 
   prijzen: {
@@ -448,7 +449,7 @@ export const fr = {
         {
           question: 'Que se passe-t-il lorsque le plan expire ?',
           answer:
-            "L'espace du souvenir est d'abord archivé : il n'est plus visible, mais toutes les photos et histoires restent conservées en sécurité pendant 6 mois. Durant cette période, tu peux tout télécharger ou renouveler le plan. Les souvenirs ne sont jamais simplement supprimés chez Remoria.",
+            "L'espace du souvenir est d'abord archivé : il n'est plus visible, mais toutes les photos et histoires restent conservées en sécurité pendant 6 mois. Pendant cette période, le gestionnaire peut télécharger toutes les photos, vidéos et fichiers audio, ou vous pouvez encore prolonger (à partir de 3 mois). Tout est alors de nouveau là, y compris les hommages et le chat. Si personne ne prolonge, nous effaçons tout après ces 6 mois. Vous recevez des e-mails à temps.",
         },
         {
           question: 'La famille et les amis doivent-ils aussi payer ?',
@@ -463,7 +464,7 @@ export const fr = {
         {
           question: 'Comment fonctionne la garantie 14 jours ?',
           answer:
-            "Si tu n'es pas satisfait dans les 14 jours suivant la création de l'espace du souvenir, tu es remboursé, sans tracas. Tes photos et histoires restent téléchargeables quelque temps après, afin que tu ne perdes jamais rien.",
+            "Si tu n'es pas satisfait dans les 14 jours suivant la création de l'espace du souvenir, tu es remboursé, sans tracas. Vous pouvez encore télécharger vos photos, vidéos et fichiers audio quelque temps après, pour ne pas les perdre.",
         },
         {
           question: 'Le livre photo est-il inclus dans le prix ?',
@@ -718,7 +719,7 @@ export const fr = {
         {
           question: 'Est-ce que je perds mes photos quand le plan expire ?',
           answer:
-            "Non. À l'expiration, l'espace du souvenir est archivé, mais tout reste conservé en sécurité pendant encore 6 mois. Pendant cette période, tu peux tout télécharger ou prolonger le plan. Rien ne disparaît jamais sans que tu le saches.",
+            "Non. À l'expiration, l'espace du souvenir est archivé et tout reste conservé en sécurité pendant encore 6 mois. Pendant cette période, le gestionnaire peut télécharger toutes les photos, vidéos et fichiers audio, ou vous pouvez prolonger : les hommages et le chat sont alors de nouveau là aussi. Rien ne disparaît jamais sans que vous le sachiez.",
         },
         {
           question: 'Est-ce trop tôt (ou trop tard) pour créer un espace du souvenir ?',

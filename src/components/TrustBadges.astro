@@ -4,8 +4,11 @@
  * Belgisch bedrijf (KBO 0774.952.893) en opslag in Europa (databank in Parijs,
  * foto's bij Cloudflare R2 met locatie West-Europa). Niet "in de EU": R2 zonder
  * EU-jurisdictie garandeert dat juridisch niet.
+ * Het gaat over waar de gedenkplekken bewaard worden, niet over elke verwerking:
+ * AI-bewerkingen, e-mails en foutmeldingen lopen via Amerikaanse bedrijven. Daarom
+ * de link naar de privacyverklaring, waar elke dienst met naam staat.
  */
-import { getLocale, t } from '../i18n/utils';
+import { getLocale, localizePath, t } from '../i18n/utils';
 
 export interface Props {
   /** Licht op een donkere achtergrond (pilootpagina). */
@@ -25,6 +28,7 @@ const locale = getLocale(Astro.currentLocale);
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
     {t(locale, 'trust.europe')}
   </li>
+  <li class="trust__more"><a href={localizePath(locale, '/privacy')}>{t(locale, 'trust.link')}</a></li>
 </ul>
 
 <style>
@@ -64,5 +68,20 @@ const locale = getLocale(Astro.currentLocale);
 
   .trust--light svg {
     color: #E8CD95;
+  }
+
+  .trust li.trust__more {
+    background: none;
+    padding-inline: 4px;
+    font-weight: 600;
+  }
+
+  .trust__more a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .trust__more a:hover {
+    text-decoration-thickness: 2px;
   }
 </style>

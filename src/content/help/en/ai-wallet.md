@@ -60,4 +60,4 @@ Out of credits? Go to the memorial's **Settings** and choose **Add credits**:
 - 500 credits: €20
 - 1000 credits: €35
 
-Prices include VAT. Added credits stay valid as long as the memorial is online.
+The price you see is the price you pay. Added credits stay valid as long as the memorial is online.

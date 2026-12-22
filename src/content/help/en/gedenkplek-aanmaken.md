@@ -5,7 +5,7 @@ title: Creating a memorial yourself
 description: How to create a memorial yourself on remoria.eu, what details you need and what the plans cost.
 category: aan-de-slag
 order: 3
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## How do I create a memorial myself?
@@ -30,7 +30,7 @@ The web address is the memorial's personal address, for example `name.remoria.eu
 
 ## What does a memorial cost?
 
-There are three plans, each with a different period. All prices include VAT:
+There are three plans, each with a different period. The price you see is the price you pay. Nothing is added:
 
 - **Gather together**: €85, online for 4 months. The ideal time to gather photos, videos and stories together.
 - **Remember together**: €129, online for 1 year. Take the time to look back together on the memories you've gathered.
