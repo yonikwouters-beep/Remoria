@@ -5,12 +5,12 @@ title: Les bases du portail Remoria
 description: "Pour les entreprises de pompes funèbres : ce qu'est le portail partenaire, comment se connecter et où trouver quoi."
 category: uitvaartondernemers
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Qu'est-ce que le portail partenaire ?
 
-Dans le portail Remoria, votre entreprise de pompes funèbres crée et gère les espaces du souvenir des familles que vous accompagnez. Depuis un seul environnement, vous créez de nouveaux espaces, suivez les existants, invitez vos collaborateurs et gardez une vue d'ensemble. Vous aidez ainsi les familles de façon professionnelle à mettre en place un espace du souvenir.
+Dans le portail Remoria, votre entreprise de pompes funèbres crée et gère les espaces du souvenir des familles que vous accompagnez. Depuis un seul environnement, vous créez de nouveaux espaces, suivez les existants, invitez vos collègues et gardez une vue d'ensemble. Vous aidez ainsi les familles de façon professionnelle à mettre en place un espace du souvenir.
 
 ## Comment créer un espace du souvenir pour une famille ?
 
@@ -31,7 +31,7 @@ L'**Aperçu** montre d'un coup d'œil vos espaces du souvenir actifs, l'activit�
 - **Aperçu** : votre tableau de bord.
 - **Espaces du souvenir** : tous les espaces du souvenir que vous gérez. Créer, consulter et prolonger.
 - **Messages** : vos conversations avec les familles.
-- **Collaborateurs** : inviter des collègues et gérer leurs droits.
+- **Équipe** : inviter des collègues et gérer leurs droits.
 - **Statistiques** : chiffres d'utilisation (visibles selon votre rôle).
 - **Aide & support** : les articles d'aide et l'assistant.
 

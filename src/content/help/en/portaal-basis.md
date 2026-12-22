@@ -5,7 +5,7 @@ title: Remoria portal basics
 description: "For funeral homes: what the partner portal is, how to log in and where to find everything."
 category: uitvaartondernemers
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## What is the partner portal?
@@ -31,7 +31,7 @@ On the left of the screen (or at the bottom on a phone) you'll find:
 - **Overview**: your dashboard.
 - **Memorials**: all memorials you manage. Create, view and extend.
 - **Messages**: your conversations with families.
-- **Team members**: invite colleagues and manage their permissions.
+- **Team**: invite colleagues and manage their permissions.
 - **Statistics**: usage figures (visible depending on your role).
 - **Help & support**: the help articles and the assistant.
 

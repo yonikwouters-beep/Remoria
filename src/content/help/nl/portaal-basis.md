@@ -4,12 +4,12 @@ title: De basis van het Remoria-portaal
 description: "Voor uitvaartondernemingen: wat het partnerportaal is, hoe je inlogt en wat je waar vindt."
 category: uitvaartondernemers
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Wat is het partnerportaal?
 
-In het Remoria-portaal maak en beheer je als uitvaartonderneming de gedenkplekken voor de families die je begeleidt. Vanuit één omgeving maak je nieuwe gedenkplekken aan, volg je bestaande op, nodig je medewerkers uit en houd je het overzicht. Zo ondersteun je nabestaanden professioneel bij het opzetten van een gedenkplek.
+In het Remoria-portaal maak en beheer je als uitvaartonderneming de gedenkplekken voor de families die je begeleidt. Vanuit één omgeving maak je nieuwe gedenkplekken aan, volg je bestaande op, nodig je collega's uit en houd je het overzicht. Zo ondersteun je nabestaanden professioneel bij het opzetten van een gedenkplek.
 
 ## Hoe maak ik een gedenkplek aan voor een familie?
 
@@ -30,7 +30,7 @@ Links op het scherm (of onderaan op je telefoon) vind je:
 - **Overzicht**: je dashboard.
 - **Gedenkplekken**: alle gedenkplekken die je beheert. Aanmaken, bekijken en verlengen.
 - **Berichten**: je gesprekken met families.
-- **Medewerkers**: collega's uitnodigen en hun rechten beheren.
+- **Team**: collega's uitnodigen en hun rechten beheren.
 - **Statistieken**: gebruikscijfers (zichtbaar afhankelijk van je rol).
 - **Help & support**: de help-artikels en de assistent.
 

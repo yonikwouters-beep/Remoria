@@ -4,12 +4,12 @@ title: Berichten met families
 description: "Voor uitvaartondernemingen: rechtstreeks berichten en foto's uitwisselen met de beheerders van een gedenkplek."
 category: contact-met-families
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Wie ziet het gesprek?
 
-Alleen de **beheerders van de gedenkplek** en **jouw uitvaartonderneming**. Gasten en andere leden van de gedenkplek zien dit gesprek nooit. In je team kunnen de portaalbeheerder, managers en medewerkers berichten schrijven. Wie alleen leesrechten heeft, kan meelezen maar niet schrijven.
+Alleen de **beheerders van de gedenkplek** en **jouw uitvaartonderneming**. Gasten en andere leden van de gedenkplek zien dit gesprek nooit. In je team kunnen de eigenaar, managers en medewerkers berichten schrijven. Wie alleen leesrechten heeft, kan meelezen maar niet schrijven.
 
 ## Je inbox
 
@@ -38,4 +38,4 @@ Is een gesprek afgehandeld, kies dan **Verbergen**. Met **Gelezen verbergen** ru
 
 ## Berichten aan- of uitzetten
 
-Ga naar **Instellingen → Berichten met families**. Staat het uit, dan zien families deze functie niet; oude gesprekken kun je nog wel lezen. Alleen de portaalbeheerder of een manager kan dit wijzigen. Standaard staat het aan.
+Ga naar **Instellingen → Berichten met families**. Staat het uit, dan zien families deze functie niet; oude gesprekken kun je nog wel lezen. Alleen de eigenaar of een manager kan dit wijzigen. Standaard staat het aan.

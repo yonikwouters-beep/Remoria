@@ -5,12 +5,12 @@ title: Messages avec les familles
 description: "Pour les entreprises de pompes funèbres : échanger directement des messages et des photos avec les gestionnaires d'un espace du souvenir."
 category: contact-met-families
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Qui voit la conversation ?
 
-Uniquement les **gestionnaires de l'espace du souvenir** et **votre entreprise de pompes funèbres**. Les invités et les autres membres de l'espace ne voient jamais cette conversation. Dans votre équipe, l'administrateur du portail, les managers et les collaborateurs peuvent écrire. Les personnes qui ont seulement un droit de lecture peuvent lire, mais pas écrire.
+Uniquement les **gestionnaires de l'espace du souvenir** et **votre entreprise de pompes funèbres**. Les invités et les autres membres de l'espace ne voient jamais cette conversation. Dans votre équipe, le propriétaire, les managers et les collaborateurs peuvent écrire. Les personnes qui ont seulement un droit de lecture peuvent lire, mais pas écrire.
 
 ## Votre boîte de réception
 
@@ -39,4 +39,4 @@ Une conversation est terminée ? Choisissez **Masquer**. Avec **Masquer les lues
 
 ## Activer ou désactiver les messages
 
-Allez dans **Paramètres → Messages avec les familles**. Si c'est désactivé, les familles ne voient pas cette fonction ; vous pouvez encore lire les anciennes conversations. Seul l'administrateur du portail ou un manager peut modifier ce réglage. Par défaut, c'est activé.
+Allez dans **Paramètres → Messages avec les familles**. Si c'est désactivé, les familles ne voient pas cette fonction ; vous pouvez encore lire les anciennes conversations. Seul le propriétaire ou un manager peut modifier ce réglage. Par défaut, c'est activé.

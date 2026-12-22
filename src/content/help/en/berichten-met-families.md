@@ -5,12 +5,12 @@ title: Messages with families
 description: "For funeral homes: exchange messages and photos directly with the managers of a memorial."
 category: contact-met-families
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Who can see the conversation?
 
-Only the **managers of the memorial** and **your funeral home**. Guests and other members of the memorial never see this conversation. In your team, the portal administrator, managers and staff members can write. People with view-only access can read along but not write.
+Only the **managers of the memorial** and **your funeral home**. Guests and other members of the memorial never see this conversation. In your team, the owner, managers and staff members can write. People with read-only access can read along but not write.
 
 ## Your inbox
 
@@ -39,4 +39,4 @@ Conversation finished? Choose **Hide**. With **Hide read** you tidy away all rea
 
 ## Turning messages on or off
 
-Go to **Settings → Messages with families**. When it's off, families don't see this feature; you can still read old conversations. Only the portal administrator or a manager can change this setting. It's on by default.
+Go to **Settings → Messages with families**. When it's off, families don't see this feature; you can still read old conversations. Only the owner or a manager can change this setting. It's on by default.
