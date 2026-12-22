@@ -172,7 +172,7 @@ export const en = {
         'Fixed purchase price, fixed profit per plan',
         'Everything managed from one dashboard',
       ],
-      cta: 'More for funeral organisations',
+      cta: 'More for funeral organizations',
       imageAlt: 'Remoria partner dashboard',
     },
   },
@@ -212,7 +212,7 @@ export const en = {
       tabHome: 'Home',
       tabMedia: 'Media',
       tabTributes: 'Tributes',
-      tabChat: 'Community Chat',
+      tabChat: 'Chat',
       tabBook: 'Photo book',
     },
     dashboard: {
@@ -234,7 +234,7 @@ export const en = {
       stat1Label: 'Memorials',
       stat1LabelFull: 'Active memorials',
       stat2Num: '812',
-      stat2Label: 'Community members',
+      stat2Label: 'Participants',
       stat3Num: '946',
       stat3Label: 'Memories',
       stat3LabelFull: 'Shared memories',
@@ -337,7 +337,7 @@ export const en = {
     body: 'Every memorial has its own AI wallet. With your credits you make photos sharper, colorize black-and-white photos, restore damaged prints or turn them into a 3D image.',
     tools: [
       { title: 'Make sharper', cost: '1 credit per photo', text: 'More detail on screen and in the photo book, even for old or small photos.' },
-      { title: 'Colorize', cost: '1 credit per photo', text: 'Black-and-white and sepia photos get their colour back. Colour photos are skipped and not charged.' },
+      { title: 'Colorize', cost: '1 credit per photo', text: 'Black-and-white and sepia photos get their color back. Color photos are skipped and not charged.' },
       { title: 'Restore', cost: '2 credits per photo', text: 'Remove scratches, stains and fading from old prints.' },
       { title: '3D effect', cost: '3 credits per photo', text: 'A moving depth view of the photo, as if you could step into it for a moment.' },
     ],
@@ -347,7 +347,7 @@ export const en = {
       unit: 'credits',
     },
     plans: [
-      { name: 'Gather together', credits: 25, example: 'To try it out, e.g. colourise 25 photos.' },
+      { name: 'Gather together', credits: 25, example: 'To try it out, e.g. colorize 25 photos.' },
       { name: 'Remember together', credits: 500, example: 'E.g. sharpen 500 photos or restore 250 old prints.' },
       { name: 'Preserve together', credits: 1000, example: 'E.g. sharpen 1000 photos or restore 500 old prints.' },
     ],
@@ -436,7 +436,7 @@ export const en = {
           desc: 'Invite family, friends and acquaintances and gather photos, videos and audio together in one safe place.',
         },
         {
-          title: 'Community chat',
+          title: 'Private chat',
           desc: 'Stay in touch, share stories and find comfort together in the private chat.',
         },
         {
@@ -465,7 +465,7 @@ export const en = {
         {
           question: 'Is there a difference in features between plans?',
           answer:
-            'No, every plan includes everything: the Media collection, the Community chat, the tributes and the ability to compile a photo book. The difference is how long the memorial remains active and how many AI credits come with it: 25 to try, 500 with Remember together and 1000 with Preserve together.',
+            'No, every plan includes everything: the memories, the chat, the tributes and the ability to compile a photo book. The difference is how long the memorial remains active and how many AI credits come with it: 25 to try, 500 with Remember together and 1000 with Preserve together.',
         },
         {
           question: 'How does the 14-day guarantee work?',
@@ -480,7 +480,7 @@ export const en = {
         {
           question: 'Can only the purchaser extend?',
           answer:
-            'No, and that is intentional: anyone with access can contribute to an extension. This way the memorial does not depend on one person, but is carried forward by the whole community.',
+            'No, and that is intentional: anyone with access can contribute to an extension. This way the memorial does not depend on one person, but is carried by everyone together.',
         },
         {
           question: 'Is this a subscription that renews automatically?',
@@ -533,7 +533,7 @@ export const en = {
         },
         {
           title: 'Share, connect and remember',
-          text: 'Once your people have joined, everyone can upload their own photos, videos or audio clips. Through the Community chat or by posting a tribute, conversations begin and stories emerge that you may never have heard before.',
+          text: 'Once your people have joined, everyone can upload their own photos, videos or audio clips. Through the private chat or by posting a tribute, conversations begin and stories emerge that you may never have heard before.',
         },
       ],
     },
@@ -549,7 +549,7 @@ export const en = {
         points: [
           'Everyone you invite can contribute',
           'Videos and voice recordings too',
-          'Clearly organised into albums',
+          'Clearly organized into albums',
         ],
         mock: {
           url: 'app.remoria.eu',
@@ -564,15 +564,15 @@ export const en = {
         },
       },
       chat: {
-        chip: 'Community chat',
+        chip: 'Private chat',
         headline: 'Stories that would never have been told',
-        body: 'In the private chat, family, friends and former colleagues bring memories back together. The colleague from the workshop, the neighbour from years ago: everyone knows a side you had not heard. And every story draws out the next.',
+        body: 'In the private chat, family, friends and former colleagues bring memories back together. The colleague from the workshop, the neighbor from years ago: everyone knows a side you had not heard. And every story draws out the next.',
         points: [
           'Fully private: only who you invite',
           'Simple enough for every age',
         ],
         mock: {
-          title: 'Community Chat',
+          title: 'Private chat',
           sub: '24 participants',
           pinName: '📌 An Calleem',
           pinText:
@@ -622,7 +622,7 @@ export const en = {
               name: 'Denise Peeters',
               date: '19 July',
               quote:
-                '"We could not have wished for a better neighbour. Always a helping hand and a chat over the hedge. The street is quieter without you, Vincent."',
+                '"We could not have wished for a better neighbor. Always a helping hand and a chat over the hedge. The street is quieter without you, Vincent."',
               likes: '12',
             },
           ],
@@ -639,7 +639,7 @@ export const en = {
             text: 'that tell the story best',
           },
           {
-            title: 'Personalise',
+            title: 'Personalize',
             text: 'the cover, title and layout',
           },
           {
@@ -720,7 +720,7 @@ export const en = {
         {
           question: 'Do I keep control over what is posted?',
           answer:
-            'Yes. As administrator you decide who gets access, and you can organise or remove contributions if something is not appropriate. In practice this is rarely needed, but control stays with you.',
+            'Yes. As administrator you decide who gets access, and you can organize or remove contributions if something is not appropriate. In practice this is rarely needed, but control stays with you.',
         },
         {
           question: 'Will I lose my photos when the plan expires?',
@@ -807,7 +807,7 @@ export const en = {
         },
       ],
       startLabel: 'Start period',
-      startText: 'New as a partner? For the first three months, Samen verzamelen costs your funeral home nothing, for up to 30 families. After that, the standard rate applies.',
+      startText: 'New as a partner? For the first three months, Gather together costs your funeral home nothing, for up to 30 families. After that, the standard rate applies.',
       linkBefore: 'Curious about the specific partner terms? ',
       linkCta: 'Schedule a no-obligation introduction →',
     },
@@ -820,7 +820,7 @@ export const en = {
           desc: 'One central place for photos, videos and audio, including footage the family has never seen before.',
         },
         {
-          title: 'A private community',
+          title: 'A private circle',
           desc: 'Through chat and the condolence register, family and friends grieve together in a safe environment.',
         },
         {
@@ -935,7 +935,7 @@ export const en = {
       cards: [
         {
           title: 'Accessible to everyone',
-          desc: 'The most beautiful memories come from unexpected people: the old travel companion, the colleague, the neighbour. Remoria makes contributing so simple that no one feels a barrier, from your mother to the friend who knew your loved one forty years ago.',
+          desc: 'The most beautiful memories come from unexpected people: the old travel companion, the colleague, the neighbor. Remoria makes contributing so simple that no one feels a barrier, from your mother to the friend who knew your loved one forty years ago.',
         },
         {
           title: 'Safe and discreet',

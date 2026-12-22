@@ -1,7 +1,7 @@
 ---
 id: ai-wallet
 title: Improving old photos with the AI-wallet
-description: Sharpen old photos, colourise black-and-white pictures and repair scratches with the credits in your AI-wallet.
+description: Sharpen old photos, colorize black-and-white pictures and repair scratches with the credits in your AI-wallet.
 category: ai-hulp
 order: 1
 updated: 2026-12-22
@@ -9,7 +9,7 @@ updated: 2026-12-22
 
 ## What is the AI-wallet?
 
-Every memorial has its own AI-wallet with credits. Use them to sharpen old or small photos, colourise black-and-white photos, repair scratches or turn a photo into a moving 3D image. The original is always kept: you can always view and download it.
+Every memorial has its own AI-wallet with credits. Use them to sharpen old or small photos, colorize black-and-white photos, repair scratches or turn a photo into a moving 3D image. The original is always kept: you can always view and download it.
 
 ## How many credits do you get?
 
@@ -22,7 +22,7 @@ Still within your first 4 months? Then you can switch from Gather together to Re
 ## What does an edit cost?
 
 - **Sharpen**: 1 credit per photo.
-- **Colourise**: 1 credit per photo.
+- **Colorize**: 1 credit per photo.
 - **Repair scratches**: 2 credits per photo.
 - **3D effect**: 3 credits per photo (up to 25 photos per memorial).
 
@@ -30,10 +30,10 @@ Still within your first 4 months? Then you can switch from Gather together to Re
 
 1. Go to **Media** and select the photos you want to improve.
 2. Choose **Improve**.
-3. Tick what you want: sharpen, colourise, repair or 3D effect. You immediately see the maximum cost in credits and your balance.
+3. Tick what you want: sharpen, colorize, repair or 3D effect. You immediately see the maximum cost in credits and your balance.
 4. Confirm. You can visit other pages meanwhile, but keep the memorial open until everything is done.
 
-Sometimes the memorial itself suggests which photos could be sharper or which black-and-white photos could be colourised.
+Sometimes the memorial itself suggests which photos could be sharper or which black-and-white photos could be colorized.
 
 ## Compare before and after
 
@@ -43,7 +43,7 @@ Open an improved photo and choose **Compare with original**. Drag across the pho
 
 - Photos that are already sharp enough are skipped. They cost you no credits.
 - If an edit fails, the credits are refunded and you can try again.
-- Colourising and repairing are done by AI: colours are an interpretation and missing details may be filled in. That is why the original is always kept.
+- Colorizing and repairing are done by AI: colors are an interpretation and missing details may be filled in. That is why the original is always kept.
 - With the 3D effect the point of view moves; the photo itself stays still.
 - Ordering a photo book? Sharpen soft photos first for a nicer print.
 

@@ -599,7 +599,7 @@ export const termsEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Anyone who adds Content to a Memorial declares that they are entitled to do so and that they comply with the rules of conduct in article 6. The Administrator of the Memorial can manage, organise or remove contributions. Remoria can remove Content that breaches the rules of conduct or the law.",
+          text: "Anyone who adds Content to a Memorial declares that they are entitled to do so and that they comply with the rules of conduct in article 6. The Administrator of the Memorial can manage, organize or remove contributions. Remoria can remove Content that breaches the rules of conduct or the law.",
         },
       ],
     },
