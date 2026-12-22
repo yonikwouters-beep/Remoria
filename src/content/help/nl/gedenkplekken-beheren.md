@@ -4,7 +4,7 @@ title: Gedenkplekken beheren in het portaal
 description: "Voor uitvaartondernemingen: een gedenkplek aanmaken, wat actief en gearchiveerd betekent, en hoe verlengen en heractiveren werkt."
 category: uitvaartondernemers
 order: 2
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Een nieuwe gedenkplek aanmaken
@@ -26,7 +26,7 @@ Elke gedenkplek heeft een looptijd:
 
 ## Verlengen en heractiveren
 
-- Een actieve gedenkplek verleng je op elk moment, vanaf 1 maand, via de instellingen van die gedenkplek.
+- Een actieve gedenkplek verleng je op elk moment, vanaf 3 maanden, via de instellingen van die gedenkplek.
 - Een gearchiveerde gedenkplek activeer je opnieuw door minstens 3 maanden te verlengen. Daarna is alles meteen weer beschikbaar.
 - Wordt een gearchiveerde gedenkplek niet binnen 6 maanden verlengd, dan worden alle gegevens definitief verwijderd. Beheerders krijgen hierover op tijd waarschuwingsmails.
 

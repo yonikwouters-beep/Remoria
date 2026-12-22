@@ -419,14 +419,12 @@ export const en = {
     extensions: {
       title: 'Extend? Everyone can contribute',
       subHtml:
-        'The memorial lives on as long as the community wants. Not only the purchaser, but <strong>anyone with access</strong> can contribute an extension. The longer you choose, the better the value.',
+        'The memorial stays online for as long as family and friends want. <strong>Anyone with access</strong> can pay for an extension, not just the person who bought it, from 3 months. The longer you choose, the better the value.',
       note: 'Together we make sure memories are preserved',
       items: [
-        { period: '1 month', price: '€6.50' },
-        { period: '3 months', price: '€6/m' },
-        { period: '6 months', price: '€5.50/m' },
-        { period: '1 year', price: '€5/m' },
-        { period: '1 year +', price: '€4.85/m' },
+        { period: '3 months', price: '€6 per month', total: '€18 in total' },
+        { period: '6 months', price: '€5.50 per month', total: '€33 in total' },
+        { period: '1 year or longer', price: '€5 per month', total: '€60 for 1 year' },
       ],
     },
     features: {

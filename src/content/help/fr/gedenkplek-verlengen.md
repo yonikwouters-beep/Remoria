@@ -5,7 +5,7 @@ title: Prolonger l'espace du souvenir
 description: Ce qui se passe à la fin de la durée, comment chacun peut contribuer à une prolongation, son prix et comment réactiver un espace archivé.
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Que se passe-t-il à la fin de la durée ?
@@ -14,17 +14,17 @@ Chaque formule comprend une durée pendant laquelle l'espace du souvenir est en 
 
 ## Comment prolonger, et qui peut le faire ?
 
-Toute personne ayant accès à l'espace du souvenir peut contribuer à une prolongation. Vous choisissez vous-même la durée : un mois, plusieurs mois ou plusieurs années. Une personne peut ainsi prolonger d'un an d'un coup, tandis qu'une autre contribue pour un mois. Ensemble, vous veillez à ce que les souvenirs soient conservés. La prolongation se fait via **Paramètres**.
+Toute personne ayant accès à l'espace du souvenir peut contribuer à une prolongation. Vous choisissez vous-même la durée : 3 mois, 6 mois, ou un an et plus. L'un peut ainsi ajouter 3 mois, et un autre une année entière. Ensemble, vous veillez à ce que les souvenirs soient conservés. La prolongation se fait via **Paramètres**.
 
 ## Combien coûte une prolongation ?
 
 Plus vous prolongez longtemps en une fois, plus le prix mensuel est avantageux :
 
-- 1 mois : 6,50 €
-- 3 mois : 6 € par mois
-- 6 mois : 5,50 € par mois
-- 1 an : 5 € par mois
-- Plus d'un an : 4,85 € par mois
+- 3 mois : 6 € par mois (18 €)
+- 6 mois : 5,50 € par mois (33 €)
+- 1 an ou plus : 5 € par mois (60 € pour un an)
+
+Trois mois est le minimum. Vous payez une seule fois, rien n'est jamais prolongé automatiquement.
 
 ## Et si personne ne prolonge l'espace du souvenir ?
 

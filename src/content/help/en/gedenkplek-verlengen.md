@@ -5,7 +5,7 @@ title: Extending a memorial
 description: What happens when the period ends, how everyone can contribute to an extension, what it costs and how to reactivate an archived memorial.
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## What happens when the period ends?
@@ -14,17 +14,17 @@ Every plan includes a period during which the memorial is online. When that peri
 
 ## How do I extend, and who can do it?
 
-Anyone with access to the memorial can contribute to an extension. You choose the length yourself: one month, several months or several years. So one person might extend by a year at once, while someone else contributes a month. Together you make sure the memories are kept. You extend via **Settings**.
+Anyone with access to the memorial can contribute to an extension. You choose the length yourself: 3 months, 6 months, or a year and longer. So one person might add 3 months, and someone else a full year. Together you make sure the memories are kept. You extend via **Settings**.
 
 ## What does an extension cost?
 
 The longer you extend at once, the better the monthly price:
 
-- 1 month: €6.50
-- 3 months: €6 per month
-- 6 months: €5.50 per month
-- 1 year: €5 per month
-- More than a year: €4.85 per month
+- 3 months: €6 per month (€18)
+- 6 months: €5.50 per month (€33)
+- 1 year or longer: €5 per month (€60 for a year)
+
+Three months is the minimum. You pay once, nothing is ever extended automatically.
 
 ## What if nobody extends the memorial?
 

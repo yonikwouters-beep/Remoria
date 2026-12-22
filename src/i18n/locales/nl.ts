@@ -419,14 +419,12 @@ export const nl = {
     extensions: {
       title: 'Verlengen? Iedereen kan bijdragen',
       subHtml:
-        'De gedenkplek blijft bestaan zolang familie en vrienden dat willen. Niet alleen de koper, maar <strong>iedereen met toegang</strong> kan een verlenging bijdragen. Hoe langer je kiest, hoe voordeliger.',
+        'De gedenkplek blijft bestaan zolang familie en vrienden dat willen. Niet alleen de koper, maar <strong>iedereen met toegang</strong> kan een verlenging bijdragen, vanaf 3 maanden. Hoe langer je kiest, hoe voordeliger.',
       note: 'Samen zorgen we dat herinneringen bewaard blijven',
       items: [
-        { period: '1 maand', price: '€6,50' },
-        { period: '3 maanden', price: '€6/m' },
-        { period: '6 maanden', price: '€5,50/m' },
-        { period: '1 jaar', price: '€5/m' },
-        { period: '1 jaar +', price: '€4,85/m' },
+        { period: '3 maanden', price: '€6 per maand', total: 'samen €18' },
+        { period: '6 maanden', price: '€5,50 per maand', total: 'samen €33' },
+        { period: '1 jaar of langer', price: '€5 per maand', total: '1 jaar is €60' },
       ],
     },
     features: {

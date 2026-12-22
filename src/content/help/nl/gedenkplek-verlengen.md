@@ -4,7 +4,7 @@ title: De gedenkplek verlengen
 description: Wat er gebeurt als de looptijd afloopt, hoe iedereen kan bijdragen aan een verlenging, wat het kost en hoe je een gearchiveerde gedenkplek terughaalt.
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Wat gebeurt er als de looptijd afloopt?
@@ -13,17 +13,17 @@ Elk plan heeft een looptijd waarin de gedenkplek online staat. Loopt die af, dan
 
 ## Hoe werkt verlengen, en wie kan dat?
 
-Iedereen met toegang tot de gedenkplek kan bijdragen aan een verlenging. Je kiest zelf hoe lang: één maand, of meerdere maanden of jaren. Zo kan één persoon de gedenkplek meteen met een jaar verlengen, terwijl een ander een maand bijdraagt. Samen zorgen jullie ervoor dat de herinneringen bewaard blijven. Verlengen doe je via **Instellingen**.
+Iedereen met toegang tot de gedenkplek kan bijdragen aan een verlenging. Je kiest zelf hoe lang: 3 maanden, 6 maanden, of een jaar en langer. Zo kan de ene er 3 maanden bij doen en een ander meteen een jaar. Samen zorgen jullie ervoor dat de herinneringen bewaard blijven. Verlengen doe je via **Instellingen**.
 
 ## Wat kost verlengen?
 
 Hoe langer je in één keer verlengt, hoe voordeliger de prijs per maand:
 
-- 1 maand: € 6,50
-- 3 maanden: € 6 per maand
-- 6 maanden: € 5,50 per maand
-- 1 jaar: € 5 per maand
-- Langer dan 1 jaar: € 4,85 per maand
+- 3 maanden: € 6 per maand (€ 18)
+- 6 maanden: € 5,50 per maand (€ 33)
+- 1 jaar of langer: € 5 per maand (€ 60 voor een jaar)
+
+Drie maanden is het minimum. Je betaalt één keer, er wordt nooit automatisch verlengd.
 
 ## Wat als niemand de gedenkplek verlengt?
 

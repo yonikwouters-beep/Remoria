@@ -413,14 +413,12 @@ export const fr = {
     extensions: {
       title: 'Prolonger ? Tout le monde peut contribuer',
       subHtml:
-        "L'espace du souvenir perdure aussi longtemps que la communauté le souhaite. Pas seulement l'acheteur, mais <strong>toute personne ayant accès</strong> peut contribuer à une prolongation. Plus tu choisis longtemps, plus c'est avantageux.",
+        "L'espace du souvenir reste en ligne aussi longtemps que la famille et les amis le souhaitent. <strong>Toute personne ayant accès</strong> peut offrir une prolongation, pas seulement l'acheteur, à partir de 3 mois. Plus la durée est longue, plus c'est avantageux.",
       note: 'Ensemble, nous veillons à ce que les souvenirs soient préservés',
       items: [
-        { period: '1 mois', price: '€6,50' },
-        { period: '3 mois', price: '€6/m' },
-        { period: '6 mois', price: '€5,50/m' },
-        { period: '1 an', price: '€5/m' },
-        { period: '1 an +', price: '€4,85/m' },
+        { period: '3 mois', price: '6 € par mois', total: 'soit 18 €' },
+        { period: '6 mois', price: '5,50 € par mois', total: 'soit 33 €' },
+        { period: '1 an ou plus', price: '5 € par mois', total: '60 € pour 1 an' },
       ],
     },
     features: {

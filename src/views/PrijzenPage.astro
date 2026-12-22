@@ -20,7 +20,7 @@ type PlanItem = {
   credits?: string;
 };
 
-type ExtItem = { period: string; price: string };
+type ExtItem = { period: string; price: string; total: string };
 type FeatItem = { title: string; desc: string };
 type FaqItem = { question: string; answer: string };
 
@@ -133,6 +133,7 @@ const referralUrl = 'https://app.remoria.eu/creators';
               <div class:list={['ext-item', i === extensions.length - 1 && 'ext-item--highlight']}>
                 <p class="ext-item__period">{e.period}</p>
                 <p class="ext-item__price">{e.price}</p>
+                <p class="ext-item__total">{e.total}</p>
               </div>
             ))}
           </div>
@@ -330,14 +331,14 @@ const referralUrl = 'https://app.remoria.eu/creators';
 
   .ext-right {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
   }
 
   .ext-item {
     border: 1px solid #EFE8DB;
     border-radius: 12px;
-    padding: 14px 8px;
+    padding: 18px 10px;
     text-align: center;
   }
 
@@ -356,7 +357,13 @@ const referralUrl = 'https://app.remoria.eu/creators';
     font-family: 'Playfair Display', Georgia, serif;
     font-size: 16px;
     font-weight: 600;
-    color: #B8934A;
+    color: #96742F;
+    margin: 6px 0 0;
+  }
+
+  .ext-item__total {
+    font-size: 12.5px;
+    color: #7A7263;
     margin: 6px 0 0;
   }
 
@@ -529,7 +536,7 @@ const referralUrl = 'https://app.remoria.eu/creators';
     }
 
     .ext-right {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: 1fr;
     }
 
     .ref-btn {

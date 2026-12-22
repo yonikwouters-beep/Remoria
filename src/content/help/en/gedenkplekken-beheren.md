@@ -5,7 +5,7 @@ title: Managing memorials in the portal
 description: "For funeral homes: creating a memorial, what active and archived mean, and how to extend and reactivate."
 category: uitvaartondernemers
 order: 2
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Creating a new memorial
@@ -27,7 +27,7 @@ Every memorial has a period:
 
 ## Extending and reactivating
 
-- You can extend an active memorial at any time, from 1 month, via the settings of that memorial.
+- You can extend an active memorial at any time, from 3 months, via the settings of that memorial.
 - You reactivate an archived memorial by extending it by at least 3 months. Everything is then available again straight away.
 - If an archived memorial isn't extended within 6 months, all data is permanently deleted. Managers receive warning emails in good time.
 

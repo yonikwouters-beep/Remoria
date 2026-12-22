@@ -5,7 +5,7 @@ title: Gérer les espaces du souvenir dans le portail
 description: "Pour les entreprises de pompes funèbres : créer un espace du souvenir, ce que signifient actif et archivé, et comment prolonger et réactiver."
 category: uitvaartondernemers
 order: 2
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Créer un nouvel espace du souvenir
@@ -27,7 +27,7 @@ Chaque espace du souvenir a une durée :
 
 ## Prolonger et réactiver
 
-- Vous prolongez un espace actif à tout moment, à partir d'1 mois, via les paramètres de cet espace.
+- Vous prolongez un espace actif à tout moment, à partir de 3 mois, via les paramètres de cet espace.
 - Vous réactivez un espace archivé en le prolongeant d'au moins 3 mois. Tout est ensuite immédiatement disponible.
 - Si un espace archivé n'est pas prolongé dans les 6 mois, toutes les données sont définitivement supprimées. Les gestionnaires reçoivent des e-mails d'avertissement à temps.
 
