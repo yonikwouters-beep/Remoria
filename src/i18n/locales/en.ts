@@ -858,11 +858,6 @@ export const en = {
           answer:
             'Creating a memorial takes a few minutes: the details of the person who died, a photo and the email address of the family. The family does the rest. You do not have to check anything. Your portal also has a price sheet and a conversation card, so you can explain it calmly.',
         },
-        {
-          question: 'What if Remoria ever stops?',
-          answer:
-            'A fair question. The memories belong to the family, not to us. As long as the memorial is running, an administrator can download every photo, video and recording and keep them. If you would like to know more, just ask us when we meet.',
-        },
       ],
     },
     ctaBanner: {

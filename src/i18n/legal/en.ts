@@ -437,6 +437,10 @@ export const termsEn: LegalDoc = {
           type: "p",
           text: "Remoria strives for high availability of the Platform, but cannot guarantee uninterrupted or error-free operation. Maintenance, updates or technical failures may temporarily limit the service. Remoria makes every effort to keep inconvenience to a minimum and, where possible, to announce planned maintenance in advance.",
         },
+        {
+          type: "p",
+          text: "Should unforeseen circumstances ever require Remoria to end the service, it will notify Administrators and Partners by email at least three months in advance, to the extent this is reasonably within its control. During that period the Content is retained and every Administrator can download the photos, videos and audio of their Memorial.",
+        },
       ],
     },
     {

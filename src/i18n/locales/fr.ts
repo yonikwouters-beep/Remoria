@@ -852,11 +852,6 @@ export const fr = {
           answer:
             "Créer un espace du souvenir prend quelques minutes : les données du défunt, une photo et l'adresse e-mail de la famille. La famille fait le reste. Vous n'avez rien à vérifier. Dans votre portail, vous trouvez aussi une feuille de prix et une carte de conversation, pour en parler calmement.",
         },
-        {
-          question: 'Et si Remoria devait s’arrêter un jour ?',
-          answer:
-            "C'est une question légitime. Les souvenirs appartiennent à la famille, pas à nous. Tant que l'espace du souvenir est en ligne, un gestionnaire peut télécharger chaque photo, vidéo et enregistrement et les garder lui-même. Vous voulez en savoir plus ? Posez-nous la question lors de notre premier échange.",
-        },
       ],
     },
     ctaBanner: {

@@ -858,11 +858,6 @@ export const nl = {
           answer:
             'Een gedenkplek aanmaken duurt enkele minuten: de gegevens van de overledene, een foto en het e-mailadres van de familie. De rest doet de familie zelf. Jij hoeft niets na te kijken. In je portaal vind je ook een prijsblad en een gesprekskaart, zodat je het rustig kunt uitleggen.',
         },
-        {
-          question: 'Wat als Remoria ooit stopt?',
-          answer:
-            'Een eerlijke vraag. De herinneringen zijn van de familie, niet van ons. Zolang de gedenkplek loopt, kan een beheerder elke foto, video en opname downloaden en zelf bewaren. Wil je hier meer over weten, vraag het ons gerust als we kennismaken.',
-        },
       ],
     },
     ctaBanner: {

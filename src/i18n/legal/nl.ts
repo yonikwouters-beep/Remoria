@@ -439,6 +439,10 @@ export const termsNl: LegalDoc = {
           type: "p",
           text: "Remoria streeft naar een hoge beschikbaarheid van het Platform, maar kan geen ononderbroken of foutloze werking garanderen. Onderhoud, updates of technische storingen kunnen de dienst tijdelijk beperken. Remoria spant zich in om hinder tot een minimum te beperken en, waar mogelijk, gepland onderhoud vooraf aan te kondigen.",
         },
+        {
+          type: "p",
+          text: "Mocht Remoria de dienst door onvoorziene omstandigheden ooit moeten beëindigen, dan brengt zij de Beheerders en Partners daarvan minstens drie maanden vooraf per e-mail op de hoogte, voor zover zij dat redelijkerwijs in de hand heeft. In die periode blijft de Inhoud bewaard en kan elke Beheerder de foto’s, video’s en audio van zijn Gedenkplek downloaden.",
+        },
       ],
     },
     {

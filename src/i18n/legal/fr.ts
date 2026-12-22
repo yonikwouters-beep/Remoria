@@ -437,6 +437,10 @@ export const termsFr: LegalDoc = {
           type: "p",
           text: "Remoria s'efforce d'assurer une haute disponibilité de la Plateforme, mais ne peut garantir un fonctionnement ininterrompu ou exempt d'erreurs. Une maintenance, des mises à jour ou des pannes techniques peuvent limiter temporairement le service. Remoria met tout en œuvre pour réduire la gêne au minimum et, dans la mesure du possible, pour annoncer à l'avance toute maintenance planifiée.",
         },
+        {
+          type: "p",
+          text: "Si, en raison de circonstances imprévues, Remoria devait un jour mettre fin au service, elle en informerait les Administrateurs et les Partenaires par e-mail au moins trois mois à l'avance, dans la mesure où cela dépend raisonnablement d'elle. Pendant cette période, le Contenu reste conservé et chaque Administrateur peut télécharger les photos, vidéos et fichiers audio de son Espace du souvenir.",
+        },
       ],
     },
     {
