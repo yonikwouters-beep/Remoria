@@ -1,0 +1,58 @@
+---
+import { getLocale, t, tp } from '../../i18n/utils';
+import AppVenster from './AppVenster.astro';
+import Icoon from './Icoon.astro';
+const l = getLocale(Astro.currentLocale);
+type Msg = { name: string; time: string; text: string; own?: boolean };
+const berichten = tp<Msg[]>(l, 'mockups.chat.messages');
+const kleur = ['#E9E3F4;color:#6B5A94', '#F3E3C2;color:#7D5F1F', '#DDE5D4;color:#5C7048'];
+---
+<AppVenster soort="familie" actief="chat">
+  <div class="chat" style="--stap:.9s">
+    <div class="chat__kop"><strong>{t(l, 'mockups.chat.title')}</strong><span>{t(l, 'mockups.chat.sub')}</span></div>
+    <div class="chat__speld"><Icoon naam="speld" /><p><b>{t(l, 'mockups.chat.pinName')}</b> {t(l, 'mockups.chat.pinText')}</p></div>
+    <div class="chat__lijst">
+      {berichten.map((m, i) => (
+        <div class:list={['chat__rij', m.own && 'is-eigen']}>
+          {!m.own && <span class="chat__ini m-in" style={`--i:${i};background:${kleur[i % 3]}`}>{m.name.split(' ').map((w) => w[0]).slice(0, 2).join('')}</span>}
+          <div class="chat__blok">
+            <p class="chat__naam m-in" style={`--i:${i}`}>{m.name}<small>{m.time}</small></p>
+            <p class="chat__tekst m-in" style={`--i:${i + 0.35}`}>{m.text}</p>
+            <span class="chat__typt" style={`--i:${i}`}><i></i><i></i><i></i></span>
+          </div>
+        </div>
+      ))}
+    </div>
+    <div class="chat__typ"><span>{t(l, 'mockups.chat.placeholder')}</span><b><Icoon naam="stuur" /></b></div>
+  </div>
+</AppVenster>
+<style>
+  .chat { display: flex; flex-direction: column; height: 100%; margin: 0; background: #fff; }
+  .chat__kop { display: flex; flex-direction: column; padding: 1.1em 1.8em 0.8em; border-bottom: 1px solid #EFE8DB; }
+  .chat__kop strong { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 1.75em; line-height: 1.2; }
+  .chat__kop span { color: #8A7F6B; }
+  .chat__speld { display: flex; gap: 0.9em; padding: 0.95em 1.8em; background: #F8F3E9; border-bottom: 1px solid #EFE8DB; color: #4A4438; }
+  .chat__speld :global(.ico) { color: #B8934A; margin-top: 0.15em; }
+  .chat__lijst { flex: 1; display: flex; flex-direction: column; gap: 0.95em; padding: 1.15em 1.8em; overflow: hidden; }
+  .chat__rij { display: flex; gap: 0.9em; align-items: flex-start; }
+  .chat__rij.is-eigen { justify-content: flex-end; }
+  .chat__ini { display: inline-flex; align-items: center; justify-content: center; width: 2.7em; height: 2.7em; border-radius: 50%; font-weight: 800; font-size: 0.95em; flex-shrink: 0; }
+  .chat__blok { position: relative; max-width: 78%; }
+  .chat__naam { font-weight: 800; color: #4A4438; margin-bottom: 0.25em !important; }
+  .is-eigen .chat__naam { text-align: right; }
+  .chat__naam small { margin-left: 0.7em; font-weight: 500; font-size: 0.88em; color: #9A8F7A; }
+  .chat__tekst { padding: 0.75em 1.05em; border-radius: 0.3em 1.05em 1.05em 1.05em; background: #F3EEE3; color: #4A4438; font-size: 1.06em; line-height: 1.5; }
+  .is-eigen .chat__tekst { background: #1C2A43; color: #F2EDE2; border-radius: 1.05em 0.3em 1.05em 1.05em; }
+  .chat__typt { position: absolute; top: 1.9em; left: 0; display: flex; gap: 0.35em; padding: 0.95em 1.1em; border-radius: 1.05em; background: #F3EEE3; opacity: 0; }
+  .is-eigen .chat__typt { left: auto; right: 0; }
+  .chat__typt i { width: 0.5em; height: 0.5em; border-radius: 50%; background: #B8934A; }
+  :global(.m-speel) .chat__typt { animation: typt 0.55s linear calc(0.1s + var(--i) * var(--stap)); }
+  :global(.m-speel) .chat__typt i { animation: stip 0.5s ease-in-out infinite alternate; }
+  .chat__typt i:nth-child(2) { animation-delay: 0.15s !important; }
+  .chat__typt i:nth-child(3) { animation-delay: 0.3s !important; }
+  @keyframes typt { 0%, 100% { opacity: 0; } 15%, 80% { opacity: 1; } }
+  @keyframes stip { to { transform: translateY(-0.3em); } }
+  .chat__typ { display: flex; align-items: center; gap: 0.8em; padding: 0.8em 1.8em 1.1em; border-top: 1px solid #EFE8DB; }
+  .chat__typ span { flex: 1; padding: 0.75em 1.2em; border-radius: 999px; background: #FAF8F2; box-shadow: inset 0 0 0 1px #EADFC8; color: #8A7F6B; }
+  .chat__typ b { display: inline-flex; align-items: center; justify-content: center; width: 2.9em; height: 2.9em; border-radius: 50%; background: linear-gradient(90deg, #D9B36A, #EBC987); }
+</style>

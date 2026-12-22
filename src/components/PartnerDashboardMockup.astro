@@ -1,71 +1,71 @@
 ---
-/**
- * Browservenster met het echte overzicht van een uitvaartkantoor (beeld uit de app, per taal).
- * Opnieuw maken: scripts/video/.video-rec.mjs, scène 7.
- */
-import { getLocale } from '../i18n/utils';
+/** Het overzicht van een uitvaartkantoor, in HTML en in de stijl van de app. Teksten: `mockups.dashboard`. */
+import { getLocale, t, tp } from '../i18n/utils';
+import AppVenster from './mock/AppVenster.astro';
+import GoudTitel from './mock/GoudTitel.astro';
+import Icoon from './mock/Icoon.astro';
 
-interface Props {
-  variant?: 'compact' | 'full';
-}
-
+interface Props { variant?: 'compact' | 'full' }
 const { variant = 'compact' } = Astro.props;
-const locale = getLocale(Astro.currentLocale);
+const l = getLocale(Astro.currentLocale);
+type Rij = { name: string; meta: string; status: string };
+const rijen = tp<Rij[]>(l, 'mockups.dashboard.rows');
+const cijfers = tp<{ num: string; label: string }[]>(l, 'mockups.dashboard.stats');
 ---
-
-<div class:list={['dash', variant === 'full' && 'dash--full']} aria-hidden="true">
-  <div class="dash__chrome">
-    <span class="dash__dot"></span>
-    <span class="dash__dot"></span>
-    <span class="dash__dot"></span>
-    <span class="dash__url">app.remoria.eu</span>
-  </div>
-  <img src={`/app/kantoor-${locale}.webp`} width="1860" height="1200" alt="" loading="lazy" decoding="async" />
+<div class={`dash dash--${variant}`}>
+  <AppVenster soort="kantoor" actief="overview">
+    <div class="ov" style="--stap:.18s">
+      <div class="ov__kop">
+        <img src="/mock/poorten.webp" width="700" height="444" alt="" loading="lazy" decoding="async" />
+        <p class="app-kop">{t(l, 'mockups.dashboard.hello')}</p>
+        <p class="app-sub">{t(l, 'mockups.dashboard.news')}</p>
+        <span class="app-knop"><Icoon naam="plus" dik={2.4} />{t(l, 'mockups.dashboard.newCta')}</span>
+      </div>
+      <div class="ov__doen app-kaart m-in" style="--i:1">
+        <i><Icoon naam="chat" /></i><p><b>{t(l, 'mockups.dashboard.todoTitle')}</b>{t(l, 'mockups.dashboard.todo')}</p><span>{t(l, 'mockups.dashboard.read')}<Icoon naam="pijl" /></span>
+      </div>
+      <div class="ov__cijfers m-in" style="--i:2">
+        <p><GoudTitel tekst={t(l, 'mockups.dashboard.statsTitle')} goud={t(l, 'mockups.dashboard.statsGold')} /></p>
+        <div>{cijfers.map((c) => <span><b data-tel={c.num}>{c.num}</b>{c.label}</span>)}</div>
+      </div>
+      <div class="ov__lijst app-kaart m-in" style="--i:3">
+        {rijen.map((r) => <p><i>{r.name[0]}</i><b>{r.name}</b><small>{r.meta}</small><em>{r.status}</em></p>)}
+      </div>
+    </div>
+  </AppVenster>
 </div>
-
 <style>
-  .dash {
-    font-family: 'Nunito Sans', 'Inter', system-ui, sans-serif;
-    background: #FDFBF7;
-    border: 1px solid #E7DFD2;
-    border-right: none;
-    border-radius: 12px 0 0 12px;
-    box-shadow: -18px 18px 40px -24px rgba(28, 42, 67, 0.28);
-    overflow: hidden;
-  }
-  .dash--full {
-    border-right: 1px solid #E7DFD2;
-    border-radius: 14px;
-    box-shadow: 0 18px 40px -18px rgba(28, 42, 67, 0.25);
-  }
-  .dash img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-  .dash:not(.dash--full) img {
-    width: 560px;
-    max-width: none;
-  }
-  .dash__chrome {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    padding: 7px 12px;
-    border-bottom: 1px solid #EFE8DB;
-  }
-  .dash__dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #E4D9C4;
-  }
-  .dash__url {
-    margin-left: 8px;
-    background: #F3EEE3;
-    border-radius: 999px;
-    font-size: 9px;
-    color: #8A7F6B;
-    padding: 2px 10px;
+  .dash--compact { flex: 0 0 560px; width: 560px; }
+  .dash--full { width: 100%; }
+  @media (max-width: 640px) { .dash--compact { flex: 1 1 auto; width: 100%; } }
+  .ov { padding: 0 2em; }
+  .ov__kop { position: relative; min-height: 12.6em; padding-top: 2.2em; margin: 0 -2em; padding-left: 2em; background: #F9EFE6; }
+  .ov__kop::after { content: ''; position: absolute; inset: auto 0 0; height: 3em; background: linear-gradient(transparent, #FAF8F2); }
+  .ov__kop img { position: absolute; right: 0; top: -1.6em; width: 23.5em; height: auto; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
+  .ov__kop :global(p), .ov__kop .app-knop { position: relative; z-index: 1; }
+  .ov__kop .app-kop { max-width: 9.5em; }
+  .ov__kop .app-knop { margin-top: 1.1em; }
+  .ov__doen { display: flex; align-items: center; gap: 1.1em; padding: 0.8em 1.3em; margin-top: 0.9em; }
+  .ov__doen i { display: inline-flex; align-items: center; justify-content: center; width: 2.5em; height: 2.9em; border: 1.5px solid #C6A268; border-radius: 99em 99em 0 0; color: #96742F; }
+  .ov__doen p { flex: 1; color: #6F6656; }
+  .ov__doen b { display: block; font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 1.3em; line-height: 1.25; color: #1C2A43; }
+  .ov__doen span { display: inline-flex; align-items: center; gap: 0.4em; padding: 0.5em 1em; border: 1px solid #D8CDB6; border-radius: 999px; font-weight: 700; }
+  .ov__cijfers { margin: 0.95em 0; padding: 1.1em 1.6em 1.2em; border-radius: 1em; background: radial-gradient(120% 130% at 100% 0, rgba(217, 179, 106, 0.34), rgba(217, 179, 106, 0) 55%), #1C2A43; color: #C9CFDC; }
+  .ov__cijfers p { font-family: 'Playfair Display', Georgia, serif; font-size: 1.55em; color: #fff; }
+  .ov__cijfers p :global(em) { color: #E8CD95; }
+  .ov__cijfers div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1em; margin-top: 0.8em; }
+  .ov__cijfers b { display: block; font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 2.3em; line-height: 1.15; color: #E8CD95; font-variant-numeric: lining-nums tabular-nums; }
+  .ov__lijst { padding: 0.3em 1.3em; }
+  .ov__lijst p { display: flex; align-items: center; gap: 0.9em; padding: 0.55em 0; }
+  .ov__lijst p + p { border-top: 1px solid #F0E9DB; }
+  .ov__lijst i { display: inline-flex; align-items: center; justify-content: center; width: 1.9em; height: 2.2em; border: 1.5px solid #C6A268; border-radius: 99em 99em 0 0; color: #96742F; font-family: 'Playfair Display', Georgia, serif; font-style: normal; }
+  .ov__lijst b, .ov__lijst small { white-space: nowrap; }
+  .ov__lijst small { font-size: 0.95em; color: #8A7F6B; }
+  .ov__lijst em { margin-left: auto; padding: 0.2em 0.9em; border-radius: 999px; background: #FBF1DC; color: #7D5F1F; font-style: normal; font-weight: 700; font-size: 0.9em; white-space: nowrap; }
+  @container (max-width: 430px) {
+    .ov { padding: 0 1.4em 1.4em; }
+    .ov__kop { margin: 0 -1.4em; padding-left: 1.4em; }
+    .ov__kop img { width: 17em; top: 2.5em; opacity: 0.85; }
+    .ov__lijst small { display: none; }
   }
 </style>

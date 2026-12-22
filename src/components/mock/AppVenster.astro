@@ -1,0 +1,106 @@
+---
+/**
+ * Een scherm uit de app, in HTML: venster, zijbalk en inhoud. Alles schaalt mee met de breedte
+ * (1em = een vast deel van het venster), dus het blijft op elke schermbreedte in verhouding.
+ * Op een smal venster verdwijnt de zijbalk, zoals in de app op gsm. Teksten: `mockups.*`.
+ */
+import { getLocale, t, tp } from '../../i18n/utils';
+import Icoon from './Icoon.astro';
+import Beweging from './Beweging.astro';
+
+interface Props { soort: 'familie' | 'kantoor'; actief: string; class?: string }
+const { soort, actief, class: cls } = Astro.props;
+const locale = getLocale(Astro.currentLocale);
+
+type Nav = { key: string; icon: string; label: string; badge?: string };
+const nav = tp<Nav[]>(locale, `mockups.nav.${soort}`);
+---
+
+<div class:list={['venster', cls]} aria-hidden="true" data-mock>
+  <div class="venster__in">
+    <div class="venster__balk"><i></i><i></i><i></i><span>app.remoria.eu</span></div>
+    <div class="venster__lijf">
+      <aside class="zij">
+        <img class="zij__logo" src="/mock/logo-wit.webp" width="360" height="84" alt="" loading="lazy" decoding="async" />
+        <div class="zij__nav">
+          {nav.map((n) => (
+            <span class:list={['zij__item', n.key === actief && 'is-actief']}>
+              <Icoon naam={n.icon} />
+              {n.label}
+              {n.badge && <b>{n.badge}</b>}
+            </span>
+          ))}
+        </div>
+        <div class="zij__poort">
+          <div>
+            <svg viewBox="100 104 50 64" fill="currentColor" aria-hidden="true">
+              {[[114, 132, 0.6], [136, 116, 0.3], [142, 144, 0.24], [128, 160, 0.28]].map(([x, y, s]) => (
+                <path d="M0 -14 C1.2 -4 4 -1.2 14 0 C4 1.2 1.2 4 0 14 C-1.2 4 -4 1.2 -14 0 C-4 -1.2 -1.2 -4 0 -14Z" transform={`translate(${x} ${y}) scale(${s})`} />
+              ))}
+            </svg>
+            {soort === 'familie' && <small>{t(locale, 'mockups.inThoughts')}</small>}
+            <strong>{t(locale, soort === 'familie' ? 'mockups.deceased' : 'mockups.partner')}</strong>
+          </div>
+        </div>
+      </aside>
+      <div class="venster__top"><img src="/mock/logo-wit.webp" width="360" height="84" alt="" loading="lazy" decoding="async" /><Icoon naam="bel" /></div>
+      <div class="venster__vlak"><slot /></div>
+    </div>
+  </div>
+</div>
+<Beweging />
+
+<style>
+  .venster {
+    container-type: inline-size;
+    width: 100%;
+    border: 1px solid #E4D9C3;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #FAF8F2;
+    box-shadow: 0 22px 48px -22px rgba(28, 42, 67, 0.42);
+    font-family: 'Nunito Sans', 'Inter', system-ui, sans-serif;
+    color: #1C2A43;
+    text-align: left;
+  }
+  .venster__in { font-size: calc(100cqw / 56); line-height: 1.4; }
+  .venster :global(p) { margin: 0; }
+  .venster :global(.ico) { width: 1.35em; height: 1.35em; flex-shrink: 0; }
+
+  .venster__balk { display: flex; align-items: center; gap: 0.55em; padding: 0.75em 1.2em; background: #FDFBF7; border-bottom: 1px solid #EFE8DB; }
+  .venster__balk i { width: 0.8em; height: 0.8em; border-radius: 50%; background: #E4D9C4; }
+  .venster__balk span { margin-left: 0.8em; padding: 0.15em 1.1em; border-radius: 999px; background: #F3EEE3; color: #8A7F6B; font-size: 0.9em; }
+
+  .venster__lijf { display: flex; height: 38.5em; }
+  .venster__vlak { flex: 1; min-width: 0; position: relative; overflow: hidden; }
+  .venster__top { display: none; }
+
+  .zij { width: 13.9em; flex-shrink: 0; display: flex; flex-direction: column; padding: 1.5em 0.8em 0; background: linear-gradient(180deg, #22314F 0%, #1A2540 34%, #0D1322 74%, #07090F 100%); color: #C9CFDC; }
+  .zij__logo { width: 8.2em; height: auto; margin: 0 0 1.6em 0.6em; display: block; }
+  .zij__nav { display: flex; flex-direction: column; gap: 0.25em; }
+  .zij__item { position: relative; display: flex; align-items: center; gap: 0.75em; padding: 0.6em 0.8em; border-radius: 0.6em; font-size: 0.98em; font-weight: 600; white-space: nowrap; }
+  .zij__item.is-actief { background: linear-gradient(90deg, rgba(217, 179, 106, 0.3), rgba(217, 179, 106, 0.05)); color: #fff; }
+  .zij__item.is-actief::before { content: ''; position: absolute; left: 0; top: 22%; bottom: 22%; width: 0.2em; border-radius: 1em; background: #E8CD95; }
+  .zij__item.is-actief :global(.ico) { color: #E8CD95; }
+  .zij__item b { margin-left: auto; min-width: 1.6em; padding: 0.1em 0.35em; border-radius: 999px; background: #D9B36A; color: #1C2A43; font-size: 0.82em; text-align: center; }
+  .zij__poort { width: 9em; margin: auto auto 0; padding: 0.45em 0.45em 0; border: 1px solid rgba(232, 205, 149, 0.4); border-bottom: 0; border-radius: 99em 99em 0 0; }
+  .zij__poort > div { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 11.4em; padding: 0 0.4em 1.1em; border: 1px solid rgba(232, 205, 149, 0.25); border-bottom: 0; border-radius: 99em 99em 0 0; text-align: center; }
+  .zij__poort svg { width: 2.6em; margin: auto; transform: translateY(0.7em); color: rgba(232, 205, 149, 0.8); }
+  .zij__poort small { font-size: 0.78em; color: #A9B0C0; }
+  .zij__poort strong { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 1.18em; line-height: 1.2; color: #fff; }
+
+  /* Bouwstenen voor de inhoud */
+  .venster :global(.app-kop) { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 2.35em; line-height: 1.12; letter-spacing: 0; color: #1C2A43; }
+  .venster :global(.app-kop em) { color: #96742F; font-style: italic; }
+  .venster :global(.app-sub) { margin-top: 0.4em; color: #6F6656; font-size: 1em; }
+  .venster :global(.app-knop) { display: inline-flex; align-items: center; gap: 0.55em; padding: 0.7em 1.35em; border-radius: 999px; background: linear-gradient(90deg, #D9B36A, #EBC987); color: #1C2A43; font-weight: 800; font-size: 1em; white-space: nowrap; }
+  .venster :global(.app-kaart) { background: #fff; border: 1px solid #EADFC8; border-radius: 1em; }
+
+  @container (max-width: 430px) {
+    .venster__in { font-size: calc(100cqw / 35); }
+    .venster__balk, .zij { display: none; }
+    .venster__lijf { flex-direction: column; height: auto; min-height: 36em; }
+    .venster__top { display: flex; align-items: center; justify-content: space-between; padding: 0.9em 1.3em; background: linear-gradient(180deg, #1C2A43, #0A0E18); color: #fff; }
+    .venster__top img { width: 7.4em; height: auto; display: block; }
+  }
+</style>

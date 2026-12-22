@@ -238,7 +238,7 @@ export const nl = {
       { title: 'Eén privégesprek per gedenkplek', text: "Vragen, afspraken en foto's staan samen bij de gedenkplek. Enkel de beheerders en jouw team zien het gesprek, gasten niet." },
     ],
     mock: {
-      header: 'Familie van Marie Peeters',
+      header: 'Familie van Jan Peeters',
       private: 'Privégesprek · gasten zien dit niet',
       question: "Mogen we de foto's voor de diavoorstelling tijdens de afscheidsdienst ontvangen?",
       deadline: 'Graag tegen donderdag 14:00',
@@ -469,17 +469,6 @@ export const nl = {
           "Ook video's en spraakopnames",
           'Overzichtelijk geordend in albums',
         ],
-        mock: {
-          url: 'app.remoria.eu',
-          title: 'Gedeelde herinneringen',
-          sub: "Foto's, video's en audio die jullie samen delen",
-          add: 'Herinnering toevoegen',
-          filterAll: 'Alle',
-          filterPhotos: "Foto's",
-          filterVideos: "Video's",
-          filterAudio: 'Audio',
-          meta: '13 bijdragen · 6 mensen',
-        },
       },
       chat: {
         chip: 'Besloten chat',
@@ -489,68 +478,21 @@ export const nl = {
           'Volledig besloten: alleen wie jij uitnodigt',
           'Eenvoudig genoeg voor elke leeftijd',
         ],
-        mock: {
-          title: 'Besloten chat',
-          sub: '24 deelnemers',
-          pinName: '📌 An Calleem',
-          pinText:
-            "Lieve familie en vrienden, welkom op papa's plek. Voeg gerust jullie foto's en verhalen toe. Elke herinnering is welkom. ♥",
-          typingInitials: 'DP',
-          placeholder: 'Typ een bericht...',
-          messages: [
-            {
-              initials: 'WV',
-              name: 'Willy Vandenbroeck',
-              time: '12:31',
-              avatar: 'wv',
-              text: "Ben eindelijk die oude doos van zolder gaan halen. Er zitten foto's van de werkplaats tussen die jullie nog nooit zagen. Ik voeg ze toe.",
-            },
-            {
-              initials: 'AC',
-              name: 'An Calleem',
-              time: '16:31',
-              avatar: 'ac',
-              text: 'Willy, die foto van papa aan de schaafbank... daar moest ik even van slikken. Wat jong ziet hij er daar uit. Dankjewel.',
-            },
-          ],
-        },
       },
       tribute: {
-        chip: 'Ter Nagedachtenis',
+        chip: 'Eerbetonen',
         headline: 'Woorden die blijven staan',
         body: 'Condoleancekaartjes verdwijnen in een doos. Hier krijgen de woorden een blijvende plek: persoonlijke boodschappen van iedereen die afscheid nam, om te herlezen op de momenten dat je ze nodig hebt, volgende maand, of over tien jaar.',
         points: [
           'Een blijvend condoleanceregister',
           'Ook voor wie niet op de uitvaart kon zijn',
         ],
-        mock: {
-          title: 'Ter Nagedachtenis',
-          sub: 'Herinneringen en boodschappen ter ere van Vincent Calleem',
-          cards: [
-            {
-              initials: 'RC',
-              name: 'Roger Calleem',
-              date: '22 juli',
-              quote:
-                '"Van deugnieten op de boerderij tot twee oude mannen aan de toog, jij was er altijd, grote broer. Salut, Vince."',
-              likes: '7',
-            },
-            {
-              initials: 'DP',
-              name: 'Denise Peeters',
-              date: '19 juli',
-              quote:
-                '"Een betere buur konden we ons niet wensen. Altijd een helpende hand en een praatje over de haag. De straat is stiller zonder u, Vincent."',
-              likes: '12',
-            },
-          ],
-        },
       },
       photobook: {
         chip: 'Het fotoboek',
         headline: 'En dan houd je het vast, in je handen',
         body: 'Wanneer jullie plek gevuld is, bundel je de mooiste foto\u2019s en verhalen tot een gedrukt fotoboek. Een tastbare herinnering die op de salontafel ligt in plaats van in de cloud. Voor jezelf, of als geschenk aan wie je lief is.',
-        alt: 'Gedrukt Remoria-fotoboek',
+        alt: "Een open fotoboek op tafel, met een trouwfoto en foto's van een zomer aan zee",
         steps: [
           {
             title: 'Selecteer de momenten',
@@ -1007,6 +949,206 @@ export const nl = {
     contactCta: 'Neem contact op',
   },
 
+  /** Getekende schermen uit de app (src/components/mock). */
+  mockups: {
+    nav: {
+      familie: [
+        {
+          key: 'home',
+          icon: 'huis',
+          label: 'Start',
+        },
+        {
+          key: 'media',
+          icon: 'foto',
+          label: 'Herinneringen',
+        },
+        {
+          key: 'tributes',
+          icon: 'hart',
+          label: 'Eerbetonen',
+        },
+        {
+          key: 'chat',
+          icon: 'chat',
+          label: 'Chat',
+        },
+        {
+          key: 'book',
+          icon: 'boek',
+          label: 'Fotoboek',
+        },
+        {
+          key: 'invite',
+          icon: 'mensen',
+          label: 'Uitnodigen',
+        },
+      ],
+      kantoor: [
+        {
+          key: 'overview',
+          icon: 'huis',
+          label: 'Overzicht',
+        },
+        {
+          key: 'memorials',
+          icon: 'poort',
+          label: 'Gedenkplekken',
+        },
+        {
+          key: 'messages',
+          icon: 'chat',
+          label: 'Berichten',
+          badge: '4',
+        },
+        {
+          key: 'team',
+          icon: 'mensen',
+          label: 'Team',
+        },
+        {
+          key: 'stats',
+          icon: 'cijfers',
+          label: 'Statistieken',
+        },
+        {
+          key: 'rates',
+          icon: 'prijs',
+          label: 'Tarieven',
+        },
+        {
+          key: 'settings',
+          icon: 'instel',
+          label: 'Instellingen',
+        },
+      ],
+    },
+    deceased: 'Jan Peeters',
+    partner: 'Uitvaartzorg Demo',
+    inThoughts: 'In onze gedachten',
+    dashboard: {
+      hello: 'Dag Uitvaartzorg Demo',
+      news: 'Er zijn 4 nieuwe berichten van families.',
+      newCta: 'Nieuwe gedenkplek',
+      todoTitle: 'Vandaag te doen',
+      todo: '4 nieuwe berichten van families',
+      read: 'Lezen',
+      statsTitle: 'Je kantoor in cijfers',
+      statsGold: 'cijfers',
+      stats: [
+        {
+          num: '23',
+          label: 'Actieve gedenkplekken',
+        },
+        {
+          num: '946',
+          label: 'Gedeelde herinneringen',
+        },
+        {
+          num: '812',
+          label: 'Familie en vrienden',
+        },
+      ],
+      rows: [
+        {
+          name: 'Jan Peeters',
+          meta: "42 foto's · 5 mensen",
+          status: "Foto's voor de dienst gedeeld",
+        },
+        {
+          name: 'Maria Claes',
+          meta: "128 foto's · 31 mensen",
+          status: 'Actief',
+        },
+      ],
+    },
+    phone: {
+      memory: 'In dierbare herinnering',
+      dates: '17 januari 1946<br />14 december 2026',
+      share: 'Herinnering delen',
+      tabs: [
+        {
+          icon: 'huis',
+          label: 'Start',
+        },
+        {
+          icon: 'foto',
+          label: 'Herinneringen',
+        },
+        {
+          icon: 'hart',
+          label: 'Eerbetonen',
+        },
+        {
+          icon: 'chat',
+          label: 'Chat',
+        },
+        {
+          icon: 'boek',
+          label: 'Fotoboek',
+        },
+      ],
+    },
+    gallery: {
+      title: 'Gedeelde herinneringen',
+      gold: 'herinneringen',
+      sub: "Foto's, video's en audio die jullie samen delen",
+      add: 'Herinnering toevoegen',
+      filters: [
+        'Alle',
+        "Foto's",
+        "Video's",
+        'Audio',
+      ],
+      meta: "42 foto's van 5 mensen",
+    },
+    chat: {
+      title: 'Chat',
+      sub: '24 deelnemers',
+      pinName: 'Ann Peeters:',
+      pinText: "Lieve familie en vrienden, welkom op papa's plek. Voeg gerust jullie foto's en verhalen toe.",
+      placeholder: 'Typ een bericht…',
+      messages: [
+        {
+          name: 'Willy Vandenbroeck',
+          time: '12:31',
+          text: "Ben eindelijk die oude doos van zolder gaan halen. Er zitten foto's van de werkplaats tussen die jullie nog nooit zagen.",
+        },
+        {
+          name: 'Ann Peeters',
+          time: '12:40',
+          text: 'Willy, die foto van papa aan de schaafbank... daar moest ik even van slikken. Wat jong ziet hij er daar uit. Dankjewel.',
+        },
+        {
+          name: 'Jij',
+          time: '12:44',
+          own: true,
+          text: 'Die zet ik vooraan in het fotoboek.',
+        },
+      ],
+    },
+    tributes: {
+      title: 'Warme woorden voor Jan',
+      gold: 'woorden',
+      sub: 'Verhalen van iedereen die van Jan hield.',
+      cta: 'Schrijf een eerbetoon',
+      candles: '8 mensen staken een kaarsje aan',
+      cards: [
+        {
+          name: 'Roger Peeters',
+          relation: 'broer',
+          date: '18 december',
+          quote: 'Van deugnieten op de boerderij tot twee oude mannen aan de toog, jij was er altijd, grote broer. Salut, Jan.',
+        },
+        {
+          name: 'Denise Claes',
+          relation: 'buurvrouw',
+          date: '16 december',
+          quote: 'Altijd een helpende hand en een praatje over de haag. De straat is stiller zonder jou, Jan.',
+        },
+      ],
+    },
+  },
   notFound: {
     meta: {
       title: 'Pagina niet gevonden · Remoria',

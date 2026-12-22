@@ -238,7 +238,7 @@ export const en = {
       { title: 'One private conversation per memorial', text: 'Questions, arrangements and photos stay together with the memorial. Only the family administrators and your team see the conversation, guests do not.' },
     ],
     mock: {
-      header: 'Family of Marie Peeters',
+      header: 'Family of Jan Peeters',
       private: 'Private conversation · guests cannot see this',
       question: 'Could we receive the photos for the slideshow during the farewell service?',
       deadline: 'Ideally by Thursday 2 pm',
@@ -469,17 +469,6 @@ export const en = {
           'Videos and voice recordings too',
           'Clearly organized into albums',
         ],
-        mock: {
-          url: 'app.remoria.eu',
-          title: 'Shared memories',
-          sub: 'Photos, videos and audio you share together',
-          add: 'Add a memory',
-          filterAll: 'All',
-          filterPhotos: 'Photos',
-          filterVideos: 'Videos',
-          filterAudio: 'Audio',
-          meta: '13 contributions · 6 people',
-        },
       },
       chat: {
         chip: 'Private chat',
@@ -489,68 +478,21 @@ export const en = {
           'Fully private: only who you invite',
           'Simple enough for every age',
         ],
-        mock: {
-          title: 'Private chat',
-          sub: '24 participants',
-          pinName: '📌 An Calleem',
-          pinText:
-            "Dear family and friends, welcome to dad's place. Feel free to add your photos and stories. Every memory is welcome. ♥",
-          typingInitials: 'DP',
-          placeholder: 'Type a message...',
-          messages: [
-            {
-              initials: 'WV',
-              name: 'Willy Vandenbroeck',
-              time: '12:31',
-              avatar: 'wv',
-              text: 'Finally brought that old box down from the attic. There are photos of the workshop in there that none of you have seen. I am adding them.',
-            },
-            {
-              initials: 'AC',
-              name: 'An Calleem',
-              time: '16:31',
-              avatar: 'ac',
-              text: 'Willy, that photo of dad at the workbench... I had to catch my breath. How young he looks there. Thank you.',
-            },
-          ],
-        },
       },
       tribute: {
-        chip: 'In remembrance',
+        chip: 'Tributes',
         headline: 'Words that stay where they belong',
         body: 'Sympathy cards disappear into a box. Here the words get a lasting place: personal messages from everyone who said goodbye, to reread when you need them, next month, or ten years from now.',
         points: [
           'A lasting book of condolences',
           'Also for those who could not attend the funeral',
         ],
-        mock: {
-          title: 'In Remembrance',
-          sub: 'Memories and messages in honour of Vincent Calleem',
-          cards: [
-            {
-              initials: 'RC',
-              name: 'Roger Calleem',
-              date: '22 July',
-              quote:
-                '"From rascals on the farm to two old men at the bar, you were always there, big brother. Farewell, Vince."',
-              likes: '7',
-            },
-            {
-              initials: 'DP',
-              name: 'Denise Peeters',
-              date: '19 July',
-              quote:
-                '"We could not have wished for a better neighbor. Always a helping hand and a chat over the hedge. The street is quieter without you, Vincent."',
-              likes: '12',
-            },
-          ],
-        },
       },
       photobook: {
         chip: 'The photo book',
         headline: 'And then you hold it in your hands',
         body: 'When your space is filled, you gather the finest photos and stories into a printed photo book. A tangible keepsake that lives on the coffee table instead of in the cloud. For yourself, or as a gift to someone you love.',
-        alt: 'Printed Remoria photo book',
+        alt: 'An open photo book on a table, with a wedding photo and a summer at the seaside',
         steps: [
           {
             title: 'Select the moments',
@@ -1007,6 +949,206 @@ export const en = {
     contactCta: 'Contact us',
   },
 
+  /** Getekende schermen uit de app (src/components/mock). */
+  mockups: {
+    nav: {
+      familie: [
+        {
+          key: 'home',
+          icon: 'huis',
+          label: 'Home',
+        },
+        {
+          key: 'media',
+          icon: 'foto',
+          label: 'Memories',
+        },
+        {
+          key: 'tributes',
+          icon: 'hart',
+          label: 'Tributes',
+        },
+        {
+          key: 'chat',
+          icon: 'chat',
+          label: 'Private chat',
+        },
+        {
+          key: 'book',
+          icon: 'boek',
+          label: 'Photo book',
+        },
+        {
+          key: 'invite',
+          icon: 'mensen',
+          label: 'Invite',
+        },
+      ],
+      kantoor: [
+        {
+          key: 'overview',
+          icon: 'huis',
+          label: 'Overview',
+        },
+        {
+          key: 'memorials',
+          icon: 'poort',
+          label: 'Memorials',
+        },
+        {
+          key: 'messages',
+          icon: 'chat',
+          label: 'Messages',
+          badge: '4',
+        },
+        {
+          key: 'team',
+          icon: 'mensen',
+          label: 'Team',
+        },
+        {
+          key: 'stats',
+          icon: 'cijfers',
+          label: 'Statistics',
+        },
+        {
+          key: 'rates',
+          icon: 'prijs',
+          label: 'Rates',
+        },
+        {
+          key: 'settings',
+          icon: 'instel',
+          label: 'Settings',
+        },
+      ],
+    },
+    deceased: 'Jan Peeters',
+    partner: 'Demo Funeral Home',
+    inThoughts: 'In our thoughts',
+    dashboard: {
+      hello: 'Hello Demo Funeral Home',
+      news: 'There are 4 new messages from families.',
+      newCta: 'New memorial',
+      todoTitle: 'To do today',
+      todo: '4 new messages from families',
+      read: 'Read',
+      statsTitle: 'Your office in numbers',
+      statsGold: 'numbers',
+      stats: [
+        {
+          num: '23',
+          label: 'Active memorials',
+        },
+        {
+          num: '946',
+          label: 'Shared memories',
+        },
+        {
+          num: '812',
+          label: 'Family and friends',
+        },
+      ],
+      rows: [
+        {
+          name: 'Jan Peeters',
+          meta: '42 photos · 5 people',
+          status: 'Photos for the service shared',
+        },
+        {
+          name: 'Maria Claes',
+          meta: '128 photos · 31 people',
+          status: 'Active',
+        },
+      ],
+    },
+    phone: {
+      memory: 'In loving memory',
+      dates: '17 January 1946<br />14 December 2026',
+      share: 'Share a memory',
+      tabs: [
+        {
+          icon: 'huis',
+          label: 'Home',
+        },
+        {
+          icon: 'foto',
+          label: 'Memories',
+        },
+        {
+          icon: 'hart',
+          label: 'Tributes',
+        },
+        {
+          icon: 'chat',
+          label: 'Private chat',
+        },
+        {
+          icon: 'boek',
+          label: 'Photo book',
+        },
+      ],
+    },
+    gallery: {
+      title: 'Shared memories',
+      gold: 'memories',
+      sub: 'Photos, videos and audio you share together',
+      add: 'Add a memory',
+      filters: [
+        'All',
+        'Photos',
+        'Videos',
+        'Audio',
+      ],
+      meta: '42 photos from 5 people',
+    },
+    chat: {
+      title: 'Private chat',
+      sub: '24 participants',
+      pinName: 'Ann Peeters:',
+      pinText: "Dear family and friends, welcome to Dad's place. Feel free to add your photos and stories.",
+      placeholder: 'Type a message…',
+      messages: [
+        {
+          name: 'Willy Vandenbroeck',
+          time: '12:31',
+          text: 'Finally brought that old box down from the attic. There are photos of the workshop in there that none of you have seen.',
+        },
+        {
+          name: 'Ann Peeters',
+          time: '12:40',
+          text: 'Willy, that photo of Dad at the workbench... I had to catch my breath. How young he looks there. Thank you.',
+        },
+        {
+          name: 'You',
+          time: '12:44',
+          own: true,
+          text: 'That one goes at the front of the photo book.',
+        },
+      ],
+    },
+    tributes: {
+      title: 'Kind words for Jan',
+      gold: 'words',
+      sub: 'Stories from everyone who loved Jan.',
+      cta: 'Write a tribute',
+      candles: '8 people lit a candle',
+      cards: [
+        {
+          name: 'Roger Peeters',
+          relation: 'brother',
+          date: '18 December',
+          quote: 'From rascals on the farm to two old men at the bar, you were always there, big brother. Farewell, Jan.',
+        },
+        {
+          name: 'Denise Claes',
+          relation: 'neighbour',
+          date: '16 December',
+          quote: 'Always a helping hand and a chat over the hedge. The street is quieter without you, Jan.',
+        },
+      ],
+    },
+  },
   notFound: {
     meta: {
       title: 'Page not found · Remoria',

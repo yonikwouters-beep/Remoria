@@ -1,69 +1,69 @@
 ---
-/**
- * Gsm met de echte startpagina van een gedenkplek (beeld uit de app, per taal).
- * Opnieuw maken: scripts/video/.video-rec.mjs, scène 7.
- */
-import { getLocale } from '../i18n/utils';
-
-const locale = getLocale(Astro.currentLocale);
+/** Gsm met de startpagina van een gedenkplek: elke foto wordt een steen in de poort. HTML, teksten in `mockups.phone`. */
+import { getLocale, t, tp } from '../i18n/utils';
+import Beweging from './mock/Beweging.astro';
+import Icoon from './mock/Icoon.astro';
+import poort from './mock/stenen.json';
+const l = getLocale(Astro.currentLocale);
+const tabs = tp<{ icon: string; label: string }[]>(l, 'mockups.phone.tabs');
 ---
-
-<div class="phone" aria-hidden="true">
+<div class="phone" aria-hidden="true" data-mock>
   <div class="phone__inner">
-    <div class="phone__status">
-      <span>9:41</span>
-      <span class="phone__notch"></span>
-      <span class="phone__signal"><span></span><span></span></span>
+    <div class="phone__bar">
+      <div class="phone__status"><span>9:41</span><span class="phone__notch"></span><span class="phone__signal"><i></i><i></i></span></div>
+      <div class="phone__top"><img src="/mock/logo-wit.webp" width="360" height="84" alt="" loading="lazy" decoding="async" /><Icoon naam="bel" /><b><Icoon naam="persoon" /></b></div>
     </div>
-    <img src={`/app/gedenkplek-${locale}.webp`} width="780" height="1440" alt="" loading="lazy" decoding="async" />
+    <div class="phone__poort">
+      <img class="phone__achter" src="/mock/poort.webp" width="780" height="1232" alt="" loading="lazy" decoding="async" />
+      <svg viewBox={`0 0 ${poort.W} ${poort.H}`} style="--stap:.16s">
+        <defs>{poort.stones.map((s, i) => <clipPath id={`steen-${i}`}><path d={s.d} /></clipPath>)}</defs>
+        {poort.stones.map((s, i) => (
+          <g class="steen" style={`--i:${i}`}>
+            <image href={`/mock/steen-${i}.webp`} x={s.x} y={s.y} width={s.w} height={s.h} preserveAspectRatio="xMidYMid slice" clip-path={`url(#steen-${i})`} />
+            <path d={s.d} fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.2" />
+          </g>
+        ))}
+      </svg>
+      <div class="phone__naam">
+        <img src="/mock/jan.webp" width="160" height="160" alt="" loading="lazy" decoding="async" />
+        <small>{t(l, 'mockups.phone.memory')}</small>
+        <strong>{t(l, 'mockups.deceased')}</strong>
+        <em set:html={t(l, 'mockups.phone.dates')} />
+        <span><Icoon naam="deel" dik={2.2} />{t(l, 'mockups.phone.share')}</span>
+      </div>
+    </div>
+    <div class="phone__tabs">{tabs.map((x, i) => <span class={i === 0 ? 'is-aan' : ''}><Icoon naam={x.icon} />{x.label}</span>)}</div>
   </div>
 </div>
-
+<Beweging />
 <style>
-  .phone {
-    width: 226px;
-    zoom: 0.92;
-    background: #10131C;
-    border-radius: 30px 30px 0 0;
-    padding: 8px 8px 0;
-    margin: 0 0 -64px;
-    box-shadow: 0 -18px 40px -20px rgba(28, 42, 67, 0.4);
-    font-family: 'Nunito Sans', 'Inter', system-ui, sans-serif;
-  }
-  .phone__inner {
-    border-radius: 23px 23px 0 0;
-    overflow: hidden;
-    background: #22304F;
-  }
-  .phone__inner img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-  .phone__status {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 6px 14px 3px;
-    color: #fff;
-    font-size: 8px;
-    font-weight: 700;
-  }
-  .phone__notch {
-    width: 40px;
-    height: 11px;
-    border-radius: 999px;
-    background: #10131C;
-  }
-  .phone__signal {
-    display: inline-flex;
-    gap: 3px;
-    align-items: center;
-  }
-  .phone__signal span {
-    width: 10px;
-    height: 5px;
-    border-radius: 2px;
-    background: rgba(255, 255, 255, 0.9);
-  }
+  .phone { width: 208px; font-size: 5.05px; background: #10131C; border-radius: 28px 28px 0 0; padding: 7px 7px 0; margin: 0 0 -58px; box-shadow: 0 -18px 40px -20px rgba(28, 42, 67, 0.4); font-family: 'Nunito Sans', 'Inter', system-ui, sans-serif; }
+  .phone__inner { border-radius: 21px 21px 0 0; overflow: hidden; background: #FAF8F2; }
+  .phone :global(.ico) { width: 1em; height: 1em; }
+  .phone__bar { background: linear-gradient(180deg, #22314F, #0F1626); color: #fff; }
+  .phone__status { display: flex; align-items: center; justify-content: space-between; padding: 6px 13px 2px; font-size: 7.5px; font-weight: 700; }
+  .phone__notch { width: 38px; height: 10px; border-radius: 99px; background: #10131C; }
+  .phone__signal { display: inline-flex; gap: 3px; }
+  .phone__signal i { width: 9px; height: 5px; border-radius: 2px; background: rgba(255, 255, 255, 0.9); }
+  .phone__top { display: flex; align-items: center; gap: 8px; padding: 5px 9px 8px; font-size: 10px; }
+  .phone__top img { width: 58px; height: auto; margin-right: auto; }
+  .phone__top b { display: inline-flex; align-items: center; justify-content: center; width: 14px; height: 16px; border: 1px solid #C6A268; border-radius: 99px 99px 0 0; font-size: 8px; color: #E8CD95; }
+  .phone__poort { position: relative; }
+  .phone__achter { display: block; width: 100%; height: auto; }
+  .phone__poort svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .phone__poort :global(.ico) { position: static; width: 1.1em; height: 1.1em; }
+  .phone__naam { position: absolute; top: 17.8%; left: 24%; right: 24%; display: flex; flex-direction: column; align-items: center; text-align: center; color: #1C2A43; }
+  .phone__naam img { width: 38px; height: 38px; border-radius: 50%; box-shadow: 0 0 0 3px #FFFDF6, 0 0 0 3.8px #C6A268; margin-bottom: 8px; }
+  .phone__naam small { font-size: 5.3px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #7D5F1F; white-space: nowrap; }
+  .phone__naam strong { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 17px; line-height: 1.25; white-space: nowrap; }
+  .phone__naam em { font-family: 'Playfair Display', Georgia, serif; font-size: 7.8px; line-height: 1.35; color: #7D5F1F; font-variant-numeric: lining-nums; }
+  .phone__naam span { display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; padding: 5px 9px; border-radius: 99px; background: linear-gradient(90deg, #D9B36A, #EBC987); font-size: 7.4px; font-weight: 800; white-space: nowrap; }
+  .phone__tabs { position: relative; display: flex; justify-content: space-around; margin-top: -34px; padding: 7px 4px 8px; background: linear-gradient(180deg, #1C2A43, #0A0E18); color: #B9C0CE; }
+  .phone__tabs span { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 5.4px; white-space: nowrap; }
+  .phone__tabs :global(.ico) { width: 10px; height: 10px; }
+  .phone__tabs .is-aan { color: #fff; font-weight: 800; }
+  .phone__tabs .is-aan :global(.ico) { color: #E8CD95; }
+  :global(.m-wacht) .steen { opacity: 0; }
+  :global(.m-speel) .steen { animation: steen 1s ease-out calc(0.3s + var(--i) * var(--stap)) backwards; }
+  @keyframes steen { from { opacity: 0; } }
 </style>

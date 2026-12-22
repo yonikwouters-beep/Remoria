@@ -240,12 +240,12 @@ export const fr = {
       { title: 'Une conversation privée par espace du souvenir', text: 'Questions, accords et photos restent ensemble avec l’espace du souvenir. Seuls les gestionnaires et votre équipe voient la conversation, pas les invités.' },
     ],
     mock: {
-      header: 'Famille de Marie Peeters',
+      header: 'Famille de Jean Peeters',
       private: 'Conversation privée · les invités ne la voient pas',
       question: 'Pourrions-nous recevoir les photos pour le diaporama de la cérémonie d’adieu ?',
       deadline: 'Idéalement pour jeudi 14 h',
       answer: 'Voici les photos dans l’ordre de la cérémonie. La première peut aller sur le faire-part.',
-      main: 'Photo principale',
+      main: 'Principale',
       download: 'Télécharger dans l’ordre (ZIP) · 12 photos',
     },
   },
@@ -471,17 +471,6 @@ export const fr = {
           'Aussi des vidéos et des messages vocaux',
           'Classé clairement en albums',
         ],
-        mock: {
-          url: 'app.remoria.eu',
-          title: 'Souvenirs partagés',
-          sub: 'Photos, vidéos et audio que vous partagez ensemble',
-          add: 'Ajouter un souvenir',
-          filterAll: 'Tout',
-          filterPhotos: 'Photos',
-          filterVideos: 'Vidéos',
-          filterAudio: 'Audio',
-          meta: '13 contributions · 6 personnes',
-        },
       },
       chat: {
         chip: 'Chat privé',
@@ -491,68 +480,21 @@ export const fr = {
           'Entièrement privé : seulement les personnes que vous invitez',
           'Assez simple pour tous les âges',
         ],
-        mock: {
-          title: 'Chat privé',
-          sub: '24 participants',
-          pinName: '📌 An Calleem',
-          pinText:
-            "Chère famille, chers amis, bienvenue dans l'espace de papa. N'hésitez pas à ajouter vos photos et vos histoires. Chaque souvenir est le bienvenu. ♥",
-          typingInitials: 'DP',
-          placeholder: 'Écrivez un message...',
-          messages: [
-            {
-              initials: 'WV',
-              name: 'Willy Vandenbroeck',
-              time: '12:31',
-              avatar: 'wv',
-              text: "Je suis enfin allé chercher cette vieille boîte au grenier. Il y a des photos de l'atelier que vous n'avez jamais vues. Je les ajoute.",
-            },
-            {
-              initials: 'AC',
-              name: 'An Calleem',
-              time: '16:31',
-              avatar: 'ac',
-              text: "Willy, cette photo de papa à l'établi... j'ai dû ravaler mes larmes. Qu'il a l'air jeune. Merci.",
-            },
-          ],
-        },
       },
       tribute: {
-        chip: 'En mémoire',
+        chip: 'Hommages',
         headline: 'Des mots qui restent',
         body: "Les cartes de condoléances finissent dans une boîte. Ici, les mots trouvent une place durable : des messages personnels de tous ceux qui ont dit adieu, à relire aux moments où vous en avez besoin, le mois prochain, ou dans dix ans.",
         points: [
           'Un registre de condoléances durable',
           "Aussi pour ceux qui n'ont pas pu assister aux funérailles",
         ],
-        mock: {
-          title: 'En mémoire',
-          sub: 'Souvenirs et messages en hommage à Vincent Calleem',
-          cards: [
-            {
-              initials: 'RC',
-              name: 'Roger Calleem',
-              date: '22 juillet',
-              quote:
-                '"Des garnements à la ferme jusqu\'à deux vieux au comptoir, tu étais toujours là, grand frère. Salut, Vince."',
-              likes: '7',
-            },
-            {
-              initials: 'DP',
-              name: 'Denise Peeters',
-              date: '19 juillet',
-              quote:
-                '"Nous n\'aurions pu rêver meilleur voisin. Toujours un coup de main et un petit mot par-dessus la haie. La rue est plus calme sans vous, Vincent."',
-              likes: '12',
-            },
-          ],
-        },
       },
       photobook: {
         chip: 'Le livre photo',
         headline: 'Et puis vous le tenez, entre vos mains',
         body: "Quand votre espace est bien rempli, vous réunissez les plus belles photos et histoires dans un livre photo imprimé. Un souvenir tangible qui trouve sa place sur la table du salon plutôt que dans le cloud. Pour vous, ou à offrir à ceux que vous aimez.",
-        alt: 'Livre photo Remoria imprimé',
+        alt: "Un livre photo ouvert sur une table, avec une photo de mariage et un été à la mer",
         steps: [
           {
             title: 'Sélectionnez les moments',
@@ -1009,6 +951,206 @@ export const fr = {
     contactCta: 'Nous contacter',
   },
 
+  /** Getekende schermen uit de app (src/components/mock). */
+  mockups: {
+    nav: {
+      familie: [
+        {
+          key: 'home',
+          icon: 'huis',
+          label: 'Accueil',
+        },
+        {
+          key: 'media',
+          icon: 'foto',
+          label: 'Souvenirs',
+        },
+        {
+          key: 'tributes',
+          icon: 'hart',
+          label: 'Hommages',
+        },
+        {
+          key: 'chat',
+          icon: 'chat',
+          label: 'Chat privé',
+        },
+        {
+          key: 'book',
+          icon: 'boek',
+          label: 'Livre photo',
+        },
+        {
+          key: 'invite',
+          icon: 'mensen',
+          label: 'Inviter',
+        },
+      ],
+      kantoor: [
+        {
+          key: 'overview',
+          icon: 'huis',
+          label: 'Aperçu',
+        },
+        {
+          key: 'memorials',
+          icon: 'poort',
+          label: 'Espaces du souvenir',
+        },
+        {
+          key: 'messages',
+          icon: 'chat',
+          label: 'Messages',
+          badge: '4',
+        },
+        {
+          key: 'team',
+          icon: 'mensen',
+          label: 'Équipe',
+        },
+        {
+          key: 'stats',
+          icon: 'cijfers',
+          label: 'Statistiques',
+        },
+        {
+          key: 'rates',
+          icon: 'prijs',
+          label: 'Tarifs',
+        },
+        {
+          key: 'settings',
+          icon: 'instel',
+          label: 'Paramètres',
+        },
+      ],
+    },
+    deceased: 'Jean Peeters',
+    partner: 'Pompes Funèbres Démo',
+    inThoughts: 'Dans nos pensées',
+    dashboard: {
+      hello: 'Bonjour Pompes Funèbres Démo',
+      news: 'Il y a 4 nouveaux messages de familles.',
+      newCta: 'Nouvel espace du souvenir',
+      todoTitle: "À faire aujourd'hui",
+      todo: '4 nouveaux messages de familles',
+      read: 'Lire',
+      statsTitle: 'Votre entreprise en chiffres',
+      statsGold: 'chiffres',
+      stats: [
+        {
+          num: '23',
+          label: 'Espaces actifs',
+        },
+        {
+          num: '946',
+          label: 'Souvenirs partagés',
+        },
+        {
+          num: '812',
+          label: 'Famille et amis',
+        },
+      ],
+      rows: [
+        {
+          name: 'Jean Peeters',
+          meta: '42 photos · 5 personnes',
+          status: 'Photos partagées',
+        },
+        {
+          name: 'Marie Leclercq',
+          meta: '128 photos · 31 personnes',
+          status: 'Actif',
+        },
+      ],
+    },
+    phone: {
+      memory: 'En souvenir de',
+      dates: '17 janvier 1946<br />14 décembre 2026',
+      share: 'Partager un souvenir',
+      tabs: [
+        {
+          icon: 'huis',
+          label: 'Accueil',
+        },
+        {
+          icon: 'foto',
+          label: 'Souvenirs',
+        },
+        {
+          icon: 'hart',
+          label: 'Hommages',
+        },
+        {
+          icon: 'chat',
+          label: 'Chat privé',
+        },
+        {
+          icon: 'boek',
+          label: 'Livre photo',
+        },
+      ],
+    },
+    gallery: {
+      title: 'Souvenirs partagés',
+      gold: 'Souvenirs',
+      sub: 'Photos, vidéos et audio que vous partagez ensemble',
+      add: 'Ajouter un souvenir',
+      filters: [
+        'Tout',
+        'Photos',
+        'Vidéos',
+        'Audio',
+      ],
+      meta: '42 photos de 5 personnes',
+    },
+    chat: {
+      title: 'Chat privé',
+      sub: '24 participants',
+      pinName: 'Anne Peeters :',
+      pinText: "Chère famille, chers amis, bienvenue dans l'espace de papa. N'hésitez pas à ajouter vos photos et vos histoires.",
+      placeholder: 'Écrivez un message…',
+      messages: [
+        {
+          name: 'Willy Vandenbroeck',
+          time: '12:31',
+          text: "Je suis enfin allé chercher cette vieille boîte au grenier. Il y a des photos de l'atelier que vous n'avez jamais vues.",
+        },
+        {
+          name: 'Anne Peeters',
+          time: '12:40',
+          text: "Willy, cette photo de papa à l'établi... j'en ai eu la gorge serrée. Qu'il a l'air jeune. Merci.",
+        },
+        {
+          name: 'Vous',
+          time: '12:44',
+          own: true,
+          text: 'Je la mets au début du livre photo.',
+        },
+      ],
+    },
+    tributes: {
+      title: 'Des mots chaleureux pour Jean',
+      gold: 'mots',
+      sub: 'Les récits de toutes les personnes qui aimaient Jean.',
+      cta: 'Écrire un hommage',
+      candles: '8 personnes ont allumé une bougie',
+      cards: [
+        {
+          name: 'Roger Peeters',
+          relation: 'frère',
+          date: '18 décembre',
+          quote: "Des garnements à la ferme jusqu'à deux vieux au comptoir, tu étais toujours là, grand frère. Salut, Jean.",
+        },
+        {
+          name: 'Denise Claes',
+          relation: 'voisine',
+          date: '16 décembre',
+          quote: 'Toujours un coup de main et un petit mot par-dessus la haie. La rue est plus calme sans toi, Jean.',
+        },
+      ],
+    },
+  },
   notFound: {
     meta: {
       title: 'Page introuvable · Remoria',

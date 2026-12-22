@@ -1,0 +1,37 @@
+---
+import { getLocale, t, tp } from '../../i18n/utils';
+import AppVenster from './AppVenster.astro';
+import GoudTitel from './GoudTitel.astro';
+import Icoon from './Icoon.astro';
+const l = getLocale(Astro.currentLocale);
+const filters = tp<string[]>(l, 'mockups.gallery.filters');
+const fotos = ['3-34-2022', '1-04-1967', '3-29-2015', '1-06-1968', '3-40-2026', '1-09-1971', '3-30-2016', '2-24-2003', '1-11-1973', '3-38-2025', '2-13-1978', '3-35-2023'];
+---
+<AppVenster soort="familie" actief="media">
+  <div class="gal">
+    <div class="gal__kop">
+      <div><p class="app-kop"><GoudTitel tekst={t(l, 'mockups.gallery.title')} goud={t(l, 'mockups.gallery.gold')} /></p><p class="app-sub">{t(l, 'mockups.gallery.sub')}</p></div>
+      <span class="app-knop"><Icoon naam="deel" dik={2.2} />{t(l, 'mockups.gallery.add')}</span>
+    </div>
+    <div class="gal__filters">{filters.map((f, i) => <span class={i === 0 ? 'is-aan' : ''}>{f}</span>)}<small>{t(l, 'mockups.gallery.meta')}</small></div>
+    <div class="gal__tegels" style="--stap:.13s">
+      {fotos.map((f, i) => <img class="m-in" style={`--i:${i}`} src={`/mock/foto-${f}.webp`} width="260" height="260" alt="" loading="lazy" decoding="async" />)}
+    </div>
+  </div>
+</AppVenster>
+<style>
+  .gal { padding: 2.2em 2em 0; }
+  .gal__kop { display: flex; align-items: flex-start; justify-content: space-between; gap: 1.5em; }
+  .gal__filters { display: flex; align-items: center; gap: 0.5em; margin: 1.5em 0 1em; }
+  .gal__filters span { padding: 0.4em 1.1em; border-radius: 999px; font-weight: 700; color: #6F6656; }
+  .gal__filters .is-aan { background: #FBF1DC; box-shadow: inset 0 0 0 1px #E3C88F; color: #7D5F1F; }
+  .gal__filters small { margin-left: auto; font-size: 0.95em; color: #8A7F6B; white-space: nowrap; }
+  .gal__tegels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6em; }
+  .gal__tegels img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 0.6em; }
+  @container (max-width: 430px) {
+    .gal { padding: 1.8em 1.4em 1.4em; }
+    .gal__kop { flex-direction: column; gap: 1.1em; }
+    .gal__tegels { grid-template-columns: repeat(3, 1fr); }
+    .gal__filters small { display: none; }
+  }
+</style>

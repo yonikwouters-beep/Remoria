@@ -1,0 +1,7 @@
+---
+/** Titel met één cursief gouden woord, zoals in de app. */
+interface Props { tekst: string; goud: string }
+const { tekst, goud } = Astro.props;
+const at = tekst.indexOf(goud);
+---
+{at < 0 ? tekst : <Fragment>{tekst.slice(0, at)}<em>{goud}</em>{tekst.slice(at + goud.length)}</Fragment>}

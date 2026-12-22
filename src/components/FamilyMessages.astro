@@ -4,6 +4,7 @@
  * de familie deelt ze in volgorde. Copy volgt de berichten in app.remoria.eu.
  */
 import { getLocale, t, tp } from '../i18n/utils';
+import Beweging from './mock/Beweging.astro';
 
 const locale = getLocale(Astro.currentLocale);
 
@@ -29,13 +30,13 @@ const points = tp<Point[]>(locale, 'familyMessages.points');
       </ul>
     </div>
 
-    <div class="msgs__mock" aria-hidden="true">
+    <div class="msgs__mock" aria-hidden="true" data-mock style="--stap:.35s">
       <div class="msgs__mock-head">
         <strong>{t(locale, 'familyMessages.mock.header')}</strong>
         <span>{t(locale, 'familyMessages.mock.private')}</span>
       </div>
 
-      <div class="bubble bubble--out">
+      <div class="bubble bubble--out m-in" style="--i:0">
         {t(locale, 'familyMessages.mock.question')}
         <span class="bubble__deadline">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
@@ -43,23 +44,24 @@ const points = tp<Point[]>(locale, 'familyMessages.points');
         </span>
       </div>
 
-      <div class="bubble bubble--in">
+      <div class="bubble bubble--in m-in" style="--i:2">
         {t(locale, 'familyMessages.mock.answer')}
         <div class="bubble__photos">
-          <span class="is-main"><b>1</b><i>{t(locale, 'familyMessages.mock.main')}</i></span>
-          <span><b>2</b></span>
-          <span><b>3</b></span>
-          <span class="more">+9</span>
+          <span class="is-main m-in" style="--i:3"><img src="/mock/foto-1-07-1969.webp" width="260" height="260" alt="" loading="lazy" decoding="async" /><b>1</b><i>{t(locale, 'familyMessages.mock.main')}</i></span>
+          <span class="m-in" style="--i:4"><img src="/mock/foto-1-11-1973.webp" width="260" height="260" alt="" loading="lazy" decoding="async" /><b>2</b></span>
+          <span class="m-in" style="--i:5"><img src="/mock/foto-3-40-2026.webp" width="260" height="260" alt="" loading="lazy" decoding="async" /><b>3</b></span>
+          <span class="more m-in" style="--i:6">+9</span>
         </div>
       </div>
 
-      <div class="msgs__download">
+      <div class="msgs__download m-in" style="--i:7.5">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         {t(locale, 'familyMessages.mock.download')}
       </div>
     </div>
   </div>
 </section>
+<Beweging />
 
 <style>
   .msgs {
@@ -207,6 +209,14 @@ const points = tp<Point[]>(locale, 'familyMessages.points');
     background: linear-gradient(135deg, #EFE6D5, #D8C8A4);
   }
 
+  .bubble__photos img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+  }
+
   .bubble__photos b {
     position: absolute;
     top: 5px;
@@ -239,7 +249,7 @@ const points = tp<Point[]>(locale, 'familyMessages.points');
     background: #B8934A;
     color: #fff;
     font-style: normal;
-    font-size: 9.5px;
+    font-size: clamp(7.5px, 2.1vw, 9.5px);
     font-weight: 800;
     text-align: center;
     white-space: nowrap;
@@ -262,11 +272,11 @@ const points = tp<Point[]>(locale, 'familyMessages.points');
     align-items: center;
     gap: 8px;
     padding: 9px 14px;
-    border: 1px solid rgba(184, 147, 74, 0.55);
     border-radius: 999px;
+    background: linear-gradient(90deg, #D9B36A, #EBC987);
     font-size: 13px;
-    font-weight: 700;
-    color: #96742F;
+    font-weight: 800;
+    color: #1C2A43;
   }
 
   @media (max-width: 900px) {
