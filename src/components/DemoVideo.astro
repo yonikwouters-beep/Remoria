@@ -11,19 +11,19 @@ const VIDEO = {
     eyebrow: 'In één minuut', title: 'Zo werkt het voor je kantoor',
     sub: "Van een nieuwe gedenkplek tot de foto's voor de dienst, in de juiste volgorde op je computer.",
     src: '/video/remoria-demo-uitvaartondernemingen.mp4', poster: '/video/remoria-demo-poster.jpg',
-    play: 'Video afspelen', label: 'Bekijk de video · 1:12',
+    play: 'Video afspelen', label: 'Bekijk de video · 1:16',
   },
   fr: {
     eyebrow: 'En une minute', title: 'Comment cela fonctionne pour votre maison funéraire',
     sub: "D'un nouvel espace du souvenir aux photos de la cérémonie, dans le bon ordre sur votre ordinateur.",
     src: '/video/remoria-demo-fr.mp4', poster: '/video/remoria-demo-poster-fr.jpg',
-    play: 'Lire la vidéo', label: 'Voir la vidéo · 1:17',
+    play: 'Lire la vidéo', label: 'Voir la vidéo · 1:15',
   },
   en: {
     eyebrow: 'In one minute', title: 'How it works for your funeral home',
     sub: 'From a new memorial to the photos for the service, in the right order on your computer.',
     src: '/video/remoria-demo-en.mp4', poster: '/video/remoria-demo-poster-en.jpg',
-    play: 'Play video', label: 'Watch the video · 1:16',
+    play: 'Play video', label: 'Watch the video · 1:17',
   },
 }[locale];
 ---
@@ -130,8 +130,10 @@ const VIDEO = {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 14px;
+    justify-content: flex-end;
+    /* Op het pad onder de poort, zodat de naam in de startfoto leesbaar blijft. */
+    padding: 0 0 11% 15.2%;
+    gap: 12px;
     border: none;
     cursor: pointer;
     background: rgba(28, 42, 67, 0.18);
@@ -180,7 +182,9 @@ const VIDEO = {
   }
 
   @media (max-width: 600px) {
-    .demo__play-icon { width: 54px; height: 54px; }
-    .demo__play-label { font-size: 12.5px; }
+    .demo__play { flex-direction: row; align-items: flex-end; justify-content: center; gap: 8px; padding-bottom: 9%; }
+    .demo__play-icon { width: 40px; height: 40px; padding-left: 2px; }
+    .demo__play-icon svg { width: 18px; height: 18px; }
+    .demo__play-label { font-size: 12.5px; align-self: flex-end; margin-bottom: 4px; }
   }
 </style>

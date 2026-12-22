@@ -672,57 +672,9 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
   }
 
   .dashboard__mock-fit {
-    --dash-w: 720;
-    --dash-zoom: 1;
     width: 100%;
-    overflow: hidden;
   }
 
-  /* Approximate fit when container query units aren't available */
-  @media (max-width: 900px) {
-    .dashboard__mock-fit {
-      --dash-zoom: 0.62;
-    }
-  }
-  @media (max-width: 640px) {
-    .dashboard__mock-fit {
-      --dash-zoom: 0.48;
-    }
-  }
-  @media (max-width: 420px) {
-    .dashboard__mock-fit {
-      --dash-zoom: 0.4;
-    }
-  }
-
-  @supports (width: 1cqi) {
-    .dashboard__mock-fit {
-      --dash-zoom: min(1, calc(100cqi / (var(--dash-w) * 1px)));
-    }
-  }
-
-  .dashboard__mock-fit :global(.dash--full) {
-    width: max-content;
-    max-width: none;
-    box-sizing: border-box;
-  }
-
-  /* Firefox: no zoom — scale with transform and reserve height */
-  @supports not (zoom: 1) {
-    .dashboard__mock-fit {
-      --dash-h: 440;
-      aspect-ratio: var(--dash-w) / var(--dash-h);
-      position: relative;
-    }
-
-    .dashboard__mock-fit :global(.dash--full) {
-      position: absolute;
-      top: 0;
-      left: 0;
-      transform-origin: top left;
-      transform: scale(min(1, calc(100cqi / (var(--dash-w) * 1px))));
-    }
-  }
 
   /* ─────────────────────────────────────────────
      4. PARTNERMODEL
