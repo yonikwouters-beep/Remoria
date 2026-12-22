@@ -106,7 +106,6 @@ export const nl = {
   trust: {
     belgian: 'Belgisch bedrijf',
     europe: 'Gedenkplekken bewaard in Europa',
-    link: 'Welke dienst krijgt wat?',
   },
   hero: {
     heading: 'Een plek waar herinneringen samenkomen',

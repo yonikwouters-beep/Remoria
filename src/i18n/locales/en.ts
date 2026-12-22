@@ -106,7 +106,6 @@ export const en = {
   trust: {
     belgian: 'Belgian company',
     europe: 'Memorials stored in Europe',
-    link: 'Which service receives what?',
   },
   hero: {
     heading: 'A place where memories come together',

@@ -107,7 +107,6 @@ export const fr = {
   trust: {
     belgian: 'Entreprise belge',
     europe: 'Espaces du souvenir conservés en Europe',
-    link: 'Quel service reçoit quoi ?',
   },
   hero: {
     heading: 'Un endroit où les souvenirs se rejoignent',
