@@ -1,7 +1,11 @@
 ---
+import { getLocale, localizePath } from '../i18n/utils';
+
 export interface FaqItem {
   question: string;
   answer: string;
+  /** Optionele link onder het antwoord (pad zonder taal). */
+  link?: { path: string; label: string };
 }
 
 export interface Props {
@@ -11,6 +15,7 @@ export interface Props {
 }
 
 const { title, items, id = 'faq' } = Astro.props;
+const locale = getLocale(Astro.currentLocale);
 
 const schema = {
   '@context': 'https://schema.org',
@@ -41,7 +46,12 @@ const schema = {
               </svg>
             </span>
           </summary>
-          <p class="faq__answer">{item.answer}</p>
+          <p class="faq__answer">
+            {item.answer}
+            {item.link && (
+              <a class="faq__link" href={localizePath(locale, item.link.path)}>{item.link.label}</a>
+            )}
+          </p>
         </details>
       ))}
     </div>
@@ -126,6 +136,14 @@ const schema = {
     line-height: 1.7;
     margin: 0;
     padding: 0 0 18px;
+  }
+
+  .faq__link {
+    display: table;
+    margin-top: 8px;
+    color: #8A6A2F;
+    font-weight: 700;
+    text-underline-offset: 3px;
   }
 
   @media (max-width: 600px) {

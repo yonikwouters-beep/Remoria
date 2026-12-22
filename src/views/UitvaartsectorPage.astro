@@ -6,6 +6,7 @@ import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import CeremonyKit from '../components/CeremonyKit.astro';
 import FamilyMessages from '../components/FamilyMessages.astro';
+import FaqAccordion, { type FaqItem } from '../components/FaqAccordion.astro';
 import PartnerDashboardMockup from '../components/PartnerDashboardMockup.astro';
 import { getLocale, t, tp, localizePath } from '../i18n/utils';
 
@@ -19,6 +20,10 @@ const howSteps = tp<Step[]>(locale, 'uitvaartsector.how.steps');
 const dashboardChecks = tp<string[]>(locale, 'uitvaartsector.dashboard.checks');
 const partnerCards = tp<Card[]>(locale, 'uitvaartsector.partner.cards');
 const familyCards = tp<Card[]>(locale, 'uitvaartsector.familyOffer.cards');
+
+const faqs = tp<FaqItem[]>(locale, 'uitvaartsector.faqs.items');
+const demoUrl = `https://app.remoria.eu/demo?lang=${locale}`;
+const pricesUrl = localizePath(locale, '/prijzen');
 
 const contactUrl = localizePath(locale, '/contact');
 const contactMeetUrl = localizePath(locale, '/contact#plan-een-gesprek');
@@ -70,6 +75,8 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
             {t(locale, 'uitvaartsector.hero.ctaSecondary')}
           </a>
         </div>
+
+        <a href={demoUrl} class="hero__demo" target="_blank" rel="noopener noreferrer">{t(locale, 'uitvaartsector.hero.demoLink')} &rarr;</a>
 
         <div class="hero__checks">
           {heroChecks.map((item) => (
@@ -182,7 +189,7 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
 
       <div class="startperiode" data-reveal>
         <span class="startperiode__label">{t(locale, 'uitvaartsector.partner.startLabel')}</span>
-        <p class="startperiode__text">{t(locale, 'uitvaartsector.partner.startText')}</p>
+        <p class="startperiode__text">{t(locale, 'uitvaartsector.partner.startText')} <a href={pricesUrl}>{t(locale, 'uitvaartsector.partner.startLink')}</a></p>
       </div>
 
       <p class="partner__link" data-reveal>
@@ -432,6 +439,18 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
     align-items: center;
     gap: 14px;
     flex-wrap: wrap;
+  }
+
+  .hero__demo {
+    display: inline-block;
+    margin-top: 20px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--uv-navy);
+    text-decoration: underline;
+    text-decoration-color: var(--uv-gold);
+    text-underline-offset: 4px;
   }
 
   .hero__checks {

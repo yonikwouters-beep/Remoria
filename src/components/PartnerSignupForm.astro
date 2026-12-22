@@ -6,6 +6,9 @@
  *
  * `source`: korte regel die vóór het bericht komt, zodat je in HQ en in de
  * aanmeldmail ziet via welke pagina iemand zich aanmeldde.
+ *
+ * `short`: enkel kantoor, naam, en e-mail of telefoon. Vraagt de app toch nog een
+ * ondernemingsnummer (oudere versie), dan verschijnt dat veld alsnog.
  */
 import { getLocale, t, tp, localizePath } from '../i18n/utils';
 
@@ -14,22 +17,23 @@ export interface Props {
   title?: string;
   sub?: string;
   submitLabel?: string;
+  short?: boolean;
 }
 
 const locale = getLocale(Astro.currentLocale);
 const errors = tp<Record<string, string>>(locale, 'partnerSignup.form.errors');
 const privacyUrl = localizePath(locale, '/privacy');
 const f = (key: string) => t(locale, `partnerSignup.form.${key}`);
-const { source = '', title = f('title'), sub = f('sub'), submitLabel = f('submit') } = Astro.props;
+const { source = '', title = f('title'), sub = f('sub'), submitLabel = f('submit'), short = false } = Astro.props;
 ---
 
-<div class="form-card" id="partner-signup-card" data-lang={locale} data-sending={f('sending')} data-errors={JSON.stringify(errors)} data-source={source}>
+<div class="form-card" id="partner-signup-card" data-lang={locale} data-sending={f('sending')} data-errors={JSON.stringify(errors)} data-source={source} data-short={short ? '1' : undefined}>
   <div id="partner-signup-done" class="signup__done" hidden>
     <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/>
     </svg>
     <h2 class="form-card__title">{f('successTitle')}</h2>
-    <p class="signup__done-text">{f('successText')}</p>
+    <p class="signup__done-text">{f(short ? 'shortSuccessText' : 'successText')}</p>
   </div>
 
   <div id="partner-signup-body">
@@ -44,61 +48,89 @@ const { source = '', title = f('title'), sub = f('sub'), submitLabel = f('submit
         <input class="form-input" type="text" id="ps-office" name="office_name" autocomplete="organization" required maxlength="160" />
       </div>
 
-      <div class="form-row form-row--2">
-        <div class="form-field">
-          <label class="form-label" for="ps-enterprise">{f('enterpriseLabel')}</label>
-          <input class="form-input" type="text" id="ps-enterprise" name="enterprise_number" placeholder={f('enterprisePlaceholder')} required maxlength="40" />
-        </div>
-        <div class="form-field">
-          <label class="form-label" for="ps-contact">{f('contactLabel')}</label>
-          <input class="form-input" type="text" id="ps-contact" name="contact_name" autocomplete="name" required maxlength="120" />
-        </div>
-      </div>
+      {short ? (
+        <>
+          <div class="form-field">
+            <label class="form-label" for="ps-contact">{f('contactLabel')}</label>
+            <input class="form-input" type="text" id="ps-contact" name="contact_name" autocomplete="name" required maxlength="120" />
+          </div>
 
-      <div class="form-row form-row--2">
-        <div class="form-field">
-          <label class="form-label" for="ps-email">{f('emailLabel')}</label>
-          <input class="form-input" type="email" id="ps-email" name="email" placeholder={f('emailPlaceholder')} autocomplete="email" required maxlength="200" />
-        </div>
-        <div class="form-field">
-          <label class="form-label" for="ps-phone">{f('phoneLabel')}</label>
-          <input class="form-input" type="tel" id="ps-phone" name="phone" autocomplete="tel" required maxlength="40" />
-        </div>
-      </div>
+          <div class="form-row form-row--2 form-row--either">
+            <div class="form-field">
+              <label class="form-label" for="ps-email">{f('shortEmailLabel')}</label>
+              <input class="form-input" type="email" id="ps-email" name="email" placeholder={f('emailPlaceholder')} autocomplete="email" maxlength="200" aria-describedby="ps-either" />
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="ps-phone">{f('shortPhoneLabel')}</label>
+              <input class="form-input" type="tel" id="ps-phone" name="phone" autocomplete="tel" maxlength="40" aria-describedby="ps-either" />
+            </div>
+          </div>
+          <p class="form-hint" id="ps-either">{f('shortHint')}</p>
 
-      <div class="form-field">
-        <label class="form-label" for="ps-street">{f('streetLabel')}</label>
-        <input class="form-input" type="text" id="ps-street" name="street" autocomplete="street-address" maxlength="160" />
-      </div>
+          <div class="form-field" id="ps-enterprise-field" hidden>
+            <label class="form-label" for="ps-enterprise">{f('enterpriseLabel')}</label>
+            <input class="form-input" type="text" id="ps-enterprise" name="enterprise_number" placeholder={f('enterprisePlaceholder')} maxlength="40" />
+          </div>
+        </>
+      ) : (
+        <>
+          <div class="form-row form-row--2">
+            <div class="form-field">
+              <label class="form-label" for="ps-enterprise">{f('enterpriseLabel')}</label>
+              <input class="form-input" type="text" id="ps-enterprise" name="enterprise_number" placeholder={f('enterprisePlaceholder')} required maxlength="40" />
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="ps-contact">{f('contactLabel')}</label>
+              <input class="form-input" type="text" id="ps-contact" name="contact_name" autocomplete="name" required maxlength="120" />
+            </div>
+          </div>
 
-      <div class="form-row form-row--3">
-        <div class="form-field">
-          <label class="form-label" for="ps-postal">{f('postalLabel')}</label>
-          <input class="form-input" type="text" id="ps-postal" name="postal_code" autocomplete="postal-code" maxlength="12" />
-        </div>
-        <div class="form-field">
-          <label class="form-label" for="ps-city">{f('cityLabel')}</label>
-          <input class="form-input" type="text" id="ps-city" name="city" autocomplete="address-level2" maxlength="80" />
-        </div>
-        <div class="form-field">
-          <label class="form-label" for="ps-country">{f('countryLabel')}</label>
-          <select class="form-input form-select" id="ps-country" name="country">
-            {['BE', 'NL', 'LU'].map((c) => (
-              <option value={c} selected={c === 'BE'}>{f(`countries.${c}`)}</option>
-            ))}
-          </select>
-        </div>
-      </div>
+          <div class="form-row form-row--2">
+            <div class="form-field">
+              <label class="form-label" for="ps-email">{f('emailLabel')}</label>
+              <input class="form-input" type="email" id="ps-email" name="email" placeholder={f('emailPlaceholder')} autocomplete="email" required maxlength="200" />
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="ps-phone">{f('phoneLabel')}</label>
+              <input class="form-input" type="tel" id="ps-phone" name="phone" autocomplete="tel" required maxlength="40" />
+            </div>
+          </div>
 
-      <div class="form-field">
-        <label class="form-label" for="ps-website">{f('websiteLabel')}</label>
-        <input class="form-input" type="text" id="ps-website" name="website_url" placeholder={f('websitePlaceholder')} autocomplete="url" maxlength="200" />
-      </div>
+          <div class="form-field">
+            <label class="form-label" for="ps-street">{f('streetLabel')}</label>
+            <input class="form-input" type="text" id="ps-street" name="street" autocomplete="street-address" maxlength="160" />
+          </div>
 
-      <div class="form-field">
-        <label class="form-label" for="ps-message">{f('messageLabel')}</label>
-        <textarea class="form-input form-textarea" id="ps-message" name="message" rows="3" placeholder={f('messagePlaceholder')} maxlength="2000"></textarea>
-      </div>
+          <div class="form-row form-row--3">
+            <div class="form-field">
+              <label class="form-label" for="ps-postal">{f('postalLabel')}</label>
+              <input class="form-input" type="text" id="ps-postal" name="postal_code" autocomplete="postal-code" maxlength="12" />
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="ps-city">{f('cityLabel')}</label>
+              <input class="form-input" type="text" id="ps-city" name="city" autocomplete="address-level2" maxlength="80" />
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="ps-country">{f('countryLabel')}</label>
+              <select class="form-input form-select" id="ps-country" name="country">
+                {['BE', 'NL', 'LU'].map((c) => (
+                  <option value={c} selected={c === 'BE'}>{f(`countries.${c}`)}</option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="ps-website">{f('websiteLabel')}</label>
+            <input class="form-input" type="text" id="ps-website" name="website_url" placeholder={f('websitePlaceholder')} autocomplete="url" maxlength="200" />
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="ps-message">{f('messageLabel')}</label>
+            <textarea class="form-input form-textarea" id="ps-message" name="message" rows="3" placeholder={f('messagePlaceholder')} maxlength="2000"></textarea>
+          </div>
+        </>
+      )}
 
       <label class="form-consent">
         <input type="checkbox" id="ps-consent" name="accept_terms" required />
@@ -142,10 +174,23 @@ const { source = '', title = f('title'), sub = f('sub'), submitLabel = f('submit
       invalid_name: 'ps-contact',
       invalid_email: 'ps-email',
       invalid_phone: 'ps-phone',
+      invalid_contact: 'ps-email',
       terms_required: 'ps-consent',
     };
 
+    const short = card.dataset.short === '1';
+    const val = (name: string) => (form.elements.namedItem(name) as HTMLInputElement | null)?.value.trim() || '';
+
     const showError = (code: string) => {
+      // Kort formulier, maar de app vraagt nog een ondernemingsnummer: toon dat veld alsnog.
+      const extra = document.getElementById('ps-enterprise-field');
+      if (short && code === 'invalid_enterprise_number' && extra?.hidden) {
+        extra.hidden = false;
+        errorEl.textContent = errors.more_needed;
+        errorEl.hidden = false;
+        document.getElementById('ps-enterprise')?.focus();
+        return;
+      }
       errorEl.textContent = errors[code] || errors.generic;
       errorEl.hidden = false;
       const id = fieldFor[code];
@@ -174,6 +219,11 @@ const { source = '', title = f('title'), sub = f('sub'), submitLabel = f('submit
           missing.classList.add('is-invalid');
           missing.focus();
         }
+        return;
+      }
+
+      if (short && !val('email') && !val('phone')) {
+        showError('invalid_contact');
         return;
       }
 
@@ -293,6 +343,20 @@ const { source = '', title = f('title'), sub = f('sub'), submitLabel = f('submit
 
   .form-row .form-field {
     margin-bottom: 0;
+  }
+
+  .form-field[hidden] {
+    display: none;
+  }
+
+  .form-row--either {
+    margin-bottom: 6px;
+  }
+
+  .form-hint {
+    font-size: 13px;
+    color: #7A7263;
+    margin: 0 0 18px;
   }
 
   .form-label {

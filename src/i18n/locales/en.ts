@@ -753,6 +753,7 @@ export const en = {
       body: 'Give every family a digital memorial as a standard part of your service. Meaningful comfort for them and a lasting bond with your firm. Without extra workload.',
       ctaPrimary: 'Become a partner',
       ctaSecondary: 'Schedule a demo',
+      demoLink: 'See an example of a memorial for yourself',
       imageAlt: 'Digital memorial: glowing arch as a symbol of connection',
       checks: ['Free partner portal', 'No obligations', 'Fixed profit per plan'],
     },
@@ -807,7 +808,8 @@ export const en = {
         },
       ],
       startLabel: 'Start period',
-      startText: 'New as a partner? For the first three months, Gather together costs your funeral home nothing, for up to 30 families. After that, the standard rate applies.',
+      startText: 'New as a partner? For the first three months, Gather together costs your funeral home nothing, for up to 30 memorials. After that, the standard rate applies. On our website families normally pay €85 for this plan.',
+      startLink: 'See the prices',
       linkBefore: 'Curious about the specific partner terms? ',
       linkCta: 'Schedule a no-obligation introduction →',
     },
@@ -821,11 +823,43 @@ export const en = {
         },
         {
           title: 'A private circle',
-          desc: 'Through chat and the condolence register, family and friends grieve together in a safe environment.',
+          desc: 'Through the chat and the tributes, family and friends grieve together in a safe environment.',
         },
         {
           title: 'A tangible photo book',
           desc: 'From the digital collection, the family creates a high-quality printed photo book in just a few clicks.',
+        },
+      ],
+    },
+    faqs: {
+      title: 'Questions we often get',
+      items: [
+        {
+          question: 'What does the family pay?',
+          answer:
+            'On our website a memorial with Gather together costs €85: once, for 4 months. If the memorial goes through you, you choose what to charge, or you include it in your service. Inviting family and friends never costs anything.',
+          link: { path: '/prijzen', label: 'See the prices' },
+        },
+        {
+          question: 'And when those 4 months are over?',
+          answer:
+            'The family decides. Extending by a year costs €60, with 500 AI credits as a gift if they do so during the first 4 months. Shorter is possible too, from 3 months for €18. Nothing is ever extended or charged automatically. If nobody extends, the memorial closes and we keep everything for another 6 months. During that time an administrator can download the photos, videos and audio, or still extend. After that we erase everything. The family gets an email in good time.',
+        },
+        {
+          question: 'Who sees the photos, and where are they stored?',
+          answer:
+            'Only the people the family invites. You only see the photos they share with you for the service. Everything on the memorial is stored in Europe. If the family wants to colorize or restore an old photo, that one photo goes to an AI service. This never happens by itself: an administrator starts it.',
+          link: { path: '/privacy', label: 'Which service receives what?' },
+        },
+        {
+          question: 'How much time does it take me?',
+          answer:
+            'Creating a memorial takes a few minutes: the details of the person who died, a photo and the email address of the family. The family does the rest. You do not have to check anything. Your portal also has a price sheet and a conversation card, so you can explain it calmly.',
+        },
+        {
+          question: 'What if Remoria ever stops?',
+          answer:
+            'A fair question. The memories belong to the family, not to us. As long as the memorial is running, an administrator can download every photo, video and recording and keep them. If you would like to know more, just ask us when we meet.',
         },
       ],
     },
@@ -891,7 +925,13 @@ export const en = {
       sending: 'Sending…',
       successTitle: 'Thank you for signing up!',
       successText: 'We have received your details and are sending you a confirmation by email. We will get in touch within two working days.',
+      shortEmailLabel: 'Email',
+      shortPhoneLabel: 'Phone',
+      shortHint: 'One of the two is enough.',
+      shortSuccessText: 'We have received your details. We will contact you within two working days.',
       errors: {
+        invalid_contact: 'Enter an email address or a phone number.',
+        more_needed: 'Almost done. We also need your company number, email address and phone number.',
         required: 'This field is required.',
         invalid_office: 'Please enter the name of your funeral home.',
         invalid_enterprise_number: 'Please enter a valid company registration number.',

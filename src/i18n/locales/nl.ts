@@ -753,6 +753,7 @@ export const nl = {
       body: 'Geef elke familie een digitale gedenkplek als vast onderdeel van je dienstverlening. Waardevolle troost voor hen en een blijvende band met jouw onderneming. Zonder extra werklast.',
       ctaPrimary: 'Word partner',
       ctaSecondary: 'Plan een demo',
+      demoLink: 'Bekijk zelf een voorbeeld van een gedenkplek',
       imageAlt: 'Digitale gedenkplek: lichtgevende boog als symbool van verbinding',
       checks: ['Gratis partnerportaal', 'Geen verplichtingen', 'Vaste winst per plan'],
     },
@@ -807,7 +808,8 @@ export const nl = {
         },
       ],
       startLabel: 'Startperiode',
-      startText: 'Nieuw als partner? De eerste drie maanden is Samen verzamelen kosteloos voor je kantoor, voor maximaal 30 families. Daarna geldt het gewone tarief.',
+      startText: 'Nieuw als partner? De eerste drie maanden is Samen verzamelen kosteloos voor je kantoor, voor maximaal 30 gedenkplekken. Daarna geldt het gewone tarief. Families betalen voor dit plan op onze website normaal €85.',
+      startLink: 'Bekijk de prijzen',
       linkBefore: 'Benieuwd naar de concrete partnervoorwaarden? ',
       linkCta: 'Plan een vrijblijvende kennismaking →',
     },
@@ -821,11 +823,43 @@ export const nl = {
         },
         {
           title: 'Een besloten kring',
-          desc: 'Via de chat en het condoleanceregister rouwen familie en vrienden samen, in een veilige omgeving.',
+          desc: 'Via de chat en de eerbetonen rouwen familie en vrienden samen, in een veilige omgeving.',
         },
         {
           title: 'Een tastbaar fotoboek',
           desc: 'Van de digitale collectie maakt de familie met enkele klikken een hoogwaardig gedrukt fotoboek.',
+        },
+      ],
+    },
+    faqs: {
+      title: 'Vragen die we vaak krijgen',
+      items: [
+        {
+          question: 'Wat betaalt de familie?',
+          answer:
+            'Op onze website kost een gedenkplek met Samen verzamelen €85: één keer, voor 4 maanden. Loopt de gedenkplek via jou, dan kies je zelf wat je vraagt, of je biedt ze aan als deel van je dienst. Familie en vrienden uitnodigen kost nooit iets.',
+          link: { path: '/prijzen', label: 'Bekijk de prijzen' },
+        },
+        {
+          question: 'En als die 4 maanden om zijn?',
+          answer:
+            "Dan kiest de familie. Een jaar verlengen kost €60, met 500 AI-credits cadeau als ze dat tijdens de eerste 4 maanden doet. Korter kan ook, vanaf 3 maanden voor €18. Er wordt nooit iets vanzelf verlengd of aangerekend. Verlengt niemand, dan gaat de gedenkplek op slot en bewaren we alles nog 6 maanden. In die tijd kan een beheerder de foto's, video's en audio downloaden of alsnog verlengen. Daarna wissen we alles. De familie krijgt op tijd een mail.",
+        },
+        {
+          question: "Wie ziet de foto's, en waar staan ze?",
+          answer:
+            "Enkel wie de familie uitnodigt. Jij ziet alleen de foto's die ze voor de dienst met je delen. Alles op de gedenkplek wordt in Europa bewaard. Wil de familie een oude foto laten inkleuren of herstellen, dan gaat die ene foto naar een AI-dienst. Dat gebeurt nooit vanzelf: een beheerder start het zelf.",
+          link: { path: '/privacy', label: 'Welke dienst krijgt wat?' },
+        },
+        {
+          question: 'Hoeveel tijd kost het mij?',
+          answer:
+            'Een gedenkplek aanmaken duurt enkele minuten: de gegevens van de overledene, een foto en het e-mailadres van de familie. De rest doet de familie zelf. Jij hoeft niets na te kijken. In je portaal vind je ook een prijsblad en een gesprekskaart, zodat je het rustig kunt uitleggen.',
+        },
+        {
+          question: 'Wat als Remoria ooit stopt?',
+          answer:
+            'Een eerlijke vraag. De herinneringen zijn van de familie, niet van ons. Zolang de gedenkplek loopt, kan een beheerder elke foto, video en opname downloaden en zelf bewaren. Wil je hier meer over weten, vraag het ons gerust als we kennismaken.',
         },
       ],
     },
@@ -891,7 +925,13 @@ export const nl = {
       sending: 'Bezig met versturen…',
       successTitle: 'Bedankt voor je aanmelding!',
       successText: 'We hebben je gegevens goed ontvangen en sturen je een bevestiging per e-mail. We nemen binnen twee werkdagen contact met je op.',
+      shortEmailLabel: 'E-mail',
+      shortPhoneLabel: 'Telefoon',
+      shortHint: 'Een van de twee is genoeg.',
+      shortSuccessText: 'We hebben je gegevens goed ontvangen. We nemen binnen twee werkdagen contact met je op.',
       errors: {
+        invalid_contact: 'Vul een e-mailadres of een telefoonnummer in.',
+        more_needed: 'Bijna klaar. We hebben ook nog je ondernemingsnummer, e-mailadres en telefoonnummer nodig.',
         required: 'Dit veld is verplicht.',
         invalid_office: 'Vul de naam van je uitvaartonderneming in.',
         invalid_enterprise_number: 'Vul een geldig ondernemingsnummer in.',

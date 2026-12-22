@@ -1,6 +1,6 @@
 ---
 /**
- * Niet-gelinkte pagina voor de outreach naar uitvaartondernemingen (/pilootpartners).
+ * Niet-gelinkte pagina over de startperiode voor uitvaartondernemingen (/pilootpartners).
  * Wordt meegestuurd met de mail en de flyer; staat niet in het menu of de sitemap
  * en heeft noindex. Teksten in src/i18n/pilot.ts.
  *
@@ -11,12 +11,17 @@ import TrustBadges from '../components/TrustBadges.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import FaqAccordion, { type FaqItem } from '../components/FaqAccordion.astro';
 import PartnerSignupForm from '../components/PartnerSignupForm.astro';
-import { getLocale, t, localizePath } from '../i18n/utils';
+import { getLocale, t, tp, localizePath } from '../i18n/utils';
 import { pilot, pilotSignupSource } from '../i18n/pilot';
 
 const locale = getLocale(Astro.currentLocale);
 const c = pilot[locale];
+const demoUrl = `https://app.remoria.eu/demo?lang=${locale}`;
+const pricesUrl = localizePath(locale, '/prijzen');
+// Eerst de vraag over de startperiode zelf, dan dezelfde vragen als op de sectorpagina.
+const faqs: FaqItem[] = [c.faq.after, ...tp<FaqItem[]>(locale, 'uitvaartsector.faqs.items')];
 const sectorUrl = localizePath(locale, '/voor-uitvaartsector');
 
 const calPrompt = {
@@ -71,6 +76,8 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
               {c.hero.ctaMeet}
             </button>
           </div>
+
+          <a href={demoUrl} class="hero__demo" target="_blank" rel="noopener noreferrer" data-reveal data-reveal-delay="210">{t(locale, 'uitvaartsector.hero.demoLink')} &rarr;</a>
 
           <ul class="hero__checks" data-reveal data-reveal-delay="240">
             {c.hero.checks.map((item) => (
@@ -128,7 +135,7 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
 
     <DemoVideo />
 
-    <!-- ═════════ 2. PILOOTAANBOD ═════════ -->
+    <!-- ═════════ 2. DE STARTPERIODE ═════════ -->
     <section class="offer">
       <div class="wrap">
         <header class="section-head" data-reveal>
@@ -147,6 +154,7 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
             <p class="offer-feature__label">{c.offer.bigLabel}</p>
             <h3 class="offer-feature__title">{offerFeatured.title}</h3>
             <p class="offer-feature__text">{offerFeatured.text}</p>
+            <p class="offer-feature__price">{c.offer.priceNote} <a href={pricesUrl}>{c.offer.priceLink}</a></p>
           </article>
 
           <div class="offer__cards">
@@ -243,7 +251,7 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
       </div>
     </section>
 
-    <!-- ═════════ 4. ZO VERLOOPT DE PILOT ═════════ -->
+    <!-- ═════════ 4. ZO VERLOOPT DE STARTPERIODE ═════════ -->
     <section class="steps">
       <div class="wrap">
         <header class="section-head" data-reveal>
@@ -292,12 +300,15 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
         </div>
 
         <div class="join__form" data-reveal data-reveal-delay="100">
-          <PartnerSignupForm source={pilotSignupSource} title={c.signup.formTitle} sub={c.signup.formSub} submitLabel={c.signup.formSubmit} />
+          <PartnerSignupForm short source={pilotSignupSource} title={c.signup.formTitle} sub={c.signup.formSub} submitLabel={c.signup.formSubmit} />
         </div>
       </div>
     </section>
 
-    <!-- ═════════ 6. AFSLUITER ═════════ -->
+    <!-- ═════════ 6. VRAGEN ═════════ -->
+    <FaqAccordion title={c.faq.title} items={faqs} id="startperiode-faq" />
+
+    <!-- ═════════ 7. AFSLUITER ═════════ -->
     <section class="closing">
       <div class="wrap closing__inner">
         <svg class="closing__gate" viewBox="0 0 120 150" aria-hidden="true">
@@ -546,6 +557,17 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
     margin-bottom: 30px;
   }
 
+  .hero__demo {
+    display: inline-block;
+    margin-bottom: 26px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #F6F1E8;
+    text-decoration: underline;
+    text-decoration-color: #D9B36A;
+    text-underline-offset: 4px;
+  }
+
   .hero__checks {
     list-style: none;
     display: flex;
@@ -719,6 +741,21 @@ const [offerFeatured, ...offerCards] = c.offer.cards;
     line-height: 1.65;
     color: #D5D9E0;
     max-width: 360px;
+  }
+
+  .offer-feature__price {
+    position: relative;
+    margin-top: 14px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #D5D9E0;
+    max-width: 360px;
+  }
+
+  .offer-feature__price a {
+    color: #E8CD95;
+    font-weight: 700;
+    text-underline-offset: 3px;
   }
 
   .offer__cards {

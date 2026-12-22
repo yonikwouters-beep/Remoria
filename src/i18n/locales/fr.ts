@@ -747,6 +747,7 @@ export const fr = {
       body: 'Offrez à chaque famille un espace du souvenir numérique comme partie intégrante de votre service. Un réconfort précieux pour elles et un lien durable avec votre maison. Sans charge de travail supplémentaire.',
       ctaPrimary: 'Devenir partenaire',
       ctaSecondary: 'Planifier une démo',
+      demoLink: 'Voir par vous-même un exemple d’espace du souvenir',
       imageAlt: 'Espace du souvenir numérique : arc lumineux comme symbole de connexion',
       checks: ['Portail partenaire gratuit', 'Aucun engagement', 'Bénéfice fixe par plan'],
     },
@@ -801,7 +802,8 @@ export const fr = {
         },
       ],
       startLabel: 'Période de démarrage',
-      startText: 'Nouveau partenaire ? Pendant les trois premiers mois, Recueillir ensemble ne coûte rien à votre maison funéraire, pour 30 familles maximum. Ensuite, le tarif habituel s’applique.',
+      startText: 'Nouveau partenaire ? Pendant les trois premiers mois, Recueillir ensemble ne coûte rien à votre maison funéraire, pour 30 espaces du souvenir maximum. Ensuite, le tarif habituel s’applique. Sur notre site, les familles paient normalement 85 € pour ce plan.',
+      startLink: 'Voir les prix',
       linkBefore: 'Curieux des conditions partenaires concrètes ? ',
       linkCta: 'Planifier une prise de contact sans engagement →',
     },
@@ -815,11 +817,43 @@ export const fr = {
         },
         {
           title: 'Un cercle privé',
-          desc: 'Grâce au chat et au registre de condoléances, famille et amis font leur deuil ensemble, dans un environnement sûr.',
+          desc: 'Grâce au chat et aux hommages, famille et amis font leur deuil ensemble, dans un environnement sûr.',
         },
         {
           title: 'Un livre photo tangible',
           desc: 'À partir de la collection numérique, la famille crée en quelques clics un livre photo imprimé de haute qualité.',
+        },
+      ],
+    },
+    faqs: {
+      title: 'Les questions qu’on nous pose souvent',
+      items: [
+        {
+          question: 'Combien paie la famille ?',
+          answer:
+            "Sur notre site, un espace du souvenir Recueillir ensemble coûte 85 € : une seule fois, pour 4 mois. Si l'espace passe par vous, vous choisissez ce que vous demandez, ou vous l'incluez dans votre service. Inviter famille et amis ne coûte jamais rien.",
+          link: { path: '/prijzen', label: 'Voir les prix' },
+        },
+        {
+          question: 'Et après ces 4 mois ?',
+          answer:
+            "La famille choisit. Prolonger d'un an coûte 60 €, avec 500 crédits IA offerts si elle le fait pendant les 4 premiers mois. Plus court, c'est possible aussi, à partir de 3 mois pour 18 €. Rien n'est jamais prolongé ni facturé automatiquement. Si personne ne prolonge, l'espace se ferme et nous gardons tout pendant encore 6 mois. Pendant ce temps, un gestionnaire peut télécharger les photos, vidéos et fichiers audio, ou prolonger. Ensuite, nous effaçons tout. La famille reçoit un e-mail à temps.",
+        },
+        {
+          question: 'Qui voit les photos, et où sont-elles ?',
+          answer:
+            "Seulement les personnes invitées par la famille. Vous ne voyez que les photos qu'elle partage avec vous pour la cérémonie. Tout le contenu de l'espace du souvenir est conservé en Europe. Si la famille veut coloriser ou restaurer une ancienne photo, cette photo part vers un service d'IA. Cela n'arrive jamais tout seul : c'est un gestionnaire qui le lance.",
+          link: { path: '/privacy', label: 'Quel service reçoit quoi ?' },
+        },
+        {
+          question: 'Combien de temps cela me prend-il ?',
+          answer:
+            "Créer un espace du souvenir prend quelques minutes : les données du défunt, une photo et l'adresse e-mail de la famille. La famille fait le reste. Vous n'avez rien à vérifier. Dans votre portail, vous trouvez aussi une feuille de prix et une carte de conversation, pour en parler calmement.",
+        },
+        {
+          question: 'Et si Remoria devait s’arrêter un jour ?',
+          answer:
+            "C'est une question légitime. Les souvenirs appartiennent à la famille, pas à nous. Tant que l'espace du souvenir est en ligne, un gestionnaire peut télécharger chaque photo, vidéo et enregistrement et les garder lui-même. Vous voulez en savoir plus ? Posez-nous la question lors de notre premier échange.",
         },
       ],
     },
@@ -885,7 +919,13 @@ export const fr = {
       sending: 'Envoi en cours…',
       successTitle: 'Merci pour votre inscription !',
       successText: 'Nous avons bien reçu vos coordonnées et vous envoyons une confirmation par e-mail. Nous vous contactons dans les deux jours ouvrables.',
+      shortEmailLabel: 'E-mail',
+      shortPhoneLabel: 'Téléphone',
+      shortHint: 'L’un des deux suffit.',
+      shortSuccessText: 'Nous avons bien reçu vos coordonnées. Nous vous contactons dans les deux jours ouvrables.',
       errors: {
+        invalid_contact: 'Indiquez une adresse e-mail ou un numéro de téléphone.',
+        more_needed: 'Presque terminé. Il nous faut aussi votre numéro d’entreprise, votre adresse e-mail et votre numéro de téléphone.',
         required: 'Ce champ est obligatoire.',
         invalid_office: 'Indiquez le nom de votre entreprise funéraire.',
         invalid_enterprise_number: "Indiquez un numéro d'entreprise valide.",

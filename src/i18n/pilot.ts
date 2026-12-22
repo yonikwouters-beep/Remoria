@@ -1,5 +1,7 @@
 /**
- * Teksten voor de niet-gelinkte pagina /pilootpartners (ook /fr/ en /en/).
+ * Teksten voor de startperiode-pagina (/pilootpartners, ook /fr/ en /en/; niet gelinkt).
+ * Het adres blijft zo, want de mails en de flyer verwijzen ernaar. In de teksten heet dit
+ * overal 'startperiode' (fr: période de démarrage, en: start period).
  * Apart van de grote taalbestanden, zodat deze pagina los te wijzigen is.
  *
  * Toon nooit inkoopprijzen of marges op deze pagina: ze is openbaar bereikbaar.
@@ -25,10 +27,13 @@ export interface PilotCopy {
     eyebrow: string;
     title: string;
     intro: string;
-    /** Grote uitgelichte kaart: cijfer + woord ("3" + "maanden gratis"). */
+    /** Grote uitgelichte kaart: cijfer + woord ("3" + "maanden kosteloos"). */
     bigNumber: string;
     bigLabel: string;
     cards: Card[];
+    /** Wat een familie normaal betaalt, met link naar /prijzen. */
+    priceNote: string;
+    priceLink: string;
     askTitle: string;
     askText: string;
   };
@@ -52,21 +57,22 @@ export interface PilotCopy {
     formSub: string;
     formSubmit: string;
   };
+  faq: { title: string; after: { question: string; answer: string } };
   closing: { line: string; link: string };
 }
 
 /** Regel die vóór het bericht in HQ en in de aanmeldmail komt (altijd in het Nederlands). */
-export const pilotSignupSource = 'Aanmelding via de pilootpartnerpagina (3 maanden gratis).';
+export const pilotSignupSource = 'Aanmelding via de startperiode-pagina (3 maanden kosteloos voor het kantoor).';
 
 export const pilot: Record<Locale, PilotCopy> = {
   nl: {
     meta: {
-      title: 'Pilootpartners gezocht | Remoria voor uitvaartondernemingen',
+      title: 'Startperiode voor uitvaartondernemingen | Remoria',
       description:
-        'Remoria zoekt een beperkt aantal uitvaartondernemingen als pilootpartner: drie maanden kosteloos voor je kantoor, met persoonlijke begeleiding.',
+        'Probeer Remoria drie maanden uit met je families. Kosteloos voor je kantoor, met persoonlijke begeleiding en zonder verplichtingen.',
     },
     hero: {
-      eyebrow: 'Pilootpartners gezocht',
+      eyebrow: 'Startperiode voor nieuwe partners',
       titleBefore: 'Word een van onze eerste',
       titleAccent: 'partners',
       titleAfter: '.',
@@ -76,11 +82,11 @@ export const pilot: Record<Locale, PilotCopy> = {
       checks: ['Drie maanden kosteloos voor je kantoor', 'Persoonlijke begeleiding', 'Geen verplichtingen'],
     },
     offer: {
-      eyebrow: 'Het pilootaanbod',
-      title: 'Wat je krijgt als pilootpartner',
+      eyebrow: 'De startperiode',
+      title: 'Wat je krijgt in de startperiode',
       bigNumber: '3',
       bigLabel: 'maanden kosteloos voor je kantoor',
-      intro: 'Een gedenkplek is het sterkst als elke familie ze krijgt. Daarom betaal je tijdens de pilot niets voor het plan Samen verzamelen, zodat je rustig kan zien hoe je families de gedenkplek gebruiken.',
+      intro: 'Een gedenkplek is het sterkst als elke familie ze krijgt. Daarom betaal je tijdens de startperiode niets voor het plan Samen verzamelen, zodat je rustig kan zien hoe je families de gedenkplek gebruiken.',
       cards: [
         {
           title: 'Drie maanden kosteloos voor je kantoor',
@@ -96,9 +102,11 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
         {
           title: 'Geen verplichtingen',
-          text: 'Het partnerportaal kost niets en heeft geen abonnement. Na de pilot beslis je zelf of je verdergaat.',
+          text: 'Het partnerportaal kost niets en heeft geen abonnement. Na de startperiode beslis je zelf of je verdergaat.',
         },
       ],
+      priceNote: 'Families betalen voor dit plan op onze website normaal €85, eenmalig. Wat jij hen vraagt, kies je zelf.',
+      priceLink: 'Bekijk de prijzen',
       askTitle: 'Wat we in ruil vragen',
       askText: 'Eerlijke feedback, op drie momenten: een telefoontje na je eerste gedenkplekken, een paar vragen halfweg (per mail of telefoon, wat jij verkiest) en aan het einde een gesprek, bij jou of online.',
     },
@@ -125,7 +133,7 @@ export const pilot: Record<Locale, PilotCopy> = {
       ],
     },
     steps: {
-      eyebrow: 'Zo verloopt de pilot',
+      eyebrow: 'Zo verloopt de startperiode',
       title: 'In drie stappen van start',
       items: [
         {
@@ -144,16 +152,23 @@ export const pilot: Record<Locale, PilotCopy> = {
     },
     signup: {
       eyebrow: 'Doe mee',
-      title: 'Meld je aan als pilootpartner',
-      intro: 'Vul je gegevens in en we nemen binnen twee werkdagen contact op. Liever eerst praten? Plan meteen een moment in.',
+      title: 'Meld je aan voor de startperiode',
+      intro: 'Laat weten wie je bent en we nemen binnen twee werkdagen contact op. Liever eerst praten? Plan meteen een moment in.',
       meetTitle: 'Liever eerst kennismaken?',
       meetText: 'Kies een moment dat jou past. We tonen Remoria zoals een familie het ziet en zoals jij het beheert.',
       meetCta: 'Plan een kennismaking',
       meetNote: 'De agenda wordt geladen via Cal.com.',
       mailBefore: 'Of mail ons op',
-      formTitle: 'Gegevens van je onderneming',
-      formSub: 'Velden met * zijn verplicht.',
-      formSubmit: 'Aanmelden als pilootpartner',
+      formTitle: 'Hoe bereiken we je?',
+      formSub: 'De rest van je gegevens bekijken we samen.',
+      formSubmit: 'Aanmelden voor de startperiode',
+    },
+    faq: {
+      title: 'Vragen die we vaak krijgen',
+      after: {
+        question: 'Wat gebeurt er na de startperiode?',
+        answer: 'Dan beslis je zelf. Ga je verder, dan betaal je voor nieuwe gedenkplekken het gewone partnertarief. Stop je, dan is dat ook goed. De gedenkplekken die je al aanmaakte, lopen gewoon door tot hun einddatum en we rekenen daar achteraf niets voor aan.',
+      },
     },
     closing: {
       line: 'Mooie herinneringen verdienen een plek.',
@@ -163,12 +178,12 @@ export const pilot: Record<Locale, PilotCopy> = {
 
   en: {
     meta: {
-      title: 'Pilot partners wanted | Remoria for funeral directors',
+      title: 'Start period for funeral homes | Remoria',
       description:
-        'Remoria is looking for a small number of funeral homes as pilot partners: three months at no cost to your funeral home, with personal guidance.',
+        'Try Remoria with your families for three months. At no cost to your funeral home, with personal guidance and no obligations.',
     },
     hero: {
-      eyebrow: 'Pilot partners wanted',
+      eyebrow: 'Start period for new partners',
       titleBefore: 'Become one of our first',
       titleAccent: 'partners',
       titleAfter: '.',
@@ -178,15 +193,15 @@ export const pilot: Record<Locale, PilotCopy> = {
       checks: ['Three months at no cost to your funeral home', 'Personal guidance', 'No obligations'],
     },
     offer: {
-      eyebrow: 'The pilot offer',
-      title: 'What you get as a pilot partner',
+      eyebrow: 'The start period',
+      title: 'What you get in the start period',
       bigNumber: '3',
       bigLabel: 'months at no cost to your funeral home',
-      intro: 'A memorial works best when every family receives one. That is why you pay nothing for the Samen verzamelen plan during the pilot, so you can see at your own pace how your families use their memorial.',
+      intro: 'A memorial works best when every family receives one. That is why you pay nothing for the Gather together plan during the start period, so you can see at your own pace how your families use their memorial.',
       cards: [
         {
           title: 'Three months at no cost to your funeral home',
-          text: 'For every memorial with Samen verzamelen (4 months) you pay us nothing, up to 30 memorials. Longer plans are at the standard partner rate.',
+          text: 'For every memorial with Gather together (4 months) you pay us nothing, up to 30 memorials. Longer plans are at the standard partner rate.',
         },
         {
           title: 'Personal guidance',
@@ -198,9 +213,11 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
         {
           title: 'No obligations',
-          text: 'The partner portal costs nothing and has no subscription. After the pilot, you decide whether to continue.',
+          text: 'The partner portal costs nothing and has no subscription. After the start period, you decide whether to continue.',
         },
       ],
+      priceNote: 'On our website families normally pay €85 for this plan, once. What you charge them is up to you.',
+      priceLink: 'See the prices',
       askTitle: 'What we ask in return',
       askText: 'Honest feedback, at three moments: a phone call after your first memorials, a few questions halfway (by email or phone, as you prefer) and a conversation at the end, at your place or online.',
     },
@@ -227,7 +244,7 @@ export const pilot: Record<Locale, PilotCopy> = {
       ],
     },
     steps: {
-      eyebrow: 'How the pilot works',
+      eyebrow: 'How the start period works',
       title: 'Up and running in three steps',
       items: [
         {
@@ -246,16 +263,23 @@ export const pilot: Record<Locale, PilotCopy> = {
     },
     signup: {
       eyebrow: 'Join us',
-      title: 'Sign up as a pilot partner',
-      intro: 'Fill in your details and we will contact you within two working days. Prefer to talk first? Book a moment right away.',
+      title: 'Sign up for the start period',
+      intro: 'Tell us who you are and we will contact you within two working days. Prefer to talk first? Book a moment right away.',
       meetTitle: 'Prefer to talk first?',
       meetText: 'Pick a time that suits you. We show Remoria the way a family sees it and the way you manage it.',
       meetCta: 'Book an introduction',
       meetNote: 'The calendar is loaded through Cal.com.',
       mailBefore: 'Or email us at',
-      formTitle: 'Your company details',
-      formSub: 'Fields marked * are required.',
-      formSubmit: 'Sign up as a pilot partner',
+      formTitle: 'How can we reach you?',
+      formSub: 'We go through the rest of your details together.',
+      formSubmit: 'Sign up for the start period',
+    },
+    faq: {
+      title: 'Questions we often get',
+      after: {
+        question: 'What happens after the start period?',
+        answer: 'You decide. If you continue, you pay the standard partner rate for new memorials. If you stop, that is fine too. The memorials you already created simply run until their end date, and we do not charge you for them afterwards.',
+      },
     },
     closing: {
       line: 'Beautiful memories deserve a place.',
@@ -265,12 +289,12 @@ export const pilot: Record<Locale, PilotCopy> = {
 
   fr: {
     meta: {
-      title: 'Partenaires pilotes recherchés | Remoria pour les entreprises funéraires',
+      title: 'Période de démarrage pour les entreprises funéraires | Remoria',
       description:
-        'Remoria recherche un nombre limité d’entreprises funéraires comme partenaires pilotes : trois mois sans frais pour votre entreprise, avec un accompagnement personnel.',
+        'Essayez Remoria avec vos familles pendant trois mois. Sans frais pour votre entreprise, avec un accompagnement personnel et sans engagement.',
     },
     hero: {
-      eyebrow: 'Partenaires pilotes recherchés',
+      eyebrow: 'Période de démarrage pour nouveaux partenaires',
       titleBefore: 'Devenez l’un de nos premiers',
       titleAccent: 'partenaires',
       titleAfter: '.',
@@ -280,15 +304,15 @@ export const pilot: Record<Locale, PilotCopy> = {
       checks: ['Trois mois sans frais pour votre entreprise', 'Accompagnement personnel', 'Sans engagement'],
     },
     offer: {
-      eyebrow: 'L’offre pilote',
-      title: 'Ce que vous recevez comme partenaire pilote',
+      eyebrow: 'La période de démarrage',
+      title: 'Ce que vous recevez pendant la période de démarrage',
       bigNumber: '3',
       bigLabel: 'mois sans frais pour votre entreprise',
-      intro: 'Un espace du souvenir prend tout son sens quand chaque famille en reçoit un. C’est pourquoi vous ne payez rien pour le plan Samen verzamelen pendant le pilote : vous voyez sereinement comment vos familles l’utilisent.',
+      intro: 'Un espace du souvenir prend tout son sens quand chaque famille en reçoit un. C’est pourquoi vous ne payez rien pour le plan Recueillir ensemble pendant la période de démarrage : vous voyez sereinement comment vos familles l’utilisent.',
       cards: [
         {
           title: 'Trois mois sans frais pour votre entreprise',
-          text: 'Pour chaque espace du souvenir Samen verzamelen (4 mois), vous ne nous payez rien, jusqu’à 30 espaces du souvenir. Les plans plus longs sont au tarif partenaire habituel.',
+          text: 'Pour chaque espace du souvenir Recueillir ensemble (4 mois), vous ne nous payez rien, jusqu’à 30 espaces du souvenir. Les plans plus longs sont au tarif partenaire habituel.',
         },
         {
           title: 'Accompagnement personnel',
@@ -300,9 +324,11 @@ export const pilot: Record<Locale, PilotCopy> = {
         },
         {
           title: 'Sans engagement',
-          text: 'Le portail partenaire ne coûte rien et est sans abonnement. Après le pilote, vous décidez vous-même de continuer ou non.',
+          text: 'Le portail partenaire ne coûte rien et est sans abonnement. Après la période de démarrage, vous décidez vous-même de continuer ou non.',
         },
       ],
+      priceNote: 'Sur notre site, les familles paient normalement 85 € pour ce plan, une seule fois. Ce que vous leur demandez, vous le choisissez.',
+      priceLink: 'Voir les prix',
       askTitle: 'Ce que nous demandons en retour',
       askText: 'Un retour honnête, à trois moments : un appel après vos premiers espaces du souvenir, quelques questions à mi-parcours (par e-mail ou par téléphone, comme vous préférez) et un échange à la fin, chez vous ou en ligne.',
     },
@@ -329,7 +355,7 @@ export const pilot: Record<Locale, PilotCopy> = {
       ],
     },
     steps: {
-      eyebrow: 'Déroulement du pilote',
+      eyebrow: 'Déroulement de la période de démarrage',
       title: 'Démarrer en trois étapes',
       items: [
         {
@@ -348,16 +374,23 @@ export const pilot: Record<Locale, PilotCopy> = {
     },
     signup: {
       eyebrow: 'Rejoignez-nous',
-      title: 'Inscrivez-vous comme partenaire pilote',
-      intro: 'Complétez vos coordonnées et nous vous contacterons dans les deux jours ouvrables. Vous préférez d’abord en parler ? Planifiez directement un moment.',
+      title: 'Inscrivez-vous à la période de démarrage',
+      intro: 'Dites-nous qui vous êtes et nous vous contacterons dans les deux jours ouvrables. Vous préférez d’abord en parler ? Planifiez directement un moment.',
       meetTitle: 'Vous préférez d’abord en parler ?',
       meetText: 'Choisissez le moment qui vous convient. Nous vous montrons Remoria tel qu’une famille le voit et tel que vous le gérez.',
       meetCta: 'Planifiez un premier échange',
       meetNote: 'L’agenda est chargé via Cal.com.',
       mailBefore: 'Ou écrivez-nous à',
-      formTitle: 'Coordonnées de votre entreprise',
-      formSub: 'Les champs marqués d’un * sont obligatoires.',
-      formSubmit: 'S’inscrire comme partenaire pilote',
+      formTitle: 'Comment vous joindre ?',
+      formSub: 'Nous voyons le reste de vos données ensemble.',
+      formSubmit: 'S’inscrire à la période de démarrage',
+    },
+    faq: {
+      title: 'Les questions qu’on nous pose souvent',
+      after: {
+        question: 'Que se passe-t-il après la période de démarrage ?',
+        answer: 'Vous décidez. Si vous continuez, vous payez le tarif partenaire habituel pour les nouveaux espaces du souvenir. Si vous arrêtez, c’est bien aussi. Les espaces déjà créés restent en ligne jusqu’à leur date de fin, et nous ne vous facturons rien après coup.',
+      },
     },
     closing: {
       line: 'Les beaux souvenirs méritent une place.',
