@@ -1002,12 +1002,13 @@ const familyCardTints = ['beige', 'sage', 'rose'] as const;
   @media (max-width: 900px) {
     .hero__grid {
       grid-template-columns: 1fr;
+      padding-top: 32px;
     }
 
+    /* Eerst de titel en de knop, dan pas het beeld. */
     .hero__visual {
       justify-self: center;
       max-width: 320px;
-      order: -1;
     }
 
     .how__grid {

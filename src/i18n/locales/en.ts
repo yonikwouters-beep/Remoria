@@ -189,7 +189,7 @@ export const en = {
   },
 
   pricingCard: {
-    featuredBadge: 'Most popular',
+    featuredBadge: 'Recommended',
     startCta: 'Start with this plan',
   },
 
@@ -220,7 +220,7 @@ export const en = {
       nav: {
         overview: 'Overview',
         memorials: 'Memorials',
-        staff: 'Staff',
+        staff: 'Team',
         stats: 'Statistics',
         settings: 'Settings',
         help: 'Help & support',
@@ -287,13 +287,13 @@ export const en = {
     },
     points: {
       family: [
-        'Three styles: Classic, Serene and Pure',
+        'Three styles: Beige, Dark and White',
         'In Dutch, French or English, with your own line next to the QR code',
         'Optional 3 mm bleed if a print shop trims the poster to size',
         'Open to guests around the ceremony: for 3, 7 or 14 days anyone who scans gets access right away, without you approving each request',
       ],
       funeral: [
-        'Three styles: Classic, Serene and Pure',
+        'Three styles: Beige, Dark and White',
         'In Dutch, French or English, with your own line next to the QR code',
         'Your own logo on it, with optional 3 mm bleed for the print shop',
         'Open to guests around the ceremony: for 3, 7 or 14 days anyone who scans gets access right away, without each request needing approval',
@@ -1052,5 +1052,19 @@ export const en = {
     contactTitle: 'Can\'t find your answer?',
     contactText: 'Send us your question and we\'ll gladly help you further.',
     contactCta: 'Contact us',
+  },
+
+  notFound: {
+    meta: {
+      title: 'Page not found · Remoria',
+      description: 'This page does not exist or has moved.',
+    },
+    title: 'We can’t find this page',
+    text: 'It may have moved, or there is a small mistake in the address.',
+    memorialTitle: 'Looking for a memorial?',
+    memorialText: 'Open the link from your invitation or scan the QR code again. A memorial is private and can’t be found through this website.',
+    home: 'Go to the home page',
+    help: 'Go to the help page',
+    contact: 'Still stuck? Let us know',
   },
 } as const;

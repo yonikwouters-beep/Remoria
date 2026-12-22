@@ -191,7 +191,7 @@ export const fr = {
   },
 
   pricingCard: {
-    featuredBadge: 'Le plus choisi',
+    featuredBadge: 'Recommandé',
     startCta: 'Commencer avec ce plan',
   },
 
@@ -222,7 +222,7 @@ export const fr = {
       nav: {
         overview: 'Aperçu',
         memorials: 'Espaces du souvenir',
-        staff: 'Collaborateurs',
+        staff: 'Équipe',
         stats: 'Statistiques',
         settings: 'Paramètres',
         help: 'Aide & support',
@@ -281,13 +281,13 @@ export const fr = {
     },
     points: {
       family: [
-        'Trois styles : Classique, Serein et Épuré',
+        'Trois styles : Beige, Sombre et Blanc',
         'En néerlandais, français ou anglais, avec votre propre phrase près du code QR',
         'Fond perdu de 3 mm en option si un imprimeur coupe l’affiche sur mesure',
         'Ouvert aux invités autour de la cérémonie : pendant 3, 7 ou 14 jours, toute personne qui scanne obtient aussitôt l’accès, sans approuver chaque demande',
       ],
       funeral: [
-        'Trois styles : Classique, Serein et Épuré',
+        'Trois styles : Beige, Sombre et Blanc',
         'En néerlandais, français ou anglais, avec votre propre phrase près du code QR',
         'Votre propre logo, avec fond perdu de 3 mm en option pour l’imprimeur',
         'Ouvert aux invités autour de la cérémonie : pendant 3, 7 ou 14 jours, toute personne qui scanne obtient aussitôt l’accès, sans approbation de chaque demande',
@@ -1046,5 +1046,19 @@ export const fr = {
     contactTitle: 'Vous ne trouvez pas votre réponse ?',
     contactText: 'Envoyez-nous votre question, nous vous aiderons avec plaisir.',
     contactCta: 'Nous contacter',
+  },
+
+  notFound: {
+    meta: {
+      title: 'Page introuvable · Remoria',
+      description: 'Cette page n’existe pas ou a été déplacée.',
+    },
+    title: 'Nous ne trouvons pas cette page',
+    text: 'Elle a peut-être été déplacée, ou l’adresse contient une petite erreur.',
+    memorialTitle: 'Vous cherchez un espace du souvenir ?',
+    memorialText: 'Ouvrez le lien de votre invitation ou scannez à nouveau le QR code. Un espace du souvenir est privé et ne se trouve pas via ce site.',
+    home: 'Vers la page d’accueil',
+    help: 'Vers la page d’aide',
+    contact: 'Vous ne trouvez pas ? Écrivez-nous',
   },
 } as const;

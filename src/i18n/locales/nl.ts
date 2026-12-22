@@ -189,7 +189,7 @@ export const nl = {
   },
 
   pricingCard: {
-    featuredBadge: 'Meest gekozen',
+    featuredBadge: 'Aanbevolen',
     startCta: 'Start met dit plan',
   },
 
@@ -220,7 +220,7 @@ export const nl = {
       nav: {
         overview: 'Overzicht',
         memorials: 'Gedenkplekken',
-        staff: 'Medewerkers',
+        staff: 'Team',
         stats: 'Statistieken',
         settings: 'Instellingen',
         help: 'Help & support',
@@ -287,13 +287,13 @@ export const nl = {
     },
     points: {
       family: [
-        'Drie stijlen: Klassiek, Sereen en Puur',
+        'Drie stijlen: Beige, Donker en Wit',
         'In het Nederlands, Frans of Engels, met een eigen zin bij de QR-code',
         'Optioneel met 3 mm afloop als een drukkerij de affiche op maat snijdt',
         'Open voor gasten rond de ceremonie: 3, 7 of 14 dagen krijgt wie scant meteen toegang, zonder dat je elke aanvraag moet goedkeuren',
       ],
       funeral: [
-        'Drie stijlen: Klassiek, Sereen en Puur',
+        'Drie stijlen: Beige, Donker en Wit',
         'In het Nederlands, Frans of Engels, met een eigen zin bij de QR-code',
         'Jouw eigen logo erop, optioneel met 3 mm afloop voor de drukkerij',
         'Open voor gasten rond de ceremonie: 3, 7 of 14 dagen krijgt wie scant meteen toegang, zonder dat elke aanvraag goedgekeurd moet worden',
@@ -1052,5 +1052,19 @@ export const nl = {
     contactTitle: 'Vind je je antwoord niet?',
     contactText: 'Stuur ons je vraag, dan helpen we je graag verder.',
     contactCta: 'Neem contact op',
+  },
+
+  notFound: {
+    meta: {
+      title: 'Pagina niet gevonden · Remoria',
+      description: 'Deze pagina bestaat niet of is verhuisd.',
+    },
+    title: 'Deze pagina vinden we niet',
+    text: 'Misschien is ze verhuisd, of zit er een foutje in het adres.',
+    memorialTitle: 'Zoek je een gedenkplek?',
+    memorialText: 'Open dan de link uit je uitnodiging of scan de QR-code opnieuw. Een gedenkplek is besloten en vind je niet via deze website.',
+    home: 'Naar de startpagina',
+    help: 'Naar de hulppagina',
+    contact: 'Kom je er niet uit? Laat het ons weten',
   },
 } as const;
