@@ -49,7 +49,7 @@ Open an improved photo and choose **Compare with original**. Drag across the pho
 
 ## Who can use the AI-wallet?
 
-The memorial's administrators. If the memorial was created through a funeral home, the funeral home can also improve photos for you with the same wallet.
+Only the memorial's administrators. The credits belong to the family. Even if a funeral home created the memorial for you, it can't use them.
 
 ## Adding credits
 

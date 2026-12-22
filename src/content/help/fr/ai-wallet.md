@@ -49,7 +49,7 @@ Ouvrez une photo améliorée et choisissez **Comparer avec l'original**. Faites 
 
 ## Qui peut utiliser l'AI-wallet ?
 
-Les gestionnaires de l'espace du souvenir. Si l'espace a été créé par une entreprise de pompes funèbres, celle-ci peut aussi améliorer des photos pour vous avec le même wallet.
+Uniquement les gestionnaires de l'espace du souvenir. Les crédits appartiennent à la famille. Même si une entreprise de pompes funèbres a créé l'espace pour vous, elle ne peut pas les utiliser.
 
 ## Ajouter des crédits
 

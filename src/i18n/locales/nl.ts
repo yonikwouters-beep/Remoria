@@ -314,7 +314,7 @@ export const nl = {
     title: "De foto's voor de dienst, rechtstreeks van de familie",
     body: "Geen foto's meer bijeenzoeken uit WhatsApp, mails en USB-sticks. Je vraagt de foto's aan vanuit je portaal. De familie kiest ze op de gedenkplek, legt de volgorde vast en deelt ze met jouw kantoor.",
     points: [
-      { title: 'Jij vraagt, de familie kiest', text: "Vraag de foto's aan met een deadline. De familie kiest uit alles wat ze op de gedenkplek al verzameld heeft." },
+      { title: 'Jij vraagt, de familie kiest', text: "Vraag de foto's aan met een deadline. De familie kiest uit alles wat ze op de gedenkplek al verzameld heeft. Jij ziet enkel wat ze met je deelt." },
       { title: 'In volgorde en in volle kwaliteit', text: 'Je downloadt alles als genummerde ZIP, klaar voor de diavoorstelling of de rouwkaart. De hoofdfoto is aangeduid.' },
       { title: 'Altijd de laatste versie', text: 'Past de familie nog iets aan voor de dienst, dan zie je dat meteen in je portaal.' },
       { title: 'Eén privégesprek per gedenkplek', text: "Vragen, afspraken en foto's staan samen bij de gedenkplek. Enkel de beheerders en jouw team zien het gesprek, gasten niet." },
@@ -773,18 +773,18 @@ export const nl = {
         },
         {
           title: 'Gebruik het voor de ceremonie',
-          desc: "Download geüploade foto's in hoge kwaliteit rechtstreeks uit je portaal, klaar voor de afscheidsbijeenkomst.",
+          desc: "Je downloadt de foto's die de familie voor de dienst koos, in volgorde en in volle kwaliteit. Klaar voor de diavoorstelling.",
         },
       ],
     },
     dashboard: {
       chip: 'Jouw portaal',
       title: 'Alles in één oogopslag, alles onder controle',
-      body: "Je ziet meteen welke gedenkplekken actief zijn, hoeveel mensen er bijdragen en wat je verdiensten zijn. Beeldmateriaal voor de ceremonie download je in hoge kwaliteit, rechtstreeks uit het dossier.",
+      body: "Je ziet meteen welke gedenkplekken actief zijn, hoeveel mensen er bijdragen en wat je verdiensten zijn. Van de foto's zie je enkel wat de familie met je deelt voor de dienst. De rest van de gedenkplek blijft van hen, en dat mag je ze ook gewoon vertellen.",
       checks: [
         'Overzicht per gedenkplek en per familie',
         'Direct inzicht in jouw verdiensten',
-        "Foto's in hoge kwaliteit downloaden",
+        "De foto's die de familie voor de dienst koos",
       ],
     },
     partner: {

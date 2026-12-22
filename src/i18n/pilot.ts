@@ -110,7 +110,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         {
           kicker: 'Voor de uitvaart',
           title: "Alle foto's op één plek",
-          text: "De familie verzamelt foto's met de hele kring. Jij downloadt ze in volle kwaliteit voor de diavoorstelling en de rouwkaart.",
+          text: "De familie verzamelt foto's met de hele kring en kiest zelf welke naar jou gaan. Die download je in volgorde en in volle kwaliteit, voor de diavoorstelling en de rouwkaart. De rest blijft van hen.",
         },
         {
           kicker: 'Tijdens de afscheidsdienst',
@@ -212,7 +212,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         {
           kicker: 'Before the funeral',
           title: 'All photos in one place',
-          text: 'The family gathers photos with everyone close to them. You download them in full quality for the slideshow and the memorial card.',
+          text: 'The family gathers photos with everyone close to them and decides which ones go to you. You download those in order and in full quality, for the slideshow and the memorial card. The rest stays theirs.',
         },
         {
           kicker: 'During the service',
@@ -314,7 +314,7 @@ export const pilot: Record<Locale, PilotCopy> = {
         {
           kicker: 'Avant les funérailles',
           title: 'Toutes les photos au même endroit',
-          text: 'La famille rassemble les photos avec tous ses proches. Vous les téléchargez en pleine qualité pour le diaporama et le faire-part.',
+          text: 'La famille rassemble les photos avec tous ses proches et choisit elle-même celles qui vous reviennent. Vous les téléchargez dans l’ordre et en pleine qualité, pour le diaporama et le faire-part. Le reste lui appartient.',
         },
         {
           kicker: 'Pendant la cérémonie',

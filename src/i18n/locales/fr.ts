@@ -308,7 +308,7 @@ export const fr = {
     title: 'Les photos de la cérémonie, directement de la famille',
     body: 'Fini de rassembler des photos via WhatsApp, e-mails et clés USB. Vous demandez les photos depuis votre portail. La famille les choisit sur l’espace du souvenir, fixe l’ordre et les partage avec votre maison funéraire.',
     points: [
-      { title: 'Vous demandez, la famille choisit', text: 'Demandez les photos avec une échéance. La famille choisit parmi tout ce qu’elle a déjà rassemblé sur l’espace du souvenir.' },
+      { title: 'Vous demandez, la famille choisit', text: 'Demandez les photos avec une échéance. La famille choisit parmi tout ce qu’elle a déjà rassemblé sur l’espace du souvenir. Vous voyez uniquement ce qu’elle partage avec vous.' },
       { title: 'Dans l’ordre et en pleine qualité', text: 'Vous téléchargez le tout en ZIP numéroté, prêt pour le diaporama ou le faire-part. La photo principale est indiquée.' },
       { title: 'Toujours la dernière version', text: 'Si la famille modifie encore quelque chose avant la cérémonie, vous le voyez immédiatement dans votre portail.' },
       { title: 'Une conversation privée par espace du souvenir', text: 'Questions, accords et photos restent ensemble avec l’espace du souvenir. Seuls les gestionnaires et votre équipe voient la conversation, pas les invités.' },
@@ -767,18 +767,18 @@ export const fr = {
         },
         {
           title: 'Utilisez-le pour la cérémonie',
-          desc: "Téléchargez les photos uploadées en haute qualité directement depuis votre tableau de bord, prêtes pour la cérémonie d'adieu.",
+          desc: "Vous téléchargez les photos que la famille a choisies pour la cérémonie, dans l'ordre et en pleine qualité. Prêtes pour le diaporama.",
         },
       ],
     },
     dashboard: {
       chip: 'Votre tableau de bord',
       title: "Tout en un coup d'œil, tout sous contrôle",
-      body: 'Vous voyez immédiatement quels espaces du souvenir sont actifs, comment les communautés grandissent et quels sont vos revenus. Téléchargez les images pour la cérémonie en haute qualité, directement depuis le dossier.',
+      body: 'Vous voyez immédiatement quels espaces du souvenir sont actifs, combien de personnes y contribuent et quels sont vos revenus. Côté photos, vous voyez uniquement ce que la famille partage avec vous pour la cérémonie. Le reste de l’espace lui appartient, et vous pouvez le lui dire en toute franchise.',
       checks: [
         'Aperçu par espace du souvenir et par famille',
         'Aperçu direct de vos revenus',
-        'Téléchargement des photos en haute qualité',
+        'Les photos que la famille a choisies pour la cérémonie',
       ],
     },
     partner: {

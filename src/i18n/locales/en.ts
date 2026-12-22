@@ -314,7 +314,7 @@ export const en = {
     title: 'The photos for the service, straight from the family',
     body: 'No more gathering photos from WhatsApp, emails and USB sticks. You request the photos from your portal. The family chooses them on the memorial, sets the order and shares them with your funeral home.',
     points: [
-      { title: 'You ask, the family chooses', text: 'Request the photos with a deadline. The family chooses from everything they have already gathered on the memorial.' },
+      { title: 'You ask, the family chooses', text: 'Request the photos with a deadline. The family chooses from everything they have already gathered on the memorial. You only see what they share with you.' },
       { title: 'In order and in full quality', text: 'You download everything as a numbered ZIP, ready for the slideshow or the funeral card. The main photo is marked.' },
       { title: 'Always the latest version', text: 'If the family changes something before the service, you see it straight away in your portal.' },
       { title: 'One private conversation per memorial', text: 'Questions, arrangements and photos stay together with the memorial. Only the family administrators and your team see the conversation, guests do not.' },
@@ -773,18 +773,18 @@ export const en = {
         },
         {
           title: 'Use it for the ceremony',
-          desc: 'Download uploaded photos in high quality directly from your dashboard, ready for the farewell service.',
+          desc: 'You download the photos the family chose for the service, in order and in full quality. Ready for the slideshow.',
         },
       ],
     },
     dashboard: {
       chip: 'Your dashboard',
       title: 'Everything at a glance, everything under control',
-      body: 'You instantly see which memorials are active, how the communities are growing, and what your earnings are. Download imagery for the ceremony in high quality, straight from the file.',
+      body: 'You see right away which memorials are active, how many people contribute and what your earnings are. As for photos, you only see what the family shares with you for the service. The rest of the memorial is theirs, and you can simply tell them so.',
       checks: [
         'Overview per memorial and per family',
         'Direct insight into your earnings',
-        'Download photos in high quality',
+        'The photos the family chose for the service',
       ],
     },
     partner: {

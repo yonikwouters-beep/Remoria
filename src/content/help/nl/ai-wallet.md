@@ -49,7 +49,7 @@ Open een verbeterde foto en kies **Vergelijk met origineel**. Sleep over de foto
 
 ## Wie kan de AI-wallet gebruiken?
 
-De beheerders van de gedenkplek. Is de gedenkplek aangemaakt via een uitvaartonderneming, dan kan die ook foto's voor jullie verbeteren met dezelfde wallet.
+Alleen de beheerders van de gedenkplek. De credits zijn van de familie. Ook als een uitvaartonderneming de gedenkplek voor jullie aanmaakte, kan die ze niet gebruiken.
 
 ## Credits bijboeken
 
