@@ -24,6 +24,8 @@ export interface Props {
   alternates?: Partial<Record<Locale, string>>;
   /** Niet-gelinkte pagina's (zoals /pilootpartners): niet in Google tonen. */
   noindex?: boolean;
+  /** Foutpagina (404): niet in Google, en geen canonical of taalversies. */
+  errorPage?: boolean;
 }
 
 const locale = getLocale(Astro.currentLocale);
@@ -32,6 +34,7 @@ const {
   description = t(locale, 'meta.defaultDescription'),
   alternates,
   noindex = false,
+  errorPage = false,
 } = Astro.props;
 
 const pathname = stripLocalePrefix(Astro.url.pathname);
@@ -64,8 +67,8 @@ const xDefaultPath = alternates
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
     <title>{title}</title>
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
-    <link rel="canonical" href={canonicalUrl} />
+    {(noindex || errorPage) && <meta name="robots" content="noindex, nofollow" />}
+    {!errorPage && <link rel="canonical" href={canonicalUrl} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
 
     <meta property="og:type" content="website" />
@@ -79,10 +82,10 @@ const xDefaultPath = alternates
     <meta property="og:locale" content={ogLocale} />
     <meta name="twitter:card" content="summary_large_image" />
 
-    {alternateLinks.map((link) => (
+    {!errorPage && alternateLinks.map((link) => (
       <link rel="alternate" hreflang={link.hreflang} href={link.href} />
     ))}
-    {xDefaultPath && (
+    {!errorPage && xDefaultPath && (
       <link rel="alternate" hreflang="x-default" href={new URL(xDefaultPath, siteUrl).href} />
     )}
   </head>

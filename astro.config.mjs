@@ -3,11 +3,27 @@ import { defineConfig } from 'astro/config';
 
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
+import { rename, rm } from 'node:fs/promises';
 import { helpSitemapEntries } from './src/help/sitemap.mjs';
 
 // Help-artikels hebben per taal een ander pad (/help, /fr/aide, /en/help), dus hun
 // taalversies (hreflang) en laatste wijziging zetten we zelf in de sitemap.
 const helpSitemap = helpSitemapEntries();
+
+// Cloudflare Pages zoekt bij een onbekend adres de dichtstbijzijnde 404.html. Astro maakt die
+// enkel voor de hoofdtaal; voor /fr en /en verplaatsen we 404/index.html naar 404.html.
+const localized404 = {
+  name: 'localized-404',
+  hooks: {
+    /** @param {{ dir: URL }} options */
+    'astro:build:done': async ({ dir }) => {
+      for (const lang of ['fr', 'en']) {
+        await rename(new URL(`${lang}/404/index.html`, dir), new URL(`${lang}/404.html`, dir));
+        await rm(new URL(`${lang}/404/`, dir), { recursive: true });
+      }
+    },
+  },
+};
 
 // https://astro.build/config
 export default defineConfig({
@@ -20,9 +36,10 @@ export default defineConfig({
     },
   },
   integrations: [
+    localized404,
     sitemap({
       // Niet-gelinkte pagina's (noindex) horen niet in de sitemap.
-      filter: (page) => !new URL(page).pathname.includes('/pilootpartners'),
+      filter: (page) => !/\/(pilootpartners|404)(\/|$)/.test(new URL(page).pathname),
       i18n: {
         defaultLocale: 'nl',
         locales: { nl: 'nl', en: 'en', fr: 'fr' },
