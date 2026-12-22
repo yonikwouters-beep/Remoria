@@ -224,7 +224,7 @@ export const nl = {
       { name: 'Digitaal scherm', sub: 'PNG · 1920 × 1080 voor een scherm' },
     ],
     posterKicker: 'In liefdevolle herinnering',
-    posterMessage: 'Scan en deel je herinnering aan Marie',
+    posterMessage: 'Scan en deel je herinnering aan Gilbert',
   },
 
   familyMessages: {

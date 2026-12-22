@@ -226,7 +226,7 @@ export const fr = {
       { name: 'Écran numérique', sub: 'PNG · 1920 × 1080 pour un écran' },
     ],
     posterKicker: 'En souvenir affectueux',
-    posterMessage: 'Scannez et partagez votre souvenir de Marie',
+    posterMessage: 'Scannez et partagez votre souvenir de Gilbert',
   },
 
   familyMessages: {

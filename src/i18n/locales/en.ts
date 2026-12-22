@@ -224,7 +224,7 @@ export const en = {
       { name: 'Digital screen', sub: 'PNG · 1920 × 1080 for a screen' },
     ],
     posterKicker: 'In loving memory',
-    posterMessage: 'Scan and share your memory of Marie',
+    posterMessage: 'Scan and share your memory of Gilbert',
   },
 
   familyMessages: {
