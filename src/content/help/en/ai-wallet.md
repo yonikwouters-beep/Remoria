@@ -4,7 +4,7 @@ title: Improving old photos with the AI-wallet
 description: Sharpen old photos, colourise black-and-white pictures and repair scratches with the credits in your AI-wallet.
 category: ai-hulp
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## What is the AI-wallet?
@@ -17,7 +17,7 @@ Every memorial has its own AI-wallet with credits. Use them to sharpen old or sm
 - **Remember together** (1 year): 500 credits included.
 - **Preserve together** (3 years): 1000 credits included.
 
-Extend a 4-month memorial to at least 1 year and you get 500 extra credits once.
+Still within your first 4 months? Then you can switch from Gather together to Remember together. That adds 500 credits. A regular extension doesn't come with extra credits.
 
 ## What does an edit cost?
 

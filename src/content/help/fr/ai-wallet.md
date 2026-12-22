@@ -4,7 +4,7 @@ title: Améliorer d'anciennes photos avec l'AI-wallet
 description: Rendez vos anciennes photos plus nettes, colorisez le noir et blanc et effacez les rayures avec les crédits de votre AI-wallet.
 category: ai-hulp
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Qu'est-ce que l'AI-wallet ?
@@ -17,7 +17,7 @@ Chaque espace du souvenir dispose de son propre AI-wallet avec des crédits. Ils
 - **Commémorer ensemble** (1 an) : 500 crédits inclus.
 - **Préserver ensemble** (3 ans) : 1000 crédits inclus.
 
-Si vous prolongez un espace de 4 mois à au moins 1 an, vous recevez une fois 500 crédits supplémentaires.
+Votre première période de 4 mois est encore en cours ? Vous pouvez alors passer de Recueillir ensemble à Commémorer ensemble. Vous recevez 500 crédits en plus. Une simple prolongation ne donne pas de crédits supplémentaires.
 
 ## Combien coûte une retouche ?
 

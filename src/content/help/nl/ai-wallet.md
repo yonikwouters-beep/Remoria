@@ -4,7 +4,7 @@ title: Oude foto's verbeteren met de AI-wallet
 description: Zo maak je oude foto's scherper, kleur je zwart-witfoto's in en herstel je krassen met de credits van je AI-wallet.
 category: ai-hulp
 order: 1
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Wat is de AI-wallet?
@@ -17,7 +17,7 @@ Elke gedenkplek heeft een eigen AI-wallet met credits. Daarmee maak je oude of k
 - **Samen herdenken** (1 jaar): 500 credits inbegrepen.
 - **Samen bewaren** (3 jaar): 1000 credits inbegrepen.
 
-Verleng je een gedenkplek van 4 maanden naar minstens 1 jaar, dan krijg je eenmalig 500 extra credits.
+Loopt je eerste periode van 4 maanden nog? Dan kun je overstappen van Samen verzamelen op Samen herdenken. Je krijgt er dan 500 credits bij. Bij een gewone verlenging krijg je geen extra credits.
 
 ## Wat kost een bewerking?
 
