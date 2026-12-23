@@ -240,7 +240,7 @@ const langNames: Record<Locale, string> = {
     });
 
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 768 && header?.classList.contains('navbar--open')) {
+      if (window.innerWidth > 940 && header?.classList.contains('navbar--open')) {
         setOpen(false);
       }
     });
@@ -828,7 +828,7 @@ const langNames: Record<Locale, string> = {
     }
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 940px) {
     .navbar__nav--desktop,
     .navbar__login--desktop {
       display: none;

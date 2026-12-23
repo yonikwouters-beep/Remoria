@@ -286,6 +286,12 @@ const privacyUrl = localizePath(locale, '/privacy');
     padding: 8px 6px;
   }
 
+  @media (max-width: 400px) {
+    .cc__actions {
+      flex-wrap: wrap;
+    }
+  }
+
   .cc-modal__actions--grid {
     display: grid;
     grid-template-columns: 1fr 1fr;

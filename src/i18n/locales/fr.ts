@@ -110,15 +110,30 @@ export const fr = {
   },
   hero: {
     heading: 'Un endroit où les souvenirs se rejoignent',
-    headingLine1: 'Un endroit où',
-    headingLine2: 'les souvenirs',
-    headingLine3: 'se rejoignent.',
+    gold: "se rejoignent",
     subtext:
       "Après un adieu, photos et histoires se dispersent entre téléphones, boîtes et pensées. Remoria les réunit dans un seul endroit sûr et serein.",
     primaryCta: 'Créer un espace du souvenir →',
     secondaryCta: 'Voir un exemple',
     partnerLabel: 'Entreprise funéraire ?',
     partnerText: 'Découvrez comment cela fonctionne',
+    gate: {
+      alt: "Une arche dont chaque pierre est une photo. Onze souvenirs de cinq personnes, réunis au même endroit.",
+      by: "partagé par {naam}",
+      memories: [
+        { title: "Sur le vélo de son père", year: '1954', text: "Huit ans environ, dans la cour où il a grandi.", by: 'Marie' },
+        { title: "Notre mariage", year: '1969', text: "Devant l'église du village. Il y avait du riz partout.", by: 'Marie' },
+        { title: "Quarante ans", year: '1986', text: "Les bougies soufflées à la table de la cuisine.", by: 'An' },
+        { title: "Été à la mer", year: '1975', text: "Le café du thermos, à l'abri du vent.", by: 'Tom' },
+        { title: "Apprendre à rouler à vélo", year: '1980', text: "Papa a couru à côté de moi jusqu'à ce que j'y arrive.", by: 'Luc' },
+        { title: "Selfie avec papy", year: '2021', text: "Impossible de nous arrêter de rire.", by: 'Lotte' },
+        { title: "Leçon à l'atelier", year: '1989', text: "Papa m'a appris à manier le ciseau à bois.", by: 'Luc' },
+        { title: "Cerf-volant à la mer", year: '2016', text: "Il n'arrivait pas à le faire voler. Nous, si.", by: 'Luc' },
+        { title: "Papa raconte", year: '1998', text: "La même histoire, un peu plus longue à chaque fois.", by: 'An' },
+        { title: "Le potager", year: '1998', text: "Ses poireaux étaient toujours bien alignés.", by: 'An' },
+        { title: "Quatre-vingts ans", year: '2026', text: "Son dernier anniversaire, à la maison avec ses petits-enfants.", by: 'Lotte' },
+      ],
+    },
   },
 
   features: {
@@ -240,7 +255,7 @@ export const fr = {
       { title: 'Une conversation privée par espace du souvenir', text: 'Questions, accords et photos restent ensemble avec l’espace du souvenir. Seuls les gestionnaires et votre équipe voient la conversation, pas les invités.' },
     ],
     mock: {
-      header: 'Famille de Jean Peeters',
+      header: 'Famille de Gilbert Roelandts',
       private: 'Conversation privée · les invités ne la voient pas',
       question: 'Pourrions-nous recevoir les photos pour le diaporama de la cérémonie d’adieu ?',
       deadline: 'Idéalement pour jeudi 14 h',
@@ -1025,7 +1040,7 @@ export const fr = {
         },
       ],
     },
-    deceased: 'Jean Peeters',
+    deceased: 'Gilbert Roelandts',
     partner: 'Pompes Funèbres Démo',
     inThoughts: 'Dans nos pensées',
     dashboard: {
@@ -1053,7 +1068,7 @@ export const fr = {
       ],
       rows: [
         {
-          name: 'Jean Peeters',
+          name: 'Gilbert Roelandts',
           meta: '42 photos · 5 personnes',
           status: 'Photos partagées',
         },
@@ -1066,7 +1081,7 @@ export const fr = {
     },
     phone: {
       memory: 'En souvenir de',
-      dates: '17 janvier 1946<br />14 décembre 2026',
+      dates: '17 janvier 1946<br />23 septembre 2026',
       share: 'Partager un souvenir',
       tabs: [
         {
@@ -1107,7 +1122,7 @@ export const fr = {
     chat: {
       title: 'Chat privé',
       sub: '24 participants',
-      pinName: 'Anne Peeters :',
+      pinName: 'An Roelandts :',
       pinText: "Chère famille, chers amis, bienvenue dans l'espace de papa. N'hésitez pas à ajouter vos photos et vos histoires.",
       placeholder: 'Écrivez un message…',
       messages: [
@@ -1117,7 +1132,7 @@ export const fr = {
           text: "Je suis enfin allé chercher cette vieille boîte au grenier. Il y a des photos de l'atelier que vous n'avez jamais vues.",
         },
         {
-          name: 'Anne Peeters',
+          name: 'An Roelandts',
           time: '12:40',
           text: "Willy, cette photo de papa à l'établi... j'en ai eu la gorge serrée. Qu'il a l'air jeune. Merci.",
         },
@@ -1130,23 +1145,23 @@ export const fr = {
       ],
     },
     tributes: {
-      title: 'Des mots chaleureux pour Jean',
+      title: 'Des mots chaleureux pour Gilbert',
       gold: 'mots',
-      sub: 'Les récits de toutes les personnes qui aimaient Jean.',
+      sub: 'Les récits de toutes les personnes qui aimaient Gilbert.',
       cta: 'Écrire un hommage',
       candles: '8 personnes ont allumé une bougie',
       cards: [
         {
-          name: 'Roger Peeters',
+          name: 'Roger Roelandts',
           relation: 'frère',
-          date: '18 décembre',
-          quote: "Des garnements à la ferme jusqu'à deux vieux au comptoir, tu étais toujours là, grand frère. Salut, Jean.",
+          date: '28 septembre',
+          quote: "Des garnements à la ferme jusqu'à deux vieux au comptoir, tu étais toujours là, grand frère. Salut, Gilbert.",
         },
         {
           name: 'Denise Claes',
           relation: 'voisine',
-          date: '16 décembre',
-          quote: 'Toujours un coup de main et un petit mot par-dessus la haie. La rue est plus calme sans toi, Jean.',
+          date: '26 septembre',
+          quote: 'Toujours un coup de main et un petit mot par-dessus la haie. La rue est plus calme sans toi, Gilbert.',
         },
       ],
     },

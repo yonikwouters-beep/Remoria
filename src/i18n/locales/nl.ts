@@ -109,15 +109,30 @@ export const nl = {
   },
   hero: {
     heading: 'Een plek waar herinneringen samenkomen',
-    headingLine1: 'Een plek waar',
-    headingLine2: 'herinneringen',
-    headingLine3: 'samenkomen.',
+    gold: "samenkomen",
     subtext:
       "Na een afscheid raken foto's en verhalen verspreid over telefoons, dozen en gedachten. Remoria brengt ze samen op één veilige, serene plek.",
     primaryCta: 'Start een gedenkplek →',
     secondaryCta: 'Bekijk een voorbeeld',
     partnerLabel: 'Uitvaartonderneming?',
     partnerText: 'Zo werkt het voor jouw kantoor',
+    gate: {
+      alt: "Een poort waarin elke steen een foto is. Elf herinneringen van vijf mensen, samen op één plek.",
+      by: "gedeeld door {naam}",
+      memories: [
+        { title: "Op de fiets van zijn vader", year: '1954', text: "Een jaar of acht, op het erf waar hij opgroeide.", by: 'Marie' },
+        { title: "Onze trouwdag", year: '1969', text: "Aan de dorpskerk. De rijst zat overal.", by: 'Marie' },
+        { title: "Veertig jaar", year: '1986', text: "Kaarsjes uitblazen aan de keukentafel.", by: 'An' },
+        { title: "Zomer aan zee", year: '1975', text: "Koffie uit de thermos, uit de wind.", by: 'Tom' },
+        { title: "Leren fietsen", year: '1980', text: "Papa liep mee tot ik het zelf kon.", by: 'Luc' },
+        { title: "Selfie met opa", year: '2021', text: "We konden niet stoppen met lachen.", by: 'Lotte' },
+        { title: "Les in de werkplaats", year: '1989', text: "Papa leerde me werken met de beitel.", by: 'Luc' },
+        { title: "Vliegeren aan zee", year: '2016', text: "Hij kreeg hem niet de lucht in. Wij wel.", by: 'Luc' },
+        { title: "Papa vertelt", year: '1998', text: "Hetzelfde verhaal, elke keer een beetje langer.", by: 'An' },
+        { title: "De moestuin", year: '1998', text: "Zijn prei stond altijd in rechte rijen.", by: 'An' },
+        { title: "Tachtig jaar", year: '2026', text: "Zijn laatste verjaardag, thuis met de kleinkinderen.", by: 'Lotte' },
+      ],
+    },
   },
 
   features: {
@@ -238,7 +253,7 @@ export const nl = {
       { title: 'Eén privégesprek per gedenkplek', text: "Vragen, afspraken en foto's staan samen bij de gedenkplek. Enkel de beheerders en jouw team zien het gesprek, gasten niet." },
     ],
     mock: {
-      header: 'Familie van Jan Peeters',
+      header: 'Familie van Gilbert Roelandts',
       private: 'Privégesprek · gasten zien dit niet',
       question: "Mogen we de foto's voor de diavoorstelling tijdens de afscheidsdienst ontvangen?",
       deadline: 'Graag tegen donderdag 14:00',
@@ -1023,7 +1038,7 @@ export const nl = {
         },
       ],
     },
-    deceased: 'Jan Peeters',
+    deceased: 'Gilbert Roelandts',
     partner: 'Uitvaartzorg Demo',
     inThoughts: 'In onze gedachten',
     dashboard: {
@@ -1051,7 +1066,7 @@ export const nl = {
       ],
       rows: [
         {
-          name: 'Jan Peeters',
+          name: 'Gilbert Roelandts',
           meta: "42 foto's · 5 mensen",
           status: "Foto's voor de dienst gedeeld",
         },
@@ -1064,7 +1079,7 @@ export const nl = {
     },
     phone: {
       memory: 'In dierbare herinnering',
-      dates: '17 januari 1946<br />14 december 2026',
+      dates: '17 januari 1946<br />23 september 2026',
       share: 'Herinnering delen',
       tabs: [
         {
@@ -1105,7 +1120,7 @@ export const nl = {
     chat: {
       title: 'Chat',
       sub: '24 deelnemers',
-      pinName: 'Ann Peeters:',
+      pinName: 'An Roelandts:',
       pinText: "Lieve familie en vrienden, welkom op papa's plek. Voeg gerust jullie foto's en verhalen toe.",
       placeholder: 'Typ een bericht…',
       messages: [
@@ -1115,7 +1130,7 @@ export const nl = {
           text: "Ben eindelijk die oude doos van zolder gaan halen. Er zitten foto's van de werkplaats tussen die jullie nog nooit zagen.",
         },
         {
-          name: 'Ann Peeters',
+          name: 'An Roelandts',
           time: '12:40',
           text: 'Willy, die foto van papa aan de schaafbank... daar moest ik even van slikken. Wat jong ziet hij er daar uit. Dankjewel.',
         },
@@ -1128,23 +1143,23 @@ export const nl = {
       ],
     },
     tributes: {
-      title: 'Warme woorden voor Jan',
+      title: 'Warme woorden voor Gilbert',
       gold: 'woorden',
-      sub: 'Verhalen van iedereen die van Jan hield.',
+      sub: 'Verhalen van iedereen die van Gilbert hield.',
       cta: 'Schrijf een eerbetoon',
       candles: '8 mensen staken een kaarsje aan',
       cards: [
         {
-          name: 'Roger Peeters',
+          name: 'Roger Roelandts',
           relation: 'broer',
-          date: '18 december',
-          quote: 'Van deugnieten op de boerderij tot twee oude mannen aan de toog, jij was er altijd, grote broer. Salut, Jan.',
+          date: '28 september',
+          quote: 'Van deugnieten op de boerderij tot twee oude mannen aan de toog, jij was er altijd, grote broer. Salut, Gilbert.',
         },
         {
           name: 'Denise Claes',
           relation: 'buurvrouw',
-          date: '16 december',
-          quote: 'Altijd een helpende hand en een praatje over de haag. De straat is stiller zonder jou, Jan.',
+          date: '26 september',
+          quote: 'Altijd een helpende hand en een praatje over de haag. De straat is stiller zonder jou, Gilbert.',
         },
       ],
     },

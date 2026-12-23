@@ -5,7 +5,7 @@ import GoudTitel from './GoudTitel.astro';
 import Icoon from './Icoon.astro';
 const l = getLocale(Astro.currentLocale);
 const filters = tp<string[]>(l, 'mockups.gallery.filters');
-const fotos = ['3-34-2022', '1-04-1967', '3-29-2015', '1-06-1968', '3-40-2026', '1-09-1971', '3-30-2016', '2-24-2003', '1-11-1973', '3-38-2025', '2-13-1978', '3-35-2023'];
+const fotos = ['3-34-2022', '1-04-1967', '3-29-2019', '1-06-1968', '3-40-2026', '1-09-1972', '3-30-2016', '2-24-2003', '1-11-1971', '3-38-2025', '2-13-1978', '3-35-2023'];
 ---
 <AppVenster soort="familie" actief="media">
   <div class="gal">
@@ -15,7 +15,7 @@ const fotos = ['3-34-2022', '1-04-1967', '3-29-2015', '1-06-1968', '3-40-2026', 
     </div>
     <div class="gal__filters">{filters.map((f, i) => <span class={i === 0 ? 'is-aan' : ''}>{f}</span>)}<small>{t(l, 'mockups.gallery.meta')}</small></div>
     <div class="gal__tegels" style="--stap:.13s">
-      {fotos.map((f, i) => <img class="m-in" style={`--i:${i}`} src={`/mock/foto-${f}.webp`} width="260" height="260" alt="" loading="lazy" decoding="async" />)}
+      {fotos.map((f, i) => <img class="m-in" style={`--i:${i}`} src={`/mock/gilbert-${f}.webp`} width="260" height="260" alt="" loading="lazy" decoding="async" />)}
     </div>
   </div>
 </AppVenster>

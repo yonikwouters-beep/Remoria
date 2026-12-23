@@ -109,15 +109,30 @@ export const en = {
   },
   hero: {
     heading: 'A place where memories come together',
-    headingLine1: 'A place where',
-    headingLine2: 'memories',
-    headingLine3: 'come together.',
+    gold: "come together",
     subtext:
       'After a farewell, photos and stories scatter across phones, boxes and thoughts. Remoria brings them together in one safe, serene place.',
     primaryCta: 'Start a memorial →',
     secondaryCta: 'View an example',
     partnerLabel: 'Funeral home?',
     partnerText: 'See how it works for your funeral home',
+    gate: {
+      alt: "A gate in which every stone is a photo. Eleven memories from five people, together in one place.",
+      by: "shared by {naam}",
+      memories: [
+        { title: "On his father's bike", year: '1954', text: "About eight years old, in the yard where he grew up.", by: 'Marie' },
+        { title: "Our wedding day", year: '1969', text: "Outside the village church. There was rice everywhere.", by: 'Marie' },
+        { title: "Forty years", year: '1986', text: "Blowing out candles at the kitchen table.", by: 'An' },
+        { title: "Summer by the sea", year: '1975', text: "Coffee from the flask, out of the wind.", by: 'Tom' },
+        { title: "Learning to ride a bike", year: '1980', text: "Dad ran alongside until I could do it myself.", by: 'Luc' },
+        { title: "Selfie with grandpa", year: '2021', text: "We couldn't stop laughing.", by: 'Lotte' },
+        { title: "A lesson in the workshop", year: '1989', text: "Dad taught me how to use a chisel.", by: 'Luc' },
+        { title: "Flying a kite by the sea", year: '2016', text: "He couldn't get it off the ground. We could.", by: 'Luc' },
+        { title: "Dad tells a story", year: '1998', text: "The same story, a little longer every time.", by: 'An' },
+        { title: "The vegetable garden", year: '1998', text: "His leeks always stood in straight rows.", by: 'An' },
+        { title: "Eighty years", year: '2026', text: "His last birthday, at home with the grandchildren.", by: 'Lotte' },
+      ],
+    },
   },
 
   features: {
@@ -238,7 +253,7 @@ export const en = {
       { title: 'One private conversation per memorial', text: 'Questions, arrangements and photos stay together with the memorial. Only the family administrators and your team see the conversation, guests do not.' },
     ],
     mock: {
-      header: 'Family of Jan Peeters',
+      header: 'Family of Gilbert Roelandts',
       private: 'Private conversation · guests cannot see this',
       question: 'Could we receive the photos for the slideshow during the farewell service?',
       deadline: 'Ideally by Thursday 2 pm',
@@ -1023,7 +1038,7 @@ export const en = {
         },
       ],
     },
-    deceased: 'Jan Peeters',
+    deceased: 'Gilbert Roelandts',
     partner: 'Demo Funeral Home',
     inThoughts: 'In our thoughts',
     dashboard: {
@@ -1051,7 +1066,7 @@ export const en = {
       ],
       rows: [
         {
-          name: 'Jan Peeters',
+          name: 'Gilbert Roelandts',
           meta: '42 photos · 5 people',
           status: 'Photos for the service shared',
         },
@@ -1064,7 +1079,7 @@ export const en = {
     },
     phone: {
       memory: 'In loving memory',
-      dates: '17 January 1946<br />14 December 2026',
+      dates: '17 January 1946<br />23 September 2026',
       share: 'Share a memory',
       tabs: [
         {
@@ -1105,7 +1120,7 @@ export const en = {
     chat: {
       title: 'Private chat',
       sub: '24 participants',
-      pinName: 'Ann Peeters:',
+      pinName: 'An Roelandts:',
       pinText: "Dear family and friends, welcome to Dad's place. Feel free to add your photos and stories.",
       placeholder: 'Type a message…',
       messages: [
@@ -1115,7 +1130,7 @@ export const en = {
           text: 'Finally brought that old box down from the attic. There are photos of the workshop in there that none of you have seen.',
         },
         {
-          name: 'Ann Peeters',
+          name: 'An Roelandts',
           time: '12:40',
           text: 'Willy, that photo of Dad at the workbench... I had to catch my breath. How young he looks there. Thank you.',
         },
@@ -1128,23 +1143,23 @@ export const en = {
       ],
     },
     tributes: {
-      title: 'Kind words for Jan',
+      title: 'Kind words for Gilbert',
       gold: 'words',
-      sub: 'Stories from everyone who loved Jan.',
+      sub: 'Stories from everyone who loved Gilbert.',
       cta: 'Write a tribute',
       candles: '8 people lit a candle',
       cards: [
         {
-          name: 'Roger Peeters',
+          name: 'Roger Roelandts',
           relation: 'brother',
-          date: '18 December',
-          quote: 'From rascals on the farm to two old men at the bar, you were always there, big brother. Farewell, Jan.',
+          date: '28 September',
+          quote: 'From rascals on the farm to two old men at the bar, you were always there, big brother. Farewell, Gilbert.',
         },
         {
           name: 'Denise Claes',
           relation: 'neighbour',
-          date: '16 December',
-          quote: 'Always a helping hand and a chat over the hedge. The street is quieter without you, Jan.',
+          date: '26 September',
+          quote: 'Always a helping hand and a chat over the hedge. The street is quieter without you, Gilbert.',
         },
       ],
     },
