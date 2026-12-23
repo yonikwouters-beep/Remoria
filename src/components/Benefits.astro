@@ -92,13 +92,14 @@ const funeral = tp<Benefit>(locale, 'benefits.funeral');
     max-width: 1180px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+    grid-template-columns: 1fr;
     gap: 20px;
   }
 
   .panel {
     border-radius: 24px;
     overflow: hidden;
+    overflow: clip;
   }
 
   .panel--bereaved {
@@ -108,7 +109,7 @@ const funeral = tp<Benefit>(locale, 'benefits.funeral');
 
   .panel--funeral {
     background: #E2E7EC;
-    padding: 34px 0 34px 32px;
+    padding: 34px 32px;
   }
 
   .panel__grid {
@@ -122,9 +123,10 @@ const funeral = tp<Benefit>(locale, 'benefits.funeral');
     grid-template-columns: minmax(0, 1fr) 195px;
   }
 
+  /* Het portaal staat er in zijn volle breedte: naast de tekst, of eronder als de kaart daar te smal voor is. */
   .panel--funeral .panel__grid {
-    grid-template-columns: minmax(0, 1fr) 222px;
-    gap: 20px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
+    gap: 28px;
   }
 
   .panel__text {
@@ -236,7 +238,46 @@ const funeral = tp<Benefit>(locale, 'benefits.funeral');
 
   .panel__visual--dashboard {
     justify-content: flex-start;
-    width: 222px;
+  }
+
+  @media (min-width: 641px) and (max-width: 899px), (min-width: 1064px) {
+    .panel--funeral {
+      padding-inline: 28px;
+      padding-bottom: 0;
+    }
+
+    .panel--funeral .panel__grid {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto 1fr;
+    }
+
+    /* Loopt onderaan uit de kaart, zoals de gsm in de kaart ernaast. */
+    .panel__visual--dashboard {
+      align-self: end;
+    }
+
+    .panel__visual--dashboard :global(.venster) {
+      border-bottom: 0;
+      border-radius: 14px 14px 0 0;
+    }
+  }
+
+  @media (min-width: 1064px) {
+    .benefits__inner {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .panel--bereaved {
+      padding-bottom: 0;
+    }
+  }
+
+  /* De kaart is hoger dan de tekst: de gsm vult de ruimte onder de knop, als hij er naast past. */
+  @media (min-width: 1200px) {
+    .panel__visual--phone {
+      transform: scale(1.25);
+      transform-origin: right bottom;
+    }
   }
 
   @media (max-width: 640px) {

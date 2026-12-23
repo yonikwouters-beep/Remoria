@@ -35,9 +35,7 @@ const cijfers = tp<{ num: string; label: string }[]>(l, 'mockups.dashboard.stats
   </AppVenster>
 </div>
 <style>
-  .dash--compact { flex: 0 0 560px; width: 560px; }
-  .dash--full { width: 100%; }
-  @media (max-width: 640px) { .dash--compact { flex: 1 1 auto; width: 100%; } }
+  .dash { flex: 1 1 auto; width: 100%; min-width: 0; }
   .ov { padding: 0 2em; }
   .ov__kop { position: relative; min-height: 12.6em; padding-top: 2.2em; margin: 0 -2em; padding-left: 2em; background: #F9EFE6; }
   .ov__kop::after { content: ''; position: absolute; inset: auto 0 0; height: 3em; background: linear-gradient(transparent, #FAF8F2); }
