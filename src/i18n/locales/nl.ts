@@ -168,7 +168,7 @@ export const nl = {
         'Bied families een digitale gedenkplek aan als vast onderdeel van je dienstverlening. Zonder extra werklast.',
       items: [
         'Gedenkplek aangemaakt in enkele seconden',
-        'Vaste inkoopprijs, vaste winst per plan',
+        'Vaste inkoopprijs, vaste marge per plan',
         'Alles beheerd vanuit één portaal',
       ],
       cta: 'Meer voor uitvaartondernemingen',
@@ -605,7 +605,7 @@ export const nl = {
     meta: {
       title: 'Remoria voor de uitvaartsector: nazorg die families verbindt',
       description:
-        'Bied families een serene digitale gedenkplek als onderdeel van jouw nazorg. Gratis portaal, vaste winst per plan, klaar in enkele seconden per dossier.',
+        'Bied families een serene digitale gedenkplek als onderdeel van jouw nazorg. Gratis portaal, vaste marge per plan, klaar in enkele seconden per dossier.',
     },
     hero: {
       eyebrow: 'Remoria voor de uitvaartsector',
@@ -615,7 +615,7 @@ export const nl = {
       ctaSecondary: 'Plan een demo',
       demoLink: 'Bekijk zelf een voorbeeld van een gedenkplek',
       imageAlt: 'Digitale gedenkplek: lichtgevende boog als symbool van verbinding',
-      checks: ['Gratis partnerportaal', 'Geen verplichtingen', 'Vaste winst per plan'],
+      checks: ['Gratis partnerportaal', 'Geen verplichtingen', 'Vaste marge per plan'],
     },
     how: {
       eyebrow: 'Naadloos in jouw dienstverlening',
@@ -627,7 +627,7 @@ export const nl = {
         },
         {
           title: 'Maak een gedenkplek aan in seconden',
-          desc: 'Voor elke uitvaart die je verzorgt, maak je een nieuwe, beveiligde gedenkplek aan. Je betaalt een vaste inkoopprijs en verdient een vaste winst per plan.',
+          desc: 'Voor elke uitvaart die je verzorgt, maak je een nieuwe, beveiligde gedenkplek aan. Je betaalt een vaste inkoopprijs en verdient een vaste marge per plan.',
         },
         {
           title: 'De familie neemt het over',
@@ -659,7 +659,7 @@ export const nl = {
           desc: 'Het partnerportaal is en blijft volledig gratis. Geen abonnement, geen instapkosten, geen verplichtingen.',
         },
         {
-          title: 'Vaste winst per plan',
+          title: 'Vaste marge per plan',
           desc: 'Je koopt elk plan aan tegen een vaste inkoopprijs en bepaalt zelf jouw verkoopprijs. Elk verkocht plan levert een vaste, voorspelbare marge op.',
         },
         {

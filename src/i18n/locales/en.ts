@@ -168,7 +168,7 @@ export const en = {
         'Offer families a digital memorial as a fixed part of your service, without extra workload.',
       items: [
         'Memorial created in seconds',
-        'Fixed purchase price, fixed profit per plan',
+        'Fixed purchase price, fixed margin per plan',
         'Everything managed from one dashboard',
       ],
       cta: 'More for funeral organizations',
@@ -605,7 +605,7 @@ export const en = {
     meta: {
       title: 'Remoria for the funeral sector: aftercare that connects families',
       description:
-        'Offer families a serene digital memorial as part of your aftercare. Free portal, fixed profit per plan, ready in seconds per file.',
+        'Offer families a serene digital memorial as part of your aftercare. Free portal, fixed margin per plan, ready in seconds per file.',
     },
     hero: {
       eyebrow: 'Remoria for the funeral sector',
@@ -615,7 +615,7 @@ export const en = {
       ctaSecondary: 'Schedule a demo',
       demoLink: 'See an example of a memorial for yourself',
       imageAlt: 'Digital memorial: glowing arch as a symbol of connection',
-      checks: ['Free partner portal', 'No obligations', 'Fixed profit per plan'],
+      checks: ['Free partner portal', 'No obligations', 'Fixed margin per plan'],
     },
     how: {
       eyebrow: 'Seamlessly integrated into your service',
@@ -627,7 +627,7 @@ export const en = {
         },
         {
           title: 'Create a memorial in seconds',
-          desc: 'For every funeral you arrange, you create a new, secure memorial. You pay a fixed purchase price and earn a fixed profit per plan.',
+          desc: 'For every funeral you arrange, you create a new, secure memorial. You pay a fixed purchase price and earn a fixed margin per plan.',
         },
         {
           title: 'The family takes it from there',
@@ -659,7 +659,7 @@ export const en = {
           desc: 'The partner portal is and remains completely free. No subscription, no set-up fees, no obligations.',
         },
         {
-          title: 'Fixed profit per plan',
+          title: 'Fixed margin per plan',
           desc: 'You purchase each plan at a fixed price and decide your own selling price. Every plan sold delivers a fixed, predictable margin.',
         },
         {

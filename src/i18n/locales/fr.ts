@@ -607,7 +607,7 @@ export const fr = {
     meta: {
       title: 'Remoria pour le secteur funéraire : un suivi qui connecte les familles',
       description:
-        'Offrez aux familles un mémorial en ligne : un espace du souvenir serein dans le cadre de votre suivi. Portail gratuit, bénéfice fixe par plan, prêt en quelques secondes par dossier.',
+        'Offrez aux familles un mémorial en ligne : un espace du souvenir serein dans le cadre de votre suivi. Portail gratuit, marge fixe par plan, prêt en quelques secondes par dossier.',
     },
     hero: {
       eyebrow: 'Remoria pour le secteur funéraire',
@@ -617,7 +617,7 @@ export const fr = {
       ctaSecondary: 'Planifier une démo',
       demoLink: 'Voir par vous-même un exemple d’espace du souvenir',
       imageAlt: 'Espace du souvenir numérique : arc lumineux comme symbole de connexion',
-      checks: ['Portail partenaire gratuit', 'Aucun engagement', 'Bénéfice fixe par plan'],
+      checks: ['Portail partenaire gratuit', 'Aucun engagement', 'Marge fixe par plan'],
     },
     how: {
       eyebrow: 'Intégré en toute transparence à votre service',
@@ -629,7 +629,7 @@ export const fr = {
         },
         {
           title: 'Créez un espace du souvenir en quelques secondes',
-          desc: "Pour chaque funéraille que vous organisez, vous créez un nouvel espace du souvenir sécurisé. Vous payez un prix d'achat fixe et gagnez un bénéfice fixe par plan.",
+          desc: "Pour chaque funéraille que vous organisez, vous créez un nouvel espace du souvenir sécurisé. Vous payez un prix d'achat fixe et gagnez une marge fixe par plan.",
         },
         {
           title: 'La famille prend le relais',
@@ -661,7 +661,7 @@ export const fr = {
           desc: "Le portail partenaire est et reste entièrement gratuit. Pas d'abonnement, pas de frais d'installation, pas d'engagement.",
         },
         {
-          title: 'Bénéfice fixe par plan',
+          title: 'Marge fixe par plan',
           desc: 'Vous achetez chaque plan à un prix fixe et déterminez vous-même votre prix de vente. Chaque plan vendu génère une marge fixe et prévisible.',
         },
         {
