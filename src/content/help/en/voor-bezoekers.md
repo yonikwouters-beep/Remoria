@@ -1,38 +1,37 @@
 ---
 id: voor-bezoekers
 slug: visiting-a-memorial
-title: Visiting a memorial
-description: What Remoria is, what to do with a QR code or link, and how to get access to a memorial.
+title: "Visiting a memorial"
+description: "What to do with a QR code or link, how to get access and how to send photos without an account."
 category: aan-de-slag
 order: 1
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
 ## What is Remoria?
 
-Remoria is a place to keep and share memories of someone who has passed away, together. For a loved one, a personal memorial is created with its own web address (for example `name.remoria.eu`). Family and friends can add photos, videos and stories there, so precious memories come together in one warm place and are kept safe.
+Remoria is a place to keep and share memories of someone who died. Each person has their own memorial with its own web address. Family and friends share photos, videos and stories there.
 
-## I received a QR code or link. What do I do with it?
+## I received a QR code or link. What should I do?
 
-The QR code or link takes you to the memorial. Scan the QR code with your phone's camera, or open the link in your browser. You'll land on a page where you can request access to the memorial. You might find these QR codes on a funeral card or at the ceremony, for example.
+Scan the QR code with your phone's camera, or open the link. What you see next depends on what the family chose:
 
-## How do I get access to a memorial?
+- **You can send photos.** No account needed. Read [Sending photos without an account](/help/go/fotos-insturen?lang=en).
+- **You can ask for access.** Enter your email address, your name and your relationship with the person who died.
+- **You come straight in as a guest.** This is possible around the farewell service, if the family opened the memorial temporarily.
 
-Access takes a few steps:
+## I asked for access. What now?
 
-1. The manager or the funeral home shares the QR code or link with you.
-2. You open it and request access: you enter your name, email address and your relationship to the deceased.
-3. The manager of the memorial reviews your request.
-4. Once your request is approved, you create an account and you're in.
+The family receives your request. Once it is approved, you get an email with a button to enter. No password is needed. Is it taking long? Check your junk mail folder, or ask the family.
 
-## Can I share memories myself?
+## Why can't I look right away?
 
-Yes, as soon as you have access. You can share photos, videos and stories once the manager has approved your request and you've created an account. That way the family stays in control of who takes part.
+A memorial is private. The family decides who can look and take part.
 
-## Why can't I see the memorial right away?
+## What can I do once I'm in?
 
-Memorials are private: only people whose access has been approved can see them. That's intentional, so the family decides who can look and who can take part. Requested access but no reply yet? You'll get an email as soon as the manager has handled your request.
+Share photos, videos and audio, comment, write a tribute, light a candle and join the chat. Nothing is required.
 
-## Does it cost anything to share memories?
+## Does it cost anything?
 
-No, taking part is free. Anyone whose access is approved can share and view memories without limits. What you pay for is creating the memorial and keeping it online. The purchase includes a period (depending on the plan you choose). After that, the memorial can stay online through an extension that anyone with access can contribute to. Together you take care of the memories.
+No, taking part is free. Only the memorial itself is paid for. When it ends, anyone with access can help extend it, but that isn't required either.

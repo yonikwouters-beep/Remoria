@@ -1,25 +1,32 @@
 ---
 id: toegang-beheren
 slug: gerer-les-acces
-title: Gérer les accès et les rôles
-description: "Pour les gestionnaires : accepter les demandes d'accès, retirer un accès et se faire aider avec un rôle."
+title: "Accès et gestionnaires"
+description: "Pour les gestionnaires : approuver ou refuser des demandes, partager la gestion et retirer un accès."
 category: uitnodigen
 order: 2
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## Comment inviter la famille et les amis ?
+## Approuver une demande
 
-Partagez le code QR ou le lien de l'espace du souvenir avec les personnes que vous souhaitez inviter. Elles l'ouvrent et demandent l'accès. Vous acceptez la demande, puis elles peuvent créer un compte et partager des souvenirs. Vous pouvez inviter autant de personnes que vous le souhaitez, sans frais supplémentaires. Voir aussi [Inviter des proches dans un espace du souvenir](/help/go/uitnodigen-in-gedenkplek?lang=fr).
+Quand quelqu'un demande l'accès, vous recevez un e-mail et une notification près de la cloche. Allez dans **Inviter**, ouvrez **Demandes d'accès** et choisissez **Approuver** ou **Refuser**. Vous voyez le nom, l'adresse e-mail et le lien avec le défunt. Vous pouvez aussi approuver plusieurs demandes à la fois.
 
-## Comment accepter une demande d'accès ?
+Après votre accord, la personne reçoit un e-mail avec un bouton pour entrer. Si vous refusez, vous pouvez indiquer une raison.
 
-Quand quelqu'un demande l'accès, vous recevez un message. Dans la gestion de l'espace du souvenir, vous voyez les demandes en attente, avec le nom, l'adresse e-mail et le lien avec le défunt indiqués par la personne. Vous acceptez ou refusez la demande. C'est vous qui décidez qui a accès.
+## Quels rôles existent ?
 
-## Puis-je retirer l'accès à quelqu'un ?
+- **Gestionnaire** : gère l'espace du souvenir, approuve les demandes et peut supprimer tous les souvenirs.
+- **Invité** : regarde et partage des souvenirs.
 
-Oui. En tant que gestionnaire, vous gérez qui a accès et vous pouvez retirer un accès. Vous gardez ainsi toujours le contrôle sur qui peut voir l'espace du souvenir et y contribuer.
+## Partager la gestion
 
-## Puis-je me faire aider pour la gestion ?
+Allez dans **Inviter**, ouvrez **Membres** et choisissez **Nommer administrateur**. Cette personne a tous les droits : elle peut aussi supprimer des souvenirs et modifier le nom de l'espace. Elle doit d'abord s'être connectée une fois. Vous pouvez lui retirer ces droits plus tard.
 
-Oui. Vous pouvez donner un rôle à quelqu'un pour qu'il vous aide. Le rôle détermine ce que la personne peut faire : de la simple consultation à l'aide à la gestion. Un membre de la famille peut ainsi vous aider sans que vous ayez tout à faire vous-même.
+## Retirer l'accès à quelqu'un
+
+Ouvrez **Membres** et choisissez **Supprimer le membre**. La personne ne peut alors plus rien voir ni ajouter. Vous pouvez toujours l'accepter à nouveau.
+
+## Le lien circule trop
+
+Choisissez **Renouveler le lien** près du lien de partage. L'ancien lien ne fonctionne alors plus. Le code QR ne change pas : il peut figurer sans souci sur un faire-part, car la personne qui le scanne doit aussi demander l'accès.

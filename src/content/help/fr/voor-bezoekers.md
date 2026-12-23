@@ -1,38 +1,37 @@
 ---
 id: voor-bezoekers
 slug: visiter-un-espace-du-souvenir
-title: Visiter un espace du souvenir
-description: Ce qu'est Remoria, que faire d'un code QR ou d'un lien, et comment obtenir l'accès à un espace du souvenir.
+title: "Visiter un espace du souvenir"
+description: "Que faire avec un code QR ou un lien, comment obtenir l'accès et comment envoyer des photos sans compte."
 category: aan-de-slag
 order: 1
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
 ## Qu'est-ce que Remoria ?
 
-Remoria est un lieu pour conserver et partager ensemble les souvenirs d'un défunt. Pour une personne décédée, on crée un espace du souvenir personnel avec sa propre adresse web (par exemple `nom.remoria.eu`). La famille et les amis peuvent y déposer des photos, des vidéos et des histoires, pour que les beaux souvenirs se retrouvent dans un lieu chaleureux et soient préservés.
+Remoria est un lieu où l'on rassemble et partage les souvenirs d'un défunt. Chaque défunt a son propre espace du souvenir, avec sa propre adresse web. La famille et les amis y partagent des photos, des vidéos et des histoires.
 
-## J'ai reçu un code QR ou un lien. Que dois-je en faire ?
+## J'ai reçu un code QR ou un lien. Que faire ?
 
-Le code QR ou le lien mène à l'espace du souvenir. Scannez le code QR avec l'appareil photo de votre téléphone, ou ouvrez le lien dans votre navigateur. Vous arrivez sur une page où vous pouvez demander l'accès à l'espace du souvenir. Vous trouverez ces codes QR par exemple sur un faire-part ou lors de la cérémonie.
+Scannez le code QR avec l'appareil photo de votre téléphone, ou ouvrez le lien. Ce que vous voyez dépend du choix de la famille :
 
-## Comment obtenir l'accès à un espace du souvenir ?
+- **Vous pouvez envoyer des photos.** Aucun compte n'est nécessaire. Lisez [Envoyer des photos sans compte](/help/go/fotos-insturen?lang=fr).
+- **Vous pouvez demander l'accès.** Indiquez votre adresse e-mail, votre nom et votre lien avec le défunt.
+- **Vous entrez directement comme invité.** C'est possible autour de la cérémonie, si la famille a ouvert l'espace temporairement.
 
-L'accès se fait en quelques étapes :
+## J'ai demandé l'accès. Et maintenant ?
 
-1. Le gestionnaire ou l'entreprise de pompes funèbres partage le code QR ou le lien avec vous.
-2. Vous l'ouvrez et demandez l'accès : vous indiquez votre nom, votre adresse e-mail et votre lien avec le défunt.
-3. Le gestionnaire de l'espace du souvenir examine votre demande.
-4. Une fois votre demande acceptée, vous créez un compte et vous avez accès.
+La famille reçoit votre demande. Après son accord, vous recevez un e-mail avec un bouton pour entrer. Aucun mot de passe n'est nécessaire. Cela prend du temps ? Regardez dans vos courriers indésirables ou demandez à la famille.
 
-## Puis-je partager moi-même des souvenirs ?
+## Pourquoi ne puis-je pas regarder tout de suite ?
 
-Oui, dès que vous avez accès. Vous pouvez partager des photos, des vidéos et des histoires une fois que le gestionnaire a accepté votre demande et que vous avez créé un compte. Ainsi, la famille garde la main sur les personnes qui participent.
+Un espace du souvenir est privé. La famille décide qui regarde et qui participe.
 
-## Pourquoi ne puis-je pas voir l'espace du souvenir tout de suite ?
+## Que puis-je faire une fois entré ?
 
-Les espaces du souvenir sont privés : seules les personnes dont l'accès a été accepté peuvent les voir. C'est voulu, pour que la famille décide qui regarde et qui participe. Vous avez demandé l'accès sans réponse pour l'instant ? Vous recevrez un e-mail dès que le gestionnaire aura traité votre demande.
+Partager des photos, des vidéos et du son, réagir, écrire un hommage, allumer une bougie et participer au chat. Rien n'est obligatoire.
 
-## Partager des souvenirs est-il payant ?
+## Est-ce payant ?
 
-Non, participer est gratuit. Toute personne dont l'accès est accepté peut partager et consulter des souvenirs sans limite. Ce qui est payant, c'est la création et la mise en ligne de l'espace du souvenir lui-même. L'achat comprend une durée (selon la formule choisie). Ensuite, l'espace du souvenir peut rester en ligne grâce à une prolongation à laquelle chaque personne ayant accès peut contribuer. Ensemble, vous prenez soin des souvenirs.
+Non, participer est gratuit. Seul l'espace du souvenir est payant. Quand il arrive à son terme, toute personne ayant accès peut aider à le prolonger, mais ce n'est pas une obligation.

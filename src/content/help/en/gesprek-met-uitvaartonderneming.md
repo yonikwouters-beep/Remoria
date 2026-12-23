@@ -1,29 +1,35 @@
 ---
 id: gesprek-met-uitvaartonderneming
 slug: messaging-the-funeral-home
-title: Messaging the funeral home
-description: Does your memorial run through a funeral home? Send them a message or photos for the slideshow or memorial card.
+title: "Sending a message to the funeral home"
+description: "Was your memorial created by a funeral home? This is how you send them a message or a single photo."
 category: contact-uitvaartonderneming
-order: 1
-updated: 2026-10-07
+order: 2
+updated: 2026-12-23
 ---
 
 ## What is it?
 
-If your memorial runs through a funeral home, its managers can send a message directly to that funeral home. Handy for questions or for passing on photos for the slideshow or the memorial card.
+If a funeral home created the memorial for you, the administrators can message them directly. Handy for a question or a single photo.
 
-## Who can see the conversation?
+Do you need to choose photos for the farewell service? Then use [Photos for the farewell service](/help/go/fotos-voor-de-afscheidsdienst?lang=en). There you can also put them in order.
 
-Only the managers of the memorial and the funeral home. Guests and other members don't see this conversation.
+## Who sees the conversation?
+
+Only the administrators of the memorial and the funeral home. Guests don't see it.
 
 ## Sending a message
 
-Choose **Funeral home** in the menu. Write your message and, if you like, add photos from the memorial with **Add photos**.
+Choose **Funeral home** in the menu. Write your message and add photos if you like with **Add photos**.
 
-## Sending photos from Media
+## Sending photos from Memories
 
-Select the photos in **Media** and choose **To funeral home**. You can add a short message, for example: "These are the photos for the slideshow, the first one can go on the memorial card." The funeral home receives the photos in full quality.
+Select photos in **Memories** and choose **To funeral home**. You can add a short note. The funeral home receives the photos in full quality.
 
 ## How long can I send messages?
 
-The conversation stays open for about a month, around the funeral. After that you can still read it. If you have a question later, please contact the funeral home directly.
+The conversation stays open for about a month, and until at least a week after the farewell service if that date was entered. After that you can still read it. If you have a question later, contact the funeral home directly.
+
+## I don't see this button
+
+Then you are not an administrator, the memorial does not run through a funeral home, or the funeral home does not use this feature.

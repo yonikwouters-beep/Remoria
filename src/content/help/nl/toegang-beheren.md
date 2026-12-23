@@ -1,24 +1,31 @@
 ---
 id: toegang-beheren
-title: Toegang en rollen beheren
-description: "Voor beheerders: toegangsverzoeken goedkeuren, toegang intrekken en anderen helpen beheren met een rol."
+title: Toegang en beheerders
+description: "Voor beheerders: aanvragen goedkeuren of weigeren, iemand mee laten beheren en toegang intrekken."
 category: uitnodigen
 order: 2
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## Hoe nodig ik familie en vrienden uit?
+## Een aanvraag goedkeuren
 
-Deel de QR-code of de link van de gedenkplek met de mensen die je erbij wilt. Zij openen die en vragen toegang. Jij keurt de aanvraag goed, waarna zij een account kunnen aanmaken en herinneringen kunnen delen. Je kunt onbeperkt mensen uitnodigen, zonder extra kosten. Zie ook [Mensen uitnodigen in een gedenkplek](/help/go/uitnodigen-in-gedenkplek?lang=nl).
+Vraagt iemand toegang, dan krijg je een mail en een melding bij het belletje. Ga naar **Uitnodigen**, open **Toegangsverzoeken** en kies **Goedkeuren** of **Weigeren**. Je ziet de naam, het e-mailadres en de band met de overledene. Je kunt ook meerdere aanvragen tegelijk goedkeuren.
 
-## Hoe keur ik een toegangsverzoek goed?
+Na je goedkeuring krijgt die persoon een mail met een knop om binnen te komen. Weiger je, dan kun je een reden meegeven.
 
-Wanneer iemand toegang vraagt, krijg je een bericht. In het beheer van de gedenkplek zie je de openstaande verzoeken, met de naam, het e-mailadres en de band met de overledene die de persoon opgaf. Je keurt het verzoek goed of wijst het af. Zo bepaal jij wie toegang heeft.
+## Welke rollen zijn er?
 
-## Kan ik iemand de toegang weer afnemen?
+- **Familiebeheerder**: beheert de gedenkplek, keurt aanvragen goed en kan alle herinneringen verwijderen.
+- **Gast**: bekijkt en deelt herinneringen.
 
-Ja. Als beheerder beheer je wie toegang heeft, en kun je toegang ook weer intrekken. Zo houd je altijd controle over wie de gedenkplek kan zien en eraan kan bijdragen.
+## Iemand mee laten beheren
 
-## Kan ik anderen ook laten meehelpen met beheren?
+Ga naar **Uitnodigen**, open **Leden** en kies **Maak beheerder**. Een beheerder heeft volledige rechten: ook herinneringen verwijderen en de naam van de gedenkplek wijzigen. Die persoon moet zich eerst één keer hebben aangemeld. Je kunt de beheerrechten later weer intrekken.
 
-Ja. Je kunt iemand een rol geven, zodat die je helpt met de gedenkplek. De rol bepaalt wat iemand mag: van alleen bekijken tot meehelpen met beheren. Zo kan bijvoorbeeld een familielid je helpen zonder dat je alles zelf hoeft te doen.
+## Iemand de toegang afnemen
+
+Open **Leden** en kies **Lid verwijderen**. Die persoon kan dan niets meer bekijken of toevoegen. Opnieuw toelaten kan altijd.
+
+## De link gaat te ver rond
+
+Kies **Link vernieuwen** bij de deellink. De oude link werkt dan niet meer. De QR-code verandert niet: die mag gerust op een rouwkaart staan, want ook wie scant, moet eerst toegang vragen.

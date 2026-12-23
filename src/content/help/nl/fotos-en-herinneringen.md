@@ -1,33 +1,38 @@
 ---
 id: fotos-en-herinneringen
 title: Foto's en herinneringen toevoegen
-description: Zo voeg je foto's en video's toe aan een gedenkplek, maak je albums en zet je herinneringen in de juiste volgorde.
+description: Zo voeg je foto's, video's en geluidsopnames toe, maak je albums en geef je een foto een jaartal en een verhaal.
 category: fotos-en-herinneringen
 order: 1
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## Foto's of video's toevoegen
+## Foto's, video's of geluid toevoegen
 
-Ga naar **Media** en gebruik de **upload**-knop. Je kunt in één keer meerdere bestanden kiezen. Tijdens het uploaden zie je de voortgang per bestand.
+Ga naar **Herinneringen** en kies **Herinnering toevoegen**. Je kunt meerdere bestanden tegelijk kiezen, van je telefoon of je computer. Een bestand mag tot 500 MB groot zijn.
 
-## Los of in een album
+Een album hoeft niet. Je kunt je foto's er meteen in zetten of dat later doen.
 
-Bij het uploaden kies je:
+## Een album maken
 
-- **Losse herinneringen**: ze verschijnen bij "Mijn uploads", zonder album.
-- **Nieuw album maken**: je bundelt de foto's meteen in een album.
+- Kies **Nieuw album** bij je albums, of
+- open een foto, tik op het **⋮-menu** en kies **Toevoegen aan album**, of
+- selecteer meerdere foto's en kies **Naar album**.
 
-Je kunt later altijd nog een album maken of foto's erin verplaatsen.
+Geef je album een jaartal, dan staan je albums mooi op volgorde.
 
-## Een album maken vanuit een foto
+## Een jaartal toevoegen
 
-Open een foto, klik op het **⋮-menu** en kies **Toevoegen aan album**. Daar kun je een bestaand album kiezen of ter plekke een nieuw album aanmaken.
+Geef een foto een jaar mee, dan komt ze op de juiste plaats in de **Tijdlijn**. Weet je het jaar niet? Een beheerder kan het laten schatten met de [AI-wallet](/help/go/ai-wallet?lang=nl).
 
-## Een datum toevoegen
+## Weet je niet wie er op een foto staat?
 
-Je kunt een jaar of datum meegeven, zodat herinneringen chronologisch geordend worden. De keuze loopt van het geboortejaar tot het jaar van overlijden.
+Open de foto en kies **Vraag wie of waar dit is**. Familie en vrienden zien je vraag en kunnen antwoorden. Het antwoord blijft bij de foto staan, zodat iedereen het later nog weet. Je kunt het ook gebruiken als bijschrift.
 
-## Herinneringen bekijken
+## Bekijken en reageren
 
-In **Media** blader je door alles. Klik op een foto om hem groot te bekijken, te liken of erop te reageren.
+Tik op een foto om ze groot te zien, er een hartje bij te zetten of een reactie te schrijven. Met **Diavoorstelling** bekijk je de foto's na elkaar op het volledige scherm.
+
+## Iets downloaden
+
+Eén foto download je via het menu van die foto. Wil je er meer, kies dan **Selecteren**, duid ze aan en kies **Downloaden**. Je krijgt ze samen in een ZIP-bestand. Laat de pagina open tot het klaar is.

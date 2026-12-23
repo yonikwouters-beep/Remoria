@@ -1,10 +1,10 @@
 ---
 id: ai-wallet
-title: Améliorer d'anciennes photos avec l'AI-wallet
-description: Rendez vos anciennes photos plus nettes, colorisez le noir et blanc et effacez les rayures avec les crédits de votre AI-wallet.
+title: "Améliorer d'anciennes photos avec l'AI-wallet"
+description: "Rendez vos anciennes photos plus nettes, colorisez le noir et blanc, effacez les rayures et estimez l'année, avec les crédits de votre AI-wallet."
 category: ai-hulp
 order: 1
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 ## Qu'est-ce que l'AI-wallet ?
@@ -23,29 +23,34 @@ Chaque espace du souvenir dispose de son propre AI-wallet avec des crédits. Ils
 
 - **Rendre plus net** : 1 crédit par photo.
 - **Coloriser** : 1 crédit par photo.
-- **Effacer les rayures** : 2 crédits par photo.
-- **Effet 3D** : 3 crédits par photo (25 photos maximum par espace du souvenir).
+- **Restaurer** (rayures et taches) : 2 crédits par photo.
+- **Effet 3D** : 3 crédits par photo, pour 25 photos au maximum par espace du souvenir.
+- **Dater** (estimer l'année) : 1 crédit pour 10 photos.
 
 ## Comment faire
 
-1. Allez dans **Médias** et sélectionnez les photos à améliorer.
+1. Allez dans **Souvenirs**, choisissez **Sélectionner** et touchez les photos à améliorer.
 2. Choisissez **Améliorer**.
-3. Cochez ce que vous souhaitez : plus net, coloriser, restaurer ou effet 3D. Vous voyez tout de suite le coût maximal en crédits et votre solde.
-4. Confirmez. Vous pouvez changer de page entre-temps, mais gardez l'espace du souvenir ouvert jusqu'à la fin.
+3. Cochez ce que vous souhaitez. Vous pouvez choisir plusieurs retouches. Vous voyez tout de suite le coût maximal en crédits et votre solde.
+4. Choisissez **Démarrer**. Vous pouvez continuer à parcourir l'espace ou fermer la page : nous continuons en arrière-plan.
 
-Parfois, l'espace du souvenir propose lui-même les photos qui peuvent devenir plus nettes ou les photos en noir et blanc à coloriser.
+Parfois, l'espace du souvenir propose lui-même des photos à rendre plus nettes, à coloriser ou à dater. Rien ne démarre jamais tout seul.
 
 ## Comparer avant et après
 
-Ouvrez une photo améliorée et choisissez **Comparer avec l'original**. Faites glisser sur la photo pour voir l'original et la nouvelle version côte à côte. **Télécharger l'original** vous donne toujours la photo d'origine.
+Ouvrez une photo améliorée et choisissez **Comparer avec l'original**. Faites glisser sur la photo pour voir les deux versions. **Télécharger l'original** vous donne toujours la photo d'origine.
+
+## Utiliser partout la photo colorisée
+
+Ouvrez la photo colorisée et choisissez **Utiliser la version en couleur**. Cette version apparaît alors dans l'aperçu, dans les téléchargements et dans le livre photo. Vous pouvez toujours revenir à la photo sans couleur.
 
 ## Bon à savoir
 
-- Les photos déjà assez nettes sont ignorées. Elles ne vous coûtent aucun crédit.
+- Les photos déjà assez nettes sont ignorées. Les photos en couleur ne sont pas colorisées. Elles ne vous coûtent aucun crédit.
 - Si une retouche échoue, les crédits sont remboursés et vous pouvez réessayer.
-- La colorisation et la restauration sont faites par l'IA : les couleurs sont une interprétation et des détails manquants peuvent être complétés. C'est pourquoi l'original est toujours conservé.
-- Avec l'effet 3D, c'est le point de vue qui bouge ; la photo elle-même reste immobile.
-- Vous commandez un livre photo ? Rendez d'abord les photos floues plus nettes pour une plus belle impression.
+- Les couleurs sont une interprétation de l'IA, et des détails manquants peuvent être complétés.
+- Une année estimée s'affiche comme « vers 1965 ». L'année que vous indiquez vous-même est toujours prioritaire.
+- La photo à améliorer est envoyée à un service d'IA américain. Plus d'informations dans [Confidentialité et sécurité](/help/go/privacy-en-beveiliging?lang=fr).
 
 ## Qui peut utiliser l'AI-wallet ?
 
@@ -53,7 +58,7 @@ Uniquement les gestionnaires de l'espace du souvenir. Les crédits appartiennent
 
 ## Ajouter des crédits
 
-Plus de crédits ? Allez dans les **Paramètres** de l'espace du souvenir et choisissez **Ajouter des crédits** :
+Plus de crédits ? Allez dans **Paramètres** et choisissez **Ajouter des crédits**. C'est possible avec chaque formule, tant que l'espace du souvenir est en ligne :
 
 - 100 crédits : 8 €
 - 300 crédits : 15 €

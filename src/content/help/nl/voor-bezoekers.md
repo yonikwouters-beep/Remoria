@@ -1,37 +1,36 @@
 ---
 id: voor-bezoekers
 title: Een gedenkplek bezoeken
-description: Wat Remoria is, wat je doet met een QR-code of link, en hoe je toegang krijgt tot een gedenkplek.
+description: Wat je doet met een QR-code of link, hoe je toegang krijgt en hoe je foto's stuurt zonder account.
 category: aan-de-slag
 order: 1
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
 ## Wat is Remoria?
 
-Remoria is een plek om samen herinneringen aan een overledene te bewaren en te delen. Voor iemand die is overleden wordt een persoonlijke gedenkplek gemaakt op een eigen webadres (bijvoorbeeld `naam.remoria.eu`). Familie en vrienden kunnen daar foto's, video's en verhalen achterlaten, zodat mooie herinneringen op een warme plek samenkomen en bewaard blijven.
+Remoria is een plek om samen herinneringen aan een overledene te bewaren en te delen. Elke overledene krijgt een persoonlijke gedenkplek met een eigen webadres. Familie en vrienden delen er foto's, video's en verhalen.
 
-## Ik heb een QR-code of link gekregen. Wat moet ik ermee?
+## Ik heb een QR-code of link gekregen. Wat moet ik doen?
 
-De QR-code of link leidt naar de gedenkplek. Scan de QR-code met de camera van je telefoon, of open de link in je browser. Je komt dan op een pagina waar je toegang kunt vragen tot de gedenkplek. Je vindt zulke QR-codes bijvoorbeeld op een rouwkaart of bij de plechtigheid.
+Scan de QR-code met de camera van je telefoon, of open de link. Wat je dan ziet, hangt af van wat de familie koos:
 
-## Hoe krijg ik toegang tot een gedenkplek?
+- **Je kunt foto's sturen.** Dat kan zonder account. Lees [Foto's insturen zonder account](/help/go/fotos-insturen?lang=nl).
+- **Je kunt toegang vragen.** Vul je e-mailadres, je naam en je band met de overledene in.
+- **Je komt meteen binnen als gast.** Dat kan rond de afscheidsdienst, als de familie de gedenkplek tijdelijk openzette.
 
-Toegang verloopt in een paar stappen:
+## Ik heb toegang gevraagd. En nu?
 
-1. De beheerder of de uitvaartonderneming deelt de QR-code of link met je.
-2. Je opent die en vraagt toegang: je vult je naam, je e-mailadres en je band met de overledene in.
-3. De beheerder van de gedenkplek beoordeelt je aanvraag.
-4. Is je aanvraag goedgekeurd, dan maak je een account aan en krijg je toegang.
+De familie krijgt je aanvraag. Is die goedgekeurd, dan krijg je een mail met een knop om binnen te komen. Een wachtwoord is niet nodig. Duurt het lang? Kijk in je map met ongewenste e-mail, of vraag het aan de familie.
 
-## Kan ik zelf herinneringen delen?
+## Waarom kan ik niet meteen kijken?
 
-Ja, zodra je toegang hebt. Je kunt foto's, video's en verhalen delen nadat de beheerder je aanvraag heeft goedgekeurd en je een account hebt aangemaakt. Zo houdt de familie zelf in de hand wie meedoet aan de gedenkplek.
+Een gedenkplek is besloten. De familie bepaalt wie er meekijkt en meedoet.
 
-## Waarom kan ik een gedenkplek niet meteen bekijken?
+## Wat kan ik doen als ik binnen ben?
 
-Gedenkplekken zijn besloten: alleen mensen met goedgekeurde toegang kunnen ze zien. Dat is bewust zo, zodat de familie bepaalt wie er meekijkt en meedoet. Heb je toegang gevraagd maar nog geen goedkeuring? Dan krijg je een e-mail zodra de beheerder je aanvraag heeft beoordeeld.
+Foto's, video's en geluidsopnames delen, reageren, een eerbetoon schrijven, een kaarsje aansteken en meepraten in de chat. Niets moet.
 
-## Kost het iets om herinneringen te delen?
+## Kost het iets?
 
-Nee, meedoen is gratis. Iedereen met goedgekeurde toegang kan onbeperkt herinneringen delen en bekijken. Wat wél betaald wordt, is het aanmaken en online houden van de gedenkplek zelf. Bij de aankoop hoort een looptijd (afhankelijk van het gekozen plan). Daarna kan de gedenkplek online blijven via een verlenging waar iedereen met toegang aan kan bijdragen. Zo dragen jullie samen zorg voor de herinneringen.
+Nee, meedoen is gratis. Enkel de gedenkplek zelf wordt betaald. Loopt ze af, dan kan iedereen met toegang helpen om ze te verlengen, maar ook dat hoeft niet.

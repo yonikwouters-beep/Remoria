@@ -1,25 +1,45 @@
 ---
 id: veelgestelde-vragen
 slug: questions-frequentes
-title: Questions fréquentes
-description: Réponses courtes aux questions qui reviennent souvent, par exemple s'il faut une application et dans quelles langues Remoria fonctionne.
+title: "Questions fréquentes"
+description: "Des réponses courtes aux questions qui reviennent souvent : application, coût, mot de passe et photos supprimées."
 category: aan-de-slag
 order: 4
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## Remoria, en bref ?
+## Remoria, c'est quoi en bref ?
 
-Remoria est un lieu en ligne où la famille et les amis conservent et partagent ensemble les souvenirs d'un défunt : photos, vidéos et histoires, dans un espace du souvenir personnel et privé.
+Un lieu privé sur internet où la famille et les amis rassemblent leurs souvenirs d'un défunt : photos, vidéos, enregistrements audio et histoires.
 
 ## Dois-je installer une application ?
 
-Non. Remoria fonctionne simplement dans votre navigateur, sur téléphone, tablette ou ordinateur. Vous n'avez rien à installer.
+Non. Remoria fonctionne dans votre navigateur, sur téléphone, tablette ou ordinateur.
 
-## Dans quelles langues Remoria est-il disponible ?
+## Ai-je besoin d'un mot de passe ?
 
-Remoria fonctionne en néerlandais, en français et en anglais. Lors de la création d'un espace du souvenir, vous choisissez aussi la langue des e-mails, pour qu'ils conviennent aux personnes que vous invitez.
+Non. Vous pouvez à chaque fois vous connecter avec un code reçu par e-mail. Voir [Connexion et compte](/help/go/account-en-wachtwoord?lang=fr).
 
-## Ma question n'est pas dans la liste.
+## Participer coûte-t-il quelque chose ?
 
-Posez-la à l'assistant dans le chat. Il connaît tous les articles d'aide et vous aide tout de suite. S'il ne trouve pas la réponse, il vous met en contact avec un collaborateur et lui transmet votre question.
+Non. Partager des photos, réagir et écrire un hommage est gratuit pour la famille et les amis. Seul l'espace du souvenir est payant, une fois par formule ou par prolongation.
+
+## Puis-je envoyer des photos sans compte ?
+
+Oui, si la famille a ouvert cette possibilité. Voir [Envoyer des photos sans compte](/help/go/fotos-insturen?lang=fr).
+
+## J'ai supprimé quelque chose par erreur
+
+Vous pouvez le remettre pendant 30 jours via **Souvenirs → Plus → Récemment supprimés**.
+
+## Puis-je d'abord voir un exemple ?
+
+Oui. Regardez [l'espace de démonstration](https://app.remoria.eu/demo). Vous pouvez en faire le tour sans rien modifier.
+
+## Dans quelles langues Remoria fonctionne-t-il ?
+
+En néerlandais, en français et en anglais. Vous choisissez votre langue dans **Paramètres**.
+
+## Ma question n'est pas dans la liste
+
+Posez-la à l'assistant dans le chat. S'il ne trouve pas la réponse, un collaborateur reprend la conversation. Vous pouvez aussi écrire à support@remoria.eu.

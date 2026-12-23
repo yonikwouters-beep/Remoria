@@ -1,34 +1,39 @@
 ---
 id: fotos-en-herinneringen
 slug: photos-et-souvenirs
-title: Ajouter des photos et des souvenirs
-description: Ajoutez des photos et des vidéos à un espace du souvenir, créez des albums et classez les souvenirs dans le bon ordre.
+title: "Ajouter des photos et des souvenirs"
+description: "Ajouter des photos, des vidéos et du son, créer des albums et donner à une photo une année et une histoire."
 category: fotos-en-herinneringen
 order: 1
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## Ajouter des photos ou des vidéos
+## Ajouter des photos, des vidéos ou du son
 
-Allez dans **Médias** et utilisez le bouton **Téléverser**. Vous pouvez sélectionner plusieurs fichiers à la fois. Pendant l'envoi, la progression s'affiche pour chaque fichier.
+Allez dans **Souvenirs** et choisissez **Ajouter un souvenir**. Vous pouvez choisir plusieurs fichiers à la fois, depuis votre téléphone ou votre ordinateur. Un fichier peut peser jusqu'à 500 Mo.
 
-## En vrac ou dans un album
+Un album n'est pas obligatoire. Vous pouvez y ranger vos photos tout de suite ou plus tard.
 
-Lors de l'envoi, choisissez :
+## Créer un album
 
-- **Souvenirs individuels** : ils apparaissent dans « Mes ajouts », sans album.
-- **Créer un nouvel album** : vous regroupez directement les photos dans un album.
+- Choisissez **Nouvel album** près de vos albums, ou
+- ouvrez une photo, touchez le **menu ⋮** et choisissez **Ajouter à l'album**, ou
+- sélectionnez plusieurs photos et choisissez **Vers un album**.
 
-Vous pourrez toujours créer un album ou y déplacer des photos plus tard.
+Donnez une année à votre album : vos albums se rangent alors dans le bon ordre.
 
-## Créer un album depuis une photo
+## Ajouter une année
 
-Ouvrez une photo, cliquez sur le **menu ⋮** et choisissez **Ajouter à l'album**. Vous pouvez y sélectionner un album existant ou en créer un nouveau sur place.
+Donnez une année à une photo et elle prend sa place dans la **Chronologie**. Vous ne connaissez pas l'année ? Un gestionnaire peut la faire estimer avec l'[AI-wallet](/help/go/ai-wallet?lang=fr).
 
-## Ajouter une date
+## Vous ne savez pas qui est sur une photo ?
 
-Vous pouvez indiquer une année ou une date pour classer les souvenirs de façon chronologique. Le choix va de l'année de naissance à l'année du décès.
+Ouvrez la photo et choisissez **Demander qui ou où c'est**. La famille et les amis voient votre question et peuvent répondre. La réponse reste avec la photo, pour que chacun le sache encore plus tard. Vous pouvez aussi l'utiliser comme légende.
 
-## Parcourir les souvenirs
+## Regarder et réagir
 
-Dans **Médias**, parcourez tout. Cliquez sur une photo pour l'agrandir, l'aimer ou la commenter.
+Touchez une photo pour la voir en grand, y mettre un cœur ou écrire une réaction. Avec **Diaporama**, vous regardez les photos l'une après l'autre en plein écran.
+
+## Télécharger
+
+Vous téléchargez une photo par le menu de cette photo. Pour en télécharger plusieurs, choisissez **Sélectionner**, cochez-les et choisissez **Télécharger**. Vous les recevez ensemble dans un fichier ZIP. Laissez la page ouverte jusqu'à la fin.

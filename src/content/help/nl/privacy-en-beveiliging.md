@@ -1,30 +1,38 @@
 ---
 id: privacy-en-beveiliging
 title: Privacy en beveiliging
-description: Wie je gedenkplek kan zien, wat er met de foto's en gegevens gebeurt, en hoe veilig betalen is.
+description: Wie je gedenkplek kan zien, wat er met de foto's en gegevens gebeurt, en wat de uitvaartonderneming ziet.
 category: account-en-privacy
 order: 2
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 ## Wie kan mijn gedenkplek zien?
 
-Gedenkplekken zijn besloten. Alleen mensen die de beheerder goedkeurt, kunnen de gedenkplek bekijken en eraan bijdragen. Als beheerder bepaal je dus zelf wie toegang krijgt. Wie de link of QR-code heeft, kan alleen toegang vrágen; pas na jouw goedkeuring komt die persoon binnen.
+Alleen de mensen die een beheerder toelaat. Een gedenkplek is niet te vinden in Google en toont geen advertenties. Wie de link of QR-code heeft, kan enkel toegang vragen. Pas na jullie goedkeuring komt die persoon binnen.
 
-## Wat gebeurt er met de foto's en gegevens?
+Er is één uitzondering, en die kies je zelf: rond de afscheidsdienst kun je de gedenkplek tijdelijk openzetten. Wie de QR-code scant, komt dan meteen binnen als gast. Lees [De ceremoniekit](/help/go/ceremoniekit?lang=nl).
 
-De herinneringen op de gedenkplek blijven bewaard zolang de gedenkplek online staat. Loopt de looptijd af en wordt er niet verlengd, dan gaat de gedenkplek offline en worden de gegevens na zes maanden definitief verwijderd, volgens de privacywetgeving (GDPR).
+## En mensen die foto's insturen zonder account?
 
-We bewaren je gedenkplek in Europa. Laat een beheerder een foto met AI verbeteren of dateren, dan gaat die foto naar een Amerikaanse AI-dienst. Dat gebeurt nooit vanzelf. Welke diensten we gebruiken en wat ze krijgen, lees je in onze [privacyverklaring](https://www.remoria.eu/privacy).
+Zij kunnen enkel iets sturen. Ze zien de gedenkplek niet, en hun foto's verschijnen pas als een beheerder ze goedkeurt.
 
 ## Wat ziet de uitvaartonderneming?
 
-Heeft een uitvaartonderneming de gedenkplek voor jullie aangemaakt, dan ziet die enkel de foto's die jullie zelf met haar delen voor de afscheidsdienst, en de berichten die jullie haar sturen. De andere foto's, de eerbetonen en de chat blijven van de familie.
+Enkel de foto's die jullie zelf met haar delen voor de afscheidsdienst, en de berichten die jullie haar sturen. De andere foto's, de eerbetonen en de chat blijven van de familie.
+
+## Waar staan onze foto's en gegevens?
+
+We bewaren je gedenkplek in Europa. Laat een beheerder een foto met AI verbeteren of dateren, dan gaat die foto naar een Amerikaanse AI-dienst. Dat gebeurt nooit vanzelf. Welke diensten we gebruiken en wat ze krijgen, lees je in onze [privacyverklaring](https://www.remoria.eu/privacy).
+
+## Hoe lang blijft alles bewaard?
+
+Zolang de gedenkplek online staat. Wordt er na de looptijd niet verlengd, dan gaat ze op slot en worden de gegevens na zes maanden definitief verwijderd. Tot dan kunnen beheerders alles downloaden.
 
 ## Is mijn betaling veilig?
 
-Ja. Betalingen verlopen via een beveiligde online betaalomgeving. Remoria bewaart je betaalgegevens zelf niet; die worden veilig verwerkt door de betaaldienst.
+Ja. Betalingen verlopen via een beveiligde betaaldienst. Remoria ziet je kaart- of rekeninggegevens niet.
 
 ## Kan ik gegevens laten verwijderen?
 
-Je hebt het recht om je persoonsgegevens te laten verwijderen. Als beheerder kun je herinneringen en gegevens op je gedenkplek zelf beheren en verwijderen. Voor vragen over specifieke gegevens of een volledige verwijdering kun je terecht bij de assistent in de chat, die je verder helpt of doorverwijst. Meer lees je in onze [privacyverklaring](https://www.remoria.eu/privacy).
+Ja. Je kunt zelf verwijderen wat je toevoegde. Beheerders kunnen alles op de gedenkplek verwijderen. Wil je je account of de hele gedenkplek laten verwijderen, stel je vraag dan in de chat of mail naar support@remoria.eu.

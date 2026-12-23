@@ -1,38 +1,47 @@
 ---
 id: fotoboek
 slug: photo-book
-title: Creating and ordering a photo book
-description: Turn the photos in the memorial into a printed photo book. Choose a theme, put the book together and order it.
+title: "Creating and ordering a photo book"
+description: "Have a book printed from the photos on the memorial. Remoria prepares a first version, you adjust it and order."
 category: fotos-en-herinneringen
-order: 3
-updated: 2026-10-07
+order: 5
+updated: 2026-12-23
 ---
 
 ## What is the photo book?
 
-With the photos in the memorial you can put together a printed photo book. It gives you a lasting, tangible keepsake to treasure yourself or share with family. You create the book yourself in the memorial and order it right there.
+You can have a book printed from the photos on the memorial: a tangible keepsake to hold on to or to give. You don't have to start from scratch. Remoria prepares a first version and you adjust it as you like.
 
-## How do I put a photo book together?
+## Making a book
 
-First you choose a theme, then you add your photos. There are four themes:
+1. Go to **Photo book** and start a new book.
+2. **Choose a style.** You browse an example with your own photos. You can switch later without losing anything.
+3. **Choose a format**: Square (21 × 21 cm), Rectangular (29.7 × 21 cm) or Layflat (29.7 × 21 cm, opens completely flat).
+4. **Choose the photos**: all photos, photos from certain albums, or your own selection. You also choose how thick the book will be and the order: from old to new, with chapters per period, or by album.
+5. Would you like the tributes at the back of the book? Turn that on.
+6. Choose **Put the book together**. Your book is ready to view and adjust.
 
-- **Blank page**: a completely free layout, where you decide every page.
-- **Timeless monument**: one strong photo per page.
-- **Memory collage**: several photos per page, ideal for a large collection.
-- **The life story**: photos combined with your own words.
-
-You need at least 20 photos. While you work, you see a preview of the book.
-
-Tip: are some photos a little blurry or small? Sharpen them first with the [AI-wallet](/help/go/ai-wallet?lang=en) for a nicer print.
+Your work is saved automatically. You'll find your designs under **My books**.
 
 ## What does a photo book cost?
 
-The price depends on your choices, such as the type of book and the number of pages. While you work, you always see the current price, so you know exactly where you stand before you order.
+- Square or Rectangular: from €34.95 for 24 pages.
+- Layflat: from €49.95 for 20 pages.
 
-## How do I order and pay?
+Extra pages cost a little more. While you work on it, you always see the price of your book. Shipping in Belgium and the Netherlands is free.
 
-Happy with your design? Go to the order step and pay securely online. Your photo book is then printed and delivered to your home.
+If you order more than one copy, you get 20% off the second book and 30% off every further book.
 
-## Can I save my design and continue later?
+## Are my photos sharp enough?
 
-Yes. Your work is saved as you go, so you can pick up where you left off. Take all the time you need for a beautiful book.
+Before you order, Remoria checks every photo. If one is too small or too blurry, you see which one. You can choose another photo or make it sharper with the [AI-wallet](/help/go/ai-wallet?lang=en).
+
+## Ordering and receiving
+
+You pay securely online and receive a confirmation by email right away. The book is printed especially for you and usually arrives within 1 to 2 weeks. As soon as it ships, you get an email to track your parcel.
+
+Because the book is printed especially for you, the order can no longer be cancelled. So take a good look before you order.
+
+## Can my family order the same book?
+
+Yes. Turn on **Family can order this book too**. Anyone with access to the memorial can then view the book and order their own copy. They cannot change it.

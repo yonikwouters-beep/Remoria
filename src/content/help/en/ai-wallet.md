@@ -1,15 +1,15 @@
 ---
 id: ai-wallet
-title: Improving old photos with the AI-wallet
-description: Sharpen old photos, colorize black-and-white pictures and repair scratches with the credits in your AI-wallet.
+title: "Improving old photos with the AI-wallet"
+description: "Make old photos sharper, colorize black-and-white photos, remove scratches and estimate the year with the credits in your AI-wallet."
 category: ai-hulp
 order: 1
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 ## What is the AI-wallet?
 
-Every memorial has its own AI-wallet with credits. Use them to sharpen old or small photos, colorize black-and-white photos, repair scratches or turn a photo into a moving 3D image. The original is always kept: you can always view and download it.
+Every memorial has its own AI-wallet with credits. You use them to make old or small photos sharper, colorize black-and-white photos, remove scratches or turn a photo into a moving 3D image. The original is always kept: you can always see it again and download it.
 
 ## How many credits do you get?
 
@@ -17,43 +17,48 @@ Every memorial has its own AI-wallet with credits. Use them to sharpen old or sm
 - **Remember together** (1 year): 500 credits included.
 - **Preserve together** (3 years): 1000 credits included.
 
-**500 credits as a gift when you extend by a year.** Did you start with Gather together, and are the first 4 months still running? Extend by a year (€60) or longer and you get 500 extra credits. This is possible once per memorial. An extension of 3 or 6 months doesn't come with extra credits.
+**500 credits as a gift when you extend by a year.** Did you start with Gather together and are the first 4 months still running? Extend by a year (€60) or longer and you get 500 extra credits. This is possible once per memorial. Extending by 3 or 6 months does not come with extra credits.
 
 ## What does an edit cost?
 
-- **Sharpen**: 1 credit per photo.
+- **Make sharper**: 1 credit per photo.
 - **Colorize**: 1 credit per photo.
-- **Repair scratches**: 2 credits per photo.
-- **3D effect**: 3 credits per photo (up to 25 photos per memorial).
+- **Restore** (scratches and stains): 2 credits per photo.
+- **3D effect**: 3 credits per photo, for up to 25 photos per memorial.
+- **Estimate year**: 1 credit per 10 photos.
 
 ## How it works
 
-1. Go to **Media** and select the photos you want to improve.
+1. Go to **Memories**, choose **Select** and tap the photos you want to improve.
 2. Choose **Improve**.
-3. Tick what you want: sharpen, colorize, repair or 3D effect. You immediately see the maximum cost in credits and your balance.
-4. Confirm. You can visit other pages meanwhile, but keep the memorial open until everything is done.
+3. Tick what you want. You can choose more than one edit. You see right away how many credits it will cost at most and how many you have left.
+4. Choose **Start**. You can keep browsing or close the page: we carry on in the background.
 
-Sometimes the memorial itself suggests which photos could be sharper or which black-and-white photos could be colorized.
+Sometimes the memorial suggests which photos could be sharper, which black-and-white photos could be colorized or which photos have no year yet. Nothing ever starts by itself.
 
-## Compare before and after
+## Comparing before and after
 
-Open an improved photo and choose **Compare with original**. Drag across the photo to see the original and the new version side by side. **Download original** always gives you the original photo.
+Open an improved photo and choose **Compare with original**. Drag across the photo to see both versions. **Download original** always gives you the original photo.
+
+## Using the colorized photo everywhere
+
+Open the colorized photo and choose **Use the color version**. That version then appears in the overview, in downloads and in the photo book. You can always go back to the photo without color.
 
 ## Good to know
 
-- Photos that are already sharp enough are skipped. They cost you no credits.
-- If an edit fails, the credits are refunded and you can try again.
-- Colorizing and repairing are done by AI: colors are an interpretation and missing details may be filled in. That is why the original is always kept.
-- With the 3D effect the point of view moves; the photo itself stays still.
-- Ordering a photo book? Sharpen soft photos first for a nicer print.
+- Photos that are already sharp enough are skipped. Color photos are not colorized. They cost you no credits.
+- If an edit fails, you get the credits back and can try again.
+- Colors are the AI's interpretation, and missing details may be filled in.
+- An estimated year is shown as "c. 1965". A year you enter yourself always takes priority.
+- The photo you have improved is sent to an American AI service. Read more in [Privacy and security](/help/go/privacy-en-beveiliging?lang=en).
 
 ## Who can use the AI-wallet?
 
-Only the memorial's administrators. The credits belong to the family. Even if a funeral home created the memorial for you, it can't use them.
+Only the administrators of the memorial. The credits belong to the family. Even if a funeral home created the memorial for you, it cannot use them.
 
 ## Adding credits
 
-Out of credits? Go to the memorial's **Settings** and choose **Add credits**:
+Out of credits? Go to **Settings** and choose **Add credits**. You can do this with any plan, as long as the memorial is online:
 
 - 100 credits: €8
 - 300 credits: €15

@@ -1,29 +1,34 @@
 ---
 id: uitnodigen-in-gedenkplek
 slug: inviter-des-proches
-title: Inviter des proches dans un espace du souvenir
-description: Invitez la famille et les amis par e-mail, code QR ou lien de partage, et acceptez les demandes d'accès.
+title: "Inviter des proches dans un espace du souvenir"
+description: "Inviter la famille et les amis par WhatsApp, SMS, e-mail ou code QR, et ce qu'ils doivent faire pour entrer."
 category: uitnodigen
 order: 1
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## Qui peut inviter ?
+## Inviter quelqu'un
 
-Les gestionnaires donnent directement l'accès. Les visiteurs peuvent **proposer** quelqu'un ; un gestionnaire doit alors accepter.
+Allez dans **Inviter**. Un message est déjà prêt et vous pouvez l'adapter. Envoyez-le d'un geste par **WhatsApp**, **SMS** ou **e-mail**. Vous pouvez aussi copier le lien ou télécharger le code QR.
 
-## Inviter quelqu'un en tant que gestionnaire
+Inviter ne coûte rien, quel que soit le nombre de personnes.
 
-Allez dans **Inviter** (ou **Paramètres → Inviter**) et saisissez l'adresse e-mail. La personne reçoit un e-mail avec un lien pour rejoindre l'espace du souvenir.
+## Comment entrent-ils ?
 
-## Par code QR ou lien de partage
+1. Ils ouvrent le lien ou scannent le code QR.
+2. Ils indiquent leur adresse e-mail, leur nom et leur lien avec le défunt.
+3. Un gestionnaire approuve la demande.
+4. Ils reçoivent un e-mail avec un bouton pour entrer. Aucun mot de passe n'est nécessaire.
 
-Partagez le **code QR** ou le **lien de partage**. La personne qui scanne ou clique indique son adresse e-mail, son nom et sa relation avec le défunt, et demande ainsi l'accès.
+## Le code QR sur un faire-part
 
-## Accepter les demandes
+Le code QR reste toujours le même. Vous pouvez donc le faire imprimer sans crainte. Pour une affiche ou une carte de table lors de la cérémonie, utilisez [le kit cérémonie](/help/go/ceremoniekit?lang=fr).
 
-En tant que gestionnaire, vous recevez une notification. Ouvrez le bon espace du souvenir et acceptez ou refusez la demande. Une fois acceptée, la personne a automatiquement accès.
+## Quelqu'un a seulement quelques photos
+
+Un compte n'est alors pas nécessaire. Envoyez le **lien d'envoi** : la personne peut envoyer ses photos tout de suite. Lisez [Envoyer des photos sans compte](/help/go/fotos-insturen?lang=fr).
 
 ## La personne a déjà un compte ?
 
-Si quelqu'un a déjà un compte Remoria, il se connecte simplement avec ses données habituelles. Pas besoin de nouveau mot de passe.
+Elle se connecte simplement avec la même adresse e-mail. Après votre accord, le nouvel espace du souvenir s'ajoute aux siens.

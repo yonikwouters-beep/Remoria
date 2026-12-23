@@ -1,37 +1,46 @@
 ---
 id: fotoboek
 title: Een fotoboek samenstellen en bestellen
-description: Maak van de foto's op de gedenkplek een gedrukt fotoboek. Zo kies je een thema, stel je het boek samen en bestel je het.
+description: Maak van de foto's op de gedenkplek een gedrukt fotoboek. Remoria stelt een eerste versie voor, jij past aan en bestelt.
 category: fotos-en-herinneringen
-order: 3
-updated: 2026-10-07
+order: 5
+updated: 2026-12-23
 ---
 
 ## Wat is het fotoboek?
 
-Van de foto's op de gedenkplek kun je een gedrukt fotoboek samenstellen. Zo krijg je een blijvend, tastbaar aandenken dat je kunt bewaren of delen met familie. Je stelt het boek zelf samen in de gedenkplek en bestelt het rechtstreeks.
+Van de foto's op de gedenkplek kun je een gedrukt boek laten maken: een tastbaar aandenken om te bewaren of te geven. Je hoeft niet vanaf nul te beginnen. Remoria zet een eerste versie klaar en jij past ze aan zoals je wilt.
 
-## Hoe stel ik een fotoboek samen?
+## Zo maak je een boek
 
-Je kiest eerst een thema en voegt daarna je foto's toe. Er zijn vier thema's:
+1. Ga naar **Fotoboek** en begin een nieuw boek.
+2. **Kies een stijl.** Je bladert door een voorbeeld met jullie eigen foto's. Later wisselen kan, zonder iets te verliezen.
+3. **Kies een formaat**: Vierkant (21 × 21 cm), Rechthoekig (29,7 × 21 cm) of Layflat (29,7 × 21 cm, ligt helemaal plat open).
+4. **Kies de foto's**: alle foto's, foto's uit bepaalde albums, of zelf aangeduid. Je kiest ook hoe dik het boek wordt en in welke volgorde: van oud naar nieuw, met hoofdstukken per periode of per album.
+5. Wil je de eerbetonen achteraan in het boek? Zet dat aan.
+6. Kies **Boek samenstellen**. Je boek staat klaar om te bekijken en aan te passen.
 
-- **Begin blanco**: volledig vrij ontwerpen, jij bepaalt elke pagina zelf.
-- **Tijdloos Monument**: één krachtige foto per pagina.
-- **Herinneringscollage**: meerdere foto's per pagina, ideaal voor een rijke verzameling.
-- **Het Levensverhaal**: foto's samen met je eigen woorden.
-
-Je hebt minstens 20 foto's nodig. Tijdens het samenstellen zie je een voorbeeld van hoe het boek eruit zal zien.
-
-Tip: zijn sommige foto's wat zacht of klein? Maak ze eerst scherper met de [AI-wallet](/help/go/ai-wallet?lang=nl) voor een mooiere afdruk.
+Je werk wordt vanzelf bewaard. Je vindt je ontwerpen terug onder **Mijn boeken**.
 
 ## Wat kost een fotoboek?
 
-De prijs hangt af van je keuzes, zoals het soort boek en het aantal pagina's. Tijdens het samenstellen zie je altijd de actuele prijs, zodat je precies weet waar je aan toe bent voor je bestelt.
+- Vierkant of Rechthoekig: vanaf € 34,95 voor 24 pagina's.
+- Layflat: vanaf € 49,95 voor 20 pagina's.
 
-## Hoe bestel en betaal ik?
+Extra pagina's kosten iets meer. Tijdens het samenstellen zie je altijd de prijs van jouw boek. Verzending in België en Nederland is gratis.
 
-Ben je tevreden over je ontwerp, ga dan naar de bestelstap en reken veilig online af. Daarna wordt je fotoboek gedrukt en bij je thuis geleverd.
+Bestel je meer dan één exemplaar, dan krijg je 20% korting op het tweede boek en 30% op elk volgend boek.
 
-## Kan ik mijn ontwerp tussendoor bewaren?
+## Zijn mijn foto's scherp genoeg?
 
-Ja. Je werk wordt bewaard terwijl je bezig bent, zodat je later verder kunt waar je gebleven was. Zo neem je rustig de tijd om het boek precies goed te krijgen.
+Voor je bestelt, controleert Remoria elke foto. Is er een te klein of te wazig, dan zie je welke. Je kunt een andere foto kiezen, of de foto scherper maken met de [AI-wallet](/help/go/ai-wallet?lang=nl).
+
+## Bestellen en ontvangen
+
+Reken veilig online af. Je krijgt meteen een bevestiging per mail. Het boek wordt speciaal voor jou gedrukt en is meestal binnen 1 à 2 weken bij je. Zodra het verzonden is, krijg je een mail om je pakket te volgen.
+
+Omdat het boek speciaal voor jou gedrukt wordt, kun je de bestelling niet meer herroepen. Kijk het dus goed na.
+
+## Kan mijn familie hetzelfde boek bestellen?
+
+Ja. Zet **Familie mag dit boek ook bestellen** aan. Wie toegang heeft tot de gedenkplek, kan het boek dan bekijken en een eigen exemplaar bestellen. Aanpassen kunnen ze het niet.

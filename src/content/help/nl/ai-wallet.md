@@ -1,10 +1,10 @@
 ---
 id: ai-wallet
 title: Oude foto's verbeteren met de AI-wallet
-description: Zo maak je oude foto's scherper, kleur je zwart-witfoto's in en herstel je krassen met de credits van je AI-wallet.
+description: Zo maak je oude foto's scherper, kleur je zwart-witfoto's in, herstel je krassen en schat je het jaartal, met de credits van je AI-wallet.
 category: ai-hulp
 order: 1
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 ## Wat is de AI-wallet?
@@ -23,29 +23,34 @@ Elke gedenkplek heeft een eigen AI-wallet met credits. Daarmee maak je oude of k
 
 - **Scherper maken**: 1 credit per foto.
 - **Inkleuren**: 1 credit per foto.
-- **Krassen herstellen**: 2 credits per foto.
-- **3D-effect**: 3 credits per foto (maximaal 25 foto's per gedenkplek).
+- **Herstellen** (krassen en vlekken): 2 credits per foto.
+- **3D-effect**: 3 credits per foto, voor hoogstens 25 foto's per gedenkplek.
+- **Dateren** (het jaartal schatten): 1 credit per 10 foto's.
 
 ## Zo werkt het
 
-1. Ga naar **Media** en selecteer de foto's die je wilt verbeteren.
+1. Ga naar **Herinneringen**, kies **Selecteren** en tik op de foto's die je wilt verbeteren.
 2. Kies **Verbeteren**.
-3. Vink aan wat je wilt: scherper maken, inkleuren, herstellen of 3D-effect. Je ziet meteen hoeveel credits het maximaal kost en wat je saldo is.
-4. Bevestig. Je mag intussen naar een andere pagina gaan, maar houd de gedenkplek wel open tot alles klaar is.
+3. Vink aan wat je wilt. Je kunt meer dan één bewerking kiezen. Je ziet meteen hoeveel credits het hoogstens kost en hoeveel je er nog hebt.
+4. Kies **Starten**. Je mag gerust verder bladeren of de pagina sluiten: we werken op de achtergrond verder.
 
-Soms stelt de gedenkplek zelf voor welke foto's scherper kunnen of welke zwart-witfoto's ingekleurd kunnen worden.
+Soms stelt de gedenkplek zelf voor welke foto's scherper kunnen, welke zwart-witfoto's ingekleurd kunnen worden of welke foto's nog geen jaartal hebben. Er start nooit iets vanzelf.
 
 ## Voor en na vergelijken
 
-Open een verbeterde foto en kies **Vergelijk met origineel**. Sleep over de foto om het origineel en de nieuwe versie naast elkaar te zien. Met **Download origineel** haal je altijd de oorspronkelijke foto binnen.
+Open een verbeterde foto en kies **Vergelijk met origineel**. Sleep over de foto om beide versies te zien. Met **Origineel downloaden** haal je altijd de oorspronkelijke foto binnen.
+
+## De ingekleurde foto overal gebruiken
+
+Open de ingekleurde foto en kies **Gebruik de kleurversie**. Dan staat die versie in het overzicht, bij downloads en in het fotoboek. Terug naar de foto zonder kleur kan altijd.
 
 ## Goed om te weten
 
-- Foto's die al scherp genoeg zijn, worden overgeslagen. Daar betaal je geen credits voor.
+- Foto's die al scherp genoeg zijn, worden overgeslagen. Kleurenfoto's worden niet ingekleurd. Daar betaal je geen credits voor.
 - Lukt een bewerking niet, dan krijg je de credits terug en kun je het opnieuw proberen.
-- Inkleuren en herstellen gebeurt door AI: kleuren zijn een interpretatie en ontbrekende details kunnen zijn ingevuld. Daarom blijft het origineel altijd bewaard.
-- Bij het 3D-effect beweeg je het standpunt; de foto zelf blijft stil.
-- Bestel je een fotoboek, dan kun je zachte foto's eerst scherper maken voor een mooiere afdruk.
+- Kleuren zijn een interpretatie van de AI, en ontbrekende details kunnen zijn ingevuld.
+- Een geschat jaartal staat er als "ca. 1965". Vul je zelf een jaar in, dan gaat dat altijd voor.
+- De foto die je laat verbeteren, gaat naar een Amerikaanse AI-dienst. Meer daarover lees je in [Privacy en beveiliging](/help/go/privacy-en-beveiliging?lang=nl).
 
 ## Wie kan de AI-wallet gebruiken?
 
@@ -53,7 +58,7 @@ Alleen de beheerders van de gedenkplek. De credits zijn van de familie. Ook als 
 
 ## Credits bijboeken
 
-Zijn je credits op? Ga naar **Instellingen** van de gedenkplek en kies **Credits bijboeken**:
+Zijn je credits op? Ga naar **Instellingen** en kies **Credits bijboeken**. Dat kan bij elk plan, zolang de gedenkplek online staat:
 
 - 100 credits: € 8
 - 300 credits: € 15

@@ -1,29 +1,40 @@
 ---
 id: media-beheren
 slug: gerer-les-souvenirs
-title: Gérer les souvenirs
-description: Quels souvenirs vous pouvez ajouter, comment fonctionnent les albums et qui peut gérer ou supprimer des souvenirs.
+title: "Gérer, supprimer et remettre des souvenirs"
+description: "Qui peut supprimer des souvenirs, comment les remettre dans les 30 jours et comment ranger les photos en double."
 category: fotos-en-herinneringen
 order: 2
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## Quels souvenirs puis-je ajouter ?
+## Supprimer un souvenir
 
-Vous pouvez ajouter des photos et des vidéos, et partager des histoires ou des messages. Ainsi se compose un portrait riche et personnel du défunt, par toutes les personnes qui l'ont connu. Tous les souvenirs se retrouvent dans l'espace du souvenir.
+Ouvrez le **menu ⋮** d'une photo et choisissez **Supprimer**. Pour en supprimer plusieurs, choisissez **Sélectionner**. Vous pouvez aussi supprimer un album entier.
 
-## Comment ajouter une photo ou une vidéo ?
+## Remettre un souvenir
 
-Ouvrez l'espace du souvenir et allez dans **Médias**. Choisissez d'envoyer des fichiers et sélectionnez-les sur votre téléphone ou ordinateur. Vous pouvez les ajouter directement à un album. Une fois envoyé, le souvenir est visible pour toutes les personnes qui ont accès à l'espace du souvenir. Plus de détails dans [Ajouter des photos et des souvenirs](/help/go/fotos-en-herinneringen?lang=fr).
+Une erreur n'est pas grave. Ce qui est supprimé reste encore **30 jours** sous **Récemment supprimés** :
 
-## À quoi servent les albums ?
+1. Allez dans **Souvenirs** et ouvrez le menu **Plus**.
+2. Choisissez **Récemment supprimés**.
+3. Choisissez **Remettre**. Les réactions et les cœurs reviennent aussi.
 
-Les albums regroupent les souvenirs qui vont ensemble, par exemple par événement ou par période. L'espace du souvenir reste ainsi clair à mesure que les souvenirs s'ajoutent, et les visiteurs retrouvent facilement ce qu'ils cherchent.
+Après 30 jours, la suppression est définitive. Si vous choisissez **Supprimer définitivement**, plus personne ne peut récupérer le souvenir, nous non plus.
 
-## Puis-je supprimer un souvenir ?
+## Qui peut supprimer quoi ?
 
-Oui. Les gestionnaires peuvent supprimer des souvenirs et des albums. Attention : un album supprimé et les photos qu'il contient disparaissent définitivement et ne peuvent pas être récupérés. Ne supprimez donc que ce que vous êtes sûr de ne plus vouloir garder.
+- **Toute personne ayant accès** peut supprimer ce qu'elle a ajouté elle-même.
+- **Les gestionnaires** peuvent tout supprimer, aussi ce que d'autres ont ajouté.
 
-## Qui peut ajouter ou gérer des souvenirs ?
+## Ranger les photos en double
 
-Toute personne dont l'accès est accepté peut ajouter des souvenirs. Ce qu'une personne peut faire en plus, comme gérer ou supprimer les souvenirs des autres, dépend du rôle que le gestionnaire lui a donné. Le gestionnaire garde le contrôle total de l'espace du souvenir.
+Plusieurs personnes ont partagé la même photo ? Choisissez **Trouver les doublons** dans **Souvenirs**. Vous voyez les photos en double et vous choisissez laquelle garder. Ici aussi, vous pouvez tout remettre pendant 30 jours.
+
+## Mettre des photos dans un autre album
+
+Sélectionnez les photos et choisissez **Vers un album**. Vous pouvez aussi retirer une photo d'un album : elle reste alors simplement parmi les souvenirs.
+
+## Choisir la couverture d'un album
+
+Ouvrez une photo de l'album, touchez le menu et choisissez **Définir comme couverture de l'album**.

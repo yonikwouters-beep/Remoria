@@ -1,25 +1,32 @@
 ---
 id: toegang-beheren
 slug: managing-access
-title: Managing access and roles
-description: "For managers: approving access requests, removing access and getting help with a role."
+title: "Access and administrators"
+description: "For administrators: approving or declining requests, sharing the management and removing access."
 category: uitnodigen
 order: 2
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## How do I invite family and friends?
+## Approving a request
 
-Share the memorial's QR code or link with the people you want to invite. They open it and request access. You approve the request, after which they can create an account and share memories. You can invite as many people as you like, at no extra cost. See also [Inviting people to a memorial](/help/go/uitnodigen-in-gedenkplek?lang=en).
+When someone asks for access, you receive an email and a notification at the bell. Go to **Invite**, open **Access requests** and choose **Approve** or **Decline**. You see the name, the email address and the relationship with the person who died. You can also approve several requests at once.
 
-## How do I approve an access request?
+After you approve, that person receives an email with a button to enter. If you decline, you can add a reason.
 
-When someone requests access, you get a message. In the memorial's management you see the pending requests, with the name, email address and relationship to the deceased that the person entered. You approve or decline the request. You decide who gets access.
+## Which roles are there?
 
-## Can I remove someone's access?
+- **Family admin**: manages the memorial, approves requests and can delete all memories.
+- **Guest**: views and shares memories.
 
-Yes. As a manager you control who has access and you can remove access. That way you always stay in control of who can see and contribute to the memorial.
+## Letting someone help manage
 
-## Can I get help with managing?
+Go to **Invite**, open **Members** and choose **Make administrator**. An administrator has full rights: they can also delete memories and change the name of the memorial. That person must have signed in once first. You can take these rights back later.
 
-Yes. You can give someone a role so they can help you. The role decides what that person can do, from just viewing to helping with management. A family member can then help out without you having to do everything yourself.
+## Removing someone's access
+
+Open **Members** and choose **Remove member**. That person can then no longer view or add anything. You can always let them in again.
+
+## The link is being passed around too much
+
+Choose **Renew link** next to the share link. The old link then stops working. The QR code doesn't change: it can safely be printed on a memorial card, because anyone who scans it also has to ask for access first.

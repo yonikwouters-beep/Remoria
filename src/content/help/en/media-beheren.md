@@ -1,29 +1,40 @@
 ---
 id: media-beheren
 slug: managing-memories
-title: Managing memories
-description: Which memories you can add, how albums work and who can manage or delete memories.
+title: "Managing, deleting and putting back memories"
+description: "Who can delete memories, how to put something back within 30 days and how to clear up duplicate photos."
 category: fotos-en-herinneringen
 order: 2
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## What memories can I add?
+## Deleting something
 
-You can add photos and videos, and share stories or messages. Together they build a rich, personal picture of the deceased, made by everyone who knew them. All memories come together in the memorial.
+Open the **⋮ menu** of a photo and choose **Delete**. To remove several at once, choose **Select**. You can also delete a whole album.
 
-## How do I add a photo or video?
+## Putting something back
 
-Open the memorial and go to **Media**. Choose to upload files and select them from your phone or computer. You can add them straight to an album. Once uploaded, the memory is visible to everyone with access to the memorial. More details in [Adding photos and memories](/help/go/fotos-en-herinneringen?lang=en).
+A mistake is easily fixed. What was deleted stays under **Recently deleted** for another **30 days**:
 
-## What are albums for?
+1. Go to **Memories** and open the **More** menu.
+2. Choose **Recently deleted**.
+3. Choose **Put back**. The comments and hearts come back too.
 
-Albums group memories that belong together, for example by occasion or period. That keeps the memorial easy to browse as more memories are added, and visitors quickly find what they're looking for.
+After 30 days it is gone for good. If you choose **Delete forever now**, nobody can bring it back, and neither can we.
 
-## Can I delete a memory?
+## Who can delete what?
 
-Yes. Managers can delete memories and albums. Please note: a deleted album and the photos in it are gone for good and cannot be recovered. So only delete what you're sure you no longer want to keep.
+- **Anyone with access** can delete what they added themselves.
+- **Administrators** can delete everything, including what others added.
 
-## Who can add or manage memories?
+## Clearing up duplicate photos
 
-Anyone whose access has been approved can add memories. What someone can do beyond that, such as managing or deleting other people's memories, depends on the role the manager has given them. The manager always keeps full control of the memorial.
+Did several people share the same photo? Choose **Find duplicates** in **Memories**. You see which photos are there twice and choose which one to keep. Here too, you can put everything back for 30 days.
+
+## Moving photos to another album
+
+Select the photos and choose **To album**. You can also take a photo out of an album: it then simply stays among the memories.
+
+## Choosing an album cover
+
+Open a photo in the album, tap the menu and choose **Set as album cover**.

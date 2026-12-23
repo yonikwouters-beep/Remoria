@@ -1,34 +1,39 @@
 ---
 id: fotos-en-herinneringen
-title: Adding photos and memories
-description: Add photos and videos to a memorial, create albums and put memories in the right order.
+slug: photos-and-memories
+title: "Adding photos and memories"
+description: "How to add photos, videos and audio, create albums and give a photo a year and a story."
 category: fotos-en-herinneringen
 order: 1
-slug: photos-and-memories
-updated: 2026-10-07
+updated: 2026-12-23
 ---
 
-## Adding photos or videos
+## Adding photos, videos or audio
 
-Go to **Media** and use the **Upload** button. You can pick several files at once. During upload you'll see the progress per file.
+Go to **Memories** and choose **Add a memory**. You can choose several files at once, from your phone or your computer. A file can be up to 500 MB.
 
-## Loose or in an album
+An album is optional. You can put your photos in one right away or later.
 
-When uploading, choose:
+## Creating an album
 
-- **Loose memories**: they appear under "My uploads", without an album.
-- **Create new album**: the photos are grouped into an album right away.
+- Choose **New album** next to your albums, or
+- open a photo, tap the **⋮ menu** and choose **Add to album**, or
+- select several photos and choose **To album**.
 
-You can always create an album or move photos into one later.
+Give your album a year and your albums will line up in the right order.
 
-## Creating an album from a photo
+## Adding a year
 
-Open a photo, click the **⋮ menu** and choose **Add to album**. There you can pick an existing album or create a new one on the spot.
+Give a photo a year and it takes its place in the **Timeline**. Don't know the year? An administrator can have it estimated with the [AI-wallet](/help/go/ai-wallet?lang=en).
 
-## Adding a date
+## Don't know who is in a photo?
 
-You can add a year or date so memories are ordered chronologically. The range runs from the year of birth to the year of passing.
+Open the photo and choose **Ask who or where this is**. Family and friends see your question and can answer. The answer stays with the photo, so everyone will still know later. You can also use it as a caption.
 
-## Viewing memories
+## Viewing and responding
 
-In **Media**, browse everything. Tap a photo to view it large, like it or comment on it.
+Tap a photo to see it full size, give it a heart or write a comment. With **Slideshow** you watch the photos one after another on the full screen.
+
+## Downloading
+
+You download a single photo from its own menu. For more than one, choose **Select**, mark them and choose **Download**. You receive them together in a ZIP file. Keep the page open until it is finished.
