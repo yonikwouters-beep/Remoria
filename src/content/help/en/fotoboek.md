@@ -5,7 +5,7 @@ title: "Creating and ordering a photo book"
 description: "Have a book printed from the photos on the memorial. Remoria prepares a first version, you adjust it and order."
 category: fotos-en-herinneringen
 order: 5
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 ## What is the photo book?
@@ -41,6 +41,10 @@ Before you order, Remoria checks every photo. If one is too small or too blurry,
 You pay securely online and receive a confirmation by email right away. The book is printed especially for you and usually arrives within 1 to 2 weeks. As soon as it ships, you get an email to track your parcel.
 
 Because the book is printed especially for you, the order can no longer be cancelled. So take a good look before you order.
+
+## Why is there a small code on my book?
+
+There may be a very small code in a corner of the back cover or the last page. The printer uses it to make sure your pages go into the right cover. It is part of the printing process and you don't need to do anything with it.
 
 ## Can my family order the same book?
 

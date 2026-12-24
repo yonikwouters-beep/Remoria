@@ -6,7 +6,7 @@ export const privacyFr: LegalDoc = {
     "Comment Remoria traite vos données personnelles : ce que nous traitons, pourquoi, pendant combien de temps et les droits dont vous disposez, rédigé pour être compréhensible même sans formation juridique.",
   title: "Déclaration de confidentialité",
   brand: "Remoria",
-  updated: "Dernière mise à jour le 22 décembre 2026",
+  updated: "Dernière mise à jour le 24 décembre 2026",
   intro:
     "Remoria est conçu pour quelque chose de profondément personnel : les souvenirs de ceux qui vous sont chers. Traiter vos données avec soin n'est donc pas un détail, mais un fondement. Dans cette déclaration, vous découvrez quelles données nous traitons, pourquoi, pendant combien de temps et quels droits vous avez. Nous l'avons rédigée de manière à ce que vous puissiez la comprendre même sans formation juridique.",
   sections: [
@@ -46,7 +46,7 @@ export const privacyFr: LegalDoc = {
             "Données de compte : nom, adresse e-mail, préférence linguistique, identifiants de connexion ;",
             "Données relatives à l’espace du souvenir : le nom et les informations concernant la personne décédée, les photos, vidéos, fichiers audio, récits, hommages et messages que les utilisateurs publient (« Contenu ») ;",
             "Données de paiement et de facturation : le plan choisi, le statut de paiement et les données de facturation. Vos données de carte ou de compte sont traitées par notre prestataire de paiement et n'atteignent jamais nos serveurs ;",
-            "Données de commande de livre photo : l'adresse de livraison et le contenu de la commande lorsque vous commandez un livre photo imprimé ;",
+            "Données de commande de livre photo et de tirages photo : l'adresse de livraison et le contenu de la commande lorsque vous commandez un livre photo imprimé ou des tirages photo ;",
             "Données de partenaires : les données d'entreprise, les personnes de contact et les données de facturation des partenaires ;",
             "Communication : les messages envoyés via le formulaire de contact, par e-mail ou lors de l'inscription à la newsletter ;",
             "Données techniques : des données limitées de journalisation et de sécurité nécessaires au fonctionnement sûr et stable de la plateforme.",
@@ -111,7 +111,7 @@ export const privacyFr: LegalDoc = {
           type: "defs",
           items: [
             { term: "Supabase", text: "La base de données et la connexion : comptes, données de l'espace du souvenir, hommages et messages." },
-            { term: "Cloudflare", text: "Le stockage des photos, vidéos, fichiers audio et fichiers d'impression des livres photo. Ce site web est aussi hébergé chez Cloudflare." },
+            { term: "Cloudflare", text: "Le stockage des photos, vidéos, fichiers audio et fichiers d'impression des livres photo et des tirages photo. Ce site web est aussi hébergé chez Cloudflare." },
             { term: "Hetzner", text: "Le serveur sur lequel tourne l'application. Nous le gérons via xCloud." },
             { term: "Resend", text: "L'envoi des e-mails : votre nom, votre adresse e-mail et le contenu de l'e-mail. La newsletter et le formulaire de contact passent aussi par Resend." },
             { term: "Backblaze et GitHub", text: "La sauvegarde nocturne de la base de données. GitHub la crée et la chiffre, Backblaze conserve la copie chiffrée. Les fichiers photo, vidéo et audio n'en font pas partie." },
@@ -127,7 +127,7 @@ export const privacyFr: LegalDoc = {
           type: "defs",
           items: [
             { term: "Stripe", text: "Quand vous payez : votre adresse e-mail, le montant et vos données de paiement." },
-            { term: "Peecho", text: "Quand vous faites imprimer un livre photo : votre nom, votre adresse de livraison, votre adresse e-mail et le livre lui-même." },
+            { term: "Peecho", text: "Quand vous faites imprimer un livre photo ou des photos : votre nom, votre adresse de livraison, votre adresse e-mail et le livre ou les photos." },
             { term: "Replicate", text: "Quand un gestionnaire rend une photo plus nette, la colorise, la restaure ou lui donne un effet 3D avec l'IA : cette seule photo." },
             { term: "Anthropic", text: "Quand un gestionnaire demande à l'IA d'estimer l'année d'une photo : une copie réduite de cette photo, ainsi que les années de naissance et de décès de la personne défunte." },
             { term: "AnyChat", text: "Quand vous ouvrez la page Aide & support dans l'application : des données techniques comme la page où vous êtes, et ce que vous écrivez dans le chat. Un assistant IA répond d'abord." },
@@ -252,7 +252,7 @@ export const termsFr: LegalDoc = {
     "Les conditions générales d'utilisation de Remoria, avec des parties particulières pour les partenaires professionnels, les consommateurs, ainsi que les proches et invités.",
   title: "Conditions générales",
   brand: "Remoria",
-  updated: "Dernière mise à jour le 22 décembre 2026",
+  updated: "Dernière mise à jour le 24 décembre 2026",
   sections: [
     {
       heading: "1. Qui nous sommes et champ d'application des présentes conditions",
@@ -363,6 +363,19 @@ export const termsFr: LegalDoc = {
       ],
     },
     {
+      heading: "5.4 Livres photo et tirages photo",
+      blocks: [
+        {
+          type: "p",
+          text: "Les livres photo et les tirages photo sont fabriqués sur commande et selon les choix du Consommateur. Le droit légal de rétractation de l'article 5.2 ne s'applique pas à ces produits personnalisés. La garantie de satisfaction volontaire de l'article 5.1 ne s'y applique pas non plus. Le Consommateur le confirme expressément avant le paiement.",
+        },
+        {
+          type: "p",
+          text: "Si une commande arrive endommagée ou mal imprimée, ou si elle n'arrive pas, le Consommateur le signale à Remoria dès que possible, de préférence dans les 14 jours et avec une photo. Remoria fait alors réimprimer la commande sans frais ou la rembourse. Les droits légaux du Consommateur en cas de produits défectueux ou non conformes restent pleinement applicables.",
+        },
+      ],
+    },
+    {
       heading: "6. Utilisation de la Plateforme et règles de conduite",
       blocks: [
         {
@@ -437,6 +450,10 @@ export const termsFr: LegalDoc = {
         {
           type: "p",
           text: "Remoria s'efforce d'assurer une haute disponibilité de la Plateforme, mais ne peut garantir un fonctionnement ininterrompu ou exempt d'erreurs. Une maintenance, des mises à jour ou des pannes techniques peuvent limiter temporairement le service. Remoria met tout en œuvre pour réduire la gêne au minimum et, dans la mesure du possible, pour annoncer à l'avance toute maintenance planifiée.",
+        },
+        {
+          type: "p",
+          text: "Si, en raison d'une panne technique, la Plateforme est inaccessible pendant plus de 24 heures consécutives, Remoria prolonge gratuitement la durée des Espaces du souvenir actifs concernés d'une période au moins égale à celle de l'interruption.",
         },
         {
           type: "p",

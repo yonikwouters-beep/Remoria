@@ -9,7 +9,7 @@ export const privacyNl: LegalDoc = {
     "Lees hoe Remoria met jouw persoonsgegevens omgaat: welke gegevens we verwerken, waarom, hoe lang en welke rechten je hebt onder de AVG.",
   title: "Privacyverklaring",
   brand: "Remoria",
-  updated: "Laatst bijgewerkt op 22 december 2026",
+  updated: "Laatst bijgewerkt op 24 december 2026",
   intro:
     "Remoria is gebouwd voor iets heel persoonlijks: de herinneringen aan wie je dierbaar is. Zorgvuldig omgaan met jouw gegevens is daarom geen bijzaak, maar een fundament. In deze verklaring lees je welke gegevens we verwerken, waarom, hoe lang, en welke rechten je hebt. We hebben ze zo geschreven dat je ze ook zonder juridische achtergrond kunt begrijpen.",
   sections: [
@@ -49,7 +49,7 @@ export const privacyNl: LegalDoc = {
             "Accountgegevens: naam, e-mailadres, taalvoorkeur, inloggegevens;",
             "Gegevens over de gedenkplek: naam en gegevens van de overledene, foto’s, video’s, audio, verhalen, eerbetonen en berichten die gebruikers plaatsen (“Inhoud”);",
             "Betaal- en factuurgegevens: gekozen plan, betaalstatus en factuurgegevens. Je kaart- of rekeninggegevens worden verwerkt door onze betaalprovider en bereiken onze servers nooit;",
-            "Bestelgegevens fotoboek: leveringsadres en bestelinhoud wanneer je een gedrukt fotoboek bestelt;",
+            "Bestelgegevens fotoboek en foto-afdrukken: leveringsadres en bestelinhoud wanneer je een gedrukt fotoboek of foto-afdrukken bestelt;",
             "Partnergegevens: ondernemingsgegevens, contactpersonen en facturatiegegevens van partners;",
             "Communicatie: berichten via het contactformulier, e-mail of de nieuwsbriefinschrijving;",
             "Technische gegevens: beperkte log- en beveiligingsgegevens die nodig zijn om het platform veilig en stabiel te laten werken.",
@@ -114,7 +114,7 @@ export const privacyNl: LegalDoc = {
           type: "defs",
           items: [
             { term: "Supabase", text: "De databank en het inloggen: accounts, de gegevens van de gedenkplek, eerbetonen en berichten." },
-            { term: "Cloudflare", text: "Opslag van foto’s, video’s, audio en de drukbestanden van fotoboeken. Ook deze website draait bij Cloudflare." },
+            { term: "Cloudflare", text: "Opslag van foto’s, video’s, audio en de drukbestanden van fotoboeken en foto-afdrukken. Ook deze website draait bij Cloudflare." },
             { term: "Hetzner", text: "De server waarop de app draait. We beheren die server via xCloud." },
             { term: "Resend", text: "Het versturen van e-mails: je naam, je e-mailadres en de inhoud van de mail. Ook de nieuwsbrief en het contactformulier lopen via Resend." },
             { term: "Backblaze en GitHub", text: "De nachtelijke back-up van de databank. GitHub maakt en versleutelt die, Backblaze bewaart de versleutelde kopie. De bestanden van foto’s, video’s en audio zitten daar niet in." },
@@ -130,7 +130,7 @@ export const privacyNl: LegalDoc = {
           type: "defs",
           items: [
             { term: "Stripe", text: "Als je betaalt: je e-mailadres, het bedrag en je betaalgegevens." },
-            { term: "Peecho", text: "Als je een fotoboek laat drukken: je naam, leveringsadres en e-mailadres, en het boek zelf." },
+            { term: "Peecho", text: "Als je een fotoboek of foto’s laat drukken: je naam, leveringsadres en e-mailadres, en het boek of de foto’s zelf." },
             { term: "Replicate", text: "Als een beheerder een foto met AI scherper maakt, inkleurt, herstelt of een 3D-effect geeft: die ene foto." },
             { term: "Anthropic", text: "Als een beheerder AI laat schatten uit welk jaar een foto komt: een verkleinde kopie van die foto, en het geboorte- en overlijdensjaar van de overledene." },
             { term: "AnyChat", text: "Als je de pagina Help & support in de app opent: technische gegevens zoals de pagina waar je bent, en wat je in de chat typt. Een AI-assistent antwoordt eerst." },
@@ -254,7 +254,7 @@ export const termsNl: LegalDoc = {
     "De algemene voorwaarden van Remoria: gebruik van het platform, prijzen, herroeping, aansprakelijkheid en bijzondere voorwaarden voor partners, consumenten en nabestaanden.",
   title: "Algemene Voorwaarden",
   brand: "Remoria",
-  updated: "Laatst bijgewerkt op 22 december 2026",
+  updated: "Laatst bijgewerkt op 24 december 2026",
   sections: [
     {
       heading: "1. Wie wij zijn en waarop deze voorwaarden van toepassing zijn",
@@ -365,6 +365,19 @@ export const termsNl: LegalDoc = {
       ],
     },
     {
+      heading: "5.4 Fotoboeken en foto-afdrukken",
+      blocks: [
+        {
+          type: "p",
+          text: "Fotoboeken en foto-afdrukken worden op bestelling en volgens de keuzes van de Consument gemaakt. Voor zulke gepersonaliseerde producten geldt het wettelijke herroepingsrecht van artikel 5.2 niet. Ook de vrijwillige tevredenheidsgarantie van artikel 5.1 is er niet op van toepassing. De Consument bevestigt dit uitdrukkelijk vóór de betaling.",
+        },
+        {
+          type: "p",
+          text: "Komt een bestelling beschadigd, fout gedrukt of niet aan, dan meldt de Consument dit zo snel mogelijk aan Remoria, bij voorkeur binnen 14 dagen en met een foto. Remoria laat de bestelling dan kosteloos opnieuw drukken of betaalt ze terug. De wettelijke rechten van de Consument bij gebrekkige of niet-conforme producten blijven onverminderd gelden.",
+        },
+      ],
+    },
+    {
       heading: "6. Gebruik van het Platform en gedragsregels",
       blocks: [
         {
@@ -439,6 +452,10 @@ export const termsNl: LegalDoc = {
         {
           type: "p",
           text: "Remoria streeft naar een hoge beschikbaarheid van het Platform, maar kan geen ononderbroken of foutloze werking garanderen. Onderhoud, updates of technische storingen kunnen de dienst tijdelijk beperken. Remoria spant zich in om hinder tot een minimum te beperken en, waar mogelijk, gepland onderhoud vooraf aan te kondigen.",
+        },
+        {
+          type: "p",
+          text: "Is het Platform door een technische storing langer dan 24 uur na elkaar niet bereikbaar, dan verlengt Remoria de looptijd van de getroffen actieve Gedenkplekken kosteloos met minstens de duur van de onderbreking.",
         },
         {
           type: "p",

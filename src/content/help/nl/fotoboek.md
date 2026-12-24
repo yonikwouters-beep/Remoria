@@ -4,7 +4,7 @@ title: Een fotoboek samenstellen en bestellen
 description: Maak van de foto's op de gedenkplek een gedrukt fotoboek. Remoria stelt een eerste versie voor, jij past aan en bestelt.
 category: fotos-en-herinneringen
 order: 5
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 ## Wat is het fotoboek?
@@ -40,6 +40,10 @@ Voor je bestelt, controleert Remoria elke foto. Is er een te klein of te wazig, 
 Reken veilig online af. Je krijgt meteen een bevestiging per mail. Het boek wordt speciaal voor jou gedrukt en is meestal binnen 1 à 2 weken bij je. Zodra het verzonden is, krijg je een mail om je pakket te volgen.
 
 Omdat het boek speciaal voor jou gedrukt wordt, kun je de bestelling niet meer herroepen. Kijk het dus goed na.
+
+## Waarom staat er een klein codetje op mijn boek?
+
+Op de achterkaft of de laatste bladzijde kan in een hoek een heel klein codetje staan. Daarmee zorgt de drukker dat jouw bladzijden in de juiste kaft komen. Het hoort bij het drukken en je hoeft er niets mee te doen.
 
 ## Kan mijn familie hetzelfde boek bestellen?
 

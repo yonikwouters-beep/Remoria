@@ -6,7 +6,7 @@ export const privacyEn: LegalDoc = {
     "How Remoria handles your personal data: what we process, why, for how long, and the rights you have, written to be clear even without a legal background.",
   title: "Privacy Policy",
   brand: "Remoria",
-  updated: "Last updated on 22 December 2026",
+  updated: "Last updated on 24 December 2026",
   intro:
     "Remoria is built for something deeply personal: the memories of those you hold dear. Handling your data with care is therefore not an afterthought, but a foundation. In this policy you can read which data we process, why, for how long, and which rights you have. We've written it so you can understand it even without a legal background.",
   sections: [
@@ -46,7 +46,7 @@ export const privacyEn: LegalDoc = {
             "Account data: name, email address, language preference, login credentials;",
             "Memorial data: the name and details of the deceased, photos, videos, audio, stories, tributes and messages that users post (“Content”);",
             "Payment and invoicing data: chosen plan, payment status and invoicing details. Your card or account details are processed by our payment provider and never reach our servers;",
-            "Photo book order data: delivery address and order contents when you order a printed photo book;",
+            "Photo book and photo print order data: delivery address and order contents when you order a printed photo book or photo prints;",
             "Partner data: business details, contact persons and billing information of partners;",
             "Communication: messages sent via the contact form, email or the newsletter subscription;",
             "Technical data: limited log and security data needed to keep the platform working safely and reliably.",
@@ -111,7 +111,7 @@ export const privacyEn: LegalDoc = {
           type: "defs",
           items: [
             { term: "Supabase", text: "The database and login: accounts, the details of the memorial, tributes and messages." },
-            { term: "Cloudflare", text: "Storage of photos, videos, audio and the print files of photo books. This website also runs on Cloudflare." },
+            { term: "Cloudflare", text: "Storage of photos, videos, audio and the print files of photo books and photo prints. This website also runs on Cloudflare." },
             { term: "Hetzner", text: "The server the app runs on. We manage that server through xCloud." },
             { term: "Resend", text: "Sending emails: your name, your email address and the content of the email. The newsletter and the contact form also run through Resend." },
             { term: "Backblaze and GitHub", text: "The nightly backup of the database. GitHub creates and encrypts it, Backblaze keeps the encrypted copy. The photo, video and audio files are not part of it." },
@@ -127,7 +127,7 @@ export const privacyEn: LegalDoc = {
           type: "defs",
           items: [
             { term: "Stripe", text: "When you pay: your email address, the amount and your payment details." },
-            { term: "Peecho", text: "When you have a photo book printed: your name, delivery address and email address, and the book itself." },
+            { term: "Peecho", text: "When you have a photo book or photos printed: your name, delivery address and email address, and the book or photos themselves." },
             { term: "Replicate", text: "When an administrator uses AI to sharpen, colorize or restore a photo or give it a 3D effect: that one photo." },
             { term: "Anthropic", text: "When an administrator asks AI to estimate the year of a photo: a reduced copy of that photo, and the years of birth and death of the person who died." },
             { term: "AnyChat", text: "When you open the Help & support page in the app: technical data such as the page you are on, and what you type in the chat. An AI assistant answers first." },
@@ -252,7 +252,7 @@ export const termsEn: LegalDoc = {
     "The terms and conditions for using Remoria, including special parts for professional partners, consumers, and next of kin and invitees.",
   title: "Terms and Conditions",
   brand: "Remoria",
-  updated: "Last updated on 22 December 2026",
+  updated: "Last updated on 24 December 2026",
   sections: [
     {
       heading: "1. Who we are and what these Terms apply to",
@@ -363,6 +363,19 @@ export const termsEn: LegalDoc = {
       ],
     },
     {
+      heading: "5.4 Photo books and photo prints",
+      blocks: [
+        {
+          type: "p",
+          text: "Photo books and photo prints are made to order, according to the Consumer's choices. The statutory right of withdrawal in article 5.2 does not apply to such personalised products. The voluntary satisfaction guarantee in article 5.1 does not apply to them either. The Consumer expressly confirms this before payment.",
+        },
+        {
+          type: "p",
+          text: "If an order arrives damaged or misprinted, or does not arrive, the Consumer reports this to Remoria as soon as possible, preferably within 14 days and with a photo. Remoria will then have the order reprinted free of charge or refund it. The Consumer's statutory rights in the event of defective or non-conforming products remain fully applicable.",
+        },
+      ],
+    },
+    {
       heading: "6. Use of the Platform and rules of conduct",
       blocks: [
         {
@@ -437,6 +450,10 @@ export const termsEn: LegalDoc = {
         {
           type: "p",
           text: "Remoria strives for high availability of the Platform, but cannot guarantee uninterrupted or error-free operation. Maintenance, updates or technical failures may temporarily limit the service. Remoria makes every effort to keep inconvenience to a minimum and, where possible, to announce planned maintenance in advance.",
+        },
+        {
+          type: "p",
+          text: "If a technical failure makes the Platform unavailable for more than 24 consecutive hours, Remoria will extend the term of the affected active Memorials free of charge by at least the duration of the interruption.",
         },
         {
           type: "p",

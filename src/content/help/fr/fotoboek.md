@@ -5,7 +5,7 @@ title: "Composer et commander un livre photo"
 description: "Faites imprimer un livre avec les photos de l'espace du souvenir. Remoria propose une première version, vous l'adaptez et vous commandez."
 category: fotos-en-herinneringen
 order: 5
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 ## Qu'est-ce que le livre photo ?
@@ -41,6 +41,10 @@ Avant la commande, Remoria vérifie chaque photo. Si l'une d'elles est trop peti
 Vous payez en ligne en toute sécurité et vous recevez aussitôt une confirmation par e-mail. Le livre est imprimé spécialement pour vous et arrive généralement en 1 à 2 semaines. Dès son envoi, vous recevez un e-mail pour suivre votre colis.
 
 Comme le livre est imprimé spécialement pour vous, la commande ne peut plus être annulée. Vérifiez-le donc bien.
+
+## Pourquoi y a-t-il un petit code sur mon livre ?
+
+Un tout petit code peut figurer dans un coin de la quatrième de couverture ou de la dernière page. Il permet à l'imprimeur d'assembler vos pages avec la bonne couverture. Il fait partie de l'impression et vous n'avez rien à faire.
 
 ## Ma famille peut-elle commander le même livre ?
 
