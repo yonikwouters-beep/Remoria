@@ -17,7 +17,7 @@ const faqUrl = localizePath(locale, '/prijzen') + '#prijzen-faq';
       <div class="container contact__grid">
 
         <!-- Left column -->
-        <div class="contact__left" data-reveal>
+        <div class="contact__left">
           <p class="eyebrow">{t(locale, 'contact.hero.eyebrow')}</p>
           <h1 class="contact__title">{t(locale, 'contact.hero.title')}</h1>
           <p class="contact__intro">{t(locale, 'contact.hero.sub')}</p>
@@ -80,8 +80,6 @@ const faqUrl = localizePath(locale, '/prijzen') + '#prijzen-faq';
         <!-- Right: form -->
         <div
           class="form-card"
-          data-reveal
-          data-reveal-delay="80"
           data-msg-sending={t(locale, 'contact.form.sending')}
           data-msg-error={t(locale, 'contact.form.error')}
           data-msg-required={t(locale, 'contact.form.validationRequired')}

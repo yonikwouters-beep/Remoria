@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import GuideCards from '../components/GuideCards.astro';
+import '../styles/help.css';
+import { getLocale } from '../i18n/utils';
+import { GUIDE_TEXT, guideHome, guideLangHrefs, type GuideLang } from '../guides/content';
+
+const lang = getLocale(Astro.currentLocale) as GuideLang;
+const tekst = GUIDE_TEXT[lang];
+---
+
+<BaseLayout title={tekst.metaTitle} description={tekst.description} alternates={guideHome}>
+  <Navbar langHrefs={guideLangHrefs(guideHome)} />
+  <main class="help">
+    <section class="help-hero">
+      <div class="help-hero__inner">
+        <p class="help-eyebrow">{tekst.eyebrow}</p>
+        <h1 class="help-hero__title">{tekst.title}</h1>
+        <p class="help-hero__intro">{tekst.intro}</p>
+      </div>
+    </section>
+    <div class="help-body"><GuideCards /></div>
+  </main>
+  <Footer />
+</BaseLayout>

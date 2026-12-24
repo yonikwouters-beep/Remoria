@@ -1,0 +1,36 @@
+# Oude adressen: ze stonden in mails, op de flyer en in Google. Nooit weghalen.
+# De vragen achter een adres (zoals ?utm_source=...) blijven behouden.
+
+# Startperiode heette vroeger pilootpartners
+/pilootpartners /startperiode/ 301
+/pilootpartners/ /startperiode/ 301
+/fr/pilootpartners /fr/startperiode/ 301
+/fr/pilootpartners/ /fr/startperiode/ 301
+/en/pilootpartners /en/startperiode/ 301
+/en/pilootpartners/ /en/startperiode/ 301
+
+# Sinds eind 2026 hebben de Franse en Engelse pagina's een adres in hun eigen taal (src/i18n/paths.mjs)
+/fr/voor-nabestaanden /fr/pour-les-proches/ 301
+/fr/voor-nabestaanden/ /fr/pour-les-proches/ 301
+/fr/voor-uitvaartsector /fr/pour-les-pompes-funebres/ 301
+/fr/voor-uitvaartsector/ /fr/pour-les-pompes-funebres/ 301
+/fr/over-ons /fr/a-propos/ 301
+/fr/over-ons/ /fr/a-propos/ 301
+/fr/prijzen /fr/tarifs/ 301
+/fr/prijzen/ /fr/tarifs/ 301
+/fr/word-partner /fr/devenir-partenaire/ 301
+/fr/word-partner/ /fr/devenir-partenaire/ 301
+/fr/algemene-voorwaarden /fr/conditions-generales/ 301
+/fr/algemene-voorwaarden/ /fr/conditions-generales/ 301
+/en/voor-nabestaanden /en/for-families/ 301
+/en/voor-nabestaanden/ /en/for-families/ 301
+/en/voor-uitvaartsector /en/for-funeral-homes/ 301
+/en/voor-uitvaartsector/ /en/for-funeral-homes/ 301
+/en/over-ons /en/about-us/ 301
+/en/over-ons/ /en/about-us/ 301
+/en/prijzen /en/pricing/ 301
+/en/prijzen/ /en/pricing/ 301
+/en/word-partner /en/become-a-partner/ 301
+/en/word-partner/ /en/become-a-partner/ 301
+/en/algemene-voorwaarden /en/terms/ 301
+/en/algemene-voorwaarden/ /en/terms/ 301

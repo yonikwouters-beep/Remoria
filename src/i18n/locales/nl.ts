@@ -1,8 +1,8 @@
 export const nl = {
   meta: {
-    defaultTitle: 'Remoria | Digitale gedenkplek waar herinneringen samenkomen',
+    defaultTitle: "Remoria: online gedenkplek voor foto's en herinneringen",
     defaultDescription:
-      'Remoria is een besloten platform om herinneringen aan een dierbare te bewaren en te delen met familie en vrienden.',
+      "Een besloten online gedenkplek voor een overleden dierbare. Familie en vrienden brengen er foto's, video's en verhalen samen. Belgisch bedrijf, vanaf €85.",
   },
 
   nav: {
@@ -111,7 +111,7 @@ export const nl = {
     heading: 'Een plek waar herinneringen samenkomen',
     gold: "samenkomen",
     subtext:
-      "Na een afscheid raken foto's en verhalen verspreid over telefoons, dozen en gedachten. Remoria brengt ze samen op één veilige, serene plek.",
+      "Na een afscheid raken foto's en verhalen verspreid over telefoons, dozen en gedachten. Remoria is een online gedenkplek waar familie en vrienden ze samenbrengen, veilig en sereen.",
     primaryCta: 'Start een gedenkplek →',
     secondaryCta: 'Bekijk een voorbeeld',
     partnerLabel: 'Uitvaartonderneming?',
@@ -167,7 +167,7 @@ export const nl = {
       label: 'Voor nabestaanden',
       heading: 'Samen herinneren, samen helen',
       intro:
-        "Eén veilige plek waar familie en vrienden foto's, verhalen en steun met elkaar delen, in jullie eigen tempo.",
+        "Een online gedenkplek voor jullie overleden dierbare, waar familie en vrienden foto's, verhalen en steun met elkaar delen. In jullie eigen tempo.",
       items: [
         'Alles op één veilige plek',
         'Kies met wie jij deelt',
@@ -297,9 +297,9 @@ export const nl = {
 
   prijzen: {
     meta: {
-      title: 'Prijzen | Remoria',
+      title: 'Wat kost een online gedenkplek? | Remoria',
       description:
-        'Kies het plan dat bij jullie past. Je betaalt één keer voor de gedenkplek; familie en vrienden dragen gratis bij.',
+        'Een online gedenkplek kost eenmalig €85 voor 4 maanden, €129 voor 1 jaar of €239 voor 3 jaar. Geen abonnement. Familie en vrienden dragen gratis bij.',
     },
     hero: {
       eyebrow: 'Prijzen',
@@ -438,23 +438,23 @@ export const nl = {
 
   nabestaanden: {
     meta: {
-      title: 'Remoria voor nabestaanden: een blijvende plek voor elk kostbaar moment',
+      title: 'Online gedenkplek voor een overleden dierbare | Remoria',
       description:
-        'Remoria maakt het toegankelijk om alle herinneringen samen te brengen op één veilige, serene plek. Start vandaag een digitale gedenkplek voor je dierbare.',
+        "Maak een online gedenkplek voor een overleden dierbare: foto's, video's en verhalen van de hele familie, besloten en veilig. Vanaf €85, zonder abonnement.",
     },
     hero: {
-      eyebrow: 'Remoria voor de nabestaanden',
+      eyebrow: 'Online gedenkplek voor nabestaanden',
       titleLine1: 'Een blijvende plek',
       titleLine2: 'voor elk kostbaar',
       titleLine3: 'moment',
-      body: 'Wanneer we iemand verliezen, blijven de herinneringen ons kostbaarste bezit. Maar vaak zitten die herinneringen verspreid: in oude fotoalbums, op verschillende smartphones of diep in ons geheugen. Remoria maakt het toegankelijk om alles samen te brengen op één veilige, serene plek.',
+      body: 'Wanneer we iemand verliezen, blijven de herinneringen ons kostbaarste bezit. Maar vaak zitten die herinneringen verspreid: in oude fotoalbums, op verschillende smartphones of diep in ons geheugen. Op de online gedenkplek van Remoria breng je alles samen: veilig, sereen en enkel voor wie jij uitnodigt.',
       ctaPrimary: 'Start een gedenkplek',
       ctaSecondary: 'Bekijk een voorbeeld',
     },
     how: {
       eyebrow: 'Hoe het werkt',
       title: 'Zo creëer je een\nblijvende plek',
-      sub: 'Een digitale gedenkplek opzetten is eenvoudig.',
+      sub: 'Een online gedenkplek maken is eenvoudig.',
       steps: [
         {
           title: 'Maak in een handomdraai de omgeving aan',
@@ -573,6 +573,11 @@ export const nl = {
       title: 'Vragen die we vaak horen',
       items: [
         {
+          question: "Wat is een online gedenkplek?",
+          answer:
+            "Een besloten plek op het internet waar familie en vrienden foto's, video's en herinneringen aan een overleden dierbare samenbrengen. Sommigen noemen het een herdenkingspagina. Anders dan bij een openbare pagina beslis jij wie erbij kan. Je kunt ermee beginnen voor de begrafenis, of maanden of jaren later.",
+        },
+        {
           question: 'Heb ik technische kennis nodig?',
           answer:
             "Nee. Een gedenkplek aanmaken duurt enkele minuten, en foto's toevoegen is niet moeilijker dan een berichtje sturen. We hebben Remoria bewust zo eenvoudig gemaakt dat iedereen kan meedoen.",
@@ -605,7 +610,7 @@ export const nl = {
         {
           question: 'Is het te vroeg (of te laat) om een gedenkplek te maken?',
           answer:
-            "Nee. Sommige families starten in de week van het afscheid, zodat de foto's voor de dienst samenkomen. Anderen beginnen maanden of jaren later, als er ruimte voor is. Elk moment is het juiste moment.",
+            "Nee. Sommige families starten in de week van de begrafenis of crematie, zodat de foto's voor de dienst samenkomen. Anderen beginnen maanden of jaren later, als er ruimte voor is. Elk moment is het juiste moment.",
         },
         {
           question: 'Kan onze uitvaartondernemer dit voor ons regelen?',
@@ -618,12 +623,12 @@ export const nl = {
 
   uitvaartsector: {
     meta: {
-      title: 'Remoria voor de uitvaartsector: nazorg die families verbindt',
+      title: 'Digitale gedenkplek aanbieden als uitvaartondernemer | Remoria',
       description:
-        'Bied families een serene digitale gedenkplek als onderdeel van jouw nazorg. Gratis portaal, vaste marge per plan, klaar in enkele seconden per dossier.',
+        'Bied families na een begrafenis of crematie een digitale gedenkplek aan als deel van je nazorg. Gratis partnerportaal, vaste marge per plan.',
     },
     hero: {
-      eyebrow: 'Remoria voor de uitvaartsector',
+      eyebrow: 'Voor uitvaart- en begrafenisondernemers',
       title: 'Nazorg die families verbindt en jouw onderneming onderscheidt',
       body: 'Geef elke familie een digitale gedenkplek als vast onderdeel van je dienstverlening. Waardevolle troost voor hen en een blijvende band met jouw onderneming. Zonder extra werklast.',
       ctaPrimary: 'Word partner',
@@ -819,7 +824,7 @@ export const nl = {
     meta: {
       title: 'Over Remoria: het verhaal achter de gedenkplekken',
       description:
-        "Waarom Remoria bestaat: de mooiste foto's en verhalen bereiken de familie vaak nooit. Wij bouwen de plek waar ze wél aankomen: besloten, sereen en voor elke generatie.",
+        "Na een overlijden bereiken de mooiste foto's en verhalen de familie vaak nooit. Lees waarom Remoria er is, en waar we in geloven.",
     },
     hero: {
       eyebrow: 'Over Remoria',
@@ -886,8 +891,8 @@ export const nl = {
 
   contact: {
     meta: {
-      title: 'Contact | Remoria',
-      description: 'Neem contact op met Remoria. We helpen je graag verder.',
+      title: 'Contact en kennismaking | Remoria',
+      description: 'Een vraag over een online gedenkplek, of wil je Remoria leren kennen als uitvaartonderneming? Mail ons of plan een vrijblijvend gesprek van 30 minuten.',
     },
     hero: {
       eyebrow: 'Contact',
@@ -930,7 +935,7 @@ export const nl = {
   },
 
   help: {
-    metaTitle: 'Help | Remoria',
+    metaTitle: 'Hulp bij je online gedenkplek | Remoria',
     metaDescription: 'Antwoorden op veelgestelde vragen over Remoria: een gedenkplek aanmaken, foto\'s toevoegen, mensen uitnodigen en meer.',
     eyebrow: 'Help',
     title: 'Hoe kunnen we helpen?',

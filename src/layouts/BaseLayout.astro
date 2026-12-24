@@ -1,21 +1,21 @@
 ---
 import { getLocale, localizePath, stripLocalePrefix, locales, t, type Locale } from '../i18n/utils';
-import { getRelativeLocaleUrl } from 'astro:i18n';
 import CookieConsent from '../components/CookieConsent.astro';
 // Lettertypes zelf gehost (geen verzoeken naar Google Fonts, dus geen IP-adressen naar Google).
-import '@fontsource/playfair-display/400.css';
-import '@fontsource/playfair-display/500.css';
-import '@fontsource/playfair-display/600.css';
-import '@fontsource/playfair-display/700.css';
-import '@fontsource/playfair-display/500-italic.css';
-import '@fontsource/nunito-sans/400.css';
-import '@fontsource/nunito-sans/600.css';
-import '@fontsource/nunito-sans/700.css';
-import '@fontsource/nunito-sans/800.css';
-import '@fontsource/inter/300.css';
-import '@fontsource/inter/400.css';
-import '@fontsource/inter/500.css';
-import '@fontsource/inter/600.css';
+// Enkel de Latijnse tekens: dat volstaat voor nl, fr en en, en houdt de stijlbestanden klein.
+import '@fontsource/playfair-display/latin-400.css';
+import '@fontsource/playfair-display/latin-500.css';
+import '@fontsource/playfair-display/latin-600.css';
+import '@fontsource/playfair-display/latin-700.css';
+import '@fontsource/playfair-display/latin-500-italic.css';
+import '@fontsource/nunito-sans/latin-400.css';
+import '@fontsource/nunito-sans/latin-600.css';
+import '@fontsource/nunito-sans/latin-700.css';
+import '@fontsource/nunito-sans/latin-800.css';
+import '@fontsource/inter/latin-300.css';
+import '@fontsource/inter/latin-400.css';
+import '@fontsource/inter/latin-500.css';
+import '@fontsource/inter/latin-600.css';
 
 export interface Props {
   title?: string;
@@ -24,6 +24,8 @@ export interface Props {
   alternates?: Partial<Record<Locale, string>>;
   /** Niet-gelinkte pagina's (zoals /startperiode): niet in Google tonen. */
   noindex?: boolean;
+  /** Grote foto bovenaan die de pagina als achtergrond toont: meteen ophalen. */
+  preloadImage?: string;
   /** Foutpagina (404): niet in Google, en geen canonical of taalversies. */
   errorPage?: boolean;
 }
@@ -35,10 +37,10 @@ const {
   alternates,
   noindex = false,
   errorPage = false,
+  preloadImage,
 } = Astro.props;
 
 const pathname = stripLocalePrefix(Astro.url.pathname);
-const pathForLocale = pathname === '/' ? '' : pathname.replace(/^\//, '');
 const siteUrl = Astro.site ?? Astro.url.origin;
 const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href;
 const ogImage = new URL(`/og-${locale}.jpg`, siteUrl).href;
@@ -50,7 +52,7 @@ const alternateLinks = alternates
       .map((loc) => ({ hreflang: loc, href: new URL(alternates[loc]!, siteUrl).href }))
   : locales.map((loc) => ({
       hreflang: loc,
-      href: new URL(getRelativeLocaleUrl(loc, pathForLocale || undefined), siteUrl).href,
+      href: new URL(localizePath(loc, pathname), siteUrl).href,
     }));
 const xDefaultPath = alternates
   ? (alternates.nl ?? alternates.en ?? Object.values(alternates)[0])
@@ -67,6 +69,7 @@ const xDefaultPath = alternates
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
     <title>{title}</title>
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
     {(noindex || errorPage) && <meta name="robots" content="noindex, nofollow" />}
     {!errorPage && <link rel="canonical" href={canonicalUrl} />}
     <link rel="sitemap" href="/sitemap-index.xml" />

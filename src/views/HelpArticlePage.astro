@@ -4,6 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/help.css';
+import { breadcrumbs } from '../seo/schema';
 import { getLocale, localizePath, t, locales, type Locale } from '../i18n/utils';
 import {
   HELP_DATE_LOCALE,
@@ -62,6 +63,13 @@ const updatedLabel = t(locale, 'help.updated').replace(
 ---
 
 <BaseLayout title={`${entry.data.title} | Remoria`} description={entry.data.description} alternates={alternates}>
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      ...breadcrumbs([[t(locale, 'help.eyebrow'), homeHref], [entry.data.title, articlePath(entry)]]),
+    })}
+  />
   <Navbar langHrefs={langHrefs} />
 
   <main class="help help-article-page">

@@ -17,7 +17,7 @@ Nieuwe partners krijgen meestal een startperiode van drie maanden. Samen verzame
 
 ## Wat betaalt de familie, en aan wie?
 
-De familie betaalt aan jou. Je kiest zelf je prijs, of je biedt Samen verzamelen aan als geschenk van je kantoor. Kies je niets, dan geldt onze adviesprijs. Dat is dezelfde prijs als op [remoria.eu/prijzen](https://www.remoria.eu/prijzen).
+De familie betaalt aan jou. Je kiest zelf je prijs, of je biedt Samen verzamelen aan als geschenk van je kantoor. Kies je niets, dan geldt onze adviesprijs. Dat is dezelfde prijs als op [remoria.eu/prijzen](https://www.remoria.eu/prijzen/).
 
 ## Wat betaal ik zelf?
 
@@ -41,4 +41,4 @@ Een gedenkplek aanmaken duurt enkele minuten. De familie doet de rest: foto's to
 
 ## Hoe word ik partner?
 
-Vul het formulier in op [remoria.eu/word-partner](https://www.remoria.eu/word-partner). We nemen contact met je op om je portaal samen klaar te zetten.
+Vul het formulier in op [remoria.eu/word-partner](https://www.remoria.eu/word-partner/). We nemen contact met je op om je portaal samen klaar te zetten.

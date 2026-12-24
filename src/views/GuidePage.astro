@@ -1,0 +1,189 @@
+---
+/** Een gids voor families (src/content/guides). Gebruikt de tekststijl van het help center. */
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import GuideCards from '../components/GuideCards.astro';
+import '../styles/help.css';
+import { localizePath, t } from '../i18n/utils';
+import { HELP_DATE_LOCALE } from '../help/config.mjs';
+import { breadcrumbs, SITE } from '../seo/schema';
+import {
+  getGuides, guideHome, guideKey, guideLang, guideLangHrefs, guideUrl, GUIDE_FOTOS, GUIDE_TEXT, type Guide,
+} from '../guides/content';
+
+interface Props { entry: Guide }
+const { entry } = Astro.props;
+const lang = guideLang(entry);
+const key = guideKey(entry);
+const tekst = GUIDE_TEXT[lang];
+const { Content, headings } = await render(entry);
+const toc = headings.filter((h) => h.depth === 2);
+const fotos = GUIDE_FOTOS[key] ?? [];
+
+const versie = async (l: 'nl' | 'fr') => guideUrl((await getGuides(l)).find((g) => guideKey(g) === key)!);
+const alternates = { nl: await versie('nl'), fr: await versie('fr') };
+
+const bijgewerkt = t(lang, 'help.updated').replace(
+  '{date}',
+  new Intl.DateTimeFormat(HELP_DATE_LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric' }).format(entry.data.updated),
+);
+const datum = entry.data.updated.toISOString().slice(0, 10);
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: entry.data.title,
+      description: entry.data.description,
+      inLanguage: lang === 'fr' ? 'fr-BE' : 'nl-BE',
+      datePublished: datum,
+      dateModified: datum,
+      image: `${SITE}/og-${lang}.jpg`,
+      mainEntityOfPage: SITE + guideUrl(entry),
+      author: { '@id': `${SITE}/#organization`, '@type': 'Organization', name: 'Remoria', url: `${SITE}/` },
+      publisher: { '@id': `${SITE}/#organization`, '@type': 'Organization', name: 'Remoria', url: `${SITE}/` },
+    },
+    breadcrumbs([
+      [tekst.home, localizePath(lang, '/')],
+      [tekst.eyebrow, guideHome[lang]],
+      [entry.data.title, guideUrl(entry)],
+    ]),
+  ],
+};
+---
+
+<BaseLayout title={`${entry.data.metaTitle} | Remoria`} description={entry.data.description} alternates={alternates}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <Navbar langHrefs={guideLangHrefs(alternates)} />
+
+  <main class="help gids-pagina">
+    <header class="kop">
+      <div class="kop__in">
+        <nav class="help-breadcrumb" aria-label={t(lang, 'help.breadcrumbAria')}>
+          <a href={guideHome[lang]}>{tekst.eyebrow}</a>
+        </nav>
+        <h1 class="kop__titel">{entry.data.title}</h1>
+        <p class="kop__lead">{entry.data.lead}</p>
+        <p class="kop__datum">{bijgewerkt}</p>
+      </div>
+      {fotos.length > 0 ? (
+        <div class="reeks" role="img" aria-label={tekst.photos}>
+          {fotos.map((src) => <img src={src} alt="" width="329" height="343" />)}
+        </div>
+      ) : (
+        <img class="boek" src={`/mock/fotoboek-${lang}.webp`} alt={tekst.book} width="1400" height="1190" />
+      )}
+    </header>
+
+    <div class="help-article-wrap">
+      <div class="help-article-grid">
+        <article class="help-article">
+          <details class="help-toc help-toc--mobile">
+            <summary>{t(lang, 'help.tocTitle')}</summary>
+            <ol>{toc.map((h) => <li class="help-toc__item"><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          </details>
+          <div class="help-prose"><Content /></div>
+        </article>
+        <aside class="help-toc help-toc--desktop" aria-labelledby="gids-toc">
+          <p class="help-toc__title" id="gids-toc">{t(lang, 'help.tocTitle')}</p>
+          <ol>{toc.map((h) => <li class="help-toc__item"><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </aside>
+      </div>
+
+      <section class="help-contact uitnodiging">
+        <div>
+          <h2 class="help-contact__title">{tekst.ctaTitle}</h2>
+          <p class="help-contact__text">{tekst.ctaText}</p>
+        </div>
+        <div class="uitnodiging__knoppen">
+          <a href={localizePath(lang, '/voor-nabestaanden')} class="help-contact__cta">{tekst.ctaPrimary}</a>
+          <a href={`https://app.remoria.eu/demo?lang=${lang}`} class="uitnodiging__demo" target="_blank" rel="noopener noreferrer">{tekst.ctaDemo}</a>
+        </div>
+      </section>
+
+      <div class="verder"><GuideCards behalve={key} titel /></div>
+    </div>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .kop {
+    max-width: 1160px;
+    margin-inline: auto;
+    padding: clamp(28px, 5vw, 56px) 24px clamp(28px, 4vw, 44px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+    align-items: center;
+    gap: clamp(32px, 5vw, 64px);
+  }
+  .kop__titel {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.95rem, 3.8vw, 44px);
+    line-height: 1.14;
+    color: #1C2A43;
+    margin: 0 0 18px;
+    text-wrap: balance;
+    word-break: normal;
+  }
+  .kop__lead {
+    font-size: 18px;
+    line-height: 1.65;
+    color: #5C5548;
+    max-width: 560px;
+    word-break: normal;
+  }
+  .kop__datum {
+    margin-top: 16px;
+    font-size: 14px;
+    color: #7A7263;
+  }
+  /* Vijf foto's uit één leven, als afdrukken naast elkaar op tafel. */
+  .reeks {
+    display: flex;
+    justify-content: center;
+    padding-block: 18px;
+  }
+  .reeks img {
+    width: 31%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border: 5px solid #FFFDF8;
+    border-radius: 6px;
+    box-shadow: 0 14px 28px -14px rgba(28, 42, 67, 0.45);
+  }
+  .reeks img + img { margin-left: -13.5%; }
+  .reeks img:nth-child(1) { transform: rotate(-6deg) translateY(8px); }
+  .reeks img:nth-child(2) { transform: rotate(3deg) translateY(-8px); }
+  .reeks img:nth-child(3) { transform: rotate(-2deg) translateY(6px); }
+  .reeks img:nth-child(4) { transform: rotate(4deg) translateY(-6px); }
+  .reeks img:nth-child(5) { transform: rotate(-3deg) translateY(10px); }
+  .boek {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 24px 50px -28px rgba(28, 42, 67, 0.4);
+  }
+  .uitnodiging__knoppen {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 20px;
+    flex-shrink: 0;
+  }
+  .uitnodiging__demo {
+    color: #F3DDAE;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .verder { margin-top: 56px; }
+
+  @media (max-width: 900px) {
+    .kop { grid-template-columns: minmax(0, 1fr); }
+    .reeks, .boek { max-width: 460px; margin-inline: auto; }
+  }
+</style>

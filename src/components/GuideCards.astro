@@ -1,0 +1,95 @@
+---
+/** Kaartjes naar de gidsen. Niets in het Engels: daar zijn geen gidsen. */
+import { getLocale } from '../i18n/utils';
+import { getGuides, guideKey, guideUrl, GUIDE_TEXT } from '../guides/content';
+
+interface Props {
+  /** Gids die je nu leest: niet tonen. */
+  behalve?: string;
+  titel?: boolean;
+}
+const { behalve, titel = false } = Astro.props;
+const locale = getLocale(Astro.currentLocale);
+const lang = locale === 'en' ? null : locale;
+const guides = lang ? (await getGuides(lang)).filter((g) => guideKey(g) !== behalve) : [];
+const tekst = lang && GUIDE_TEXT[lang];
+---
+
+{tekst && guides.length > 0 && (
+  <div class="gidsen">
+    {titel && <h2 class="gidsen__titel">{tekst.more}</h2>}
+    <ul class:list={['gidsen__lijst', guides.length === 1 && 'gidsen__lijst--een']}>
+      {guides.map((g) => (
+        <li>
+          <a href={guideUrl(g)} class="gids">
+            <span class="gids__titel">{g.data.title}</span>
+            <span class="gids__tekst">{g.data.description}</span>
+            <span class="gids__meer">{`${tekst.read} →`}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+)}
+
+<style>
+  .gidsen {
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  .gidsen__titel {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+    line-height: 1.2;
+    color: #1C2A43;
+    margin: 0 0 20px;
+  }
+  .gidsen__lijst {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 20px;
+  }
+  .gidsen__lijst--een {
+    max-width: 560px;
+  }
+  .gids {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+    padding: 28px 30px 26px;
+    background: #FDFBF7;
+    border: 1px solid #E7DFD2;
+    border-radius: 20px;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .gids:hover,
+  .gids:focus-visible {
+    border-color: #DCCBA6;
+    box-shadow: 0 18px 36px -20px rgba(28, 42, 67, 0.28);
+  }
+  .gids__titel {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 1.3;
+    color: #1C2A43;
+    word-break: normal;
+  }
+  .gids__tekst {
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: #6B6353;
+    word-break: normal;
+  }
+  .gids__meer {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 15px;
+    font-weight: 800;
+    color: #8A6A28;
+  }
+</style>

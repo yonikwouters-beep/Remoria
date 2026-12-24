@@ -1,5 +1,5 @@
-import { getRelativeLocaleUrl } from 'astro:i18n';
 import { ui, type Locale, defaultLocale, locales } from './ui';
+import { canonicalSlug, pagePath } from './paths.mjs';
 
 export { defaultLocale, locales };
 export type { Locale };
@@ -42,24 +42,20 @@ export function tp<T = unknown>(locale: Locale, key: string): T {
 }
 
 /**
- * Build a localized path. Accepts absolute paths like `/prijzen` or `/contact#plan-een-gesprek`.
- * Hash fragments are preserved.
+ * Pad in een taal. Schrijf altijd het Nederlandse pad, zoals `/prijzen` of `/contact#plan-een-gesprek`;
+ * het adres per taal staat in paths.mjs. Een #anker blijft behouden.
  */
 export function localizePath(locale: Locale, path = '/'): string {
   const [pathname, hash = ''] = path.split('#');
-  const clean = (pathname || '/').replace(/^\/+/, '').replace(/\/+$/, '');
-  const localized = getRelativeLocaleUrl(locale, clean || undefined);
+  const localized = pagePath(locale, (pathname || '/').replace(/^\/+|\/+$/g, ''));
   return hash ? `${localized}#${hash}` : localized;
 }
 
-/** Strip locale prefix from a pathname for switcher navigation. */
+/** Nederlands pad van de huidige pagina, voor de taalwisselaar: `/fr/tarifs/` -> `/prijzen`. */
 export function stripLocalePrefix(pathname: string): string {
-  const parts = pathname.replace(/\/+$/, '').split('/').filter(Boolean);
-  if (parts.length && isLocale(parts[0]) && parts[0] !== defaultLocale) {
-    const rest = parts.slice(1).join('/');
-    return rest ? `/${rest}` : '/';
-  }
-  return pathname || '/';
+  const parts = pathname.split('/').filter(Boolean);
+  const locale = parts.length && isLocale(parts[0]) && parts[0] !== defaultLocale ? (parts.shift() as Locale) : defaultLocale;
+  return `/${canonicalSlug(locale, parts.join('/'))}`;
 }
 
 export const localeLabels: Record<Locale, string> = {

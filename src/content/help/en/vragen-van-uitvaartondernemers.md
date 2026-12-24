@@ -18,7 +18,7 @@ New partners usually get a starter period of three months. Gather together then 
 
 ## What does the family pay, and to whom?
 
-The family pays you. You choose your own price, or you offer Gather together as a gift from your funeral home. If you choose nothing, our recommended price applies. That is the same price as on [remoria.eu](https://www.remoria.eu/en/prijzen).
+The family pays you. You choose your own price, or you offer Gather together as a gift from your funeral home. If you choose nothing, our recommended price applies. That is the same price as on [remoria.eu](https://www.remoria.eu/en/pricing/).
 
 ## What do I pay myself?
 
@@ -42,4 +42,4 @@ Creating a memorial takes a few minutes. The family does the rest: adding photos
 
 ## How do I become a partner?
 
-Fill in the form on [remoria.eu](https://www.remoria.eu/en/word-partner). We'll contact you to set up your portal together.
+Fill in the form on [remoria.eu](https://www.remoria.eu/en/become-a-partner/). We'll contact you to set up your portal together.

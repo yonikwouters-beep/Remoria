@@ -4,28 +4,41 @@
  * (de app staat in de video in dezelfde taal als de pagina).
  */
 import { getLocale } from '../i18n/utils';
+import { SITE } from '../seo/schema';
 
 const locale = getLocale(Astro.currentLocale);
 const VIDEO = {
   nl: {
     eyebrow: 'In één minuut', title: 'Zo werkt het voor je kantoor',
     sub: "Van een nieuwe gedenkplek tot de foto's voor de dienst, in de juiste volgorde op je computer.",
-    src: '/video/remoria-demo-uitvaartondernemingen.mp4', poster: '/video/remoria-demo-poster.jpg',
-    play: 'Video afspelen', label: 'Bekijk de video · 1:16',
+    src: '/video/remoria-demo-uitvaartondernemingen.mp4', poster: '/video/remoria-demo-poster.webp',
+    play: 'Video afspelen', label: 'Bekijk de video · 1:16', duur: 'PT1M16S',
   },
   fr: {
     eyebrow: 'En une minute', title: 'Comment cela fonctionne pour votre maison funéraire',
     sub: "D'un nouvel espace du souvenir aux photos de la cérémonie, dans le bon ordre sur votre ordinateur.",
-    src: '/video/remoria-demo-fr.mp4', poster: '/video/remoria-demo-poster-fr.jpg',
-    play: 'Lire la vidéo', label: 'Voir la vidéo · 1:14',
+    src: '/video/remoria-demo-fr.mp4', poster: '/video/remoria-demo-poster-fr.webp',
+    play: 'Lire la vidéo', label: 'Voir la vidéo · 1:14', duur: 'PT1M14S',
   },
   en: {
     eyebrow: 'In one minute', title: 'How it works for your funeral home',
     sub: 'From a new memorial to the photos for the service, in the right order on your computer.',
-    src: '/video/remoria-demo-en.mp4', poster: '/video/remoria-demo-poster-en.jpg',
-    play: 'Play video', label: 'Watch the video · 1:16',
+    src: '/video/remoria-demo-en.mp4', poster: '/video/remoria-demo-poster-en.webp',
+    play: 'Play video', label: 'Watch the video · 1:16', duur: 'PT1M16S',
   },
 }[locale];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: `Remoria: ${VIDEO.title}`,
+  description: VIDEO.sub,
+  thumbnailUrl: SITE + VIDEO.poster.replace('.webp', '.jpg'),
+  contentUrl: SITE + VIDEO.src,
+  uploadDate: '2026-12-23T21:40:29+01:00',
+  duration: VIDEO.duur,
+  inLanguage: locale,
+};
 ---
 
 {VIDEO && (
@@ -55,6 +68,8 @@ const VIDEO = {
     </div>
   </section>
 )}
+
+<script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
 
 <script>
   document.querySelectorAll<HTMLElement>('.demo__frame').forEach((frame) => {

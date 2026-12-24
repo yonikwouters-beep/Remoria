@@ -18,7 +18,7 @@ Les nouveaux partenaires reçoivent en général une période de démarrage de t
 
 ## Que paie la famille, et à qui ?
 
-La famille vous paie. Vous choisissez vous-même votre prix, ou vous offrez Recueillir ensemble au nom de votre entreprise. Si vous ne choisissez rien, notre prix conseillé s'applique. C'est le même prix que sur [remoria.eu](https://www.remoria.eu/fr/prijzen).
+La famille vous paie. Vous choisissez vous-même votre prix, ou vous offrez Recueillir ensemble au nom de votre entreprise. Si vous ne choisissez rien, notre prix conseillé s'applique. C'est le même prix que sur [remoria.eu](https://www.remoria.eu/fr/tarifs/).
 
 ## Et moi, que dois-je payer ?
 
@@ -42,4 +42,4 @@ Créer un espace du souvenir prend quelques minutes. La famille fait le reste : 
 
 ## Comment devenir partenaire ?
 
-Remplissez le formulaire sur [remoria.eu](https://www.remoria.eu/fr/word-partner). Nous vous contactons pour préparer votre portail ensemble.
+Remplissez le formulaire sur [remoria.eu](https://www.remoria.eu/fr/devenir-partenaire/). Nous vous contactons pour préparer votre portail ensemble.

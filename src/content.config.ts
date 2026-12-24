@@ -51,4 +51,23 @@ const helpCategories = defineCollection({
   }),
 });
 
-export const collections = { help, helpCategories };
+/** Gidsen voor families, enkel nl en fr. Zie src/guides/config.mjs. */
+const guides = defineCollection({
+  loader: glob({
+    base: './src/content/guides',
+    pattern: '{nl,fr}/*.md',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
+  schema: z.object({
+    slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+    order: z.number(),
+    title: z.string().min(1),
+    /** Kortere titel voor Google. */
+    metaTitle: z.string().min(1).max(50),
+    description: z.string().min(1).max(160),
+    lead: z.string().min(1),
+    updated: z.coerce.date(),
+  }),
+});
+
+export const collections = { help, helpCategories, guides };

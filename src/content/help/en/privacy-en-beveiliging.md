@@ -24,7 +24,7 @@ Only the photos you choose to share with them for the farewell service, and the 
 
 ## Where are our photos and data kept?
 
-We keep your memorial in Europe. If an administrator has a photo improved or dated with AI, that photo is sent to an American AI service. This never happens by itself. Our [privacy policy](https://www.remoria.eu/en/privacy) lists the services we use and what they receive.
+We keep your memorial in Europe. If an administrator has a photo improved or dated with AI, that photo is sent to an American AI service. This never happens by itself. Our [privacy policy](https://www.remoria.eu/en/privacy/) lists the services we use and what they receive.
 
 ## How long is everything kept?
 

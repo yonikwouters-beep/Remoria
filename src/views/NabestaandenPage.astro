@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
 import CeremonyKit from '../components/CeremonyKit.astro';
 import AiWallet from '../components/AiWallet.astro';
+import GuideCards from '../components/GuideCards.astro';
 import NabestaandenFeatures from '../components/NabestaandenFeatures.astro';
 import { getLocale, t, tp, localizePath } from '../i18n/utils';
 
@@ -34,16 +35,16 @@ const trustIcons = [
 const prijzenUrl = localizePath(locale, '/prijzen');
 ---
 
-<BaseLayout title={t(locale, 'nabestaanden.meta.title')} description={t(locale, 'nabestaanden.meta.description')}>
+<BaseLayout title={t(locale, 'nabestaanden.meta.title')} description={t(locale, 'nabestaanden.meta.description')} preloadImage="/Voor-nabestaanden-web.webp">
   <Navbar />
 
   <!-- ══════════════════════════════════════════════
        1. HERO
   ══════════════════════════════════════════════ -->
-  <section class="hero" aria-labelledby="hero-heading" data-reveal>
+  <section class="hero" aria-labelledby="hero-heading">
     <div class="hero__overlay" aria-hidden="true"></div>
     <div class="container">
-      <div class="hero__content" data-reveal>
+      <div class="hero__content">
         <p class="eyebrow">{t(locale, 'nabestaanden.hero.eyebrow')}</p>
         <h1 class="hero__title" id="hero-heading">
           {t(locale, 'nabestaanden.hero.titleLine1')}<br />{t(locale, 'nabestaanden.hero.titleLine2')}<br />{t(locale, 'nabestaanden.hero.titleLine3')}
@@ -129,6 +130,8 @@ const prijzenUrl = localizePath(locale, '/prijzen');
 
   <FaqAccordion title={t(locale, 'nabestaanden.faqs.title')} items={nabestaandenFaqs} id="nabestaanden-faq" />
 
+  {locale !== 'en' && <div class="container gidsen-blok"><GuideCards titel /></div>}
+
   <Footer />
 </BaseLayout>
 
@@ -180,6 +183,8 @@ const prijzenUrl = localizePath(locale, '/prijzen');
     margin: 0 auto;
     padding-inline: clamp(20px, 5vw, 56px);
   }
+
+  .gidsen-blok { padding-bottom: clamp(56px, 8vw, 96px); }
 
   /* ─── Reveal ───────────────────────────────────── */
   [data-reveal] {

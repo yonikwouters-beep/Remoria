@@ -23,7 +23,7 @@ Enkel de foto's die jullie zelf met haar delen voor de afscheidsdienst, en de be
 
 ## Waar staan onze foto's en gegevens?
 
-We bewaren je gedenkplek in Europa. Laat een beheerder een foto met AI verbeteren of dateren, dan gaat die foto naar een Amerikaanse AI-dienst. Dat gebeurt nooit vanzelf. Welke diensten we gebruiken en wat ze krijgen, lees je in onze [privacyverklaring](https://www.remoria.eu/privacy).
+We bewaren je gedenkplek in Europa. Laat een beheerder een foto met AI verbeteren of dateren, dan gaat die foto naar een Amerikaanse AI-dienst. Dat gebeurt nooit vanzelf. Welke diensten we gebruiken en wat ze krijgen, lees je in onze [privacyverklaring](https://www.remoria.eu/privacy/).
 
 ## Hoe lang blijft alles bewaard?
 

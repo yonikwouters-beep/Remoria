@@ -24,7 +24,7 @@ Uniquement les photos que vous partagez vous-même avec elle pour la cérémonie
 
 ## Où se trouvent nos photos et nos données ?
 
-Nous conservons votre espace du souvenir en Europe. Si un gestionnaire fait améliorer ou dater une photo par l'IA, cette photo est envoyée à un service d'IA américain. Cela ne se fait jamais tout seul. Les services que nous utilisons et ce qu'ils reçoivent sont décrits dans notre [politique de confidentialité](https://www.remoria.eu/fr/privacy).
+Nous conservons votre espace du souvenir en Europe. Si un gestionnaire fait améliorer ou dater une photo par l'IA, cette photo est envoyée à un service d'IA américain. Cela ne se fait jamais tout seul. Les services que nous utilisons et ce qu'ils reçoivent sont décrits dans notre [politique de confidentialité](https://www.remoria.eu/fr/privacy/).
 
 ## Combien de temps tout est-il conservé ?
 

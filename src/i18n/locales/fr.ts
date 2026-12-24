@@ -1,8 +1,8 @@
 export const fr = {
   meta: {
-    defaultTitle: 'Remoria | Mémorial en ligne : un espace du souvenir où les souvenirs se retrouvent',
+    defaultTitle: 'Remoria : mémorial en ligne pour photos et souvenirs',
     defaultDescription:
-      'Remoria est un mémorial en ligne privé : un espace du souvenir pour conserver les souvenirs d’un être cher et les partager avec la famille et les amis.',
+      'Un mémorial en ligne privé pour un proche décédé. Famille et amis y réunissent photos, vidéos et souvenirs. Entreprise belge, à partir de 85 €.',
   },
 
   nav: {
@@ -112,7 +112,7 @@ export const fr = {
     heading: 'Un endroit où les souvenirs se rejoignent',
     gold: "se rejoignent",
     subtext:
-      "Après un adieu, photos et histoires se dispersent entre téléphones, boîtes et pensées. Remoria les réunit dans un seul endroit sûr et serein.",
+      "Après un adieu, photos et histoires se dispersent entre téléphones, boîtes et pensées. Remoria est un mémorial en ligne où famille et amis les réunissent, en toute sécurité et sérénité.",
     primaryCta: 'Créer un espace du souvenir →',
     secondaryCta: 'Voir un exemple',
     partnerLabel: 'Entreprise funéraire ?',
@@ -156,9 +156,9 @@ export const fr = {
           'Partagez, parlez et écoutez dans un chat privé avec des personnes qui comprennent ce que vous vivez.',
       },
       {
-        title: 'Rends-le tangible',
+        title: 'Rendez-le tangible',
         description:
-          'Réunis les plus beaux souvenirs dans un livre photo imprimé à tenir et à transmettre.',
+          'Réunissez les plus beaux souvenirs dans un livre photo imprimé à tenir et à transmettre.',
       },
     ],
   },
@@ -168,7 +168,7 @@ export const fr = {
       label: 'Pour les proches',
       heading: 'Se souvenir ensemble, guérir ensemble',
       intro:
-        'Un endroit sûr où famille et amis partagent photos, histoires et soutien, à votre rythme.',
+        'Un mémorial en ligne pour votre proche décédé, où famille et amis partagent photos, histoires et soutien. À votre rythme.',
       items: [
         'Tout au même endroit sûr',
         'Vous choisissez avec qui vous partagez',
@@ -195,7 +195,7 @@ export const fr = {
   ctaBanner: {
     heading: 'Les souvenirs sont faits pour être partagés',
     subtext:
-      "Réunis photos et histoires de tout le monde dans un seul espace du souvenir privé et serein.",
+      "Réunissez les photos et les histoires de tout le monde dans un seul espace du souvenir privé et serein.",
     cta: 'Créer un espace du souvenir →',
     note: 'Sûr, privé et fait avec amour',
   },
@@ -299,9 +299,9 @@ export const fr = {
 
   prijzen: {
     meta: {
-      title: 'Tarifs | Remoria',
+      title: 'Combien coûte un mémorial en ligne ? | Remoria',
       description:
-        "Choisissez le plan qui vous convient. Vous payez une seule fois pour l'espace du souvenir ; famille et amis contribuent gratuitement.",
+        'Un mémorial en ligne coûte 85 € pour 4 mois, 129 € pour 1 an ou 239 € pour 3 ans, en une fois et sans abonnement. Famille et amis contribuent gratuitement.',
     },
     hero: {
       eyebrow: 'Tarifs',
@@ -440,23 +440,23 @@ export const fr = {
 
   nabestaanden: {
     meta: {
-      title: 'Remoria pour les proches : un lieu durable pour chaque moment précieux',
+      title: 'Mémorial en ligne pour un proche décédé | Remoria',
       description:
-        "Remoria permet de réunir facilement tous les souvenirs dans un seul endroit sûr et serein. Créez dès aujourd'hui un espace du souvenir numérique pour votre proche.",
+        'Créez un mémorial en ligne pour un proche décédé : photos, vidéos et souvenirs de toute la famille, en privé. À partir de 85 €, sans abonnement.',
     },
     hero: {
-      eyebrow: 'Remoria pour les proches',
+      eyebrow: 'Mémorial en ligne pour les proches',
       titleLine1: 'Un lieu durable',
       titleLine2: 'pour chaque moment',
       titleLine3: 'précieux',
-      body: "Quand on perd quelqu'un, les souvenirs deviennent notre bien le plus précieux. Mais ils sont souvent dispersés : dans de vieux albums photo, sur différents smartphones ou au fond de notre mémoire. Remoria permet de tout réunir facilement dans un seul endroit sûr et serein.",
+      body: "Quand on perd quelqu'un, les souvenirs deviennent notre bien le plus précieux. Mais ils sont souvent dispersés : dans de vieux albums photo, sur différents smartphones ou au fond de notre mémoire. Sur le mémorial en ligne de Remoria, vous réunissez tout : en sécurité, en toute sérénité et uniquement avec les personnes que vous invitez.",
       ctaPrimary: 'Créer un espace du souvenir',
       ctaSecondary: 'Voir un exemple',
     },
     how: {
       eyebrow: 'Comment ça marche',
       title: 'Créez un lieu\ndurable',
-      sub: 'Mettre en place un espace du souvenir numérique est simple.',
+      sub: 'Créer un mémorial en ligne est simple.',
       steps: [
         {
           title: "Créez l'espace en un tournemain",
@@ -575,6 +575,11 @@ export const fr = {
       title: 'Les questions que nous entendons souvent',
       items: [
         {
+          question: "Qu'est-ce qu'un mémorial en ligne ?",
+          answer:
+            "Un lieu privé sur internet où la famille et les amis réunissent les photos, les vidéos et les souvenirs d'un proche décédé. Chez Remoria, nous l'appelons un espace du souvenir. Contrairement à une page publique, vous décidez qui y a accès. Vous pouvez commencer avant l'enterrement, ou des mois ou des années plus tard.",
+        },
+        {
           question: "Ai-je besoin de connaissances techniques ?",
           answer:
             "Non. Créer un espace du souvenir prend quelques minutes, et ajouter des photos n'est pas plus difficile qu'envoyer un message. Nous avons volontairement rendu Remoria si simple que tout le monde peut participer.",
@@ -620,12 +625,12 @@ export const fr = {
 
   uitvaartsector: {
     meta: {
-      title: 'Remoria pour le secteur funéraire : un suivi qui connecte les familles',
+      title: 'Mémorial en ligne pour pompes funèbres | Remoria',
       description:
-        'Offrez aux familles un mémorial en ligne : un espace du souvenir serein dans le cadre de votre suivi. Portail gratuit, marge fixe par plan, prêt en quelques secondes par dossier.',
+        'Proposez aux familles un mémorial en ligne après un enterrement ou une crémation. Portail partenaire gratuit, marge fixe par plan. Entreprise belge.',
     },
     hero: {
-      eyebrow: 'Remoria pour le secteur funéraire',
+      eyebrow: 'Pour les entreprises de pompes funèbres',
       title: 'Un suivi qui connecte les familles et distingue votre maison funéraire',
       body: 'Offrez à chaque famille un espace du souvenir numérique comme partie intégrante de votre service. Un réconfort précieux pour elles et un lien durable avec votre maison. Sans charge de travail supplémentaire.',
       ctaPrimary: 'Devenir partenaire',
@@ -746,7 +751,7 @@ export const fr = {
 
   partnerSignup: {
     meta: {
-      title: 'Devenir partenaire Remoria : inscription pour les entreprises funéraires',
+      title: 'Devenir partenaire Remoria pour les pompes funèbres',
       description:
         'Inscrivez votre entreprise funéraire comme partenaire Remoria. Nous préparons votre portail partenaire gratuit et vous contactons dans les deux jours ouvrables.',
     },
@@ -819,9 +824,9 @@ export const fr = {
 
   overOns: {
     meta: {
-      title: "À propos de Remoria : l'histoire derrière les espaces du souvenir",
+      title: "À propos de Remoria : notre histoire",
       description:
-        "Pourquoi Remoria existe : les plus belles photos et histoires n'atteignent souvent jamais la famille. Nous construisons l'endroit où elles arrivent : privé, serein et pour chaque génération.",
+        "Après un décès, les plus belles photos et histoires n'atteignent souvent jamais la famille. Découvrez pourquoi Remoria existe et ce qui nous guide.",
     },
     hero: {
       eyebrow: 'À propos de Remoria',
@@ -888,8 +893,8 @@ export const fr = {
 
   contact: {
     meta: {
-      title: 'Contact | Remoria',
-      description: "Contactez Remoria. Nous sommes heureux de vous aider.",
+      title: 'Contact et prise de rendez-vous | Remoria',
+      description: 'Une question sur un mémorial en ligne, ou envie de découvrir Remoria pour votre entreprise de pompes funèbres ? Écrivez-nous ou planifiez un entretien.',
     },
     hero: {
       eyebrow: 'Contact',
@@ -932,7 +937,7 @@ export const fr = {
   },
 
   help: {
-    metaTitle: 'Aide | Remoria',
+    metaTitle: 'Aide pour votre espace du souvenir | Remoria',
     metaDescription: 'Réponses aux questions fréquentes sur Remoria : créer un espace du souvenir, ajouter des photos, inviter des proches et plus encore.',
     eyebrow: 'Aide',
     title: 'Comment pouvons-nous vous aider ?',

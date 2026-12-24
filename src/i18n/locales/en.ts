@@ -1,8 +1,8 @@
 export const en = {
   meta: {
-    defaultTitle: 'Remoria | Online memorial where memories come together',
+    defaultTitle: 'Remoria: online memorial for photos and memories',
     defaultDescription:
-      'Remoria is a private platform to preserve memories of a loved one and share them with family and friends.',
+      'A private online memorial for a loved one who has died. Family and friends bring photos, videos and stories together. Belgian company, from €85.',
   },
 
   nav: {
@@ -111,7 +111,7 @@ export const en = {
     heading: 'A place where memories come together',
     gold: "come together",
     subtext:
-      'After a farewell, photos and stories scatter across phones, boxes and thoughts. Remoria brings them together in one safe, serene place.',
+      'After a farewell, photos and stories scatter across phones, boxes and thoughts. Remoria is an online memorial where family and friends bring them together, safely and serenely.',
     primaryCta: 'Start a memorial →',
     secondaryCta: 'View an example',
     partnerLabel: 'Funeral home?',
@@ -167,7 +167,7 @@ export const en = {
       label: 'For the bereaved',
       heading: 'Remember together, heal together',
       intro:
-        'One safe place where family and friends share photos, stories and support, at your own pace.',
+        'An online memorial for your loved one, where family and friends share photos, stories and support. At your own pace.',
       items: [
         'Everything in one safe place',
         'Choose who you share with',
@@ -297,9 +297,9 @@ export const en = {
 
   prijzen: {
     meta: {
-      title: 'Pricing | Remoria',
+      title: 'How much does an online memorial cost? | Remoria',
       description:
-        'Choose the plan that suits you. You pay once for the memorial; family and friends contribute for free.',
+        'An online memorial costs €85 for 4 months, €129 for 1 year or €239 for 3 years. One payment, no subscription. Family and friends contribute for free.',
     },
     hero: {
       eyebrow: 'Pricing',
@@ -438,23 +438,23 @@ export const en = {
 
   nabestaanden: {
     meta: {
-      title: 'Remoria for the bereaved: a lasting place for every precious moment',
+      title: 'Online memorial for a loved one | Remoria',
       description:
-        'Remoria makes it easy to bring all memories together in one safe, serene place. Start a digital memorial for your loved one today.',
+        'Create an online memorial for a loved one who has died: photos, videos and stories from the whole family, in private. From €85, no subscription.',
     },
     hero: {
-      eyebrow: 'Remoria for the bereaved',
+      eyebrow: 'Online memorial for families',
       titleLine1: 'A lasting place',
       titleLine2: 'for every precious',
       titleLine3: 'moment',
-      body: 'When we lose someone, memories become our most precious possession. But those memories are often scattered: in old photo albums, on different phones or deep in our minds. Remoria makes it easy to bring everything together in one safe, serene place.',
+      body: 'When we lose someone, memories become our most precious possession. But those memories are often scattered: in old photo albums, on different phones or deep in our minds. On a Remoria online memorial you bring everything together: safely, serenely and only with the people you invite.',
       ctaPrimary: 'Start a memorial',
       ctaSecondary: 'See an example',
     },
     how: {
       eyebrow: 'How it works',
       title: 'How you create\na lasting place',
-      sub: 'Setting up a digital memorial is simple.',
+      sub: 'Creating an online memorial is simple.',
       steps: [
         {
           title: 'Set up your space in no time',
@@ -573,6 +573,11 @@ export const en = {
       title: 'Questions we hear often',
       items: [
         {
+          question: "What is an online memorial?",
+          answer:
+            "A private place on the internet where family and friends bring together photos, videos and memories of a loved one who has died. Unlike a public page, you decide who can see it. You can start before the funeral, or months or years later.",
+        },
+        {
           question: 'Do I need technical knowledge?',
           answer:
             'No. Creating a memorial takes a few minutes, and adding photos is no harder than sending a message. We have deliberately made Remoria so simple that everyone can join in.',
@@ -618,12 +623,12 @@ export const en = {
 
   uitvaartsector: {
     meta: {
-      title: 'Remoria for the funeral sector: aftercare that connects families',
+      title: 'Online memorials for funeral homes | Remoria',
       description:
-        'Offer families a serene digital memorial as part of your aftercare. Free portal, fixed margin per plan, ready in seconds per file.',
+        'Offer families an online memorial after a funeral or cremation, as part of your aftercare. Free partner portal, fixed margin per plan. Belgian company.',
     },
     hero: {
-      eyebrow: 'Remoria for the funeral sector',
+      eyebrow: 'For funeral homes and funeral directors',
       title: 'Aftercare that connects families and sets your firm apart',
       body: 'Give every family a digital memorial as a standard part of your service. Meaningful comfort for them and a lasting bond with your firm. Without extra workload.',
       ctaPrimary: 'Become a partner',
@@ -886,8 +891,8 @@ export const en = {
 
   contact: {
     meta: {
-      title: 'Contact | Remoria',
-      description: 'Get in touch with Remoria. We are happy to help.',
+      title: 'Contact us or book a call | Remoria',
+      description: 'A question about an online memorial, or curious about Remoria for your funeral home? Send us a message or book a no-obligation 30-minute call.',
     },
     hero: {
       eyebrow: 'Contact',
@@ -930,7 +935,7 @@ export const en = {
   },
 
   help: {
-    metaTitle: 'Help | Remoria',
+    metaTitle: 'Help with your online memorial | Remoria',
     metaDescription: 'Answers to common questions about Remoria: creating a memorial, adding photos, inviting people and more.',
     eyebrow: 'Help',
     title: 'How can we help?',

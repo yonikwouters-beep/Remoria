@@ -5,10 +5,21 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import { rename, rm } from 'node:fs/promises';
 import { helpSitemapEntries } from './src/help/sitemap.mjs';
+import { canonicalSlug, pagePath } from './src/i18n/paths.mjs';
+import { guideSitemapEntries } from './src/guides/config.mjs';
 
 // Help-artikels hebben per taal een ander pad (/help, /fr/aide, /en/help), dus hun
 // taalversies (hreflang) en laatste wijziging zetten we zelf in de sitemap.
 const helpSitemap = helpSitemapEntries();
+const guideSitemap = guideSitemapEntries();
+
+/** Taalversies van een gewone pagina: het adres verschilt per taal (src/i18n/paths.mjs). */
+function pageLinks(url) {
+  const { origin, pathname } = new URL(url);
+  const [, lang, rest] = pathname.match(/^\/(?:(fr|en)\/)?(.*?)\/?$/) ?? [];
+  const slug = canonicalSlug(lang ?? 'nl', rest ?? '');
+  return ['nl', 'fr', 'en'].map((l) => ({ lang: l, url: origin + pagePath(l, slug) }));
+}
 
 // Cloudflare Pages zoekt bij een onbekend adres de dichtstbijzijnde 404.html. Astro maakt die
 // enkel voor de hoofdtaal; voor /fr en /en verplaatsen we 404/index.html naar 404.html.
@@ -35,24 +46,15 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
-  // Oud adres van de startperiode-pagina (stond al in mails en op de flyer).
-  redirects: {
-    '/pilootpartners': '/startperiode/',
-    '/fr/pilootpartners': '/fr/startperiode/',
-    '/en/pilootpartners': '/en/startperiode/',
-  },
   integrations: [
     localized404,
     sitemap({
       // Niet-gelinkte pagina's (noindex) horen niet in de sitemap.
-      filter: (page) => !/\/(startperiode|pilootpartners|404)(\/|$)/.test(new URL(page).pathname),
-      i18n: {
-        defaultLocale: 'nl',
-        locales: { nl: 'nl', en: 'en', fr: 'fr' },
-      },
+      filter: (page) => !/\/(startperiode|404)(\/|$)/.test(new URL(page).pathname),
       serialize(item) {
-        const help = helpSitemap.get(new URL(item.url).pathname);
-        return help ? { ...item, ...help } : item;
+        const { pathname } = new URL(item.url);
+        const eigen = helpSitemap.get(pathname) ?? guideSitemap.get(pathname);
+        return { ...item, ...(eigen ?? { links: pageLinks(item.url) }) };
       },
     }),
   ],
