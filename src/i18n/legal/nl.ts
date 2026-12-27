@@ -9,7 +9,7 @@ export const privacyNl: LegalDoc = {
     "Lees hoe Remoria met jouw persoonsgegevens omgaat: welke gegevens we verwerken, waarom, hoe lang en welke rechten je hebt onder de AVG.",
   title: "Privacyverklaring",
   brand: "Remoria",
-  updated: "Laatst bijgewerkt op 24 december 2026",
+  updated: "Laatst bijgewerkt op 28 december 2026",
   intro:
     "Remoria is gebouwd voor iets heel persoonlijks: de herinneringen aan wie je dierbaar is. Zorgvuldig omgaan met jouw gegevens is daarom geen bijzaak, maar een fundament. In deze verklaring lees je welke gegevens we verwerken, waarom, hoe lang, en welke rechten je hebt. We hebben ze zo geschreven dat je ze ook zonder juridische achtergrond kunt begrijpen.",
   sections: [
@@ -134,8 +134,7 @@ export const privacyNl: LegalDoc = {
             { term: "Replicate", text: "Als een beheerder een foto met AI scherper maakt, inkleurt, herstelt of een 3D-effect geeft: die ene foto." },
             { term: "Anthropic", text: "Als een beheerder AI laat schatten uit welk jaar een foto komt: een verkleinde kopie van die foto, en het geboorte- en overlijdensjaar van de overledene." },
             { term: "AnyChat", text: "Als je de pagina Help & support in de app opent: technische gegevens zoals de pagina waar je bent, en wat je in de chat typt. Een AI-assistent antwoordt eerst." },
-            { term: "Google", text: "Als je kiest voor inloggen met Google." },
-            { term: "Cal.com", text: "Als je via onze website een gesprek inplant: wat je in de agenda invult." },
+            { term: "Google", text: "Als je kiest voor inloggen met Google, of als we elkaar online spreken via Google Meet." },
             { term: "Yuki", text: "Ons boekhoudprogramma, enkel voor partners: de ondernemings- en factuurgegevens." },
           ],
         },
@@ -202,7 +201,7 @@ export const privacyNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria gebruikt enkel cookies en vergelijkbare technieken die noodzakelijk zijn om de website en het platform te laten werken, zoals inlogsessies, je taalvoorkeur en je cookiekeuze zelf. Voor deze noodzakelijke cookies is geen toestemming vereist. We gebruiken geen analytische cookies of advertentiecookies, en geen externe statistiekdienst. Wel tellen we zelf enkele gebeurtenissen op het platform, zoals een betaalde verlenging of een besteld fotoboek. De lettertypes van de website worden door onszelf aangeboden, zodat daarvoor geen gegevens naar derden gaan.",
+          text: "Remoria gebruikt enkel cookies en vergelijkbare technieken die noodzakelijk zijn om de website en het platform te laten werken, zoals inlogsessies, je taalvoorkeur en je cookiekeuze zelf. Voor deze noodzakelijke cookies is geen toestemming vereist. We gebruiken geen advertentiecookies. Alleen als je daarmee instemt, tellen we via Cloudflare hoeveel bezoekers onze website heeft en welke pagina's ze bekijken. Je kunt je keuze altijd wijzigen via \"Cookievoorkeuren\" onderaan elke pagina. Op het platform tellen we zelf enkele gebeurtenissen, zoals een betaalde verlenging of een besteld fotoboek. De lettertypes van de website worden door onszelf aangeboden, zodat daarvoor geen gegevens naar derden gaan.",
         },
         {
           type: "p",
@@ -210,7 +209,7 @@ export const privacyNl: LegalDoc = {
         },
         {
           type: "p",
-          text: "Op onze contactpagina en op de pagina voor de startperiode kun je een gesprek inplannen via de agenda van Cal.com. Cal.com is een externe dienst die eigen cookies kan plaatsen; we laden die agenda daarom pas nadat je daarvoor toestemming geeft. Je kunt je keuze op elk moment wijzigen via \"Cookievoorkeuren\" onderaan elke pagina.",
+          text: "Plan je op onze website een afspraak, dan bewaren we wat je invult in ons eigen systeem, om de afspraak na te komen en je daarna op te volgen. De agenda plaatst geen cookies.",
         },
       ],
     },

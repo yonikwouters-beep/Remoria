@@ -11,6 +11,7 @@ export const PATHS = {
   'over-ons': { fr: 'a-propos', en: 'about-us' },
   prijzen: { fr: 'tarifs', en: 'pricing' },
   'word-partner': { fr: 'devenir-partenaire', en: 'become-a-partner' },
+  afspraak: { fr: 'rendez-vous', en: 'appointment' },
   'algemene-voorwaarden': { fr: 'conditions-generales', en: 'terms' },
 };
 

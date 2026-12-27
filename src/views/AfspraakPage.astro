@@ -1,0 +1,556 @@
+---
+/**
+ * Afspraak maken: eerst kantoor of online, dan dag en uur, dan de gegevens. De vrije momenten en het
+ * vastleggen lopen via de app (app.remoria.eu/api/appointments). Met de persoonlijke link uit de mail
+ * (/afspraak/#sleutel) verplaatst of annuleert een kantoor hier zijn afspraak.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import GoudTitel from '../components/mock/GoudTitel.astro';
+import { getLocale, localizePath } from '../i18n/utils';
+import { afspraak } from '../i18n/afspraak';
+
+const locale = getLocale(Astro.currentLocale);
+const c = afspraak[locale];
+const velden = [
+  { naam: 'name', type: 'text', auto: 'name', max: 120 },
+  { naam: 'office', type: 'text', auto: 'organization', max: 160 },
+  { naam: 'email', type: 'email', auto: 'email', max: 200 },
+  { naam: 'phone', type: 'tel', auto: 'tel', max: 40 },
+] as const;
+---
+
+<BaseLayout title={c.meta.title} description={c.meta.description} noindex>
+  <Navbar />
+
+  <main class="afspraak" id="afspraak" data-lang={locale} data-copy={JSON.stringify(c)}>
+    <section class="kop">
+      <p class="kop__oog">{c.eyebrow}</p>
+      <h1><GoudTitel tekst={c.title} goud={c.gold} /></h1>
+      <p class="kop__sub">{c.sub}</p>
+    </section>
+
+    <div class="kaart">
+      <!-- Bestaande afspraak, of net vastgelegd -->
+      <section class="stand" id="stand" hidden>
+        <svg class="stand__poort" viewBox="0 0 60 74" fill="none" aria-hidden="true"><path d="M4 74V30a26 26 0 0 1 52 0v44" fill="#F6EBD3" stroke="#D9B36A" stroke-width="2" /><path id="stand-teken" d="m20 42 7 7 14-15" stroke="#8A6420" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        <h2 id="stand-titel" tabindex="-1"></h2>
+        <p class="stand__wanneer" id="stand-wanneer"></p>
+        <p class="stand__waar" id="stand-waar"></p>
+        <p class="stand__tekst" id="stand-tekst"></p>
+        <div class="stand__knoppen">
+          <a class="knop" id="stand-gesprek" hidden target="_blank" rel="noopener noreferrer">{c.join}</a>
+          <a class="knop knop--rand" id="stand-beheer" hidden>{c.manage}</a>
+          <button type="button" class="knop knop--rand" id="stand-verplaats" hidden>{c.move}</button>
+          <button type="button" class="knop knop--stil" id="stand-annuleer" hidden>{c.cancel}</button>
+          <a class="knop" id="stand-nieuw" href={localizePath(locale, '/afspraak')} hidden>{c.fresh}</a>
+        </div>
+        <div class="stand__vraag" id="stand-vraag" hidden>
+          <p>{c.cancelAsk}</p>
+          <button type="button" class="knop" id="annuleer-nee">{c.cancelNo}</button>
+          <button type="button" class="knop knop--rand" id="annuleer-ja">{c.cancelYes}</button>
+        </div>
+      </section>
+
+      <form id="boeken" novalidate>
+        <fieldset class="stap" id="stap-soort">
+          <legend>{c.kindTitle}</legend>
+          <div class="soorten">
+            {(['visit', 'online'] as const).map((k, i) => (
+              <label class="soort">
+                <input type="radio" name="kind" value={k} checked={i === 0} />
+                <span class="soort__icoon" aria-hidden="true">
+                  {k === 'visit' ? (
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10.5a8 8 0 0 1 16 0V21M2.5 21h19M9.5 21v-6a2.5 2.5 0 0 1 5 0v6" /></svg>
+                  ) : (
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2.5" /><path d="m15.5 11 6-3.5v9l-6-3.5" /></svg>
+                  )}
+                </span>
+                <span><b>{c.kinds[k].title}</b><small>{c.kinds[k].text}</small></span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+
+        <h2 class="stap__titel" id="verplaats-titel" hidden>{c.moveTitle}</h2>
+
+        <p class="melding" id="laden" role="status">{c.loading}</p>
+        <div class="melding" id="leeg" role="alert" hidden><p id="leeg-tekst"></p><button type="button" class="knop knop--rand" id="opnieuw">{c.retry}</button></div>
+
+        <div class="moment" id="moment" hidden>
+          <div class="maand">
+            <p class="stap__titel" id="dag-titel">{c.dayTitle}</p>
+            <div class="maand__balk">
+              <button type="button" id="vorige" aria-label={c.prev}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg></button>
+              <b id="maandnaam" aria-live="polite"></b>
+              <button type="button" id="volgende" aria-label={c.next}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg></button>
+            </div>
+            <div class="weekdagen" id="weekdagen" aria-hidden="true"></div>
+            <div class="dagen" id="dagen" role="group" aria-labelledby="dag-titel"></div>
+          </div>
+          <div class="uren">
+            <p class="stap__titel" id="uur-titel">{c.timeTitle}</p>
+            <p class="uren__dag" id="gekozen-dag"></p>
+            <div class="uren__lijst" id="uren" role="group" aria-labelledby="uur-titel"></div>
+            <p class="uren__zone">{c.zone}</p>
+          </div>
+        </div>
+
+        <div class="gegevens" id="gegevens" hidden>
+          <p class="gekozen"><span>{c.chosen}</span><b id="gekozen"></b></p>
+          <div id="velden">
+            <h2 class="stap__titel" id="velden-titel">{c.detailsTitle}</h2>
+            <div class="velden">
+              {velden.map((v) => (
+                <div class="veld">
+                  <label for={`a-${v.naam}`}>{c.labels[v.naam]}</label>
+                  <input id={`a-${v.naam}`} name={v.naam} type={v.type} autocomplete={v.auto} maxlength={v.max} required aria-describedby={v.naam === 'phone' ? 'a-phone-uitleg' : undefined} />
+                  {v.naam === 'phone' && <small id="a-phone-uitleg">{c.hints.phone}</small>}
+                </div>
+              ))}
+              <div class="veld veld--breed" id="veld-adres">
+                <label for="a-address">{c.labels.address}</label>
+                <input id="a-address" name="address" type="text" autocomplete="street-address" maxlength="240" placeholder={c.hints.address} required />
+              </div>
+              <div class="veld veld--breed">
+                <label for="a-message">{c.labels.message}</label>
+                <textarea id="a-message" name="message" rows="3" maxlength="1000"></textarea>
+              </div>
+            </div>
+            <input class="lokveld" type="text" name="company_fax" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          </div>
+          <p class="fout" id="fout" role="alert" hidden></p>
+          <div class="acties">
+            <button type="submit" class="knop" id="vastleggen">{c.submit}</button>
+            <button type="button" class="knop knop--stil" id="terug" hidden>{c.back}</button>
+            <p class="acties__privacy" id="privacy">{c.privacy} <a href={localizePath(locale, '/privacy')}>{c.privacyLink}</a></p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<script>
+  import type { afspraak } from '../i18n/afspraak';
+
+  type Kind = 'visit' | 'online';
+  type Day = { date: string; slots: { start: string; time: string }[] };
+  type View = { kind: Kind; status: string; start: string; link: string | null; past: boolean };
+
+  const API = (import.meta.env.DEV ? 'http://localhost:3210' : 'https://app.remoria.eu') + '/api/appointments';
+  const root = document.getElementById('afspraak')!;
+  const copy = JSON.parse(root.dataset.copy!) as (typeof afspraak)['nl'];
+  const lang = root.dataset.lang as 'nl' | 'fr' | 'en';
+  const intl = { nl: 'nl-BE', fr: 'fr-BE', en: 'en-GB' }[lang];
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  const form = $<HTMLFormElement>('boeken');
+  const submit = $<HTMLButtonElement>('vastleggen');
+
+  let days: Record<Kind, Day[]> = { visit: [], online: [] };
+  let kind: Kind = 'visit';
+  let month = '';
+  let date = '';
+  let start = '';
+  let moving: string | null = null;
+
+  // Datums zijn "jjjj-mm-dd" in Belgische tijd; we tonen ze zonder ze naar de tijdzone van de bezoeker te schuiven.
+  const fmt = (d: string, o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(intl, { timeZone: 'UTC', ...o }).format(new Date(`${d}T12:00:00Z`));
+  const dayText = (d: string) => fmt(d, { weekday: 'long', day: 'numeric', month: 'long' });
+  const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+  const shown = (time: string) => (lang === 'fr' ? time.replace(':', ' h ') : time);
+  const whenText = (d: string, time: string) => cap(copy.whenAt.replace('{day}', dayText(d)).replace('{time}', shown(time)));
+  const whenOf = (iso: string) => {
+    const p = Object.fromEntries(
+      new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Brussels', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+        .formatToParts(new Date(iso))
+        .map((x) => [x.type, x.value]),
+    );
+    return whenText(`${p.year}-${p.month}-${p.day}`, `${p.hour}:${p.minute}`);
+  };
+  const shift = (m: string, n: number) => {
+    const d = new Date(`${m}-15T12:00:00Z`);
+    d.setUTCMonth(d.getUTCMonth() + n);
+    return d.toISOString().slice(0, 7);
+  };
+
+  async function call(path: string, body?: unknown): Promise<any> {
+    try {
+      const res = await fetch(API + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
+      const data = await res.json().catch(() => ({}));
+      return res.ok ? data : { error: data.error ?? 'server' };
+    } catch {
+      return { error: 'server' };
+    }
+  }
+
+  function showError(code: string | null) {
+    const el = $('fout');
+    el.hidden = !code;
+    el.textContent = code ? (copy.errors[code] ?? copy.errors.server) : '';
+  }
+
+  // ─── Kalender ───
+  const weekdays = $('weekdagen');
+  for (let i = 0; i < 7; i++) weekdays.append(Object.assign(document.createElement('span'), { textContent: fmt(`2027-02-0${1 + i}`, { weekday: 'short' }).slice(0, 2) }));
+
+  function render() {
+    const list = days[kind];
+    $('moment').hidden = list.length === 0;
+    $('leeg').hidden = list.length > 0;
+    $('opnieuw').hidden = true;
+    $('leeg-tekst').textContent = copy.none;
+    $('gegevens').hidden = !start;
+    if (!list.length) return;
+
+    if (!list.some((d) => d.date === date)) {
+      date = list[0].date;
+      start = '';
+      $('gegevens').hidden = true;
+      month = date.slice(0, 7);
+    }
+    const first = list[0].date.slice(0, 7);
+    const last = list[list.length - 1].date.slice(0, 7);
+    if (month < first) month = first;
+    if (month > last) month = last;
+    $<HTMLButtonElement>('vorige').disabled = month <= first;
+    $<HTMLButtonElement>('volgende').disabled = month >= last;
+    $('maandnaam').textContent = cap(fmt(`${month}-01`, { month: 'long', year: 'numeric' }));
+
+    const free = new Set(list.map((d) => d.date));
+    const grid: HTMLElement[] = [];
+    const lead = (new Date(`${month}-01T12:00:00Z`).getUTCDay() + 6) % 7;
+    for (let i = 0; i < lead; i++) grid.push(document.createElement('span'));
+    const count = new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).getUTCDate();
+    for (let n = 1; n <= count; n++) {
+      const d = `${month}-${String(n).padStart(2, '0')}`;
+      if (!free.has(d)) {
+        grid.push(Object.assign(document.createElement('span'), { className: 'dag', textContent: String(n) }));
+        continue;
+      }
+      const b = Object.assign(document.createElement('button'), { type: 'button', className: 'dag dag--vrij', textContent: String(n) });
+      b.dataset.date = d;
+      b.setAttribute('aria-label', `${dayText(d)}, ${copy.free}`);
+      b.setAttribute('aria-pressed', String(d === date));
+      grid.push(b);
+    }
+    $('dagen').replaceChildren(...grid);
+
+    $('gekozen-dag').textContent = cap(dayText(date));
+    $('uren').replaceChildren(
+      ...(list.find((d) => d.date === date)?.slots ?? []).map((s) => {
+        const b = Object.assign(document.createElement('button'), { type: 'button', className: 'uur', textContent: shown(s.time) });
+        b.dataset.start = s.start;
+        b.setAttribute('aria-pressed', String(s.start === start));
+        return b;
+      }),
+    );
+    // Een volle zaterdag heeft veel uren: dan drie naast elkaar.
+    $('uren').classList.toggle('uren__lijst--veel', $('uren').childElementCount > 8);
+    const slot = list.find((d) => d.date === date)?.slots.find((s) => s.start === start);
+    if (slot) $('gekozen').textContent = `${whenText(date, slot.time)}, ${(kind === 'visit' ? copy.visitAt : copy.onlineAt).replace(/^./, (x) => x.toLowerCase())}`;
+  }
+
+  function useKind(k: Kind) {
+    kind = k;
+    date = '';
+    start = '';
+    $('veld-adres').hidden = k === 'online';
+    showError(null);
+    render();
+  }
+
+  async function load() {
+    $('laden').hidden = false;
+    $('leeg').hidden = true;
+    const data = await call('');
+    $('laden').hidden = true;
+    if (data.error) {
+      $('leeg').hidden = false;
+      $('opnieuw').hidden = false;
+      $('leeg-tekst').textContent = copy.loadError;
+      return;
+    }
+    days = data;
+    render();
+  }
+
+  $('vorige').addEventListener('click', () => ((month = shift(month, -1)), render()));
+  $('volgende').addEventListener('click', () => ((month = shift(month, 1)), render()));
+  $('opnieuw').addEventListener('click', () => void load());
+  $('dagen').addEventListener('click', (e) => {
+    const d = (e.target as HTMLElement).dataset.date;
+    if (!d) return;
+    date = d;
+    start = '';
+    render();
+    $('dagen').querySelector<HTMLElement>(`[data-date="${d}"]`)?.focus();
+  });
+  $('uren').addEventListener('click', (e) => {
+    const s = (e.target as HTMLElement).dataset.start;
+    if (!s) return;
+    start = s;
+    showError(null);
+    render();
+    $('uren').querySelector<HTMLElement>(`[data-start="${s}"]`)?.focus({ preventScroll: true });
+    const rustig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    $('gegevens').scrollIntoView({ block: 'nearest', behavior: rustig ? 'auto' : 'smooth' });
+  });
+  form.querySelectorAll<HTMLInputElement>('input[name="kind"]').forEach((r) => r.addEventListener('change', () => useKind(r.value as Kind)));
+
+  // ─── Stand van een afspraak ───
+  function showStand(v: View, key: string, title: string, text: string, fresh = false) {
+    const open = v.status === 'booked' && !v.past;
+    form.hidden = true;
+    $('stand').hidden = false;
+    $('stand').classList.toggle('stand--weg', !open);
+    $('stand-teken').setAttribute('d', open ? 'm20 42 7 7 14-15' : 'M21 34l18 18M39 34 21 52');
+    $('stand-titel').textContent = title;
+    $('stand-wanneer').textContent = whenOf(v.start);
+    $('stand-waar').textContent = v.kind === 'visit' ? copy.visitAt : copy.onlineAt;
+    $('stand-tekst').textContent = text || (open && v.kind === 'online' && !v.link ? copy.joinLater : '');
+    const link = $<HTMLAnchorElement>('stand-gesprek');
+    link.hidden = !(open && v.link);
+    if (v.link) link.href = v.link;
+    // Vlak na het boeken één rustige link; wie via de mail komt, ziet meteen de knoppen.
+    const manage = $<HTMLAnchorElement>('stand-beheer');
+    manage.hidden = !(open && fresh);
+    manage.href = `${location.pathname}#${key}`;
+    $('stand-verplaats').hidden = !open || fresh;
+    $('stand-annuleer').hidden = !open || fresh;
+    $('stand-nieuw').hidden = open;
+    $('stand-vraag').hidden = true;
+    $('stand').scrollIntoView({ block: 'center' });
+    $('stand-titel').focus({ preventScroll: true });
+  }
+
+  function showCurrent(v: View, key: string) {
+    if (v.status !== 'booked') showStand(v, key, copy.cancelledTitle, '');
+    else showStand(v, key, v.past ? copy.pastTitle : copy.manageTitle, '');
+  }
+
+  function lost(code: string) {
+    form.hidden = true;
+    $('stand').hidden = false;
+    $('stand').classList.add('stand--weg');
+    $('stand-teken').setAttribute('d', 'M21 34l18 18M39 34 21 52');
+    $('stand-titel').textContent = copy.manageTitle;
+    $('stand-tekst').textContent = copy.errors[code] ?? copy.errors.server;
+    $('stand-nieuw').hidden = false;
+  }
+
+  async function openKey(key: string) {
+    form.hidden = true;
+    const data = await call('/manage', { key, action: 'view' });
+    if (data.error) return lost(data.error);
+    const v = data.appointment as View;
+    days = { visit: [], online: [], [v.kind]: data.days };
+    showCurrent(v, key);
+
+    $('stand-verplaats').onclick = () => {
+      moving = key;
+      $('stand').hidden = true;
+      form.hidden = false;
+      $('laden').hidden = true;
+      $('stap-soort').hidden = true;
+      $('verplaats-titel').hidden = false;
+      $('velden').hidden = true;
+      $('privacy').hidden = true;
+      $('terug').hidden = false;
+      submit.textContent = copy.moveSubmit;
+      useKind(v.kind);
+    };
+    $('terug').onclick = () => {
+      moving = null;
+      showCurrent(v, key);
+    };
+    $('stand-annuleer').onclick = () => {
+      $('stand-vraag').hidden = false;
+      $('stand-verplaats').hidden = true;
+      $('stand-annuleer').hidden = true;
+      $('annuleer-nee').focus();
+    };
+    $('annuleer-nee').onclick = () => showCurrent(v, key);
+    $('annuleer-ja').onclick = async () => {
+      const knop = $<HTMLButtonElement>('annuleer-ja');
+      knop.disabled = true;
+      const done = await call('/manage', { key, action: 'cancel' });
+      knop.disabled = false;
+      if (done.error) return lost(done.error);
+      showStand(done.appointment, key, copy.cancelledTitle, copy.cancelledText);
+    };
+  }
+
+  // ─── Vastleggen ───
+  const RULES: [string, string, (v: string) => boolean][] = [
+    ['name', 'invalid_name', (v) => v.length >= 2],
+    ['office', 'invalid_office', (v) => v.length >= 2],
+    ['email', 'invalid_email', (v) => /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(v)],
+    ['phone', 'invalid_phone', (v) => /^[0-9+/(). -]+$/.test(v) && v.replace(/\D/g, '').length >= 8],
+    ['address', 'invalid_address', (v) => kind === 'online' || v.length >= 6],
+  ];
+  const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+  form.addEventListener('input', (e) => (e.target as HTMLElement).removeAttribute('aria-invalid'));
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!start || submit.disabled) return;
+    showError(null);
+    if (!moving) {
+      const wrong = RULES.filter(([n, , ok]) => !ok(field(n).value.trim()));
+      RULES.forEach(([n]) => field(n).toggleAttribute('aria-invalid', false));
+      wrong.forEach(([n]) => field(n).setAttribute('aria-invalid', 'true'));
+      if (wrong.length) {
+        showError(wrong[0][1]);
+        field(wrong[0][0]).focus();
+        return;
+      }
+    }
+    const label = submit.textContent;
+    submit.disabled = true;
+    submit.textContent = copy.sending;
+    const values = Object.fromEntries(['name', 'office', 'email', 'phone', 'address', 'message', 'company_fax'].map((n) => [n, field(n).value]));
+    const data = moving ? await call('/manage', { key: moving, action: 'move', start }) : await call('', { kind, start, lang, ...values });
+    submit.disabled = false;
+    submit.textContent = label;
+
+    if (data.error) {
+      if (data.error === 'slot_taken') {
+        // Verse momenten ophalen; de ingevulde gegevens blijven staan.
+        const verse = moving ? await call('/manage', { key: moving, action: 'view' }) : await call('');
+        if (!verse.error) days = moving ? { ...days, [kind]: verse.days } : verse;
+        start = '';
+        render();
+        $('gegevens').hidden = false;
+        $('gekozen').textContent = '';
+      }
+      showError(data.error);
+      return;
+    }
+    if (!data.appointment) return;
+    if (moving) {
+      const key = moving;
+      moving = null;
+      await openKey(key);
+      $('stand-titel').textContent = copy.movedTitle;
+      return;
+    }
+    showStand(data.appointment, data.key, copy.doneTitle, data.mailed ? copy.doneText : copy.doneNoMail, true);
+  });
+
+  const begin = () => {
+    const key = location.hash.slice(1);
+    if (/^[0-9a-f-]{36}\.[0-9a-f]{32}$/.test(key)) void openKey(key);
+    else void load();
+  };
+  window.addEventListener('hashchange', () => location.reload());
+  begin();
+</script>
+
+<style>
+  .afspraak { background: #F6F1E8; font-family: 'Nunito Sans', 'Inter', system-ui, sans-serif; color: #1C2A43; padding-bottom: 88px; }
+  .afspraak p, .afspraak h1, .afspraak h2 { margin: 0; }
+  .afspraak [hidden] { display: none !important; }
+
+  .kop { background: linear-gradient(180deg, #141D33 0%, #1C2844 70%, #26314D 100%); padding: 64px 24px 128px; text-align: center; }
+  .kop__oog { font-size: 14.5px; font-weight: 800; letter-spacing: 0.02em; color: #EBCB8B; }
+  .kop h1 { margin: 12px 0 16px; font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: clamp(2.1rem, 4.4vw, 3.2rem); line-height: 1.14; color: #FFFDF6; text-wrap: balance; }
+  .kop h1 :global(em) { color: #EBCB8B; }
+  .kop__sub { max-width: 34em; margin: 0 auto !important; font-size: 17.5px; line-height: 1.65; color: #D3D8E2; text-wrap: pretty; }
+
+  .kaart { max-width: 880px; margin: -76px auto 0; padding: 40px 44px 44px; background: #FFFDF8; border: 1px solid #EADFC8; border-radius: 28px; box-shadow: 0 30px 60px -34px rgba(20, 29, 51, 0.5); }
+  @media (max-width: 960px) { .kaart { margin-inline: 20px; } }
+
+  .stap { margin: 0; padding: 0; border: 0; }
+  .stap legend, .stap__titel { padding: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 500; line-height: 1.25; }
+  .soorten { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+  .soort { position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1.5px solid #E7DFD2; border-radius: 18px; background: #fff; cursor: pointer; transition: border-color 0.15s ease, background-color 0.15s ease; }
+  .soort:hover { border-color: #D9B36A; }
+  .soort input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+  .soort:has(input:checked) { border-color: #C39A4E; background: #FBF4E4; box-shadow: inset 0 0 0 1px #C39A4E; }
+  .soort:has(input:focus-visible) { outline: 2px solid #1C2A43; outline-offset: 3px; }
+  .soort__icoon { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 14px; background: #F6EBD3; color: #8A6420; }
+  .soort b { display: block; font-size: 16.5px; font-weight: 800; }
+  .soort small { display: block; margin-top: 3px; font-size: 14px; line-height: 1.5; color: #6B6353; }
+
+  .melding { padding: 40px 0 12px; text-align: center; font-size: 15.5px; line-height: 1.6; color: #6B6353; }
+  .melding .knop { margin-top: 16px; }
+
+  .moment { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 44px; margin-top: 34px; padding-top: 30px; border-top: 1px solid #EFE6D4; }
+  .maand__balk { display: flex; align-items: center; justify-content: space-between; margin: 14px 0 10px; font-size: 16px; }
+  .maand__balk button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #E7DFD2; border-radius: 50%; background: #fff; color: #1C2A43; cursor: pointer; }
+  .maand__balk button:hover:not(:disabled) { border-color: #C39A4E; }
+  .maand__balk button:disabled { opacity: 0.3; cursor: default; }
+  .weekdagen, .dagen { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; justify-items: center; }
+  .weekdagen { margin-bottom: 4px; font-size: 12.5px; font-weight: 700; color: #7A7263; }
+  .dagen :global(.dag) { display: grid; place-items: center; width: 44px; max-width: 100%; height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; font: 600 15px 'Nunito Sans', sans-serif; color: #B9B0A0; }
+  .dagen :global(.dag--vrij) { background: #F6EBD3; color: #5F4311; font-weight: 800; cursor: pointer; transition: background-color 0.15s ease; }
+  .dagen :global(.dag--vrij:hover) { background: #EBCB8B; }
+  .dagen :global(.dag--vrij[aria-pressed='true']) { background: #1C2A43; color: #FFFDF6; }
+  .uren__dag { margin: 24px 0 14px !important; font-size: 16px; font-weight: 700; }
+  .uren__lijst { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .uren__lijst--veel { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .uren__lijst :global(.uur) { height: 50px; border: 1.5px solid #E2D3B3; border-radius: 14px; background: #fff; font: 800 16px 'Nunito Sans', sans-serif; font-variant-numeric: tabular-nums; color: #1C2A43; cursor: pointer; transition: border-color 0.15s ease, background-color 0.15s ease; }
+  .uren__lijst--veel :global(.uur) { height: 44px; font-size: 15px; }
+  .uren__lijst :global(.uur:hover) { border-color: #C39A4E; background: #FBF4E4; }
+  .uren__lijst :global(.uur[aria-pressed='true']) { border-color: #1C2A43; background: #1C2A43; color: #FFFDF6; }
+  .uren__zone { margin-top: 14px !important; font-size: 13px; color: #7A7263; }
+  .moment :global(button:focus-visible), .knop:focus-visible { outline: 2px solid #C39A4E; outline-offset: 3px; }
+
+  .gegevens { margin-top: 34px; padding-top: 30px; border-top: 1px solid #EFE6D4; scroll-margin-bottom: 24px; }
+  .gekozen { display: flex; flex-wrap: wrap; gap: 4px 12px; padding: 14px 20px; border-radius: 14px; background: #F6EBD3; font-size: 15.5px; line-height: 1.5; }
+  .gekozen:has(b:empty) { display: none; }
+  .gekozen span { color: #6E5A33; }
+  #velden { margin-top: 26px; }
+  .velden { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; margin-top: 16px; }
+  .veld--breed { grid-column: 1 / -1; }
+  .veld label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 700; color: #4A4438; }
+  .veld small { display: block; margin-top: 6px; font-size: 13px; color: #7A7263; }
+  .veld input, .veld textarea { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1px solid #DDD2BF; border-radius: 12px; background: #fff; font: 400 16px 'Nunito Sans', sans-serif; color: #1C2A43; }
+  .veld input { height: 50px; }
+  .veld textarea { min-height: 92px; line-height: 1.5; resize: vertical; }
+  .veld input:focus, .veld textarea:focus { outline: none; border-color: #C39A4E; box-shadow: 0 0 0 3px rgba(217, 179, 106, 0.25); }
+  .veld input[aria-invalid='true'] { border-color: #B5533F; box-shadow: 0 0 0 3px rgba(181, 83, 63, 0.14); }
+  .veld ::placeholder { color: #8B8374; }
+  .lokveld { position: absolute; left: -9999px; opacity: 0; }
+  .fout { margin-top: 20px !important; padding: 12px 16px; border-radius: 12px; background: #FAECE7; font-size: 15px; font-weight: 600; color: #8C3323; }
+  .acties { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 24px; }
+  .acties__privacy { flex: 1 1 260px; font-size: 13.5px; line-height: 1.55; color: #6B6353; }
+  .acties__privacy a { color: #8A6420; font-weight: 700; }
+
+  .knop { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; box-sizing: border-box; padding: 12px 28px; border: 1.5px solid transparent; border-radius: 999px; background: linear-gradient(90deg, #D9B36A, #EBC987); color: #1C2A43; font: 800 15.5px 'Nunito Sans', sans-serif; text-decoration: none; cursor: pointer; transition: filter 0.2s ease, border-color 0.2s ease; }
+  .knop:hover { filter: brightness(1.05); }
+  .knop:disabled { opacity: 0.65; cursor: default; }
+  .knop--rand { border-color: #D9C49A; background: #fff; }
+  .knop--rand:hover { border-color: #C39A4E; }
+  .knop--stil { background: none; color: #6B6353; text-decoration: underline; text-underline-offset: 3px; padding-inline: 14px; }
+
+  .stand { text-align: center; padding: 14px 0 6px; }
+  .stand__poort { width: 62px; height: auto; margin: 0 auto 18px; display: block; }
+  .stand h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; outline: none; }
+  .stand__wanneer { margin-top: 16px !important; font-size: 19px; font-weight: 800; color: #8A6420; }
+  .stand--weg .stand__wanneer { color: #7A7263; text-decoration: line-through; font-weight: 600; }
+  .stand__waar { margin-top: 4px !important; font-size: 16px; color: #4A4438; }
+  .stand__tekst { max-width: 33em; margin: 16px auto 0 !important; font-size: 16px; line-height: 1.65; color: #6B6353; text-wrap: pretty; }
+  .stand__tekst:empty, .stand__waar:empty, .stand__wanneer:empty { display: none; }
+  .stand__knoppen { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
+  .stand__vraag { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+  .stand__vraag p { flex-basis: 100%; margin-bottom: 4px; font-size: 16.5px; font-weight: 700; }
+
+  @media (max-width: 700px) {
+    .kop { padding: 44px 24px 108px; }
+    .kop__sub { font-size: 16.5px; }
+    .kaart { margin-inline: 12px; padding: 26px 18px 30px; border-radius: 22px; }
+    .soorten, .moment, .velden { grid-template-columns: minmax(0, 1fr); }
+    .soorten { gap: 10px; }
+    .soort { padding: 15px 16px; }
+    .moment { gap: 26px; }
+    .uren__dag { margin-top: 10px !important; }
+    .weekdagen, .dagen { gap: 3px; }
+    .acties .knop:not(.knop--stil), .stand__knoppen .knop { width: 100%; }
+    .acties__privacy { flex-basis: 100%; }
+  }
+</style>

@@ -82,7 +82,7 @@ export const nl = {
 
   cookies: {
     title: 'Jouw privacy, jouw keuze',
-    text: 'We gebruiken alleen wat nodig is om de site te laten werken, zoals je taalkeuze. Externe diensten, zoals onze afsprakenagenda van Cal.com, laden we pas als jij dat toestaat.',
+    text: "We gebruiken wat nodig is om de site te laten werken. Mogen we ook tellen hoeveel bezoekers we krijgen en welke pagina's ze bekijken? Zo maken we de site beter.",
     accept: 'Alles toestaan',
     reject: 'Alleen noodzakelijk',
     settings: 'Instellingen',
@@ -93,14 +93,10 @@ export const nl = {
     necessaryTitle: 'Noodzakelijk',
     necessaryText: 'Onthoudt je taalkeuze en je cookievoorkeuren. Zonder deze gegevens werkt de site niet goed.',
     alwaysOn: 'Altijd aan',
-    externalTitle: 'Externe diensten',
-    externalText: 'Toont de afsprakenagenda van Cal.com rechtstreeks op onze contactpagina. Cal.com kan daarbij eigen cookies plaatsen.',
+    externalTitle: 'Bezoekcijfers',
+    externalText: "Telt hoeveel bezoekers er zijn en welke pagina's ze bekijken, via Cloudflare. Geen advertenties, en we volgen je niet op andere websites.",
     save: 'Keuze opslaan',
     close: 'Sluiten',
-    calPromptTitle: 'Agenda laden?',
-    calPromptText: 'Om een gesprek in te plannen tonen we de agenda van Cal.com. Cal.com kan daarbij eigen cookies plaatsen.',
-    calPromptAccept: 'Agenda tonen',
-    calPromptCancel: 'Annuleren',
   },
 
   trust: {
@@ -811,7 +807,7 @@ export const nl = {
       eyebrow: 'Over Remoria',
       title: '“Ik wist niet dat opa vroeger zo avontuurlijk was.”',
       gold: 'avontuurlijk',
-      sub: "Dat zeg je als er een foto opduikt die niemand in de familie ooit zag. Voor die foto's bestaat Remoria.",
+      sub: "Je krijgt foto's te zien die anders nooit tot bij jou waren geraakt. Daarvoor doen we het.",
       year: '1967',
       place: 'Over de Alpen',
       by: 'gedeeld door Walter',
@@ -886,7 +882,7 @@ export const nl = {
   contact: {
     meta: {
       title: 'Contact en kennismaking | Remoria',
-      description: 'Een vraag over een online gedenkplek, of wil je Remoria leren kennen als uitvaartonderneming? Mail ons of plan een vrijblijvend gesprek van 30 minuten.',
+      description: 'Een vraag over een online gedenkplek, of wil je Remoria leren kennen als uitvaartonderneming? Mail ons of kies zelf een moment voor een afspraak.',
     },
     hero: {
       eyebrow: 'Contact',
@@ -899,8 +895,8 @@ export const nl = {
       meetingLabel: 'Plan een gesprek',
       meetingTitle: 'Voor uitvaartondernemingen',
       meetingDesc:
-        'Wil je Remoria ontdekken voor je uitvaartonderneming? Plan een vrijblijvende kennismaking van 30 minuten.',
-      meetingCta: 'Bekijk beschikbaarheid →',
+        'Ontdek Remoria voor je uitvaartonderneming. Kies zelf een moment: bij jou op kantoor of online, vrijblijvend.',
+      meetingCta: 'Kies een moment →',
     },
     faqTip: {
       before: 'Snel antwoord nodig over prijzen of verlengen? Kijk eerst even bij de ',

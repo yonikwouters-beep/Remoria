@@ -83,7 +83,7 @@ export const fr = {
 
   cookies: {
     title: 'Votre vie privée, votre choix',
-    text: "Nous n'utilisons que ce qui est nécessaire au fonctionnement du site, comme votre choix de langue. Les services externes, comme notre agenda de rendez-vous Cal.com, ne se chargent que si vous l'autorisez.",
+    text: "Nous utilisons ce qui est nécessaire au fonctionnement du site. Pouvons-nous aussi compter nos visiteurs et les pages qu'ils consultent ? Cela nous aide à améliorer le site.",
     accept: 'Tout autoriser',
     reject: 'Nécessaires uniquement',
     settings: 'Paramètres',
@@ -94,14 +94,10 @@ export const fr = {
     necessaryTitle: 'Nécessaires',
     necessaryText: 'Retiennent votre choix de langue et vos préférences cookies. Sans eux, le site ne fonctionne pas correctement.',
     alwaysOn: 'Toujours actifs',
-    externalTitle: 'Services externes',
-    externalText: "Affiche l'agenda de rendez-vous Cal.com directement sur notre page de contact. Cal.com peut alors placer ses propres cookies.",
+    externalTitle: 'Statistiques de visite',
+    externalText: "Compte les visiteurs et les pages consultées, via Cloudflare. Pas de publicité, et nous ne vous suivons pas sur d'autres sites.",
     save: 'Enregistrer mon choix',
     close: 'Fermer',
-    calPromptTitle: "Charger l'agenda ?",
-    calPromptText: "Pour planifier un rendez-vous, nous affichons l'agenda de Cal.com. Cal.com peut alors placer ses propres cookies.",
-    calPromptAccept: "Afficher l'agenda",
-    calPromptCancel: 'Annuler',
   },
 
   trust: {
@@ -813,7 +809,7 @@ export const fr = {
       eyebrow: 'À propos de Remoria',
       title: '« Je ne savais pas que papy était aussi aventurier. »',
       gold: 'aventurier',
-      sub: "C'est ce qu'on dit quand surgit une photo que personne dans la famille n'avait jamais vue. C'est pour ces photos que Remoria existe.",
+      sub: "Vous découvrez des photos qui, sinon, ne seraient jamais arrivées jusqu'à vous. C'est pour cela que nous le faisons.",
       year: '1967',
       place: 'À travers les Alpes',
       by: 'partagé par Walter',
@@ -901,8 +897,8 @@ export const fr = {
       meetingLabel: 'Planifier un entretien',
       meetingTitle: 'Pour les professionnels funéraires',
       meetingDesc:
-        'Vous voulez découvrir Remoria pour votre entreprise ? Planifiez une présentation sans engagement de 30 minutes.',
-      meetingCta: 'Voir les disponibilités →',
+        'Découvrez Remoria pour votre entreprise. Choisissez vous-même un moment : dans vos bureaux ou en ligne, sans engagement.',
+      meetingCta: 'Choisir un moment →',
     },
     faqTip: {
       before: "Besoin d'une réponse rapide sur les tarifs ou le renouvellement ? Consultez d'abord les ",

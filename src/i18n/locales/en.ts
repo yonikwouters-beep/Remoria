@@ -82,7 +82,7 @@ export const en = {
 
   cookies: {
     title: 'Your privacy, your choice',
-    text: 'We only use what is needed to make the site work, such as your language choice. External services, like our Cal.com booking calendar, only load once you allow them.',
+    text: 'We use what is needed to make the site work. May we also count how many visitors we get and which pages they view? It helps us improve the site.',
     accept: 'Allow all',
     reject: 'Necessary only',
     settings: 'Settings',
@@ -93,14 +93,10 @@ export const en = {
     necessaryTitle: 'Necessary',
     necessaryText: 'Remembers your language and your cookie preferences. The site does not work properly without them.',
     alwaysOn: 'Always on',
-    externalTitle: 'External services',
-    externalText: 'Shows the Cal.com booking calendar directly on our contact page. Cal.com may set its own cookies when it does.',
+    externalTitle: 'Visitor numbers',
+    externalText: 'Counts how many visitors there are and which pages they view, through Cloudflare. No advertising, and we do not follow you on other websites.',
     save: 'Save choice',
     close: 'Close',
-    calPromptTitle: 'Load the calendar?',
-    calPromptText: 'To book a call we show the Cal.com calendar. Cal.com may set its own cookies when it does.',
-    calPromptAccept: 'Show calendar',
-    calPromptCancel: 'Cancel',
   },
 
   trust: {
@@ -811,7 +807,7 @@ export const en = {
       eyebrow: 'About Remoria',
       title: '“I never knew grandpa was so adventurous.”',
       gold: 'adventurous',
-      sub: 'That is what you say when a photo turns up that nobody in the family had ever seen. Those photos are why Remoria exists.',
+      sub: 'You get to see photos that would otherwise never have reached you. That is why we do this.',
       year: '1967',
       place: 'Across the Alps',
       by: 'shared by Walter',
@@ -886,7 +882,7 @@ export const en = {
   contact: {
     meta: {
       title: 'Contact us or book a call | Remoria',
-      description: 'A question about an online memorial, or curious about Remoria for your funeral home? Send us a message or book a no-obligation 30-minute call.',
+      description: 'A question about an online memorial, or curious about Remoria for your funeral home? Send us a message or pick a moment for an appointment yourself.',
     },
     hero: {
       eyebrow: 'Contact',
@@ -899,8 +895,8 @@ export const en = {
       meetingLabel: 'Book a call',
       meetingTitle: 'For funeral professionals',
       meetingDesc:
-        'Want to explore Remoria for your funeral home? Book a no-obligation 30-minute introduction.',
-      meetingCta: 'View availability →',
+        'Discover Remoria for your funeral home. Pick a moment yourself: at your office or online, with no obligation.',
+      meetingCta: 'Pick a moment →',
     },
     faqTip: {
       before: 'Need a quick answer about pricing or renewals? First check the ',

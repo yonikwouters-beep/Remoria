@@ -6,7 +6,7 @@ export const privacyFr: LegalDoc = {
     "Comment Remoria traite vos données personnelles : ce que nous traitons, pourquoi, pendant combien de temps et les droits dont vous disposez, rédigé pour être compréhensible même sans formation juridique.",
   title: "Déclaration de confidentialité",
   brand: "Remoria",
-  updated: "Dernière mise à jour le 24 décembre 2026",
+  updated: "Dernière mise à jour le 28 décembre 2026",
   intro:
     "Remoria est conçu pour quelque chose de profondément personnel : les souvenirs de ceux qui vous sont chers. Traiter vos données avec soin n'est donc pas un détail, mais un fondement. Dans cette déclaration, vous découvrez quelles données nous traitons, pourquoi, pendant combien de temps et quels droits vous avez. Nous l'avons rédigée de manière à ce que vous puissiez la comprendre même sans formation juridique.",
   sections: [
@@ -131,8 +131,7 @@ export const privacyFr: LegalDoc = {
             { term: "Replicate", text: "Quand un gestionnaire rend une photo plus nette, la colorise, la restaure ou lui donne un effet 3D avec l'IA : cette seule photo." },
             { term: "Anthropic", text: "Quand un gestionnaire demande à l'IA d'estimer l'année d'une photo : une copie réduite de cette photo, ainsi que les années de naissance et de décès de la personne défunte." },
             { term: "AnyChat", text: "Quand vous ouvrez la page Aide & support dans l'application : des données techniques comme la page où vous êtes, et ce que vous écrivez dans le chat. Un assistant IA répond d'abord." },
-            { term: "Google", text: "Si vous choisissez de vous connecter avec Google." },
-            { term: "Cal.com", text: "Quand vous planifiez un entretien via notre site : ce que vous indiquez dans l'agenda." },
+            { term: "Google", text: "Si vous choisissez de vous connecter avec Google, ou si nous nous parlons en ligne via Google Meet." },
             { term: "Yuki", text: "Notre logiciel de comptabilité, uniquement pour les partenaires : données d'entreprise et de facturation." },
           ],
         },
@@ -199,7 +198,7 @@ export const privacyFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria n'utilise que des cookies et des techniques similaires qui sont nécessaires au fonctionnement du site et de la plateforme, comme les sessions de connexion, votre préférence linguistique et votre choix en matière de cookies lui-même. Aucun consentement n'est requis pour ces cookies nécessaires. Nous n'utilisons ni cookies analytiques, ni cookies publicitaires, ni service de statistiques externe. Nous comptons toutefois nous-mêmes quelques événements sur la plateforme, comme une prolongation payée ou un livre photo commandé. Les polices du site sont hébergées par nos soins, de sorte qu'aucune donnée n'est transmise à des tiers à cet effet.",
+          text: "Remoria n'utilise que des cookies et des techniques similaires qui sont nécessaires au fonctionnement du site et de la plateforme, comme les sessions de connexion, votre préférence linguistique et votre choix en matière de cookies lui-même. Aucun consentement n'est requis pour ces cookies nécessaires. Nous n'utilisons pas de cookies publicitaires. Uniquement si vous l'acceptez, nous comptons via Cloudflare le nombre de visiteurs de notre site et les pages consultées. Vous pouvez modifier votre choix à tout moment via « Préférences cookies » en bas de chaque page. Sur la plateforme, nous comptons nous-mêmes quelques événements, comme une prolongation payée ou un livre photo commandé. Les polices du site sont hébergées par nos soins, de sorte qu'aucune donnée n'est transmise à des tiers à cet effet.",
         },
         {
           type: "p",
@@ -207,7 +206,7 @@ export const privacyFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Sur notre page de contact et sur la page de la période de démarrage, vous pouvez planifier un entretien via l'agenda de Cal.com. Cal.com est un service externe qui peut déposer ses propres cookies ; nous ne chargeons donc cet agenda qu'après avoir obtenu votre consentement. Vous pouvez modifier votre choix à tout moment via « Préférences cookies » en bas de chaque page.",
+          text: "Si vous prenez rendez-vous sur notre site, nous conservons ce que vous indiquez dans notre propre système, pour honorer le rendez-vous et en assurer le suivi. L'agenda ne dépose aucun cookie.",
         },
       ],
     },

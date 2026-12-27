@@ -50,7 +50,7 @@ export default defineConfig({
     localized404,
     sitemap({
       // Niet-gelinkte pagina's (noindex) horen niet in de sitemap.
-      filter: (page) => !/\/(startperiode|404)(\/|$)/.test(new URL(page).pathname),
+      filter: (page) => !/\/(startperiode|afspraak|rendez-vous|appointment|404)(\/|$)/.test(new URL(page).pathname),
       serialize(item) {
         const { pathname } = new URL(item.url);
         const eigen = helpSitemap.get(pathname) ?? guideSitemap.get(pathname);

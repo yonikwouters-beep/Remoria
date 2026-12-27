@@ -51,7 +51,6 @@ export interface PilotCopy {
     meetTitle: string;
     meetText: string;
     meetCta: string;
-    meetNote: string;
     mailBefore: string;
     formTitle: string;
     formSub: string;
@@ -157,7 +156,6 @@ export const pilot: Record<Locale, PilotCopy> = {
       meetTitle: 'Liever eerst kennismaken?',
       meetText: 'Kies een moment dat jou past. We tonen Remoria zoals een familie het ziet en zoals jij het beheert.',
       meetCta: 'Plan een kennismaking',
-      meetNote: 'De agenda wordt geladen via Cal.com.',
       mailBefore: 'Of mail ons op',
       formTitle: 'Hoe bereiken we je?',
       formSub: 'De rest van je gegevens bekijken we samen.',
@@ -268,7 +266,6 @@ export const pilot: Record<Locale, PilotCopy> = {
       meetTitle: 'Prefer to talk first?',
       meetText: 'Pick a time that suits you. We show Remoria the way a family sees it and the way you manage it.',
       meetCta: 'Book an introduction',
-      meetNote: 'The calendar is loaded through Cal.com.',
       mailBefore: 'Or email us at',
       formTitle: 'How can we reach you?',
       formSub: 'We go through the rest of your details together.',
@@ -379,7 +376,6 @@ export const pilot: Record<Locale, PilotCopy> = {
       meetTitle: 'Vous préférez d’abord en parler ?',
       meetText: 'Choisissez le moment qui vous convient. Nous vous montrons Remoria tel qu’une famille le voit et tel que vous le gérez.',
       meetCta: 'Planifiez un premier échange',
-      meetNote: 'L’agenda est chargé via Cal.com.',
       mailBefore: 'Ou écrivez-nous à',
       formTitle: 'Comment vous joindre ?',
       formSub: 'Nous voyons le reste de vos données ensemble.',

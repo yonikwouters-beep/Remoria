@@ -11,7 +11,7 @@ import { getLocale, t, tp, localizePath } from '../i18n/utils';
 
 const locale = getLocale(Astro.currentLocale);
 const steps = tp<{ title: string; text: string }[]>(locale, 'partnerSignup.steps');
-const meetUrl = localizePath(locale, '/contact#plan-een-gesprek');
+const meetUrl = localizePath(locale, '/afspraak');
 ---
 
 <BaseLayout title={t(locale, 'partnerSignup.meta.title')} description={t(locale, 'partnerSignup.meta.description')}>

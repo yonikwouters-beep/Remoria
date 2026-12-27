@@ -2,13 +2,11 @@
 /**
  * Cookiebanner + voorkeurenvenster.
  *
- * De site plaatst zelf alleen noodzakelijke gegevens (taalkeuze, deze keuze).
- * Externe diensten (nu: de Cal.com-agenda op de contactpagina) laden pas na
- * toestemming. Andere scripts vragen de keuze op via window.RemoriaConsent:
- *   RemoriaConsent.get()            → { external: boolean } | null (nog geen keuze)
- *   RemoriaConsent.request(opts)    → Promise<boolean>, vraagt toestemming voor externe diensten
- *   RemoriaConsent.open()           → opent het voorkeurenvenster
- * en luisteren naar het event 'remoria-consent' op window.
+ * Zonder toestemming plaatst de site alleen wat nodig is (taalkeuze, deze keuze). Met toestemming
+ * laden we de bezoekcijfers van Cloudflare. Andere scripts kunnen de keuze volgen:
+ *   window.RemoriaConsent.get()   → { stats: boolean } | null (nog geen keuze)
+ *   window.RemoriaConsent.open()  → opent het voorkeurenvenster
+ *   event 'remoria-consent' op window, bij elke keuze
  * Weigeren is even makkelijk als toestaan (twee gelijkwaardige knoppen).
  */
 import { getLocale, localizePath, t } from '../i18n/utils';
@@ -72,26 +70,14 @@ const privacyUrl = localizePath(locale, '/privacy');
   </form>
 </dialog>
 
-<dialog class="cc-modal cc-modal--small" id="cc-prompt" aria-labelledby="cc-prompt-title">
-  <div class="cc-modal__inner">
-    <img src="/favicon+footer/favicon-96-transparant.png" alt="" class="cc__logo" width="32" height="32" />
-    <h2 class="cc-modal__title" id="cc-prompt-title"></h2>
-    <p class="cc-modal__intro" id="cc-prompt-text"></p>
-    <div class="cc-modal__actions cc-modal__actions--grid">
-      <button type="button" class="cc__btn" data-prompt="no"></button>
-      <button type="button" class="cc__btn cc__btn--solid" data-prompt="yes"></button>
-    </div>
-  </div>
-</dialog>
-
 <script>
-  type Consent = { v: number; external: boolean; at: string };
+  type Consent = { v: number; stats: boolean; at: string };
   const KEY = 'remoria-consent';
-  const VERSION = 1;
+  // 2: de vraag gaat nu over bezoekcijfers. Een oude keuze ging over iets anders en telt niet meer.
+  const VERSION = 2;
 
   const banner = document.getElementById('cc-banner');
   const modal = document.getElementById('cc-modal') as HTMLDialogElement | null;
-  const prompt = document.getElementById('cc-prompt') as HTMLDialogElement | null;
   const externalBox = document.getElementById('cc-external') as HTMLInputElement | null;
 
   function read(): Consent | null {
@@ -104,24 +90,25 @@ const privacyUrl = localizePath(locale, '/privacy');
     }
   }
 
-  function write(external: boolean) {
-    const value: Consent = { v: VERSION, external, at: new Date().toISOString() };
+  function write(stats: boolean) {
+    const value: Consent = { v: VERSION, stats, at: new Date().toISOString() };
     try {
       localStorage.setItem(KEY, JSON.stringify(value));
     } catch {
       /* privévenster: keuze geldt dan alleen voor dit bezoek */
     }
     current = value;
+    telBezoek();
     if (banner) banner.hidden = true;
     if (modal?.open) modal.close();
-    window.dispatchEvent(new CustomEvent('remoria-consent', { detail: { external } }));
+    window.dispatchEvent(new CustomEvent('remoria-consent', { detail: { stats } }));
   }
 
   let current = read();
 
   function openSettings() {
     if (!modal || !externalBox) return;
-    externalBox.checked = !!current?.external;
+    externalBox.checked = !!current?.stats;
     modal.showModal();
   }
 
@@ -142,37 +129,22 @@ const privacyUrl = localizePath(locale, '/privacy');
     });
   });
 
-  /** Vraagt toestemming voor externe diensten op het moment dat ze nodig zijn. */
-  function request(opts: { title: string; text: string; accept: string; cancel: string }): Promise<boolean> {
-    if (current?.external) return Promise.resolve(true);
-    if (!prompt) return Promise.resolve(false);
-    const title = prompt.querySelector('#cc-prompt-title');
-    const text = prompt.querySelector('#cc-prompt-text');
-    const yes = prompt.querySelector<HTMLButtonElement>('[data-prompt="yes"]');
-    const no = prompt.querySelector<HTMLButtonElement>('[data-prompt="no"]');
-    if (!title || !text || !yes || !no) return Promise.resolve(false);
-    title.textContent = opts.title;
-    text.textContent = opts.text;
-    yes.textContent = opts.accept;
-    no.textContent = opts.cancel;
-    return new Promise((resolve) => {
-      const done = (ok: boolean) => {
-        yes.onclick = no.onclick = null;
-        prompt.onclose = null;
-        if (prompt.open) prompt.close();
-        if (ok) write(true);
-        resolve(ok);
-      };
-      yes.onclick = () => done(true);
-      no.onclick = () => done(false);
-      prompt.onclose = () => done(false);
-      prompt.showModal();
-    });
+  // Sleutel van Cloudflare Web Analytics (openbaar, staat in de pagina). Leeg = er wordt niets geteld.
+  const TELLER = '';
+  let telt = false;
+  function telBezoek() {
+    if (!TELLER || telt || !current?.stats) return;
+    telt = true;
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.dataset.cfBeacon = JSON.stringify({ token: TELLER });
+    document.head.append(s);
   }
+  telBezoek();
 
   (window as unknown as { RemoriaConsent: unknown }).RemoriaConsent = {
-    get: () => (current ? { external: current.external } : null),
-    request,
+    get: () => (current ? { stats: current.stats } : null),
     open: openSettings,
   };
 
