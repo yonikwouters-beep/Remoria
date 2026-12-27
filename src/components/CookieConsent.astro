@@ -129,14 +129,15 @@ const privacyUrl = localizePath(locale, '/privacy');
     });
   });
 
-  // Sleutel van Cloudflare Web Analytics (openbaar, staat in de pagina). Leeg = er wordt niets geteld.
-  const TELLER = '';
+  // Sleutel van Cloudflare Web Analytics (openbaar, staat in de pagina).
+  const TELLER = '5e690ff998124ca293362524bd316374';
   let telt = false;
   function telBezoek() {
-    if (!TELLER || telt || !current?.stats) return;
+    // Nooit op een persoonlijke link om een afspraak te wijzigen (/afspraak/#sleutel).
+    if (telt || !current?.stats || location.hash.length > 40) return;
     telt = true;
     const s = document.createElement('script');
-    s.defer = true;
+    s.type = 'module';
     s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
     s.dataset.cfBeacon = JSON.stringify({ token: TELLER });
     document.head.append(s);
