@@ -5,7 +5,11 @@ import AiWallet from '../components/AiWallet.astro';
 import PricingCard from '../components/PricingCard.astro';
 import Footer from '../components/Footer.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
-import { getLocale, t, tp } from '../i18n/utils';
+import GoudTitel from '../components/mock/GoudTitel.astro';
+import SchermHerinneringen from '../components/mock/SchermHerinneringen.astro';
+import SchermChat from '../components/mock/SchermChat.astro';
+import SchermEerbetonen from '../components/mock/SchermEerbetonen.astro';
+import { getLocale, localizePath, t, tp } from '../i18n/utils';
 
 const locale = getLocale(Astro.currentLocale);
 
@@ -44,522 +48,203 @@ const plans = planData.map((p, i) => ({
 
 const trustItems = tp<string[]>(locale, 'prijzen.trust');
 const extensions = tp<ExtItem[]>(locale, 'prijzen.extensions.items');
-const featItems = tp<FeatItem[]>(locale, 'prijzen.features.items');
 const pricingFaqs = tp<FaqItem[]>(locale, 'prijzen.faqs.items');
 
-const trustIcons = [
-  `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#B8934A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>`,
-  `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#B8934A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>`,
-  `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#B8934A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>`,
-  `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#B8934A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
-];
-
-const featureIcons = [
-  `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>`,
-  `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`,
-  `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
-  `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>`,
-];
-
-const features = featItems.map((f, i) => ({ ...f, icon: featureIcons[i] }));
+const [samen, chat, boek, eerbetoon] = tp<FeatItem[]>(locale, 'prijzen.features.items');
 const referralUrl = 'https://app.remoria.eu/creators';
 ---
 
 <BaseLayout title={t(locale, 'prijzen.meta.title')} description={t(locale, 'prijzen.meta.description')}>
   <Navbar />
 
-  <main class="pricing-page">
+  <main class="prijzen">
 
-    <section class="section-hero">
-      <div class="container container--narrow">
-        <p class="eyebrow">{t(locale, 'prijzen.hero.eyebrow')}</p>
-        <h1 class="hero-title">{t(locale, 'prijzen.hero.title')}</h1>
-        <p class="hero-sub">{t(locale, 'prijzen.hero.sub')}</p>
-        <p class="hero-note">{t(locale, 'prijzen.hero.note')}</p>
+    <section class="kop">
+      <svg class="kop__poort" viewBox="0 0 900 900" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="pk-licht" x1="0" y1="60" x2="0" y2="900" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#EBCB8B" stop-opacity="0" /><stop offset=".55" stop-color="#EBCB8B" stop-opacity=".16" /><stop offset="1" stop-color="#F6D79B" stop-opacity=".3" /></linearGradient>
+        </defs>
+        <path d="M70 900V440a380 380 0 0 1 760 0v460" fill="url(#pk-licht)" />
+        <path d="M70 900V440a380 380 0 0 1 760 0v460" stroke="#EBCB8B" stroke-opacity=".75" stroke-width="2.5" />
+      </svg>
+      <div class="kop__tekst">
+        <p class="oogje oogje--licht">{t(locale, 'prijzen.hero.eyebrow')}</p>
+        <h1><GoudTitel tekst={t(locale, 'prijzen.hero.title')} goud={t(locale, 'prijzen.hero.gold')} /></h1>
+        <p class="kop__sub">{t(locale, 'prijzen.hero.sub')}</p>
       </div>
     </section>
 
-    <section class="section-cards">
-      <div class="container container--plans">
-        <div class="cards-grid">
-          {plans.map((plan) => (
-            <PricingCard
-              image={plan.image}
-              imageAlt={plan.imageAlt}
-              title={plan.title}
-              duration={plan.duration}
-              price={plan.price}
-              monthlyPrice={plan.monthlyPrice}
-              description={plan.description}
-              featured={plan.featured}
-              startUrl={plan.startUrl}
-              credits={plan.credits}
-            />
-          ))}
+    <section class="plannen" id="plannen">
+      <div class="plannen__in">
+        {plans.map((plan) => (
+          <PricingCard
+            image={plan.image}
+            imageAlt={plan.imageAlt}
+            title={plan.title}
+            duration={plan.duration}
+            price={plan.price}
+            monthlyPrice={plan.monthlyPrice}
+            description={plan.description}
+            featured={plan.featured}
+            startUrl={plan.startUrl}
+            credits={plan.credits}
+          />
+        ))}
+      </div>
+      <p class="plannen__noot">{t(locale, 'prijzen.hero.note')}</p>
+      <ul class="zeker" aria-label={t(locale, 'prijzen.trustLabel')}>
+        {trustItems.map((item) => (
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500" /></svg>{item}</li>
+        ))}
+      </ul>
+      <p class="plannen__verder">
+        <span>{t(locale, 'prijzen.hero.demoText')} <a href={`https://app.remoria.eu/demo?lang=${locale}`} target="_blank" rel="noopener noreferrer">{t(locale, 'prijzen.hero.demoLink')}</a></span>
+        <span>{t(locale, 'prijzen.hero.sectorText')} <a href={localizePath(locale, '/voor-uitvaartsector')}>{t(locale, 'prijzen.hero.sectorLink')}</a></span>
+      </p>
+    </section>
+
+    <section class="alles">
+      <div class="wrap">
+        <div class="alles__kop">
+          <h2 class="titel"><GoudTitel tekst={t(locale, 'prijzen.features.title')} goud={t(locale, 'prijzen.features.gold')} /></h2>
+          <p>{t(locale, 'prijzen.features.sub')}</p>
         </div>
-      </div>
-    </section>
-
-    <section class="section-trust" aria-label={t(locale, 'prijzen.trustLabel')}>
-      <div class="container container--plans">
-        <div class="trust-strip">
-          {trustItems.map((item, i) => (
-            <div class="trust-item">
-              <span class="trust-item__icon" aria-hidden="true" set:html={trustIcons[i]} />
-              {item}
-            </div>
-          ))}
+        <div class="alles__in">
+          <article class="vak vak--breed"><div class="vak__tekst"><h3>{samen.title}</h3><p>{samen.desc}</p></div><div class="vak__scherm"><SchermHerinneringen /></div></article>
+          <article class="vak vak--donker"><div class="vak__tekst"><h3>{chat.title}</h3><p>{chat.desc}</p></div><div class="vak__scherm vak__scherm--gsm"><SchermChat /></div></article>
+          <article class="vak vak--boek"><div class="vak__tekst"><h3>{boek.title}</h3><p>{boek.desc}</p></div><img src={`/mock/fotoboek-${locale}.webp`} width="1080" height="918" alt="" loading="lazy" decoding="async" /></article>
+          <article class="vak vak--breed"><div class="vak__tekst"><h3>{eerbetoon.title}</h3><p>{eerbetoon.desc}</p></div><div class="vak__scherm"><SchermEerbetonen /></div></article>
         </div>
       </div>
     </section>
 
     <AiWallet showPacks />
 
-    <section class="section-ext">
-      <div class="container container--plans">
-        <div class="ext-box">
-          <div class="ext-left">
-            <h2 class="ext-title">{t(locale, 'prijzen.extensions.title')}</h2>
-            <p class="ext-sub" set:html={t(locale, 'prijzen.extensions.subHtml')} />
-            <div class="ext-note">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
-              </svg>
-              {t(locale, 'prijzen.extensions.note')}
-            </div>
-          </div>
-          <div class="ext-right">
-            {extensions.map((e, i) => (
-              <div class:list={['ext-item', i === extensions.length - 1 && 'ext-item--highlight']}>
-                <p class="ext-item__period">{e.period}</p>
-                <p class="ext-item__price">{e.price}</p>
-                <p class="ext-item__total">{e.total}</p>
-                {e.gift && <p class="ext-item__gift">{e.gift}</p>}
-              </div>
-            ))}
-            <p class="ext-gift-note">{t(locale, 'prijzen.extensions.giftNote')}</p>
-          </div>
+    <section class="verleng">
+      <div class="wrap verleng__in">
+        <div>
+          <h2 class="titel titel--licht">{t(locale, 'prijzen.extensions.title')}</h2>
+          <p class="verleng__tekst" set:html={t(locale, 'prijzen.extensions.subHtml')} />
         </div>
-      </div>
-    </section>
-
-    <section class="section-feat">
-      <div class="container container--plans">
-        <h2 class="section-title">{t(locale, 'prijzen.features.title')}</h2>
-        <div class="feat-grid">
-          {features.map((f) => (
-            <div class="feat-card">
-              <span class="feat-card__icon" set:html={f.icon} />
-              <h3 class="feat-card__title">{f.title}</h3>
-              <p class="feat-card__desc">{f.desc}</p>
-            </div>
-          ))}
+        <div>
+          <ul class="verleng__lijst">
+            {extensions.map((e) => (
+              <li>
+                <b>{e.period}</b>
+                <span class="verleng__maand">{e.price}</span>
+                <span class="verleng__totaal">{e.total}</span>
+                {e.gift && <span class="verleng__gift">{e.gift}</span>}
+              </li>
+            ))}
+          </ul>
+          <p class="verleng__noot">{t(locale, 'prijzen.extensions.giftNote')}</p>
         </div>
       </div>
     </section>
 
     <FaqAccordion title={t(locale, 'prijzen.faqs.title')} items={pricingFaqs} id="prijzen-faq" />
 
-    <section class="section-ref">
-      <div class="container container--plans">
-        <div class="ref-box">
-          <div class="ref-left">
-            <div class="ref-badge">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
-              </svg>
-              {t(locale, 'prijzen.referral.badge')}
-            </div>
-            <h2 class="ref-title">{t(locale, 'prijzen.referral.title')}</h2>
-            <p class="ref-sub">{t(locale, 'prijzen.referral.sub')}</p>
-            <a href={referralUrl} class="ref-btn" target="_blank" rel="noopener noreferrer">
-              {t(locale, 'prijzen.referral.cta')}
-            </a>
-          </div>
-          <img
-            src="/referral-envelope.webp"
-            alt={t(locale, 'prijzen.referral.imageAlt')}
-            class="ref-img"
-            loading="lazy"
-            decoding="async"
-          />
+    <section class="dank">
+      <div class="wrap dank__in">
+        <div>
+          <p class="oogje">{t(locale, 'prijzen.referral.badge')}</p>
+          <h2>{t(locale, 'prijzen.referral.title')}</h2>
+          <p>{t(locale, 'prijzen.referral.sub')}</p>
         </div>
+        <a href={referralUrl} target="_blank" rel="noopener noreferrer">{t(locale, 'prijzen.referral.cta')}</a>
       </div>
     </section>
-
   </main>
 
   <Footer />
 </BaseLayout>
 
 <style>
-  .pricing-page {
-    font-family: 'Nunito Sans', sans-serif;
-    background: #F6F1E8;
-    color: #4A4438;
+  .prijzen { font-family: 'Nunito Sans', 'Inter', system-ui, sans-serif; background: #F6F1E8; color: #4A4438; }
+  .prijzen p, .prijzen h1, .prijzen h2, .prijzen h3 { margin: 0; }
+  .prijzen ul { list-style: none; margin: 0; padding: 0; }
+  .wrap { max-width: 1172px; margin: 0 auto; padding-inline: 40px; }
+  .oogje { font-size: 14px; font-weight: 800; letter-spacing: 0.02em; color: #8A6420; }
+  .oogje--licht { color: #EBCB8B; }
+  .titel { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: clamp(1.9rem, 3.5vw, 2.9rem); line-height: 1.15; color: #1C2A43; text-wrap: balance; }
+  .titel :global(em) { color: #96742F; }
+  .titel--licht { color: #FFFDF6; }
+
+  /* ── Kop met de poort achter de titel; de plannen staan op de drempel ── */
+  .kop { position: relative; overflow: hidden; overflow-x: clip; padding: clamp(60px, 7vw, 96px) 24px 250px; background: linear-gradient(180deg, #141D33 0%, #22304F 100%); text-align: center; }
+  .kop__poort { position: absolute; left: 50%; top: -60px; width: 1294px; transform: translateX(-50%); }
+  .kop__tekst { position: relative; max-width: 620px; margin: 0 auto; }
+  .kop h1 { margin: 14px 0 20px; font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: clamp(2.35rem, 4.6vw, 3.8rem); line-height: 1.12; color: #FFFDF6; text-wrap: balance; }
+  .kop h1 :global(em) { color: #EBCB8B; }
+  .kop__sub { max-width: 28em; margin: 0 auto !important; font-size: 18px; line-height: 1.65; color: #D9DDE6; text-wrap: balance; }
+
+  .plannen { position: relative; padding: 0 24px clamp(56px, 7vw, 84px); }
+  .plannen__in { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; max-width: 1092px; margin: -190px auto 0; }
+  .plannen__noot { margin-top: 30px !important; text-align: center; font-size: 16.5px; font-weight: 700; color: #1C2A43; }
+  .zeker { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; margin-top: 18px !important; font-size: 15px; }
+  .zeker li { display: inline-flex; align-items: center; gap: 8px; }
+  .zeker svg { width: 17px; height: 17px; color: #A67C2E; flex-shrink: 0; }
+  .plannen__verder { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 36px; margin-top: 30px !important; font-size: 15.5px; text-align: center; }
+  .plannen__verder a { color: #1C2A43; font-weight: 800; text-decoration: underline; text-decoration-color: #C6A268; text-underline-offset: 5px; }
+  .plannen__verder a:hover { text-decoration-color: currentColor; }
+
+  /* ── Dit zit in elk plan ── */
+  .alles { padding: clamp(68px, 8.5vw, 112px) 0; background: #FBF8F1; }
+  .alles__kop { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 48px; margin-bottom: 36px; }
+  .alles__kop p { max-width: 36em; font-size: 17px; line-height: 1.6; }
+  .alles__in { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 22px; }
+  .vak { grid-column: span 5; display: flex; flex-direction: column; height: 520px; border-radius: 22px; overflow: hidden; overflow: clip; background: #EFE3CC; }
+  .vak--breed { grid-column: span 7; }
+  .vak--donker { background: #1C2A43; color: #C9CFDC; }
+  .vak__tekst { padding: 32px 34px 26px; }
+  .vak h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: clamp(1.4rem, 2.1vw, 1.75rem); line-height: 1.22; color: #1C2A43; text-wrap: balance; }
+  .vak--donker h3 { color: #FFFDF6; }
+  .vak__tekst p { margin-top: 8px; max-width: 31em; font-size: 16px; line-height: 1.6; }
+  .vak__scherm { flex: 1; min-height: 0; padding: 0 34px; }
+  .vak__scherm :global(.venster) { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+  .vak--boek { background: #E8DCC4; }
+  .vak--boek img { display: block; flex: 1; min-height: 0; width: 100%; object-fit: cover; object-position: 40% 60%; }
+
+  /* ── Verlengen ── */
+  .verleng { padding: clamp(68px, 8vw, 104px) 0; background: linear-gradient(180deg, #18233A, #101829); color: #D3D8E2; }
+  .verleng__in { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); gap: clamp(36px, 6vw, 84px); align-items: center; }
+  .verleng__tekst { margin-top: 20px !important; font-size: 17px; line-height: 1.7; text-wrap: pretty; }
+  .verleng__tekst :global(strong) { color: #F3DDAE; }
+  .verleng__lijst li { display: grid; grid-template-columns: 1.1fr 1.2fr auto; gap: 4px 18px; align-items: baseline; padding: 20px 0; border-top: 1px solid rgba(235, 203, 139, 0.28); font-size: 16px; }
+  .verleng__lijst li:last-child { border-bottom: 1px solid rgba(235, 203, 139, 0.28); }
+  .verleng__lijst b { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 1.5rem; color: #FFFDF6; font-variant-numeric: lining-nums; }
+  .verleng__totaal { font-weight: 800; color: #EBCB8B; text-align: right; }
+  .verleng__gift { grid-column: 1 / -1; font-size: 15px; font-weight: 700; color: #F3DDAE; }
+  .verleng__noot { margin-top: 18px !important; font-size: 14.5px; line-height: 1.6; color: #A9B2C4; }
+
+  /* ── Doorvertellen ── */
+  .dank { padding: 0 0 clamp(64px, 8vw, 100px); }
+  .dank__in { display: flex; align-items: center; justify-content: space-between; gap: 28px 56px; }
+  .dank__in > div { padding-left: 28px; border-left: 2px solid #D9B36A; }
+  .dank h2 { margin: 6px 0 8px; font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: clamp(1.4rem, 2.3vw, 1.85rem); line-height: 1.25; color: #1C2A43; text-wrap: balance; }
+  .dank p:last-child { font-size: 16px; line-height: 1.6; }
+  .dank a { flex-shrink: 0; padding: 14px 26px; border: 1.5px solid #BBAE93; border-radius: 999px; color: #1C2A43; font-size: 15.5px; font-weight: 800; text-decoration: none; transition: border-color 0.2s ease; }
+  .dank a:hover { border-color: #1C2A43; }
+
+  @media (max-width: 1000px) {
+    .kop__poort { width: min(1100px, 158vw); top: -48px; }
+    .plannen__in { grid-template-columns: minmax(0, 1fr); max-width: 460px; gap: 30px; }
+    .vak, .vak--breed { grid-column: 1 / -1; }
   }
-
-  .container {
-    margin-inline: auto;
-    padding-inline: 24px;
+  @media (max-width: 900px) {
+    .wrap { padding-inline: 24px; }
+    .verleng__in { grid-template-columns: minmax(0, 1fr); }
+    .dank__in { flex-direction: column; align-items: flex-start; }
   }
-
-  .container--narrow {
-    max-width: 620px;
-  }
-
-  .container--plans {
-    max-width: 1080px;
-  }
-
-  .eyebrow {
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    color: #B8934A;
-    margin: 0 0 18px;
-  }
-
-  .section-hero {
-    text-align: center;
-    padding: 56px 0 0;
-  }
-
-  .hero-title {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-weight: 600;
-    font-size: clamp(2rem, 4.5vw, 46px);
-    line-height: 1.14;
-    color: #1C2A43;
-    margin: 0 0 18px;
-    text-wrap: pretty;
-  }
-
-  .hero-sub {
-    font-size: 16.5px;
-    line-height: 1.65;
-    color: #7A7263;
-    margin: 0 0 10px;
-  }
-
-  .hero-note {
-    font-size: 14.5px;
-    font-weight: 700;
-    color: #4A4438;
-    margin: 0;
-  }
-
-  .section-cards {
-    padding-top: 48px;
-  }
-
-  .cards-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    align-items: stretch;
-  }
-
-  .section-trust {
-    padding-top: 26px;
-  }
-
-  .trust-strip {
-    display: flex;
-    justify-content: center;
-    gap: 28px;
-    flex-wrap: wrap;
-  }
-
-  .trust-item {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13.5px;
-    font-weight: 700;
-    color: #5C5548;
-  }
-
-  .trust-item__icon {
-    display: inline-flex;
-    flex-shrink: 0;
-  }
-
-  .section-ext {
-    padding-top: 64px;
-  }
-
-  .ext-box {
-    background: #FDFBF7;
-    border: 1px solid #E7DFD2;
-    border-radius: 20px;
-    padding: 40px 44px;
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 40px;
-    align-items: center;
-  }
-
-  .ext-title {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-weight: 600;
-    font-size: 26px;
-    line-height: 1.25;
-    color: #1C2A43;
-    margin: 0 0 12px;
-  }
-
-  .ext-sub {
-    font-size: 14.5px;
-    line-height: 1.7;
-    color: #7A7263;
-    margin: 0 0 12px;
-  }
-
-  .ext-sub :global(strong) {
-    color: #4A4438;
-    font-weight: 700;
-  }
-
-  .ext-note {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    font-weight: 700;
-    color: #96742F;
-  }
-
-  .ext-right {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-  }
-
-  .ext-item {
-    border: 1px solid #EFE8DB;
-    border-radius: 12px;
-    padding: 18px 10px;
-    text-align: center;
-  }
-
-  .ext-item--highlight {
-    background: #F8F3E9;
-  }
-
-  .ext-item__period {
-    font-size: 12px;
-    font-weight: 700;
-    color: #4A4438;
-    margin: 0;
-  }
-
-  .ext-item__price {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 16px;
-    font-weight: 600;
-    color: #96742F;
-    margin: 6px 0 0;
-  }
-
-  .ext-item__total {
-    font-size: 12.5px;
-    color: #7A7263;
-    margin: 6px 0 0;
-  }
-
-  .ext-item__gift {
-    font-size: 12.5px;
-    font-weight: 700;
-    color: #1C2A43;
-    margin: 8px 0 0;
-  }
-
-  .ext-gift-note {
-    grid-column: 1 / -1;
-    font-size: 12.5px;
-    line-height: 1.6;
-    color: #7A7263;
-    margin: 0;
-  }
-
-  .section-feat {
-    padding-top: 80px;
-  }
-
-  .section-title {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-weight: 600;
-    font-size: clamp(1.75rem, 3vw, 34px);
-    line-height: 1.15;
-    color: #1C2A43;
-    margin: 0 0 36px;
-    text-align: center;
-  }
-
-  .feat-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
-  }
-
-  .feat-card {
-    background: #FDFBF7;
-    border: 1px solid #E7DFD2;
-    border-radius: 16px;
-    padding: 26px 24px;
-  }
-
-  .feat-card__icon {
-    display: inline-flex;
-    width: 42px;
-    height: 42px;
-    border-radius: 11px;
-    background: #F3E7CF;
-    color: #96742F;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 14px;
-  }
-
-  .feat-card__title {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 17px;
-    font-weight: 600;
-    color: #1C2A43;
-    margin: 0 0 7px;
-  }
-
-  .feat-card__desc {
-    font-size: 13.5px;
-    line-height: 1.6;
-    color: #7A7263;
-    margin: 0;
-  }
-
-  .section-ref {
-    padding: 80px 0 96px;
-  }
-
-  .ref-box {
-    background: #F5EEE0;
-    border: 10px solid #FFFDF8;
-    border-radius: 28px;
-    padding: 48px 52px;
-    display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
-    gap: 40px;
-    align-items: center;
-    box-shadow: 0 18px 40px -20px rgba(28, 42, 67, 0.18);
-  }
-
-  .ref-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: #FDFBF7;
-    border: 1px solid #EADFC9;
-    color: #96742F;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    padding: 7px 16px;
-    border-radius: 999px;
-    margin-bottom: 18px;
-  }
-
-  .ref-title {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-weight: 600;
-    font-size: clamp(1.6rem, 3vw, 32px);
-    line-height: 1.2;
-    color: #1C2A43;
-    margin: 0 0 14px;
-    text-wrap: pretty;
-  }
-
-  .ref-sub {
-    font-size: 15.5px;
-    line-height: 1.7;
-    color: #7A7263;
-    margin: 0 0 26px;
-    max-width: 480px;
-  }
-
-  .ref-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: #1C2A43;
-    color: #fff;
-    font-size: 15px;
-    font-weight: 700;
-    padding: 14px 28px;
-    border-radius: 999px;
-    text-decoration: none;
-    white-space: nowrap;
-    transition: background-color 0.2s ease;
-  }
-
-  .ref-btn:hover {
-    background: #2A3B5C;
-    color: #fff;
-  }
-
-  .ref-img {
-    width: 100%;
-    max-width: 300px;
-    justify-self: center;
-    display: block;
-  }
-
-  @media (max-width: 960px) {
-    .cards-grid {
-      grid-template-columns: 1fr;
-      max-width: 420px;
-      margin-inline: auto;
-    }
-
-    .ext-box {
-      grid-template-columns: 1fr;
-      padding: 32px 24px;
-      gap: 28px;
-    }
-
-    .ext-right {
-      grid-template-columns: repeat(3, 1fr);
-    }
-
-    .feat-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-
-    .ref-box {
-      grid-template-columns: 1fr;
-      padding: 36px 28px;
-      gap: 28px;
-    }
-
-    .ref-img {
-      order: 2;
-    }
-  }
-
-  @media (max-width: 540px) {
-    .feat-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .ext-right {
-      grid-template-columns: 1fr;
-    }
-
-    .ref-btn {
-      white-space: normal;
-      text-align: center;
-      justify-content: center;
-    }
+  @media (max-width: 520px) {
+    .kop__poort { width: 158vw; top: -24px; }
+    .kop__sub { font-size: 17px; }
+    .zeker { flex-direction: column; align-items: flex-start; width: max-content; max-width: 100%; margin-inline: auto !important; }
+    .plannen__verder { flex-direction: column; }
+    .vak { height: 500px; }
+    .vak__tekst { padding: 26px 24px 22px; }
+    .vak__scherm { padding: 0 20px; }
+    .verleng__lijst li { grid-template-columns: 1fr auto; }
+    .verleng__maand { grid-row: 2; }
   }
 </style>

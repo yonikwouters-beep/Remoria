@@ -1,0 +1,87 @@
+---
+/**
+ * Over ons: Gilbert rijdt op zijn scooter de poort uit. Eén foto die niemand in de familie kende.
+ * Lagen in public/over: lucht (de lege bergpas achter de poort), opa (uitgeknipt) en sneeuw.
+ * De tekening is 1540 x 1760; alles schaalt mee met de breedte.
+ *
+ * De rit (lib/scooterRit.ts): hij komt van het einde van de weg aangereden. Tot hij op 65% van zijn grootte
+ * is, past hij met armen en al in de opening; daarna schuiven zijn handen vóór de stenen. Zo wordt er
+ * nooit iets afgesneden. Zonder JavaScript, zonder WebGL of met "minder beweging" staat hij er gewoon.
+ */
+interface Props { alt: string }
+const { alt } = Astro.props;
+const CX = 770, CY = 572, RI = 452, RO = 566, VOET = 1760, N = 9;
+const p = (r: number, a: number) => `${(CX + r * Math.cos(a)).toFixed(1)} ${(CY + r * Math.sin(a)).toFixed(1)}`;
+const kier = 5; // open voeg tussen de stenen
+const boog = Array.from({ length: N }, (_, i) => {
+  const a0 = Math.PI + (i * Math.PI) / N, a1 = a0 + Math.PI / N;
+  const bi = kier / RI / 2, bo = kier / RO / 2;
+  return `M${p(RI, a0 + bi)}A${RI} ${RI} 0 0 1 ${p(RI, a1 - bi)}L${p(RO, a1 - bo)}A${RO} ${RO} 0 0 0 ${p(RO, a0 + bo)}Z`;
+});
+const hoogtes = [250, 292, 262, 300, 280];
+const benen: string[] = [];
+let y = CY + kier;
+for (const h of hoogtes) {
+  for (const x of [CX - RO, CX + RI]) benen.push(`M${x} ${y}h${RO - RI}v${h - kier}h-${RO - RI}Z`);
+  y += h;
+}
+const STER = 'M0 -14 C1.2 -4 4 -1.2 14 0 C4 1.2 1.2 4 0 14 C-1.2 4 -4 1.2 -14 0 C-4 -1.2 -1.2 -4 0 -14Z';
+const sterren = [[70, 150, 2.1], [188, 330, 1], [1450, 96, 1.7], [1392, 300, 1.1], [1496, 470, 0.9], [36, 560, 0.9], [300, 40, 1]];
+---
+
+<div class="alpen" role="img" aria-label={alt} data-alpen>
+  <script is:inline>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && window.WebGL2RenderingContext) document.currentScript.parentElement.classList.add('is-rit');
+  </script>
+  <div class="alpen__gloed"></div>
+  <img class="alpen__lucht" src="/over/lucht.webp" width="760" height="1335" alt="" decoding="async" />
+  <svg class="alpen__poort" viewBox={`0 0 1540 ${VOET}`} aria-hidden="true">
+    <defs>
+      <linearGradient id="ap-steen" x1="0" y1="0" x2="0" y2={VOET} gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#F3DDB2" /><stop offset=".4" stop-color="#DDB87C" /><stop offset="1" stop-color="#A98658" />
+      </linearGradient>
+      <linearGradient id="ap-schaduw" x1="0" y1="0" x2="0" y2={VOET} gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#0E1730" stop-opacity=".5" /><stop offset=".3" stop-color="#0E1730" stop-opacity="0" />
+      </linearGradient>
+    </defs>
+    <path d={`M${CX - RI} ${VOET}V${CY}A${RI} ${RI} 0 0 1 ${CX + RI} ${CY}V${VOET}Z`} fill="url(#ap-schaduw)" />
+    <g fill="url(#ap-steen)">{[...boog, ...benen].map((d, i) => <path d={d} opacity={[1, 0.93, 0.97, 0.9][i % 4]} />)}</g>
+    <path d={`M${CX - RI} ${VOET}V${CY}A${RI} ${RI} 0 0 1 ${CX + RI} ${CY}V${VOET}`} fill="none" stroke="#FFF1CF" stroke-width="5" />
+    <path d={`M${CX - RO - 13} ${VOET}V${CY}A${RO + 13} ${RO + 13} 0 0 1 ${CX + RO + 13} ${CY}V${VOET}`} fill="none" stroke="#E8CD95" stroke-opacity=".55" stroke-width="3" />
+    <g fill="#F0D193">{sterren.map(([x, sy, s], i) => <path class="alpen__ster" style={`--i:${i}`} d={STER} transform={`translate(${x} ${sy}) scale(${s})`} />)}</g>
+  </svg>
+  <img class="alpen__opa" src="/over/opa.webp" width="1200" height="1607" alt="" decoding="async" fetchpriority="high" />
+  <canvas class="alpen__doek" aria-hidden="true"></canvas>
+  <img class="alpen__sneeuw" src="/over/sneeuw.webp" width="1180" height="1349" alt="" decoding="async" />
+</div>
+
+<script>
+  import { startRit } from '../../lib/scooterRit';
+  document.querySelectorAll<HTMLElement>('[data-alpen].is-rit').forEach(startRit);
+</script>
+
+<style>
+  .alpen { position: relative; width: 100%; aspect-ratio: 1540 / 1760; }
+  .alpen img, .alpen svg, .alpen canvas { position: absolute; display: block; }
+  .alpen__gloed { position: absolute; inset: 4% -8% 0; background: radial-gradient(closest-side, rgba(240, 199, 126, 0.34), rgba(240, 199, 126, 0)); }
+  /* Iets breder dan de opening: de rand valt achter de stenen. */
+  .alpen__lucht { left: 19.4%; bottom: 0; width: 61.2%; height: 94%; object-fit: cover; object-position: 50% 0; border-radius: 999px 999px 0 0; }
+  .alpen__poort { inset: 0; width: 100%; height: 100%; }
+  /* Zelfde plaats als in scooterRit.ts: 7,3 mm van links, 10 mm van boven, op een doek van 154 x 176. */
+  .alpen__opa { left: 4.74%; top: 5.68%; width: 89.61%; height: auto; }
+  .alpen__sneeuw { left: 0; bottom: 0; width: 100%; height: auto; pointer-events: none; }
+  .alpen__doek { left: -8%; top: 0; width: 116%; height: 100%; pointer-events: none; }
+  .alpen__ster { opacity: 0.9; }
+
+  /* Wachten op de rit; komt het script er niet, dan verschijnt hij na vijf tellen vanzelf. */
+  .is-rit .alpen__opa, .is-rit .alpen__sneeuw { opacity: 0; animation: alpen-toon 0.8s ease-out 5s forwards; }
+  .is-gl .alpen__opa { visibility: hidden; }
+  .is-gl .alpen__sneeuw { animation: none; }
+  .is-gl.is-er .alpen__sneeuw { opacity: 1; transition: opacity 1.4s ease-out; }
+  @keyframes alpen-toon { to { opacity: 1; } }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .alpen__ster { animation: twinkel 5s ease-in-out calc(var(--i) * 0.7s) infinite; }
+  }
+  @keyframes twinkel { 50% { opacity: 0.35; } }
+</style>

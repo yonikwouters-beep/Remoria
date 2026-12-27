@@ -1,0 +1,32 @@
+---
+/** Voor en na, met een schuif. Werkt met muis, vinger en toetsenbord; zonder JavaScript staat hij in het midden. */
+interface Props { voor: string; na: string; labelVoor: string; labelNa: string; schuif: string; alt: string; width: number; height: number }
+const { voor, na, labelVoor, labelNa, schuif, alt, width, height } = Astro.props;
+---
+<div class="vn" style="--op:46%" data-vn>
+  <img class="vn__na" src={na} width={width} height={height} alt={alt} loading="lazy" decoding="async" />
+  <img class="vn__voor" src={voor} width={width} height={height} alt="" loading="lazy" decoding="async" />
+  <span class="vn__label vn__label--voor" aria-hidden="true">{labelVoor}</span>
+  <span class="vn__label vn__label--na" aria-hidden="true">{labelNa}</span>
+  <span class="vn__lijn" aria-hidden="true"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 7-5 5 5 5M15 7l5 5-5 5" /></svg></i></span>
+  <input type="range" min="0" max="100" value="46" aria-label={schuif} />
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-vn]').forEach((vn) => {
+    const schuif = vn.querySelector('input')!;
+    schuif.addEventListener('input', () => vn.style.setProperty('--op', `${schuif.value}%`));
+  });
+</script>
+<style>
+  .vn { position: relative; overflow: hidden; border-radius: 16px; box-shadow: 0 26px 54px -26px rgba(28, 42, 67, 0.55); background: #ddd; line-height: 0; }
+  .vn img { display: block; width: 100%; height: auto; }
+  .vn__voor { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--op)) 0 0); }
+  .vn__lijn { position: absolute; top: 0; bottom: 0; left: var(--op); width: 2px; margin-left: -1px; background: #FFFDF6; box-shadow: 0 0 10px rgba(10, 16, 32, 0.45); pointer-events: none; }
+  .vn__lijn i { position: absolute; top: 50%; left: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: linear-gradient(90deg, #D9B36A, #EBC987); color: #1C2A43; box-shadow: 0 4px 14px rgba(10, 16, 32, 0.35); }
+  .vn__lijn svg { width: 22px; height: 22px; }
+  .vn__label { position: absolute; bottom: 14px; padding: 6px 12px; border-radius: 99px; background: rgba(15, 22, 40, 0.72); color: #FFFDF6; font: 700 13px/1.2 'Nunito Sans', sans-serif; pointer-events: none; }
+  .vn__label--voor { left: 14px; }
+  .vn__label--na { right: 14px; }
+  .vn input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+  .vn:focus-within { outline: 3px solid #B8934A; outline-offset: 3px; }
+</style>

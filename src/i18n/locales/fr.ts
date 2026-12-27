@@ -266,9 +266,16 @@ export const fr = {
   },
 
   aiWallet: {
-    eyebrow: 'Portefeuille IA',
+    eyebrow: 'Crédits IA',
     title: 'Redonnez vie aux anciennes photos',
-    body: 'Chaque espace du souvenir a son propre portefeuille IA. Avec vos crédits, vous rendez les photos plus nettes, colorisez le noir et blanc, restaurez les tirages abîmés ou en faites une image 3D.',
+    body: 'Chaque espace du souvenir reçoit des crédits IA. Avec eux, vous rendez les photos plus nettes, colorisez le noir et blanc, restaurez les tirages abîmés ou en faites une image 3D.',
+    voorNa: {
+      voor: 'Noir et blanc',
+      na: 'Colorisé',
+      schuif: 'Glissez entre le noir et blanc et la version colorisée',
+      alt: 'Gilbert et Marie en voyage de noces à la mer en 1969, avec un parapluie retourné par le vent',
+      bijschrift: "Voyage de noces à la mer, 1969. Colorisé avec 1 crédit. L'original est toujours conservé.",
+    },
     tools: [
       { title: 'Rendre plus net', cost: '1 crédit par photo', text: 'Plus de détails à l’écran et dans le livre photo, même pour des photos anciennes ou petites.' },
       { title: 'Coloriser', cost: '1 crédit par photo', text: 'Les photos noir et blanc et sépia retrouvent leurs couleurs. Les photos en couleur sont ignorées et non facturées.' },
@@ -277,7 +284,7 @@ export const fr = {
     ],
     included: {
       title: 'Inclus dans votre plan',
-      sub: 'Chaque espace du souvenir démarre avec des crédits dans son portefeuille. Plus le plan est long, plus il y en a. Si vous prolongez Recueillir ensemble d’un an ou plus pendant les 4 premiers mois, vous en recevez 500 en cadeau, une seule fois.',
+      sub: 'Chaque espace du souvenir démarre avec des crédits IA. Plus le plan est long, plus il y en a. Si vous prolongez Recueillir ensemble d’un an ou plus pendant les 4 premiers mois, vous en recevez 500 en cadeau, une seule fois.',
       unit: 'crédits',
     },
     plans: [
@@ -285,7 +292,7 @@ export const fr = {
       { name: 'Commémorer ensemble', credits: 500, example: 'P. ex. rendre 500 photos plus nettes ou restaurer 250 anciens tirages.' },
       { name: 'Préserver ensemble', credits: 1000, example: 'P. ex. rendre 1000 photos plus nettes ou restaurer 500 anciens tirages.' },
     ],
-    packsTitle: 'Besoin de plus ? Rechargez votre portefeuille',
+    packsTitle: 'Besoin de plus ? Ajoutez des crédits',
     packsSub: 'Vous achetez des crédits supplémentaires par espace du souvenir, quand vous en avez besoin. Sans abonnement.',
     packs: [
       { credits: '100', price: '8 €', per: '0,08 € par crédit' },
@@ -305,19 +312,23 @@ export const fr = {
     },
     hero: {
       eyebrow: 'Tarifs',
-      title: 'Choisissez le plan qui vous convient',
-      sub: "Vous payez une seule fois, pour l'espace du souvenir lui-même. Inviter famille et amis et les laisser contribuer est toujours entièrement gratuit.",
-      note: 'Chaque plan contient toutes les fonctionnalités. Seuls la durée et le nombre de crédits IA diffèrent.',
+      title: 'Payez une fois, partagez avec tous',
+      gold: 'tous',
+      sub: "Vous payez pour l'espace du souvenir lui-même. Inviter famille et amis et les laisser contribuer est toujours gratuit.",
+      note: 'Chaque plan contient tout. Seuls la durée et le nombre de crédits IA diffèrent.',
+      demoText: "Envie de regarder d'abord ?",
+      demoLink: "Visitez l'espace du souvenir de Gilbert",
+      sectorText: 'Vous êtes entrepreneur de pompes funèbres ?',
+      sectorLink: 'Voici comment nous collaborons',
     },
     plans: [
       {
         imageAlt: 'Petite graine : plan Recueillir ensemble',
         title: 'Recueillir ensemble',
         duration: 'Actif pendant 4 mois',
-        price: '€85',
+        price: '85 €',
         monthlyPrice: 'paiement unique · sans abonnement',
-        description:
-          "Quatre mois : largement le temps d'inviter tout le monde et de rassembler toutes les photos et histoires qui seraient autrement perdues. Les photos que vous n'auriez jamais vues, pour un montant fixe.",
+        description: "Largement le temps d'inviter tout le monde et de tout rassembler. Pour les photos que vous n'auriez jamais vues autrement.",
         credits: '<strong>25</strong> crédits IA pour essayer',
         featured: false,
       },
@@ -325,10 +336,9 @@ export const fr = {
         imageAlt: 'Jeune arbre : plan Commémorer ensemble',
         title: 'Commémorer ensemble',
         duration: 'Actif pendant 1 an',
-        price: '€129',
-        monthlyPrice: 'paiement unique · ≈ €10,75 par mois',
-        description:
-          "Une année complète pour rassembler et revenir : pour l'anniversaire, la date du décès, les jours qui comptent vraiment. Toute une année pour commémorer ensemble, avec toute la famille.",
+        price: '129 €',
+        monthlyPrice: 'paiement unique · ≈ 10,75 € par mois',
+        description: "Une année complète pour rassembler et revenir : à l'anniversaire, à la date du décès, les jours qui comptent.",
         credits: '<strong>500</strong> crédits IA inclus',
         featured: true,
       },
@@ -336,10 +346,9 @@ export const fr = {
         imageAlt: 'Arbre mature : plan Préserver ensemble',
         title: 'Préserver ensemble',
         duration: 'Actif pendant 3 ans',
-        price: '€239',
-        monthlyPrice: 'paiement unique · ≈ €6,64 par mois',
-        description:
-          "Trois ans de sérénité : l'espace du souvenir reste et grandit avec vous, pour ceux qui sont là aujourd'hui, et pour ceux qui voudront en savoir plus plus tard.",
+        price: '239 €',
+        monthlyPrice: 'paiement unique · ≈ 6,64 € par mois',
+        description: "Trois ans de sérénité. L'espace du souvenir grandit avec vous, aussi pour ceux qui voudront en savoir plus un jour.",
         credits: '<strong>1000</strong> crédits IA inclus',
         featured: false,
       },
@@ -364,24 +373,14 @@ export const fr = {
       giftNote: 'Vous pouvez aussi prolonger plus longtemps. Les 500 crédits sont offerts une seule fois par espace du souvenir, si vous avez commencé avec Recueillir ensemble et prolongez d’un an ou plus pendant les 4 premiers mois.',
     },
     features: {
-      title: 'Tous les avantages de Remoria, dans chaque plan',
+      title: 'Ceci est compris dans chaque plan',
+      gold: 'chaque',
+      sub: 'Que vous choisissiez quatre mois ou trois ans : tout est là dès le premier jour.',
       items: [
-        {
-          title: 'Partager et rassembler',
-          desc: 'Invitez famille, amis et connaissances et rassemblez ensemble photos, vidéos et audio en un seul endroit sûr.',
-        },
-        {
-          title: 'Chat privé',
-          desc: 'Restez en contact, partagez des histoires et trouvez du réconfort ensemble dans le chat privé.',
-        },
-        {
-          title: 'Déposer des hommages',
-          desc: "Laissez un beau message, partagez un souvenir et rendez un hommage durable à votre proche.",
-        },
-        {
-          title: 'Créer un livre photo',
-          desc: 'Rassemblez ensuite tous les souvenirs collectés dans un magnifique livre photo (optionnel, à commander séparément).',
-        },
+        { title: 'Toutes les photos, vidéos et audio réunis', desc: "Chaque personne que vous invitez ajoute ce qu'elle a gardé pendant toutes ces années." },
+        { title: 'Un chat rien que pour vous', desc: "Où l'un raconte ce que l'autre ne savait pas encore." },
+        { title: 'Composer un livre photo', desc: 'La composition est comprise dans chaque plan. Le livre imprimé se commande séparément, et vous voyez le prix à l’avance.' },
+        { title: 'Des hommages qui restent', desc: 'Un mot personnel de la famille, des amis et des collègues, à lire dans un moment de calme.' },
       ],
     },
     faqs: {
@@ -431,10 +430,9 @@ export const fr = {
     },
     referral: {
       badge: 'Recevez 20 € en remerciement',
-      title: "Aide quelqu'un d'autre à chérir des souvenirs",
-      sub: "Les photos racontent des histoires qui méritent d'être partagées. Connaissez-vous quelqu'un pour qui un espace du souvenir pourrait être un réconfort ? Partagez votre lien personnel et aidez-les à garder vivant un souvenir précieux.",
-      cta: 'Devenir creator →',
-      imageAlt: 'Enveloppe avec une photo, des fleurs et un cœur doré',
+      title: "Connaissez-vous quelqu'un pour qui ce serait un réconfort ?",
+      sub: "Partagez votre lien personnel. Vous aidez ainsi une autre famille à rassembler ses souvenirs.",
+      cta: 'Devenir creator',
     },
   },
 
@@ -446,10 +444,10 @@ export const fr = {
     },
     hero: {
       eyebrow: 'Mémorial en ligne pour les proches',
-      titleLine1: 'Un lieu durable',
-      titleLine2: 'pour chaque moment',
-      titleLine3: 'précieux',
-      body: "Quand on perd quelqu'un, les souvenirs deviennent notre bien le plus précieux. Mais ils sont souvent dispersés : dans de vieux albums photo, sur différents smartphones ou au fond de notre mémoire. Sur le mémorial en ligne de Remoria, vous réunissez tout : en sécurité, en toute sérénité et uniquement avec les personnes que vous invitez.",
+      title: 'Un lieu durable pour chaque moment précieux',
+      gold: 'précieux',
+      body: 'Sur un mémorial en ligne, famille, amis et collègues réunissent leurs photos, leurs histoires et leurs souvenirs. En privé, uniquement avec les personnes que vous invitez.',
+      van: 'de {naam}',
       ctaPrimary: 'Créer un espace du souvenir',
       ctaSecondary: 'Voir un exemple',
     },
@@ -527,10 +525,10 @@ export const fr = {
       },
       pricing: {
         eyebrow: 'Combien ça coûte ?',
-        title: "Des photos que vous n'auriez jamais vues. Pour €85.",
+        title: "Des photos que vous n'auriez jamais vues. Pour 85 €.",
         p1: "Un seul montant, pas d'abonnement qui continue en silence. Vous recevez <strong>quatre mois complets</strong>, largement le temps d'inviter tout le monde et de rassembler toutes les photos et histoires, à votre rythme.",
         p2: "Ensuite, c'est vous qui décidez : prolonger si l'espace vit encore, ou conclure, par exemple avec un livre photo comme conclusion tangible. Prolonger d'un an coûte 60 €. Si vous le faites pendant les 4 premiers mois, vous recevez une seule fois 500 crédits IA en cadeau.",
-        price: '€85',
+        price: '85 €',
         priceMeta: 'paiement unique · 4 mois',
         checks: [
           "Un espace du souvenir complet avec tout ce qui précède",
@@ -553,24 +551,7 @@ export const fr = {
       sub: "Commencez dès aujourd'hui et invitez vos proches à conserver ensemble les souvenirs.",
       button: 'Créer un espace du souvenir',
     },
-    trust: [
-      {
-        title: 'Sûr et privé',
-        text: 'Votre espace est entièrement privé et sécurisé.',
-      },
-      {
-        title: 'Toujours accessible',
-        text: 'Accès partout et à tout moment, pour vous et vos proches.',
-      },
-      {
-        title: 'Fait avec soin',
-        text: 'Développé dans le respect de vos souvenirs.',
-      },
-      {
-        title: 'Des souvenirs tangibles',
-        text: 'Créez facilement un magnifique livre photo.',
-      },
-    ],
+
     faqs: {
       title: 'Les questions que nous entendons souvent',
       items: [
@@ -632,11 +613,11 @@ export const fr = {
     hero: {
       eyebrow: 'Pour les entreprises de pompes funèbres',
       title: 'Un suivi qui connecte les familles et distingue votre maison funéraire',
+      gold: 'connecte',
       body: 'Offrez à chaque famille un espace du souvenir numérique comme partie intégrante de votre service. Un réconfort précieux pour elles et un lien durable avec votre maison. Sans charge de travail supplémentaire.',
       ctaPrimary: 'Devenir partenaire',
       ctaSecondary: 'Planifier une démo',
       demoLink: 'Voir par vous-même un exemple d’espace du souvenir',
-      imageAlt: 'Espace du souvenir numérique : arc lumineux comme symbole de connexion',
       checks: ['Portail partenaire gratuit', 'Aucun engagement', 'Marge fixe par plan'],
     },
     how: {
@@ -830,65 +811,78 @@ export const fr = {
     },
     hero: {
       eyebrow: 'À propos de Remoria',
-      title: "L'histoire derrière Remoria",
-      quote: '"Parce que les souvenirs sont trop précieux pour les laisser s\'effacer."',
-      imageAlt: 'Une famille feuillette ensemble un vieil album photo',
+      title: '« Je ne savais pas que papy était aussi aventurier. »',
+      gold: 'aventurier',
+      sub: "C'est ce qu'on dit quand surgit une photo que personne dans la famille n'avait jamais vue. C'est pour ces photos que Remoria existe.",
+      year: '1967',
+      place: 'À travers les Alpes',
+      by: 'partagé par Walter',
+      imageAlt: "Une vieille photo prend vie : un jeune homme passe une arche sur son scooter, les bras grands ouverts, avec les Alpes enneigées derrière lui",
     },
-    mission: {
+    verhaal: {
       eyebrow: 'Pourquoi Remoria existe',
-      title: "Parce que les plus belles photos n'arrivent souvent jamais",
+      title: "Les plus belles photos n'arrivent souvent jamais",
+      gold: 'jamais',
       paragraphs: [
-        "Quand quelqu'un décède, les souvenirs sont partout. Dans de vieux albums photos au grenier, sur les téléphones des collègues, des compagnons de voyage et des amis d'enfance. Dans des histoires qui ne sont racontées que lorsque les bonnes personnes se retrouvent par hasard autour d'une table.",
-        "La plupart de tout cela n'atteint jamais la famille. Non par mauvaise volonté, mais parce que la barrière est trop haute : on n'envoie pas simplement un message avec des photos à quelqu'un en deuil.",
-        "Remoria supprime cette barrière. Un endroit serein et privé où toute personne ayant connu quelqu'un peut partager son bout de l'histoire. Pour que vous voyiez soudain cette photo d'il y a vingt ans : votre oncle sur une planche de surf, quelque part au loin, plus aventurier que vous ne l'aviez jamais connu.",
+        "Quand quelqu'un décède, les souvenirs sont partout. Dans des albums photos au grenier. Sur les téléphones des collègues, des compagnons de voyage et des amis d'enfance. Dans des histoires qui ne sont racontées que lorsque les bonnes personnes se retrouvent par hasard autour d'une table.",
+        "La plupart n'atteignent jamais la famille. Non par mauvaise volonté, mais parce que le pas est difficile à franchir : on n'envoie pas simplement un message avec des photos à quelqu'un en deuil.",
       ],
-      closing: "Les souvenirs sont là pour être partagés. Nous veillons à ce qu'ils arrivent.",
-      signature: 'Yonik, fondateur de Remoria',
+      prints: ['Dans un album au grenier', "Sur le téléphone d'un collègue", "Dans un tiroir, chez un ancien compagnon de voyage"],
+      back: 'Gilbert, Alpes 67',
     },
-    values: {
-      eyebrow: 'Valeurs fondamentales',
-      title: 'Pourquoi nous faisons ce que nous faisons',
-      sub: "Remoria n'est pas une froide base de données. C'est un endroit, construit sur quelques convictions.",
-      cards: [
-        {
-          title: 'Accessible à tous',
-          desc: "Les plus beaux souvenirs viennent de personnes inattendues : le vieil ami de voyage, le collègue, la voisine. Remoria rend la contribution si simple que personne ne ressent de barrière, de votre mère à l'ami qui connaissait votre proche il y a quarante ans.",
-        },
-        {
-          title: 'Sûr et discret',
-          desc: "Les souvenirs sont personnels et vulnérables. C'est pourquoi Remoria est entièrement fermé : seules les personnes que vous invitez ont accès. Pas de publicités, pas de commerce de données, pas de compromis.",
-        },
-        {
-          title: 'Le pont entre les générations',
-          desc: "Les histoires préservées aujourd'hui sont les trésors de demain. Remoria veille à ce que les souvenirs que vous recueillez maintenant restent accessibles aux enfants, petits-enfants et à tous ceux qui voudront en savoir plus plus tard.",
-        },
-        {
-          title: 'À garder entre les mains',
-          desc: "Conservé numériquement, mais raconté de façon tangible. Transformez la collection en ligne en un magnifique livre photo physique. Un souvenir toujours à portée de main.",
-        },
+    deel: {
+      title: "Jusqu'à ce que quelqu'un les partage",
+      gold: 'partage',
+      body: "Walter était du voyage en 1967. Pendant près de soixante ans, cette photo est restée chez lui dans un tiroir. Dans l'espace du souvenir, il la partage en quelques gestes, et le soir même une petite-fille redécouvre son grand-père.",
+      after: "Remoria rend ce pas facile. Un seul endroit, serein et privé, où toute personne ayant connu quelqu'un peut déposer sa part de l'histoire.",
+      note: "Gilbert, sa famille et Walter sont des personnages que nous avons imaginés. Nous ne montrons jamais les photos de vraies familles.",
+    },
+    foto: {
+      counter: '45 sur 45',
+      title: 'À travers les Alpes',
+      text: 'Trois semaines de route, avec une tente et un scooter.',
+      fromLabel: 'Cette photo date de',
+      by: 'Walter Aerts',
+      commentsLabel: 'Commentaires (3)',
+      comments: [
+        { name: 'Lotte Roelandts', time: '26 oct., 20:14', text: 'Je ne savais pas que papy était aussi aventurier.' },
+        { name: 'Marie Roelandts', time: '26 oct., 20:31', text: "Moi non plus. À moi, il a toujours dit que c'était un petit week-end au Luxembourg." },
+        { name: 'Walter Aerts', time: '26 oct., 21:05', text: 'Trois semaines, Marie. Je viendrai volontiers vous raconter tout ça.' },
       ],
     },
-    cta: {
-      title: 'Les souvenirs méritent un endroit durable',
-      sub: "Chaque jour, de précieux souvenirs sont perdus : des photos qui n'arrivent jamais, des histoires qui ne sont plus racontées. Remoria est là pour changer ça. Pour chaque famille, et pour chaque génération à venir.",
-      primary: 'Créer un espace du souvenir →',
-      secondary: 'Voir un exemple',
+    geloof: {
+      eyebrow: 'Ce en quoi nous croyons',
+      title: 'Pas une froide base de données, mais un lieu chaleureux',
+      gold: 'chaleureux',
+      items: [
+        { title: "Chacun détient une part de l'histoire", desc: "L'ancien compagnon de voyage, le collègue, la voisine. Les plus beaux souvenirs viennent de personnes auxquelles on ne pense pas tout de suite. C'est pourquoi partager est aussi simple qu'envoyer un message." },
+        { title: 'Ce que vous partagez reste entre vous', desc: "Seules les personnes que vous invitez peuvent entrer. Pas de publicités, pas de commerce de données, introuvable sur Google." },
+        { title: 'Les histoires sont aussi pour ceux qui viendront', desc: "Ce que vous rassemblez aujourd'hui, vous pourrez le transmettre plus tard. À vos enfants et petits-enfants, et à ceux qui ne sont pas encore là." },
+        { title: "Certaines choses, on veut les tenir en main", desc: "Rendez-le tangible. De toutes les photos et histoires réunies, vous pouvez faire un livre photo imprimé." },
+      ],
     },
-    audienceSectionLabel: 'Pour qui est Remoria',
+    audienceTitle: "À qui s'adresse Remoria ?",
     audience: [
       {
-        eyebrow: 'Pour les familles & les proches',
+        eyebrow: 'Pour les familles et les proches',
         title: 'Se souvenir ensemble, à votre rythme',
-        body: "Un seul endroit pour rassembler ce que votre proche a donné non seulement à vous, mais à tout le monde, et pour le partager, le regarder et le commémorer.",
+        body: "Un seul endroit pour tout ce que votre proche a laissé chez les personnes qui vous entourent.",
         cta: 'Découvrir Remoria pour les familles',
       },
       {
-        eyebrow: 'Pour les professionnels funéraires',
-        title: "Plus qu'un prestataire de services",
-        body: "Devenez un guide dans les moments les plus difficiles de la vie. Remoria renforce votre suivi avec une plateforme qui continue de soutenir les familles bien après les funérailles.",
+        eyebrow: 'Pour les entreprises de pompes funèbres',
+        title: 'Un suivi qui dure après les funérailles',
+        body: "Offrez à chaque famille un espace du souvenir, comme partie intégrante de vos services.",
         cta: 'Découvrir Remoria pour les professionnels',
       },
     ],
+    slot: {
+      title: "Les souvenirs sont faits pour être partagés. Nous veillons à ce qu'ils arrivent.",
+      gold: 'partagés',
+      signature: 'Yonik, fondateur de Remoria',
+      primary: 'Créer un espace du souvenir',
+      secondary: 'Voir un exemple',
+    },
   },
 
   contact: {
