@@ -5,7 +5,7 @@ title: "Creating a memorial yourself"
 description: "How to create a memorial on remoria.eu, which details you need and what the plans cost."
 category: aan-de-slag
 order: 3
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## How do I create a memorial?
@@ -44,7 +44,7 @@ Yes, at any time. Read [Extending a memorial](/help/go/gedenkplek-verlengen?lang
 
 ## Not satisfied?
 
-Ask for your money back within 14 days of creating the memorial. Ask in the chat or email support@remoria.eu. This guarantee applies to a new memorial, not to an extension.
+You can withdraw from your purchase up to 14 days after paying, without giving a reason. You then get everything back. You do this on the page [Withdraw from the contract here](https://app.remoria.eu/herroepen?lang=en&wat=memorial). Did your funeral director create the memorial? Then please arrange it with them.
 
 ## Can a funeral home create the memorial for me?
 

@@ -141,6 +141,10 @@ const locale = getLocale(Astro.currentLocale);
           href={localizePath(locale, '/algemene-voorwaarden')}
           class="footer__legal-link"
         >{t(locale, 'footer.terms')}</a>
+        <a
+          href={`https://app.remoria.eu/herroepen?lang=${locale}`}
+          class="footer__legal-link"
+        >{t(locale, 'footer.withdraw')}</a>
         <button
           type="button"
           class="footer__legal-link footer__legal-button"

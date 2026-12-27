@@ -5,7 +5,7 @@ title: "Prolonger l'espace du souvenir"
 description: "Ce qui se passe à la fin de la durée, combien coûte une prolongation, comment tout télécharger et comment rouvrir un espace fermé."
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## Que se passe-t-il à la fin de la durée ?
@@ -24,7 +24,7 @@ Plus vous prolongez longtemps en une fois, plus le prix par mois est avantageux 
 - 6 mois : 5,50 € par mois (33 €)
 - 1 an : 5 € par mois (60 €)
 
-Une durée plus longue est possible, au même prix par mois que pour un an. Le minimum est de trois mois. Une prolongation prend effet immédiatement et ne peut pas être remboursée.
+Une durée plus longue est possible, au même prix par mois que pour un an. Le minimum est de trois mois. Une prolongation prend effet immédiatement. Si vous changez d'avis dans les 14 jours, vous êtes intégralement remboursé. Cela se fait sur la page [Renoncer au contrat ici](https://app.remoria.eu/herroepen?lang=fr&wat=extension).
 
 ## 500 crédits en cadeau pour un an
 

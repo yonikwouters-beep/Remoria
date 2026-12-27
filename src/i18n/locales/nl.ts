@@ -65,6 +65,7 @@ export const nl = {
     pricing: 'Prijzen',
     becomePartner: 'Word partner',
     cookieSettings: 'Cookievoorkeuren',
+    withdraw: 'Hier de overeenkomst herroepen',
   },
 
   creators: {

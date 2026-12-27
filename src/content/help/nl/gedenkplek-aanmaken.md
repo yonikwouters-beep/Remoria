@@ -4,7 +4,7 @@ title: Zelf een gedenkplek aanmaken
 description: Zo maak je zelf een gedenkplek aan op remoria.eu, welke gegevens je nodig hebt en wat de plannen kosten.
 category: aan-de-slag
 order: 3
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## Hoe maak ik zelf een gedenkplek aan?
@@ -43,7 +43,7 @@ Ja, op elk moment. Lees [De gedenkplek verlengen](/help/go/gedenkplek-verlengen?
 
 ## Niet tevreden?
 
-Vraag binnen 14 dagen na het aanmaken je geld terug. Stel je vraag in de chat of mail naar support@remoria.eu. Deze garantie geldt voor een nieuwe gedenkplek, niet voor een verlenging.
+Tot 14 dagen na je aankoop kun je ervan afzien, zonder een reden te geven. Je krijgt dan alles terug. Dat regel je op [Hier de overeenkomst herroepen](https://app.remoria.eu/herroepen?lang=nl&wat=memorial). Maakte je uitvaartonderneming de gedenkplek aan? Spreek dan met hen af.
 
 ## Kan een uitvaartonderneming de gedenkplek voor mij aanmaken?
 

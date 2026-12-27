@@ -4,7 +4,7 @@ title: "Améliorer d'anciennes photos avec l'AI-wallet"
 description: "Rendez vos anciennes photos plus nettes, colorisez le noir et blanc, effacez les rayures et estimez l'année, avec les crédits de votre AI-wallet."
 category: ai-hulp
 order: 1
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## Qu'est-ce que l'AI-wallet ?
@@ -65,4 +65,4 @@ Plus de crédits ? Allez dans **Paramètres** et choisissez **Ajouter des crédi
 - 500 crédits : 20 €
 - 1000 crédits : 35 €
 
-Le prix affiché est le prix que vous payez. Les crédits ajoutés restent valables tant que l'espace du souvenir est en ligne.
+Le prix affiché est le prix que vous payez. Les crédits ajoutés restent valables tant que l'espace du souvenir est en ligne. Si vous changez d'avis dans les 14 jours, nous remboursons les crédits que vous n'avez pas encore utilisés, via la page [Renoncer au contrat ici](https://app.remoria.eu/herroepen?lang=fr&wat=credits).

@@ -34,7 +34,9 @@ export const privacyNl: LegalDoc = {
           items: [
             "Beheerders en kopers: wie een gedenkplek aanmaakt of aankoopt;",
             "Genodigden: familie en vrienden die worden uitgenodigd om bij te dragen of mee te lezen;",
+            "Gasten zonder account: wie via een link of QR-code foto’s instuurt voor een gedenkplek;",
             "Professionele partners: uitvaartondernemingen en hun medewerkers;",
+            "Uitvaartondernemingen die nog geen partner zijn en die we zelf aanschrijven;",
             "Websitebezoekers: wie remoria.eu bezoekt of het contactformulier of de nieuwsbrief gebruikt.",
           ],
         },
@@ -52,6 +54,9 @@ export const privacyNl: LegalDoc = {
             "Bestelgegevens fotoboek en foto-afdrukken: leveringsadres en bestelinhoud wanneer je een gedrukt fotoboek of foto-afdrukken bestelt;",
             "Partnergegevens: ondernemingsgegevens, contactpersonen en facturatiegegevens van partners;",
             "Communicatie: berichten via het contactformulier, e-mail of de nieuwsbriefinschrijving;",
+            "Ingestuurde foto’s: de foto’s, je naam, hoe je de overledene kende, je bericht en je e-mailadres als je die laatste twee invult. Om misbruik tegen te gaan, bewaren we ook een onleesbare code die we uit je internetadres en je toestel afleiden;",
+            "Herroepingen: je naam, je e-mailadres, wat je herroept, voor welke gedenkplek, en het tijdstip;",
+            "Gegevens van uitvaartondernemingen die we aanschrijven: naam, adres, e-mailadres, telefoonnummer en contactpersoon, zoals ze op hun website of in een openbare gids staan, en onze notities over het contact;",
             "Technische gegevens: beperkte log- en beveiligingsgegevens die nodig zijn om het platform veilig en stabiel te laten werken.",
           ],
         },
@@ -72,6 +77,9 @@ export const privacyNl: LegalDoc = {
             "Service-e-mails (uitnodigingen, herinneringen bij het aflopen van een plan, belangrijke wijzigingen): uitvoering van de overeenkomst of gerechtvaardigd belang;",
             "De nieuwsbrief: jouw toestemming, die je op elk moment kunt intrekken via de uitschrijflink in elke e-mail;",
             "Beveiliging en misbruikpreventie: gerechtvaardigd belang;",
+            "Ingestuurde foto’s van gasten tonen aan de beheerders, die kiezen wat op de gedenkplek komt: gerechtvaardigd belang van de familie en van ons;",
+            "Een herroeping behandelen en terugbetalen: wettelijke verplichting;",
+            "Uitvaartondernemingen zelf aanschrijven over Remoria: gerechtvaardigd belang. Je kunt daar altijd en zonder reden bezwaar tegen maken. Eén antwoord volstaat, dan schrijven we je niet meer;",
             "Het beantwoorden van vragen via het contactformulier: gerechtvaardigd belang of precontractuele stappen.",
           ],
         },
@@ -169,6 +177,9 @@ export const privacyNl: LegalDoc = {
             "Factuurgegevens: zeven jaar, zoals de boekhoudwetgeving vereist;",
             "Nieuwsbriefgegevens: tot je je uitschrijft;",
             "Contactberichten: zo lang als nodig om je vraag af te handelen;",
+            "Ingestuurde foto’s: wat een beheerder weigert, wissen we na 30 dagen. Wat op de gedenkplek komt, blijft daar zolang als de andere Inhoud;",
+            "Herroepingen: zeven jaar, samen met de factuurgegevens;",
+            "Uitvaartondernemingen die geen partner worden: hoogstens twee jaar na het laatste contact. Wil je geen berichten meer, dan bewaren we enkel je naam en e-mailadres, zodat we je niet opnieuw aanschrijven;",
             "Back-ups van de databank: verwijderde gegevens kunnen daarin nog korte tijd voorkomen, tot de back-up zelf gewist wordt.",
           ],
         },
@@ -253,7 +264,7 @@ export const termsNl: LegalDoc = {
     "De algemene voorwaarden van Remoria: gebruik van het platform, prijzen, herroeping, aansprakelijkheid en bijzondere voorwaarden voor partners, consumenten en nabestaanden.",
   title: "Algemene Voorwaarden",
   brand: "Remoria",
-  updated: "Laatst bijgewerkt op 27 december 2026",
+  updated: "Laatst bijgewerkt op 28 december 2026",
   sections: [
     {
       heading: "1. Wie wij zijn en waarop deze voorwaarden van toepassing zijn",
@@ -341,7 +352,7 @@ export const termsNl: LegalDoc = {
         },
         {
           type: "p",
-          text: "Deze garantie geldt per Gedenkplek en kan slechts éénmaal per Gedenkplek worden ingeroepen. Zij geldt niet voor Verlengingen (zie artikel 5.3) en staat los van de wettelijke rechten van Consumenten hieronder.",
+          text: "Deze garantie geldt per Gedenkplek en kan slechts éénmaal per Gedenkplek worden ingeroepen. Zij staat los van het wettelijke herroepingsrecht van Consumenten hieronder, dat ook voor Verlengingen en AI-credits geldt.",
         },
       ],
     },
@@ -350,16 +361,40 @@ export const termsNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Een Consument beschikt in beginsel over een wettelijk herroepingsrecht van 14 dagen bij overeenkomsten op afstand. Voor digitale inhoud en diensten die met uitdrukkelijke instemming van de Consument onmiddellijk worden geleverd, vervalt dit herroepingsrecht echter zodra met de uitvoering is begonnen. Bij het aanmaken van een Gedenkplek of het bestellen van een Verlenging stemt de Consument uitdrukkelijk in met de onmiddellijke uitvoering en erkent hij dat het wettelijke herroepingsrecht daardoor vervalt. De vrijwillige garantie in artikel 5.1 blijft voor het aanmaken van een Gedenkplek onverkort gelden en biedt de Consument dus een ruimere bescherming dan de wet vereist.",
+          text: "Een Consument die rechtstreeks bij Remoria een Gedenkplek, een Verlenging of AI-credits koopt, kan die overeenkomst herroepen binnen 14 dagen na de dag van de aankoop. Hij hoeft geen reden te geven.",
+        },
+        {
+          type: "p",
+          text: "Herroepen kan op drie manieren:",
+        },
+        {
+          type: "ul",
+          items: [
+            "via de pagina “Hier de overeenkomst herroepen” op app.remoria.eu/herroepen. Remoria stuurt dan meteen een ontvangstbevestiging per e-mail, met de datum en het uur;",
+            "met een e-mail naar hello@remoria.eu waaruit duidelijk blijkt dat de Consument de overeenkomst herroept;",
+            "met het modelformulier in artikel 5.5. Dat formulier is niet verplicht.",
+          ],
+        },
+        {
+          type: "p",
+          text: "De Consument is op tijd als hij zijn verklaring verstuurt voor de 14 dagen voorbij zijn. Remoria betaalt binnen 14 dagen na ontvangst van de verklaring terug, met hetzelfde betaalmiddel als bij de aankoop en zonder kosten, tenzij de Consument uitdrukkelijk met een andere manier instemt.",
+        },
+        {
+          type: "p",
+          text: "Een Gedenkplek, een Verlenging en AI-credits zijn meteen na de betaling beschikbaar. De Consument vraagt Remoria daarom vóór de betaling uitdrukkelijk om meteen te beginnen. Dat verzoek doet het herroepingsrecht niet vervallen. Remoria rekent bij een herroeping ook geen vergoeding aan voor de dagen waarop de Gedenkplek al gebruikt werd.",
         },
       ],
     },
     {
-      heading: "5.3 Verlengingen",
+      heading: "5.3 Gevolgen van een herroeping",
       blocks: [
         {
-          type: "p",
-          text: "Een Verlenging wordt na bevestiging onmiddellijk uitgevoerd doordat de looptijd van de bestaande Gedenkplek meteen wordt verlengd. Verlengingen zijn om die reden niet terugbetaalbaar, en de vrijwillige tevredenheidsgarantie van artikel 5.1 is er niet op van toepassing. De dwingende wettelijke rechten die een Consument geniet bij een gebrekkige of niet-conforme dienst blijven onverminderd gelden.",
+          type: "ul",
+          items: [
+            "Gedenkplek: Remoria betaalt het volledige bedrag terug. De Gedenkplek wordt gearchiveerd (zie artikel 9).",
+            "Verlenging: Remoria betaalt het volledige bedrag terug. De Gedenkplek krijgt opnieuw de einddatum van voor de Verlenging. AI-credits die bij de Verlenging cadeau werden gegeven en nog niet gebruikt zijn, vervallen.",
+            "AI-credits: Remoria betaalt de credits terug die nog niet gebruikt zijn. Een bewerking die met credits werd uitgevoerd, is op vraag van de Consument volledig geleverd. Voor die credits geldt het herroepingsrecht niet meer.",
+          ],
         },
       ],
     },
@@ -373,6 +408,34 @@ export const termsNl: LegalDoc = {
         {
           type: "p",
           text: "Komt een bestelling beschadigd, fout gedrukt of niet aan, dan meldt de Consument dit zo snel mogelijk aan Remoria, bij voorkeur binnen 14 dagen en met een foto. Remoria laat de bestelling dan kosteloos opnieuw drukken of betaalt ze terug. De wettelijke rechten van de Consument bij gebrekkige of niet-conforme producten blijven onverminderd gelden.",
+        },
+      ],
+    },
+    {
+      heading: "5.5 Modelformulier voor herroeping",
+      blocks: [
+        {
+          type: "p",
+          text: "Je hoeft dit formulier enkel in te vullen en te sturen als je de overeenkomst wilt herroepen.",
+        },
+        {
+          type: "p",
+          text: "Aan: Wouters Yonik (Remoria), Neptunusstraat 91 bus 1, 2600 Antwerpen, België, hello@remoria.eu",
+        },
+        {
+          type: "p",
+          text: "Ik deel je hierbij mee dat ik onze overeenkomst over de volgende aankoop herroep:",
+        },
+        {
+          type: "ul",
+          items: [
+            "wat je kocht (Gedenkplek, Verlenging of AI-credits) en voor welke Gedenkplek;",
+            "besteld op (datum);",
+            "je naam;",
+            "je adres;",
+            "je handtekening (enkel als je dit formulier op papier instuurt);",
+            "datum.",
+          ],
         },
       ],
     },
@@ -467,7 +530,7 @@ export const termsNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria levert het Platform met de nodige zorg. Behoudens opzet of zware fout is de aansprakelijkheid van Remoria beperkt tot het bedrag dat voor de betrokken Gedenkplek werd betaald in de twaalf maanden voorafgaand aan het schadegeval. Remoria is niet aansprakelijk voor indirecte schade, gevolgschade, verlies van gegevens door toedoen van de gebruiker, of voor Inhoud geplaatst door gebruikers.",
+          text: "Remoria levert het Platform met de nodige zorg. Behoudens opzet, zware fout of het niet nakomen van een van haar voornaamste verbintenissen is de aansprakelijkheid van Remoria beperkt tot het bedrag dat voor de betrokken Gedenkplek werd betaald in de twaalf maanden voorafgaand aan het schadegeval. Remoria is niet aansprakelijk voor indirecte schade, gevolgschade, verlies van gegevens door toedoen van de gebruiker, of voor Inhoud geplaatst door gebruikers.",
         },
         {
           type: "p",
@@ -550,7 +613,7 @@ export const termsNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Wenst een cliënt van de Partner binnen 14 kalenderdagen na het aanmaken van de Gedenkplek van de aankoop af te zien, dan verloopt dit via de Partner. De Partner meldt dit aan Remoria; Remoria archiveert daarop de betrokken Gedenkplek en brengt het bedrag voor die Gedenkplek niet in rekening, of betaalt het terug indien het reeds werd gefactureerd. De Partner regelt de verhouding met zijn eigen cliënt. Deze regeling geldt niet voor Verlengingen, die niet terugbetaalbaar zijn.",
+          text: "Wenst een cliënt van de Partner binnen 14 kalenderdagen na het aanmaken van de Gedenkplek van de aankoop af te zien, dan verloopt dit via de Partner. De Partner meldt dit aan Remoria; Remoria archiveert daarop de betrokken Gedenkplek en brengt het bedrag voor die Gedenkplek niet in rekening, of betaalt het terug indien het reeds werd gefactureerd. De Partner regelt de verhouding met zijn eigen cliënt. Deze regeling geldt niet voor Verlengingen. Betaalt een Consument zelf een Verlenging bij Remoria, dan geldt artikel 5.2.",
         },
       ],
     },
@@ -595,7 +658,7 @@ export const termsNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "De vrijwillige tevredenheidsgarantie van 14 dagen (artikel 5.1) geldt onverkort voor de Consument bij het aanmaken van een Gedenkplek. Voor het wettelijke herroepingsrecht en de onmiddellijke uitvoering van digitale diensten geldt artikel 5.2. Verlengingen worden onmiddellijk uitgevoerd en zijn niet terugbetaalbaar overeenkomstig artikel 5.3, onverminderd de dwingende wettelijke rechten van de Consument.",
+          text: "De vrijwillige tevredenheidsgarantie van 14 dagen (artikel 5.1) geldt onverkort voor de Consument bij het aanmaken van een Gedenkplek. Daarnaast heeft de Consument voor een Gedenkplek, een Verlenging en AI-credits het wettelijke herroepingsrecht van artikel 5.2, met de gevolgen van artikel 5.3.",
         },
       ],
     },
@@ -626,7 +689,7 @@ export const termsNl: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Een nabestaande of genodigde die de Gedenkplek niet zelf heeft aangeschaft, kan er wel voor kiezen een Verlenging te betalen om de Gedenkplek langer beschikbaar te houden. Een dergelijke Verlenging wordt na bevestiging onmiddellijk uitgevoerd en is niet terugbetaalbaar, onverminderd de dwingende wettelijke rechten van een Consument bij een gebrekkige of niet-conforme dienst. De vrijwillige tevredenheidsgarantie van artikel 5.1 is niet van toepassing op Verlengingen.",
+          text: "Een nabestaande of genodigde die de Gedenkplek niet zelf heeft aangeschaft, kan er wel voor kiezen een Verlenging te betalen om de Gedenkplek langer beschikbaar te houden. Een dergelijke Verlenging gaat in zodra ze betaald is. Wie betaalde, kan ze binnen 14 dagen herroepen volgens artikel 5.2 en krijgt dan het volledige bedrag terug. De vrijwillige tevredenheidsgarantie van artikel 5.1 is niet van toepassing op Verlengingen.",
         },
       ],
     },

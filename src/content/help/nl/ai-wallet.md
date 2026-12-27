@@ -4,7 +4,7 @@ title: Oude foto's verbeteren met de AI-wallet
 description: Zo maak je oude foto's scherper, kleur je zwart-witfoto's in, herstel je krassen en schat je het jaartal, met de credits van je AI-wallet.
 category: ai-hulp
 order: 1
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## Wat is de AI-wallet?
@@ -65,4 +65,4 @@ Zijn je credits op? Ga naar **Instellingen** en kies **Credits bijboeken**. Dat 
 - 500 credits: € 20
 - 1000 credits: € 35
 
-De prijs die je ziet, is wat je betaalt. Bijgeboekte credits blijven geldig zolang de gedenkplek online staat.
+De prijs die je ziet, is wat je betaalt. Bijgeboekte credits blijven geldig zolang de gedenkplek online staat. Bedenk je je binnen 14 dagen, dan betalen we de credits terug die je nog niet gebruikte, via [Hier de overeenkomst herroepen](https://app.remoria.eu/herroepen?lang=nl&wat=credits).

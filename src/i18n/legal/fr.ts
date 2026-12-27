@@ -31,7 +31,9 @@ export const privacyFr: LegalDoc = {
           items: [
             "Administrateurs et acheteurs : toute personne qui crée ou achète un espace du souvenir ;",
             "Invités : les proches et amis invités à contribuer ou à consulter l’espace du souvenir ;",
+            "Visiteurs sans compte : toute personne qui envoie des photos pour un espace du souvenir via un lien ou un code QR ;",
             "Partenaires professionnels : les entreprises de pompes funèbres et leurs collaborateurs ;",
+            "Entreprises de pompes funèbres qui ne sont pas encore partenaires et que nous contactons nous-mêmes ;",
             "Visiteurs du site : toute personne qui visite remoria.eu ou utilise le formulaire de contact ou la newsletter.",
           ],
         },
@@ -49,6 +51,9 @@ export const privacyFr: LegalDoc = {
             "Données de commande de livre photo et de tirages photo : l'adresse de livraison et le contenu de la commande lorsque vous commandez un livre photo imprimé ou des tirages photo ;",
             "Données de partenaires : les données d'entreprise, les personnes de contact et les données de facturation des partenaires ;",
             "Communication : les messages envoyés via le formulaire de contact, par e-mail ou lors de l'inscription à la newsletter ;",
+            "Photos envoyées : les photos, votre nom, votre lien avec la personne décédée, ainsi que votre message et votre adresse e-mail si vous les indiquez. Pour éviter les abus, nous conservons aussi un code illisible dérivé de votre adresse internet et de votre appareil ;",
+            "Rétractations : votre nom, votre adresse e-mail, l'achat concerné, l'espace du souvenir concerné et l'heure ;",
+            "Données des entreprises de pompes funèbres que nous contactons : nom, adresse, adresse e-mail, numéro de téléphone et personne de contact, tels qu'ils figurent sur leur site ou dans un annuaire public, ainsi que nos notes sur le contact ;",
             "Données techniques : des données limitées de journalisation et de sécurité nécessaires au fonctionnement sûr et stable de la plateforme.",
           ],
         },
@@ -69,6 +74,9 @@ export const privacyFr: LegalDoc = {
             "Les e-mails de service (invitations, rappels à l'approche de l'échéance d'un plan, modifications importantes) : exécution du contrat ou intérêt légitime ;",
             "La newsletter : votre consentement, que vous pouvez retirer à tout moment via le lien de désinscription figurant dans chaque e-mail ;",
             "La sécurité et la prévention des abus : intérêt légitime ;",
+            "Montrer les photos envoyées par des visiteurs aux administrateurs, qui choisissent ce qui figure dans l'espace du souvenir : intérêt légitime de la famille et de Remoria ;",
+            "Traiter une rétractation et rembourser : obligation légale ;",
+            "Contacter nous-mêmes des entreprises de pompes funèbres au sujet de Remoria : intérêt légitime. Vous pouvez vous y opposer à tout moment et sans raison. Une simple réponse suffit, et nous ne vous écrivons plus ;",
             "La réponse aux questions posées via le formulaire de contact : intérêt légitime ou démarches précontractuelles.",
           ],
         },
@@ -166,6 +174,9 @@ export const privacyFr: LegalDoc = {
             "Données de facturation : sept ans, comme l'exige la législation comptable ;",
             "Données de la newsletter : jusqu'à ce que vous vous désinscriviez ;",
             "Messages de contact : aussi longtemps que nécessaire pour traiter votre demande ;",
+            "Photos envoyées : ce qu'un administrateur refuse est effacé après 30 jours. Ce qui est ajouté à l'espace du souvenir y reste aussi longtemps que le reste du Contenu ;",
+            "Rétractations : sept ans, avec les données de facturation ;",
+            "Entreprises de pompes funèbres qui ne deviennent pas partenaires : au maximum deux ans après le dernier contact. Si vous ne souhaitez plus de messages, nous conservons uniquement votre nom et votre adresse e-mail, afin de ne plus vous écrire ;",
             "Sauvegardes de la base de données : des données supprimées peuvent encore y figurer un court moment, jusqu'à l'effacement de la sauvegarde elle-même.",
           ],
         },
@@ -251,7 +262,7 @@ export const termsFr: LegalDoc = {
     "Les conditions générales d'utilisation de Remoria, avec des parties particulières pour les partenaires professionnels, les consommateurs, ainsi que les proches et invités.",
   title: "Conditions générales",
   brand: "Remoria",
-  updated: "Dernière mise à jour le 27 décembre 2026",
+  updated: "Dernière mise à jour le 28 décembre 2026",
   sections: [
     {
       heading: "1. Qui nous sommes et champ d'application des présentes conditions",
@@ -339,7 +350,7 @@ export const termsFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Cette garantie s'applique par Espace du souvenir et ne peut être invoquée qu'une seule fois par Espace du souvenir. Elle ne s'applique pas aux Prolongations (voir article 5.3) et est indépendante des droits légaux des Consommateurs exposés ci-dessous.",
+          text: "Cette garantie s'applique par Espace du souvenir et ne peut être invoquée qu'une seule fois par Espace du souvenir. Elle est indépendante du droit légal de rétractation des Consommateurs exposé ci-dessous, qui s'applique aussi aux Prolongations et aux crédits IA.",
         },
       ],
     },
@@ -348,16 +359,40 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Un Consommateur dispose en principe d'un droit légal de rétractation de 14 jours pour les contrats à distance. Toutefois, pour les contenus et services numériques fournis immédiatement avec l'accord exprès du Consommateur, ce droit de rétractation s'éteint dès le début de l'exécution. Lors de la création d'un Espace du souvenir ou de la commande d'une Prolongation, le Consommateur consent expressément à l'exécution immédiate et reconnaît que le droit légal de rétractation s'éteint de ce fait. La garantie volontaire prévue à l'article 5.1 continue de s'appliquer pleinement à la création d'un Espace du souvenir et offre donc au Consommateur une protection plus large que ce que la loi exige.",
+          text: "Un Consommateur qui achète directement auprès de Remoria un Espace du souvenir, une Prolongation ou des crédits IA peut se rétracter de ce contrat dans les 14 jours suivant le jour de l'achat, sans donner de raison.",
+        },
+        {
+          type: "p",
+          text: "Il peut le faire de trois manières :",
+        },
+        {
+          type: "ul",
+          items: [
+            "via la page « Renoncer au contrat ici » sur app.remoria.eu/herroepen. Remoria envoie alors immédiatement un accusé de réception par e-mail, avec la date et l'heure ;",
+            "par un e-mail à hello@remoria.eu indiquant clairement que le Consommateur se rétracte du contrat ;",
+            "à l'aide du formulaire type de l'article 5.5. Ce formulaire n'est pas obligatoire.",
+          ],
+        },
+        {
+          type: "p",
+          text: "Le Consommateur respecte le délai s'il envoie sa déclaration avant la fin des 14 jours. Remoria rembourse dans les 14 jours suivant la réception de la déclaration, par le même moyen de paiement que lors de l'achat et sans frais, sauf si le Consommateur accepte expressément un autre moyen.",
+        },
+        {
+          type: "p",
+          text: "Un Espace du souvenir, une Prolongation et des crédits IA sont disponibles dès le paiement. Avant de payer, le Consommateur demande donc expressément à Remoria de commencer immédiatement. Cette demande ne met pas fin au droit de rétractation. En cas de rétractation, Remoria ne facture pas non plus d'indemnité pour les jours pendant lesquels l'Espace du souvenir a déjà été utilisé.",
         },
       ],
     },
     {
-      heading: "5.3 Prolongations",
+      heading: "5.3 Conséquences d'une rétractation",
       blocks: [
         {
-          type: "p",
-          text: "Une Prolongation est exécutée immédiatement après confirmation, la durée de l’espace du souvenir existant étant aussitôt prolongée. Pour cette raison, les Prolongations ne sont pas remboursables, et la garantie de satisfaction volontaire de l'article 5.1 ne s'y applique pas. Les droits légaux impératifs dont bénéficie un Consommateur en cas de service défectueux ou non conforme restent pleinement applicables.",
+          type: "ul",
+          items: [
+            "Espace du souvenir : Remoria rembourse la totalité du montant. L'Espace du souvenir est archivé (voir article 9).",
+            "Prolongation : Remoria rembourse la totalité du montant. L'Espace du souvenir retrouve la date de fin d'avant la Prolongation. Les crédits IA offerts avec la Prolongation et non encore utilisés sont annulés.",
+            "Crédits IA : Remoria rembourse les crédits qui n'ont pas encore été utilisés. Une retouche effectuée avec des crédits a été entièrement fournie à la demande du Consommateur. Le droit de rétractation ne s'applique plus à ces crédits.",
+          ],
         },
       ],
     },
@@ -371,6 +406,34 @@ export const termsFr: LegalDoc = {
         {
           type: "p",
           text: "Si une commande arrive endommagée ou mal imprimée, ou si elle n'arrive pas, le Consommateur le signale à Remoria dès que possible, de préférence dans les 14 jours et avec une photo. Remoria fait alors réimprimer la commande sans frais ou la rembourse. Les droits légaux du Consommateur en cas de produits défectueux ou non conformes restent pleinement applicables.",
+        },
+      ],
+    },
+    {
+      heading: "5.5 Formulaire type de rétractation",
+      blocks: [
+        {
+          type: "p",
+          text: "Vous ne devez remplir et renvoyer ce formulaire que si vous souhaitez vous rétracter du contrat.",
+        },
+        {
+          type: "p",
+          text: "À : Wouters Yonik (Remoria), Neptunusstraat 91 bus 1, 2600 Anvers, Belgique, hello@remoria.eu",
+        },
+        {
+          type: "p",
+          text: "Je vous notifie par la présente ma rétractation du contrat portant sur l'achat suivant :",
+        },
+        {
+          type: "ul",
+          items: [
+            "ce que vous avez acheté (Espace du souvenir, Prolongation ou crédits IA) et pour quel Espace du souvenir ;",
+            "commandé le (date) ;",
+            "votre nom ;",
+            "votre adresse ;",
+            "votre signature (uniquement si vous envoyez ce formulaire sur papier) ;",
+            "date.",
+          ],
         },
       ],
     },
@@ -465,7 +528,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria fournit la Plateforme avec le soin nécessaire. Sauf dol ou faute grave, la responsabilité de Remoria est limitée au montant payé pour l’espace du souvenir concerné au cours des douze mois précédant le fait dommageable. Remoria n'est pas responsable des dommages indirects, des dommages consécutifs, de la perte de données due à l'utilisateur, ou du Contenu publié par les utilisateurs.",
+          text: "Remoria fournit la Plateforme avec le soin nécessaire. Sauf dol, faute grave ou inexécution de l'une de ses obligations essentielles, la responsabilité de Remoria est limitée au montant payé pour l’espace du souvenir concerné au cours des douze mois précédant le fait dommageable. Remoria n'est pas responsable des dommages indirects, des dommages consécutifs, de la perte de données due à l'utilisateur, ou du Contenu publié par les utilisateurs.",
         },
         {
           type: "p",
@@ -548,7 +611,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Si un client du Partenaire souhaite renoncer à l'achat dans un délai de 14 jours calendaires après la création de l’espace du souvenir, cela s'effectue via le Partenaire. Le Partenaire le signale à Remoria ; Remoria archive alors l’espace du souvenir concerné et ne facture pas le montant de cet espace du souvenir, ou le rembourse s'il a déjà été facturé. Le Partenaire règle la relation avec son propre client. Cette règle ne s'applique pas aux Prolongations, qui ne sont pas remboursables.",
+          text: "Si un client du Partenaire souhaite renoncer à l'achat dans un délai de 14 jours calendaires après la création de l’espace du souvenir, cela s'effectue via le Partenaire. Le Partenaire le signale à Remoria ; Remoria archive alors l’espace du souvenir concerné et ne facture pas le montant de cet espace du souvenir, ou le rembourse s'il a déjà été facturé. Le Partenaire règle la relation avec son propre client. Cette règle ne s'applique pas aux Prolongations. Si un Consommateur paie lui-même une Prolongation auprès de Remoria, l'article 5.2 s'applique.",
         },
       ],
     },
@@ -593,7 +656,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "La garantie de satisfaction volontaire de 14 jours (article 5.1) s'applique pleinement au Consommateur lors de la création d'un Espace du souvenir. L'article 5.2 s'applique au droit légal de rétractation et à l'exécution immédiate des services numériques. Les Prolongations sont exécutées immédiatement et ne sont pas remboursables conformément à l'article 5.3, sans préjudice des droits légaux impératifs du Consommateur.",
+          text: "La garantie de satisfaction volontaire de 14 jours (article 5.1) s'applique pleinement au Consommateur lors de la création d'un Espace du souvenir. Pour un Espace du souvenir, une Prolongation et des crédits IA, le Consommateur dispose en outre du droit légal de rétractation de l'article 5.2, avec les conséquences prévues à l'article 5.3.",
         },
       ],
     },
@@ -624,7 +687,7 @@ export const termsFr: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Un proche ou un invité qui n'a pas acheté lui-même l’espace du souvenir peut néanmoins choisir de payer une Prolongation afin de maintenir l’espace du souvenir disponible plus longtemps. Une telle Prolongation est exécutée immédiatement après confirmation et n'est pas remboursable, sans préjudice des droits légaux impératifs d'un Consommateur en cas de service défectueux ou non conforme. La garantie de satisfaction volontaire de l'article 5.1 ne s'applique pas aux Prolongations.",
+          text: "Un proche ou un invité qui n'a pas acheté lui-même l’espace du souvenir peut néanmoins choisir de payer une Prolongation afin de maintenir l’espace du souvenir disponible plus longtemps. Une telle Prolongation prend effet dès le paiement. La personne qui a payé peut s'en rétracter dans les 14 jours conformément à l'article 5.2 et est alors remboursée de la totalité du montant. La garantie de satisfaction volontaire de l'article 5.1 ne s'applique pas aux Prolongations.",
         },
       ],
     },

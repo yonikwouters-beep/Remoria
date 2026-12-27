@@ -66,6 +66,7 @@ export const fr = {
     pricing: 'Tarifs',
     becomePartner: 'Devenir partenaire',
     cookieSettings: 'Préférences cookies',
+    withdraw: 'Renoncer au contrat ici',
   },
 
   creators: {

@@ -4,7 +4,7 @@ title: De gedenkplek verlengen
 description: Wat er gebeurt als de looptijd afloopt, wat verlengen kost, hoe je alles downloadt en hoe je een gesloten gedenkplek weer opent.
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## Wat gebeurt er als de looptijd afloopt?
@@ -23,7 +23,7 @@ Hoe langer je in één keer verlengt, hoe voordeliger de prijs per maand:
 - 6 maanden: € 5,50 per maand (€ 33)
 - 1 jaar: € 5 per maand (€ 60)
 
-Langer verlengen kan ook, aan dezelfde prijs per maand als een jaar. Drie maanden is het minimum. Een verlenging gaat meteen in en kan niet terugbetaald worden.
+Langer verlengen kan ook, aan dezelfde prijs per maand als een jaar. Drie maanden is het minimum. Een verlenging gaat meteen in. Bedenk je je binnen 14 dagen, dan krijg je alles terug. Dat regel je op [Hier de overeenkomst herroepen](https://app.remoria.eu/herroepen?lang=nl&wat=extension).
 
 ## 500 credits cadeau bij een jaar
 

@@ -4,7 +4,7 @@ title: "Improving old photos with the AI-wallet"
 description: "Make old photos sharper, colorize black-and-white photos, remove scratches and estimate the year with the credits in your AI-wallet."
 category: ai-hulp
 order: 1
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## What is the AI-wallet?
@@ -65,4 +65,4 @@ Out of credits? Go to **Settings** and choose **Add credits**. You can do this w
 - 500 credits: €20
 - 1000 credits: €35
 
-The price you see is the price you pay. Added credits stay valid as long as the memorial is online.
+The price you see is the price you pay. Added credits stay valid as long as the memorial is online. If you change your mind within 14 days, we refund the credits you have not used yet, via the page [Withdraw from the contract here](https://app.remoria.eu/herroepen?lang=en&wat=credits).

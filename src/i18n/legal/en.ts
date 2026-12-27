@@ -31,7 +31,9 @@ export const privacyEn: LegalDoc = {
           items: [
             "Administrators and buyers: anyone who creates or purchases a memorial;",
             "Invitees: family and friends who are invited to contribute or read along;",
+            "Guests without an account: anyone who sends in photos for a memorial via a link or QR code;",
             "Professional partners: funeral directors and their staff;",
+            "Funeral directors who are not partners yet and whom we contact ourselves;",
             "Website visitors: anyone who visits remoria.eu or uses the contact form or the newsletter.",
           ],
         },
@@ -49,6 +51,9 @@ export const privacyEn: LegalDoc = {
             "Photo book and photo print order data: delivery address and order contents when you order a printed photo book or photo prints;",
             "Partner data: business details, contact persons and billing information of partners;",
             "Communication: messages sent via the contact form, email or the newsletter subscription;",
+            "Photos sent in: the photos, your name, how you knew the deceased, and your message and email address if you enter them. To prevent abuse, we also keep an unreadable code derived from your internet address and your device;",
+            "Withdrawals: your name, your email address, what you are withdrawing from, for which memorial, and the time;",
+            "Data of funeral directors we contact: name, address, email address, telephone number and contact person, as published on their website or in a public directory, and our notes about the contact;",
             "Technical data: limited log and security data needed to keep the platform working safely and reliably.",
           ],
         },
@@ -69,6 +74,9 @@ export const privacyEn: LegalDoc = {
             "Service emails (invitations, reminders when a plan is about to expire, important changes): performance of the contract or legitimate interest;",
             "The newsletter: your consent, which you can withdraw at any time via the unsubscribe link in every email;",
             "Security and abuse prevention: legitimate interest;",
+            "Showing photos sent in by guests to the administrators, who choose what is added to the memorial: legitimate interest of the family and of Remoria;",
+            "Handling a withdrawal and refunding: legal obligation;",
+            "Contacting funeral directors about Remoria ourselves: legitimate interest. You can object at any time and without giving a reason. A single reply is enough, and we will not write to you again;",
             "Answering questions via the contact form: legitimate interest or pre-contractual steps.",
           ],
         },
@@ -166,6 +174,9 @@ export const privacyEn: LegalDoc = {
             "Invoicing data: seven years, as required by accounting law;",
             "Newsletter data: until you unsubscribe;",
             "Contact messages: for as long as needed to handle your question;",
+            "Photos sent in: what an administrator declines is erased after 30 days. What is added to the memorial stays there for as long as the other Content;",
+            "Withdrawals: seven years, together with the invoicing data;",
+            "Funeral directors who do not become partners: at most two years after the last contact. If you do not want any more messages, we only keep your name and email address, so that we do not write to you again;",
             "Database backups: deleted data can remain in them for a short while, until the backup itself is erased.",
           ],
         },
@@ -251,7 +262,7 @@ export const termsEn: LegalDoc = {
     "The terms and conditions for using Remoria, including special parts for professional partners, consumers, and next of kin and invitees.",
   title: "Terms and Conditions",
   brand: "Remoria",
-  updated: "Last updated on 27 December 2026",
+  updated: "Last updated on 28 December 2026",
   sections: [
     {
       heading: "1. Who we are and what these Terms apply to",
@@ -339,7 +350,7 @@ export const termsEn: LegalDoc = {
         },
         {
           type: "p",
-          text: "This guarantee applies per Memorial and can be invoked only once per Memorial. It does not apply to Renewals (see article 5.3) and is separate from the statutory rights of Consumers set out below.",
+          text: "This guarantee applies per Memorial and can be invoked only once per Memorial. It is separate from the Consumer's statutory right of withdrawal set out below, which also applies to Renewals and AI credits.",
         },
       ],
     },
@@ -348,16 +359,40 @@ export const termsEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "In principle, a Consumer has a statutory right of withdrawal of 14 days for distance contracts. For digital content and services that are delivered immediately with the Consumer's express consent, however, this right of withdrawal lapses as soon as performance has begun. When creating a Memorial or ordering a Renewal, the Consumer expressly consents to immediate performance and acknowledges that the statutory right of withdrawal therefore lapses. The voluntary guarantee in article 5.1 continues to apply in full to the creation of a Memorial and thus offers the Consumer broader protection than the law requires.",
+          text: "A Consumer who buys a Memorial, a Renewal or AI credits directly from Remoria can withdraw from that contract within 14 days after the day of purchase, without giving a reason.",
+        },
+        {
+          type: "p",
+          text: "There are three ways to do so:",
+        },
+        {
+          type: "ul",
+          items: [
+            "via the page “Withdraw from the contract here” at app.remoria.eu/herroepen. Remoria then immediately sends an acknowledgement of receipt by email, stating the date and time;",
+            "by email to hello@remoria.eu, clearly stating that the Consumer is withdrawing from the contract;",
+            "using the model form in article 5.5. That form is not mandatory.",
+          ],
+        },
+        {
+          type: "p",
+          text: "The Consumer is on time if the statement is sent before the 14 days have passed. Remoria refunds within 14 days of receiving the statement, using the same means of payment as for the purchase and at no cost, unless the Consumer expressly agrees to another method.",
+        },
+        {
+          type: "p",
+          text: "A Memorial, a Renewal and AI credits are available right after payment. Before paying, the Consumer therefore expressly asks Remoria to start immediately. That request does not end the right of withdrawal. In the event of withdrawal, Remoria also does not charge for the days on which the Memorial was already used.",
         },
       ],
     },
     {
-      heading: "5.3 Renewals",
+      heading: "5.3 Consequences of withdrawal",
       blocks: [
         {
-          type: "p",
-          text: "A Renewal is performed immediately upon confirmation, as the term of the existing Memorial is extended right away. For this reason, Renewals are non-refundable, and the voluntary satisfaction guarantee of article 5.1 does not apply to them. The mandatory statutory rights that a Consumer enjoys in the event of a defective or non-conforming service continue to apply in full.",
+          type: "ul",
+          items: [
+            "Memorial: Remoria refunds the full amount. The Memorial is archived (see article 9).",
+            "Renewal: Remoria refunds the full amount. The Memorial goes back to the end date it had before the Renewal. AI credits that were given as a gift with the Renewal and have not been used yet lapse.",
+            "AI credits: Remoria refunds the credits that have not been used yet. An edit carried out with credits has been fully delivered at the Consumer's request. The right of withdrawal no longer applies to those credits.",
+          ],
         },
       ],
     },
@@ -371,6 +406,34 @@ export const termsEn: LegalDoc = {
         {
           type: "p",
           text: "If an order arrives damaged or misprinted, or does not arrive, the Consumer reports this to Remoria as soon as possible, preferably within 14 days and with a photo. Remoria will then have the order reprinted free of charge or refund it. The Consumer's statutory rights in the event of defective or non-conforming products remain fully applicable.",
+        },
+      ],
+    },
+    {
+      heading: "5.5 Model withdrawal form",
+      blocks: [
+        {
+          type: "p",
+          text: "You only need to complete and return this form if you wish to withdraw from the contract.",
+        },
+        {
+          type: "p",
+          text: "To: Wouters Yonik (Remoria), Neptunusstraat 91 bus 1, 2600 Antwerp, Belgium, hello@remoria.eu",
+        },
+        {
+          type: "p",
+          text: "I hereby give notice that I withdraw from our contract for the following purchase:",
+        },
+        {
+          type: "ul",
+          items: [
+            "what you bought (Memorial, Renewal or AI credits) and for which Memorial;",
+            "ordered on (date);",
+            "your name;",
+            "your address;",
+            "your signature (only if you send this form on paper);",
+            "date.",
+          ],
         },
       ],
     },
@@ -465,7 +528,7 @@ export const termsEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Remoria provides the Platform with due care. Except in the event of intent or gross negligence, Remoria's liability is limited to the amount paid for the Memorial concerned in the twelve months preceding the damaging event. Remoria is not liable for indirect damage, consequential damage, loss of data caused by the user, or for Content posted by users.",
+          text: "Remoria provides the Platform with due care. Except in the event of intent, gross negligence or failure to perform one of its essential obligations, Remoria's liability is limited to the amount paid for the Memorial concerned in the twelve months preceding the damaging event. Remoria is not liable for indirect damage, consequential damage, loss of data caused by the user, or for Content posted by users.",
         },
         {
           type: "p",
@@ -548,7 +611,7 @@ export const termsEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "If a client of the Partner wishes to withdraw from the purchase within 14 calendar days of creating the Memorial, this is handled via the Partner. The Partner reports this to Remoria; Remoria then archives the Memorial concerned and does not charge the amount for that Memorial, or refunds it if it has already been invoiced. The Partner arranges the relationship with its own client. This arrangement does not apply to Renewals, which are non-refundable.",
+          text: "If a client of the Partner wishes to withdraw from the purchase within 14 calendar days of creating the Memorial, this is handled via the Partner. The Partner reports this to Remoria; Remoria then archives the Memorial concerned and does not charge the amount for that Memorial, or refunds it if it has already been invoiced. The Partner arranges the relationship with its own client. This arrangement does not apply to Renewals. If a Consumer pays for a Renewal at Remoria themselves, article 5.2 applies.",
         },
       ],
     },
@@ -593,7 +656,7 @@ export const termsEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "The voluntary 14-day satisfaction guarantee (article 5.1) applies in full to the Consumer when creating a Memorial. Article 5.2 applies to the statutory right of withdrawal and the immediate performance of digital services. Renewals are performed immediately and are non-refundable in accordance with article 5.3, without prejudice to the mandatory statutory rights of the Consumer.",
+          text: "The voluntary 14-day satisfaction guarantee (article 5.1) applies in full to the Consumer when creating a Memorial. In addition, for a Memorial, a Renewal and AI credits the Consumer has the statutory right of withdrawal of article 5.2, with the consequences set out in article 5.3.",
         },
       ],
     },
@@ -624,7 +687,7 @@ export const termsEn: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "A relative or invitee who did not purchase the Memorial themselves may nonetheless choose to pay for a Renewal in order to keep the Memorial available for longer. Such a Renewal is performed immediately upon confirmation and is non-refundable, without prejudice to the mandatory statutory rights of a Consumer in the event of a defective or non-conforming service. The voluntary satisfaction guarantee of article 5.1 does not apply to Renewals.",
+          text: "A relative or invitee who did not purchase the Memorial themselves may nonetheless choose to pay for a Renewal in order to keep the Memorial available for longer. Such a Renewal takes effect as soon as it is paid. The person who paid can withdraw from it within 14 days in accordance with article 5.2 and then receives a full refund. The voluntary satisfaction guarantee of article 5.1 does not apply to Renewals.",
         },
       ],
     },

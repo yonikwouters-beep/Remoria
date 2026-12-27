@@ -5,7 +5,7 @@ title: "Extending a memorial"
 description: "What happens when the period ends, what extending costs, how to download everything and how to reopen a closed memorial."
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## What happens when the period ends?
@@ -24,7 +24,7 @@ The longer you extend in one go, the lower the price per month:
 - 6 months: €5.50 per month (€33)
 - 1 year: €5 per month (€60)
 
-You can also extend for longer, at the same price per month as a year. The minimum is three months. An extension starts right away and cannot be refunded.
+You can also extend for longer, at the same price per month as a year. The minimum is three months. An extension starts right away. If you change your mind within 14 days, you get everything back. You do this on the page [Withdraw from the contract here](https://app.remoria.eu/herroepen?lang=en&wat=extension).
 
 ## 500 credits as a gift with a year
 

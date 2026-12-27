@@ -5,7 +5,7 @@ title: "Créer vous-même un espace du souvenir"
 description: "Comment créer un espace du souvenir sur remoria.eu, quelles informations il vous faut et combien coûtent les formules."
 category: aan-de-slag
 order: 3
-updated: 2026-12-23
+updated: 2026-12-28
 ---
 
 ## Comment créer un espace du souvenir ?
@@ -44,7 +44,7 @@ Oui, à tout moment. Lisez [Prolonger l'espace du souvenir](/help/go/gedenkplek-
 
 ## Pas satisfait ?
 
-Demandez votre remboursement dans les 14 jours qui suivent la création. Posez votre question dans le chat ou écrivez à support@remoria.eu. Cette garantie vaut pour un nouvel espace du souvenir, pas pour une prolongation.
+Vous pouvez renoncer à votre achat jusqu'à 14 jours après le paiement, sans donner de raison. Vous êtes alors intégralement remboursé. Cela se fait sur la page [Renoncer au contrat ici](https://app.remoria.eu/herroepen?lang=fr&wat=memorial). Votre entreprise de pompes funèbres a créé l'espace du souvenir ? Voyez alors avec elle.
 
 ## Une entreprise de pompes funèbres peut-elle créer l'espace pour moi ?
 

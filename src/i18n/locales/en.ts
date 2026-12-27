@@ -65,6 +65,7 @@ export const en = {
     pricing: 'Pricing',
     becomePartner: 'Become a partner',
     cookieSettings: 'Cookie preferences',
+    withdraw: 'Withdraw from the contract here',
   },
 
   creators: {
