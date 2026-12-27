@@ -252,7 +252,7 @@ export const termsFr: LegalDoc = {
     "Les conditions générales d'utilisation de Remoria, avec des parties particulières pour les partenaires professionnels, les consommateurs, ainsi que les proches et invités.",
   title: "Conditions générales",
   brand: "Remoria",
-  updated: "Dernière mise à jour le 24 décembre 2026",
+  updated: "Dernière mise à jour le 27 décembre 2026",
   sections: [
     {
       heading: "1. Qui nous sommes et champ d'application des présentes conditions",
@@ -528,6 +528,19 @@ export const termsFr: LegalDoc = {
         {
           type: "p",
           text: "Les Plans plus longs sont facturés au prix d'achat habituel, même pendant la période de démarrage. Celle-ci prend fin à la date de fin, ou plus tôt si le maximum est atteint. Les prix d'achat habituels s'appliquent ensuite aux nouveaux Espaces du souvenir. Aucun prix d'achat n'est facturé après coup pour les Espaces du souvenir créés sans frais pendant la période de démarrage. La période de démarrage n'oblige pas le Partenaire à acheter des Espaces du souvenir par la suite.",
+        },
+      ],
+    },
+    {
+      heading: "A.2ter Crédit sur les Prolongations",
+      blocks: [
+        {
+          type: "p",
+          text: "Lorsqu'un Consommateur achète directement auprès de Remoria une Prolongation pour un Espace du souvenir créé par le Partenaire, celui-ci reçoit un crédit de 15 % du montant payé, hors TVA. Il en va de même lorsque le Consommateur rouvre l'Espace du souvenir ou passe à un Plan plus long. Les livres photo et les crédits IA ne donnent pas droit à ce crédit.",
+        },
+        {
+          type: "p",
+          text: "Le crédit est une remise sur les propres achats du Partenaire. Remoria le déduit de la facture récapitulative suivante, au maximum à concurrence du montant de cette facture. Le solde reste disponible pour des achats ultérieurs. Le crédit n'est pas versé en argent et le Partenaire n'a pas de facture à envoyer à ce titre. Si Remoria rembourse le Consommateur, le crédit lié à ce paiement est annulé ; s'il a déjà été déduit, il est retiré du crédit suivant. Le solde du crédit est visible dans le portail partenaire.",
         },
       ],
     },

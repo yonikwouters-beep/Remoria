@@ -1,7 +1,7 @@
 ---
 id: vragen-van-uitvaartondernemers
 title: Veelgestelde vragen van uitvaartondernemers
-description: Wat het kost om te starten, wie de familie factureert, hoe de maandfactuur en de commissie werken, en hoeveel tijd het vraagt.
+description: Wat het kost om te starten, wie de familie factureert, hoe de maandfactuur en het tegoed werken, en hoeveel tijd het vraagt.
 category: uitvaartondernemers
 order: 5
 updated: 2026-12-23
@@ -29,7 +29,7 @@ Eén keer per maand, in de eerste dagen van de volgende maand, voor alle gedenkp
 
 ## Krijg ik iets als de familie verlengt?
 
-Ja. Op elke verlenging van een gedenkplek die jij aanmaakte, krijg je een commissie. Ze wordt na elk kwartaal verrekend op je volgende factuur. Je tegoed staat bij **Statistieken**. Op fotoboeken en AI-credits is er geen commissie.
+Ja. Op elke verlenging van een gedenkplek die jij aanmaakte, krijg je een tegoed. We trekken het vanzelf af van je volgende factuur, en wat overblijft, blijft staan voor een volgende aankoop. Je hoeft er dus zelf geen factuur voor te sturen. Je tegoed staat bij **Statistieken**. Op fotoboeken en AI-credits krijg je geen tegoed.
 
 ## Een familie bedenkt zich
 

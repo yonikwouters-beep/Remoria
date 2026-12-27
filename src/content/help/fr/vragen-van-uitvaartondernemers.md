@@ -2,7 +2,7 @@
 id: vragen-van-uitvaartondernemers
 slug: questions-des-pompes-funebres
 title: "Questions fréquentes des pompes funèbres"
-description: "Ce que coûte le démarrage, qui facture la famille, comment fonctionnent la facture mensuelle et la commission, et le temps nécessaire."
+description: "Ce que coûte le démarrage, qui facture la famille, comment fonctionnent la facture mensuelle et le crédit, et le temps nécessaire."
 category: uitvaartondernemers
 order: 5
 updated: 2026-12-23
@@ -30,7 +30,7 @@ Une fois par mois, dans les premiers jours du mois suivant, pour tous les espace
 
 ## Est-ce que je reçois quelque chose si la famille prolonge ?
 
-Oui. Vous recevez une commission sur chaque prolongation d'un espace que vous avez créé. Elle est déduite après chaque trimestre de votre facture suivante. Votre crédit figure sous **Statistiques**. Les livres photo et les crédits IA ne donnent pas de commission.
+Oui. Vous recevez un crédit sur chaque prolongation d'un espace que vous avez créé. Nous le déduisons automatiquement de votre facture suivante, et le solde reste disponible pour un prochain achat. Vous n'avez donc pas de facture à nous envoyer. Votre crédit figure sous **Statistiques**. Les livres photo et les crédits IA ne donnent pas droit à ce crédit.
 
 ## Une famille change d'avis
 

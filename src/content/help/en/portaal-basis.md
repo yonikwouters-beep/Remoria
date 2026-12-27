@@ -33,7 +33,7 @@ If everything is done, nothing is listed. Below it you see your active and recen
 - **Memorials**: all memorials you manage.
 - **Messages**: your conversations with families.
 - **Team**: inviting colleagues and choosing their role.
-- **Statistics**: plans sold and your commission (for the owner and managers).
+- **Statistics**: plans sold and your credit (for the owner and managers).
 - **Rates**: what you pay and what the family pays.
 - **Materials**: a price sheet with your logo and a conversation card.
 - **Settings**: your logo, your prices and your preferences.

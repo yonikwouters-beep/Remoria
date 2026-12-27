@@ -32,7 +32,7 @@ Is alles afgehandeld, dan staat er niets. Eronder zie je je actieve en recente g
 - **Gedenkplekken**: alle gedenkplekken die je beheert.
 - **Berichten**: je gesprekken met families.
 - **Team**: collega's uitnodigen en hun rol kiezen.
-- **Statistieken**: verkochte plannen en je commissie (voor de eigenaar en managers).
+- **Statistieken**: verkochte plannen en je tegoed (voor de eigenaar en managers).
 - **Tarieven**: wat je betaalt en wat de familie betaalt.
 - **Materiaal**: een prijsblad met je logo en een gesprekskaart.
 - **Instellingen**: je logo, je prijzen en je voorkeuren.

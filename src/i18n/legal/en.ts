@@ -252,7 +252,7 @@ export const termsEn: LegalDoc = {
     "The terms and conditions for using Remoria, including special parts for professional partners, consumers, and next of kin and invitees.",
   title: "Terms and Conditions",
   brand: "Remoria",
-  updated: "Last updated on 24 December 2026",
+  updated: "Last updated on 27 December 2026",
   sections: [
     {
       heading: "1. Who we are and what these Terms apply to",
@@ -528,6 +528,19 @@ export const termsEn: LegalDoc = {
         {
           type: "p",
           text: "Longer Plans are invoiced at the regular purchase price, also during the start period. The start period ends on the end date, or earlier if the maximum has been reached. After that, the regular purchase prices apply to new Memorials. No purchase price is charged afterwards for Memorials created at no cost during the start period. The start period does not oblige the Partner to purchase Memorials afterwards.",
+        },
+      ],
+    },
+    {
+      heading: "A.2ter Credit on Renewals",
+      blocks: [
+        {
+          type: "p",
+          text: "When a Consumer purchases a Renewal directly from Remoria for a Memorial created by the Partner, the Partner receives a credit of 15% of the amount paid, excluding VAT. The same applies when the Consumer reopens the Memorial or moves to a longer Plan. Photo books and AI credits do not earn this credit.",
+        },
+        {
+          type: "p",
+          text: "The credit is a discount on the Partner's own purchases. Remoria deducts it from the next consolidated invoice, up to the amount of that invoice. Any remainder stays available for later purchases. The credit is not paid out in money, and the Partner does not need to send an invoice for it. If Remoria refunds the Consumer, the credit on that payment is cancelled; if it has already been deducted, it is taken off the next credit. The credit balance is shown in the partner portal.",
         },
       ],
     },

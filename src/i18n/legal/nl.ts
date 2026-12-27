@@ -254,7 +254,7 @@ export const termsNl: LegalDoc = {
     "De algemene voorwaarden van Remoria: gebruik van het platform, prijzen, herroeping, aansprakelijkheid en bijzondere voorwaarden voor partners, consumenten en nabestaanden.",
   title: "Algemene Voorwaarden",
   brand: "Remoria",
-  updated: "Laatst bijgewerkt op 24 december 2026",
+  updated: "Laatst bijgewerkt op 27 december 2026",
   sections: [
     {
       heading: "1. Wie wij zijn en waarop deze voorwaarden van toepassing zijn",
@@ -530,6 +530,19 @@ export const termsNl: LegalDoc = {
         {
           type: "p",
           text: "Langere Plannen worden ook tijdens de startperiode aan de gewone inkoopprijs gefactureerd. De startperiode eindigt op de einddatum, of vroeger als het maximum bereikt is. Daarna gelden de gewone inkoopprijzen voor nieuwe Gedenkplekken. Voor Gedenkplekken die tijdens de startperiode kosteloos werden aangemaakt, wordt achteraf geen inkoopprijs aangerekend. De startperiode verplicht de Partner niet om nadien Gedenkplekken aan te kopen.",
+        },
+      ],
+    },
+    {
+      heading: "A.2ter Tegoed op Verlengingen",
+      blocks: [
+        {
+          type: "p",
+          text: "Koopt een Consument rechtstreeks bij Remoria een Verlenging voor een Gedenkplek die de Partner heeft aangemaakt, dan krijgt de Partner een tegoed van 15% van het betaalde bedrag, exclusief btw. Dat geldt ook wanneer de Consument de Gedenkplek heropent of overstapt naar een langer Plan. Op fotoboeken en AI-credits is er geen tegoed.",
+        },
+        {
+          type: "p",
+          text: "Het tegoed is een korting op de eigen aankopen van de Partner. Remoria trekt het af van de eerstvolgende verzamelfactuur, tot hoogstens het bedrag van die factuur. Wat overblijft, blijft staan voor latere aankopen. Het tegoed wordt niet uitbetaald, en de Partner hoeft er geen factuur voor te sturen. Betaalt Remoria de Consument terug, dan vervalt het tegoed op die betaling; is het al afgetrokken, dan gaat het van het volgende tegoed af. De stand van het tegoed is zichtbaar in het partnerportaal.",
         },
       ],
     },

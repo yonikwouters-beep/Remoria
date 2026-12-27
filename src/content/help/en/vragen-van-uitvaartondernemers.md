@@ -2,7 +2,7 @@
 id: vragen-van-uitvaartondernemers
 slug: questions-from-funeral-homes
 title: "Frequently asked questions from funeral homes"
-description: "What it costs to start, who invoices the family, how the monthly invoice and the commission work, and how much time it takes."
+description: "What it costs to start, who invoices the family, how the monthly invoice and the credit work, and how much time it takes."
 category: uitvaartondernemers
 order: 5
 updated: 2026-12-23
@@ -30,7 +30,7 @@ Once a month, in the first days of the following month, for all memorials of tha
 
 ## Do I receive anything when the family extends?
 
-Yes. You receive a commission on every extension of a memorial you created. After each quarter it is deducted from your next invoice. Your credit is shown under **Statistics**. Photo books and AI credits carry no commission.
+Yes. You receive credit on every extension of a memorial you created. We deduct it from your next invoice automatically, and anything left over stays available for a later purchase. So you do not need to send us an invoice. Your credit is shown under **Statistics**. Photo books and AI credits do not earn credit.
 
 ## A family changes its mind
 

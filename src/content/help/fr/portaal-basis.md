@@ -33,7 +33,7 @@ Si tout est réglé, rien ne s'affiche. En dessous, vous voyez vos espaces actif
 - **Espaces du souvenir** : tous les espaces que vous gérez.
 - **Messages** : vos conversations avec les familles.
 - **Équipe** : inviter des collègues et choisir leur rôle.
-- **Statistiques** : formules vendues et commission (pour le propriétaire et les managers).
+- **Statistiques** : formules vendues et crédit (pour le propriétaire et les managers).
 - **Tarifs** : ce que vous payez et ce que la famille paie.
 - **Matériel** : une fiche de prix avec votre logo et une carte d'entretien.
 - **Paramètres** : votre logo, vos prix et vos préférences.
