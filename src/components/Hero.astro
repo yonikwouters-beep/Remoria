@@ -13,7 +13,12 @@ import { tekenPoort } from './hero/poort';
 const locale = getLocale(Astro.currentLocale);
 const herinneringen = tp<{ title: string; year: string; text: string; by: string }[]>(locale, 'hero.gate.memories');
 const EERSTE = 1; // Onze trouwdag
-const poort = tekenPoort(buildGate('wide', 3800), (i) => `/hero/steen-${i}.webp`, EERSTE);
+const tafereel = buildGate('wide', 3800);
+// Onze trouwdag en Veertig jaar staan aan de andere kant van de top: zo past elke foto in haar schuine vak.
+[tafereel.stones[1], tafereel.stones[2]] = [tafereel.stones[2], tafereel.stones[1]];
+/** Uitsneden die enkel bij de poort horen; steen-*.webp staat ook in de gidsen. */
+const EIGEN: Record<number, string> = { 1: 'trouwdag-1969', 2: 'veertig-jaar-1986', 3: 'zomer-aan-zee-1975', 4: 'leren-fietsen-1980' };
+const poort = tekenPoort(tafereel, (i) => `/hero/${EIGEN[i] ?? `steen-${i}`}.webp`, EERSTE);
 ---
 
 <section class="hero" data-hero>

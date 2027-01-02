@@ -5,28 +5,26 @@ title: "Créer vous-même un espace du souvenir"
 description: "Comment créer un espace du souvenir sur remoria.eu, quelles informations il vous faut et combien coûtent les formules."
 category: aan-de-slag
 order: 3
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 ## Comment créer un espace du souvenir ?
 
-Vous le créez sur [remoria.eu](https://www.remoria.eu/fr/), en cinq étapes :
+Allez sur [remoria.eu](https://www.remoria.eu) et choisissez **Créer un espace du souvenir**. Il y a cinq étapes :
 
-1. Vous indiquez les données du défunt.
-2. Vous choisissez l'adresse web.
-3. Vous indiquez vos propres coordonnées. Vous devenez le gestionnaire.
-4. Vous choisissez une formule.
-5. Vous payez.
+1. **La personne décédée.** Indiquez le nom complet et la date du décès. Vous pouvez déjà ajouter une date de naissance et une photo.
+2. **L'adresse web et le code QR.** Remoria propose une adresse. Vous pouvez la modifier.
+3. **Le gestionnaire.** Indiquez votre nom et votre adresse e-mail. Vous devenez gestionnaire de l'espace.
+4. **La formule.** Choisissez combien de temps l'espace reste en ligne.
+5. **Le paiement.** Vous payez en ligne, en toute sécurité.
 
-Dès que le paiement est confirmé, l'espace du souvenir est prêt et vous pouvez inviter d'autres personnes.
+Dès que le paiement est confirmé, l'espace est prêt et vous pouvez inviter d'autres personnes. Tout ce que vous avez rempli peut encore être modifié plus tard.
 
-## De quelles informations ai-je besoin ?
-
-Le nom complet et la date de décès. Vous pouvez ajouter une date de naissance et une photo, mais vous pouvez aussi commencer sans. Tout reste modifiable plus tard.
+![Étape 1 : les données de la personne décédée](/help/zelf-gegevens-fr.webp) ![Étape 4 : choisir une formule](/help/zelf-plan-fr.webp)
 
 ## Qu'est-ce que l'adresse web ?
 
-C'est l'adresse personnelle de l'espace du souvenir, par exemple `nom.remoria.eu`. Remoria vous en propose une. Vous pouvez la modifier, tant qu'elle compte au moins trois caractères et qu'elle est libre. Un code QR à partager ou à imprimer l'accompagne.
+C'est l'adresse personnelle de l'espace du souvenir, par exemple `app.remoria.eu/m/gilbert-roelandts`. Vous choisissez vous-même la dernière partie. Elle compte au moins trois caractères et doit encore être libre. Un code QR accompagne cette adresse. Vous pouvez le partager ou l'imprimer.
 
 ## Combien coûte un espace du souvenir ?
 
@@ -49,3 +47,7 @@ Vous pouvez renoncer à votre achat jusqu'à 14 jours après le paiement, sans d
 ## Une entreprise de pompes funèbres peut-elle créer l'espace pour moi ?
 
 Oui. Si votre entreprise de pompes funèbres travaille avec Remoria, elle peut préparer l'espace pour vous. Vous recevez un e-mail avec un bouton pour commencer. Vous obtenez le même espace du souvenir que si vous le créez vous-même.
+
+## Le paiement n'a pas abouti. Que faire ?
+
+Rien n'a alors été débité et vous pouvez réessayer. Votre compte a été débité, mais vous ne voyez pas d'espace du souvenir ? Attendez quelques minutes et connectez-vous sur [app.remoria.eu](https://app.remoria.eu) avec l'adresse e-mail que vous avez indiquée. Il n'y est toujours pas ? Écrivez à support@remoria.eu. Nous vérifions pour vous.

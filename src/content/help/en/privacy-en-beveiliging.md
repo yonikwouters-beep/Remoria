@@ -5,14 +5,14 @@ title: "Privacy and security"
 description: "Who can see your memorial, what happens to the photos and data, and what the funeral home can see."
 category: account-en-privacy
 order: 2
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## Who can see my memorial?
 
-Only the people an administrator lets in. A memorial cannot be found in Google and shows no advertising. With the link or QR code, someone can only ask for access. They come in only after you approve.
+Only people an administrator lets in. A memorial can't be found in Google and shows no advertising. Anyone with the link, the QR code or an access code can only request access. They get in only after you approve. Under **Invite**, in **Members**, you can always see who has access.
 
-There is one exception, and it is your own choice: around the farewell service you can open the memorial temporarily. Anyone who scans the QR code then comes straight in as a guest. Read [The ceremony kit](/help/go/ceremoniekit?lang=en).
+There is one exception, and you choose it yourself: around the farewell service you can open the memorial for 3, 7 or 14 days. Anyone who requests access during those days gets in right away as a guest. Read [The ceremony kit](/help/go/ceremoniekit?lang=en).
 
 ## And people who send photos without an account?
 
@@ -36,4 +36,8 @@ Yes. Payments go through a secure payment service. Remoria does not see your car
 
 ## Can I have data deleted?
 
-Yes. You can delete what you added yourself. Administrators can delete everything on the memorial. To have your account or the whole memorial deleted, ask in the chat or email support@remoria.eu.
+Yes. You can delete what you added yourself. Administrators can delete everything on the memorial. Do you want your account or the whole memorial deleted? Email support@remoria.eu from the email address you log in with.
+
+## I'm in a photo and don't want to be
+
+First ask the person who shared the photo, or an administrator. They can delete it right away. If that doesn't work out, email support@remoria.eu.

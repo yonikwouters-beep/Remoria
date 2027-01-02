@@ -1,27 +1,48 @@
 ---
 id: medewerkers-en-rechten
-title: Collega's en rechten
+title: Collega's uitnodigen en rechten kiezen
 description: "Voor uitvaartondernemingen: collega's uitnodigen in je portaal en per persoon bepalen wat ze mogen."
 category: uitvaartondernemers
-order: 3
-updated: 2026-12-23
+order: 4
+updated: 2027-01-02
 ---
 
-## Kan ik collega's toevoegen aan mijn portaal?
+## Een collega uitnodigen
 
-Ja. Ga naar **Team**, kies **Collega uitnodigen** en vul de naam, het e-mailadres en de rol in. Je collega krijgt een mail met een knop om te beginnen.
+![Het venster Collega uitnodigen, met naam, e-mailadres, rol en taal](/help/collega-uitnodigen-nl.webp)
 
-Is de mail niet aangekomen? Kies in **Team** voor **Uitnodiging opnieuw versturen**.
+1. Ga naar **Team** en kies **Collega uitnodigen**.
+2. Vul de naam en het e-mailadres in.
+3. Kies een rol. Onder de rollen zie je meteen wat die persoon kan.
+4. Kies de taal van de uitnodiging en klik op **Uitnodigen**.
 
-## Rollen
+Je collega krijgt een mail met een knop om te beginnen.
 
-- **Eigenaar**: alle rechten in het portaal. Voor de zaakvoerder.
-- **Manager**: dezelfde rechten als de eigenaar, voor het dagelijkse beheer. Kan de eigenaar niet wijzigen of verwijderen.
-- **Medewerker**: werkt met gedenkplekken en families, zonder teambeheer, cijfers of inkoopprijzen.
-- **Alleen lezen**: kan alles bekijken, maar niets wijzigen of downloaden.
+## Welke rol kies je?
 
-In **Team**, onder **Rollen en rechten**, staat naast elkaar wat elke rol kan.
+| | Eigenaar | Manager | Medewerker | Alleen lezen |
+| --- | --- | --- | --- | --- |
+| Gedenkplekken bekijken | ja | ja | ja | ja |
+| Gedenkplekken aanmaken en aanpassen | ja | ja | ja | nee |
+| Foto's vragen en downloaden | ja | ja | ja | nee |
+| Berichten schrijven aan families | ja | ja | ja | nee |
+| Inkoop en marge zien | ja | ja | nee | nee |
+| Statistieken bekijken | ja | ja | nee | nee |
+| Collega's en instellingen beheren | ja | ja | nee | nee |
 
-## Rechten aanpassen of toegang intrekken
+- **Eigenaar** is voor de zaakvoerder.
+- **Manager** is voor wie het team en de cijfers mee opvolgt. Een manager kan de eigenaar niet wijzigen of verwijderen.
+- **Medewerker** past voor de meeste collega's die families begeleiden.
+- **Alleen lezen** is voor een stagiair of iemand die enkel moet kunnen meekijken.
 
-In **Team** wijzig je de rol van een collega of neem je iemand de toegang af. Dat geldt meteen. Je collega moet misschien wel even de pagina vernieuwen.
+## De uitnodiging is niet aangekomen
+
+Ga naar **Team**, open het menu naast de naam en kies **Uitnodiging opnieuw versturen**. Vraag je collega ook om in de map met ongewenste mail te kijken. Staat er een fout in het adres, kies dan **Uitnodiging intrekken** en nodig opnieuw uit.
+
+## Een rol wijzigen of iemand verwijderen
+
+Open in **Team** het menu naast de naam en kies **Rol wijzigen** of **Verwijderen**. Dat geldt meteen. Je kunt iemand later altijd opnieuw uitnodigen.
+
+Gaat een collega weg? Verwijder de toegang dan dezelfde dag.
+
+![Het team in het portaal, met per collega de rol](/help/team-nl.webp)

@@ -2,40 +2,47 @@
 id: berichten-met-families
 slug: messages-with-families
 title: "Messages with families"
-description: "For funeral homes: exchanging messages and photos directly with the administrators of a memorial."
+description: "For funeral homes: exchange messages and photos directly with the administrators of a memorial."
 category: contact-met-families
-order: 2
-updated: 2026-12-23
+order: 3
+updated: 2027-01-02
 ---
 
-## Who sees the conversation?
+![A conversation with a family in the portal](/help/gesprek-en.webp)
 
-Only the **administrators of the memorial** and **your funeral home**. Guests never see this conversation. In your team, the owner, managers and staff members can write messages. Someone with the Read only role can read along but not write.
+## Sending a message
 
-## Your inbox
+1. Go to **Memorials** and click the three dots next to the memorial.
+2. Choose **Messages**.
+3. Write your message and choose **Send**.
 
-Choose **Messages** in the menu. You see all conversations with families, the newest at the top. New messages also appear under **To do today** on your overview and at the bell. You also receive an email, at most one per hour per conversation.
+The administrators receive an email and can reply from their memorial.
 
-## Starting a conversation
+Do you need photos for the service? Use [Request photos](/help/go/fotos-vragen-aan-families?lang=en) instead. You then receive them in order.
 
-Go to **Memorials**, open the menu of the memorial and start the conversation there.
+## Who can read along?
 
-Do you need photos for the service? Then use **Request photos** instead. The family chooses, in order, and you download everything at once. Read [Requesting photos for the farewell service](/help/go/fotos-vragen-aan-families?lang=en).
+Only the **administrators of the memorial** and **your funeral home**. Guests never see this conversation. In your team, the owner, managers and staff members can write. Someone with read-only access can read.
 
-## Receiving photos in a conversation
+## Where do you see new messages?
 
-The family can also add photos to a message. You download them in full quality: one by one, or all together with **Download (ZIP)**.
+Under **Messages** in the menu, under **To do today** on your overview and at the bell at the top. You also receive an email, at most one per hour per conversation.
+
+## Photos in a conversation
+
+The family can attach separate photos. You download them in full quality: one by one, or all together with **Download (ZIP)**.
 
 ## How long does a conversation stay open?
 
-A conversation closes by itself **30 days after the memorial was created**. If you entered a date for the farewell service, it stays open until at least **7 days after the service**. After that, both sides can still read it but no longer write.
+Until **30 days after the memorial was created**, and at least until **7 days after the service** if you entered the date. After that you can both still read it, but no longer write.
 
-Is there something left to arrange? Choose **Reopen (30 days)**. To close it earlier, choose **Close conversation**.
+- Is there still something to arrange? Choose **Reopen (30 days)**.
+- Is everything done? You can stop earlier with **Close conversation**.
 
-## Keeping your inbox tidy
+## Keeping your messages tidy
 
-When a conversation is finished, choose **Hide**. With **Hide read** you clear all read conversations at once. You'll find them under **Hidden**. If the family sends something new, the conversation comes back by itself.
+Choose **Hide** for a conversation that is finished. With **Hide read** you do this for all conversations you have read. You find them under **Hidden**. If the family writes again, the conversation comes back by itself.
 
-## Turning messages on or off
+## Would you rather work without messages?
 
-Go to **Settings → Messages with families**. When it is off, families don't see this feature. You can still read old conversations. Only the owner or a manager can change this. It is on by default.
+Switch off **Messages with families** in **Settings**. Families then don't see the feature. You can still read old conversations.

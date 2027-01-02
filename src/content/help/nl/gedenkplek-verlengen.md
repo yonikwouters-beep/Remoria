@@ -4,7 +4,7 @@ title: De gedenkplek verlengen
 description: Wat er gebeurt als de looptijd afloopt, wat verlengen kost, hoe je alles downloadt en hoe je een gesloten gedenkplek weer opent.
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 ## Wat gebeurt er als de looptijd afloopt?
@@ -13,7 +13,15 @@ Je wordt niet verrast. Ongeveer een maand voor het einde krijgt de beheerder een
 
 ## Hoe werkt verlengen, en wie kan dat?
 
-Iedereen met toegang tot de gedenkplek kan verlengen, via **Instellingen**. Zo kan de ene er 3 maanden bij doen en een ander een jaar. Je betaalt één keer. Er wordt nooit automatisch verlengd.
+Iedereen met toegang tot de gedenkplek kan verlengen:
+
+1. Tik rechts bovenaan op het poortje om naar **Instellingen** te gaan.
+2. Bovenaan zie je tot wanneer de gedenkplek open is. Kies daar hoelang je wilt verlengen.
+3. Reken veilig online af. De nieuwe datum staat er meteen.
+
+Zo kan de ene er 3 maanden bij doen en een ander een jaar. De tijd komt bij wat er nog rest: vroeg verlengen kost je dus geen dagen. Er wordt nooit automatisch verlengd.
+
+![Verlengen in de instellingen, met 3 maanden, 6 maanden of 1 jaar](/help/verlengen-nl.webp)
 
 ## Wat kost verlengen?
 

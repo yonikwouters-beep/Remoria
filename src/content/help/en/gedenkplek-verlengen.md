@@ -5,7 +5,7 @@ title: "Extending a memorial"
 description: "What happens when the period ends, what extending costs, how to download everything and how to reopen a closed memorial."
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 ## What happens when the period ends?
@@ -14,7 +14,15 @@ It won't take you by surprise. About a month before the end, the administrator r
 
 ## How does extending work, and who can do it?
 
-Anyone with access to the memorial can extend it, in **Settings**. One person can add 3 months and another a year. You pay once. Nothing is ever renewed automatically.
+Anyone with access to the memorial can extend it:
+
+1. Tap the small arch at the top right to go to **Settings**.
+2. At the top you see until when the memorial is open. Choose how long you want to extend.
+3. Pay securely online. The new date appears right away.
+
+So one person can add 3 months and another a year. The time is added to what is left, so you don't lose any days by extending early. It is never extended automatically.
+
+![Extending in the settings, with 3 months, 6 months or 1 year](/help/verlengen-en.webp)
 
 ## What does extending cost?
 

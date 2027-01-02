@@ -72,7 +72,8 @@ for (const lang of HELP_LANGS) {
       '',
       `> ${a.description}`,
       '',
-      a.body.trim(),
+      // Filmpjes en schermafbeeldingen staan enkel op de website; in de export blijft de tekst over.
+      a.body.replace(/<video[\s\S]*?<\/video>\s*/g, '').replace(/^!\[.*\]\(.*\)\n+/gm, '').trim(),
       '',
     ].join('\n');
     fs.mkdirSync(path.join(OUT, lang), { recursive: true });

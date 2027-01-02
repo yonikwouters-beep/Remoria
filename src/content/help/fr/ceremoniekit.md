@@ -5,7 +5,7 @@ title: "Le kit cérémonie"
 description: "Créez une affiche, une carte de table ou une image avec le code QR de l'espace du souvenir, et ouvrez-le temporairement aux invités."
 category: uitnodigen
 order: 4
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## Qu'est-ce que le kit cérémonie ?
@@ -21,14 +21,28 @@ Des documents prêts à imprimer avec le nom, la photo et un code QR. Les invit�
 
 Vous passez par un imprimeur ? Activez **Fond perdu de 3 mm pour l'imprimeur**.
 
+![Le kit cérémonie, avec une affiche et une carte de table](/help/ceremoniekit-fr.webp)
+
 ## Où mène le code QR ?
 
 En général, à la page pour envoyer des photos, sans compte. Si [l'envoi de photos](/help/go/fotos-insturen?lang=fr) est désactivé, le code mène à l'espace du souvenir, où les invités peuvent demander l'accès.
 
 ## Laisser entrer les invités directement
 
-Vous ne voulez pas approuver chaque demande autour de la cérémonie ? Sous **Invités autour de la cérémonie**, choisissez **Ouvrir aux invités** et le nombre de jours. Toute personne qui demande l'accès entre alors directement comme invité. Ensuite, l'accès se fait à nouveau sur demande. Avec **Fermer maintenant**, vous arrêtez plus tôt.
+Vous ne voulez pas approuver chaque demande autour de la cérémonie ? Ouvrez l'espace du souvenir pendant quelques jours :
 
-## Le code QR ne fonctionne plus
+1. Touchez la petite arche en haut à droite pour aller dans **Paramètres** et cherchez **Cérémonie d'adieu**.
+2. Sous **Invités autour de la cérémonie**, choisissez la durée : 3, 7 ou 14 jours.
+3. Choisissez **Ouvrir aux invités**.
 
-Si un gestionnaire a renouvelé le lien d'envoi, un kit déjà imprimé ne fonctionne plus. Refaites le kit et imprimez-le à nouveau.
+Toute personne qui demande l'accès pendant ces jours entre aussitôt comme invité et garde cet accès. Ensuite, l'accès se fait de nouveau sur demande. Avec **Fermer maintenant**, vous arrêtez plus tôt.
+
+Bon à savoir : le code sur l'affiche ouvre d'abord la page pour envoyer des photos. Après l'envoi, un invité peut y demander l'accès à l'espace du souvenir. Vous voulez que le code mène directement à l'espace ? Désactivez d'abord [l'envoi de photos](/help/go/fotos-insturen?lang=fr), puis créez le kit.
+
+![Cérémonie d'adieu dans les paramètres, avec le choix entre 3, 7 ou 14 jours](/help/instellingen-dienst-fr.webp)
+
+## Le code QR ne fonctionne pas
+
+- **Testez toujours le code avant d'imprimer.** Scannez-le à l'écran avec votre propre téléphone.
+- **Imprimez-le assez grand.** Ne réduisez pas le code et évitez le papier brillant sous une lampe.
+- **Le code fonctionnait avant.** Si un gestionnaire a renouvelé le lien d'envoi, un kit déjà imprimé ne fonctionne plus. Créez à nouveau le kit et imprimez-le.

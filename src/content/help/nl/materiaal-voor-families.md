@@ -1,32 +1,44 @@
 ---
 id: materiaal-voor-families
-title: Prijsblad, gesprekskaart en affiches met je logo
-description: "Voor uitvaartondernemingen: druk materiaal af om Remoria aan een familie voor te stellen, en affiches voor de dienst."
-category: uitvaartondernemers
-order: 4
-updated: 2026-12-23
+title: Remoria voorstellen aan een familie
+description: "Voor uitvaartondernemingen: een prijsblad met je logo, een gesprekskaart en een voorbeeld om op je tablet te tonen."
+category: families-informeren
+order: 1
+updated: 2027-01-02
 ---
 
-## Wat vind ik bij Materiaal?
+Bij **Materiaal** in je portaal vind je drie hulpmiddelen voor het gesprek met een familie. Kies eerst de taal van de familie en download dan de PDF.
 
-- **Prijsblad voor families**: één A4 met een korte uitleg en de prijzen die families bij jou betalen. Je inkoop en je marge staan er nooit op.
-- **Gesprekskaart voor medewerkers**: een A5 met Remoria in drie zinnen en de vragen die families vaak stellen. Voor jezelf, niet om mee te geven.
-- **Voorbeeldgedenkplek**: een link en een QR-code om op een tablet te tonen.
+![Het prijsblad voor families in het portaal, met de knop Download PDF](/help/prijsblad-nl.webp)
 
-Kies eerst de taal van de familie en download dan de PDF.
+## Het prijsblad
 
-## Mijn logo toevoegen
+Eén A4 met een korte uitleg en de prijzen die families bij jou betalen. Om mee te geven of op tafel te leggen.
 
-Ga naar **Instellingen** en voeg je logo toe: PNG, JPG of WebP, hoogstens 2 MB, liefst met een doorzichtige achtergrond. Het staat daarna op het prijsblad, op de ceremoniekit en in de mails aan families. De eigenaar en managers kunnen het logo wijzigen.
+- Je logo en je eigen prijzen staan er vanzelf op, zoals je ze koos in [Instellingen](/help/go/portaal-instellen?lang=nl).
+- Bied je Samen verzamelen gratis aan, dan staat er dat het een geschenk van jouw kantoor is.
+- Je inkoop en je marge staan er nooit op.
 
-## Mijn eigen prijzen op het prijsblad
+Druk af in kleur, op 100%.
 
-Het prijsblad volgt de prijzen die je in **Instellingen** koos. Koos je er geen, dan staan de adviesprijzen erop. Bied je Samen verzamelen gratis aan, dan staat er dat jullie het aanbieden.
+## De gesprekskaart
 
-## Een affiche voor de dienst
+Een A5 voor jezelf. Op de voorkant staat Remoria in drie zinnen, op de achterkant de vragen die families vaak stellen, met een kort antwoord. Handig voor een collega die het nog niet vaak uitlegde.
 
-Dat is de **ceremoniekit**. Je vindt ze bij elke gedenkplek: affiches, tafelkaartjes en beelden voor een scherm, met de naam, de foto, de QR-code en je logo. Lees [De ceremoniekit](/help/go/ceremoniekit?lang=nl).
+## Het voorbeeld
 
-## Hoe stel ik Remoria voor aan een familie?
+Een link en een QR-code van een ingevulde gedenkplek. Toon ze op een tablet tijdens het gesprek. Eén blik zegt meer dan een lange uitleg.
 
-Rustig en kort: "Ik kan voor jullie een gedenkplek aanmaken, een besloten plek waar familie en vrienden foto's en herinneringen delen. Jullie beslissen wie erbij kan." Een nee is prima. Je kunt er later altijd op terugkomen.
+## Hoe begin je erover?
+
+Rustig en kort. Bijvoorbeeld:
+
+> "Ik kan voor jullie een gedenkplek maken. Dat is een besloten plek waar familie en vrienden foto's en verhalen samenbrengen. Jullie beslissen wie erbij kan."
+
+Een goed moment is wanneer je de foto's voor de dienst bespreekt. De familie is dan toch al aan het zoeken, en de foto's komen meteen bij jou terecht.
+
+Een nee is prima. Je kunt er later altijd op terugkomen.
+
+## En voor de dienst zelf?
+
+Affiches en tafelkaartjes maak je per gedenkplek. Lees [Affiches en kaartjes voor de dienst](/help/go/ceremoniekit-voor-kantoren?lang=nl).

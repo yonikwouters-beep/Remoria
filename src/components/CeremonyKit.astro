@@ -23,6 +23,7 @@ const points = tp<string[]>(locale, `ceremonyKit.points.${audience}`);
     <div>
       <p class="kit__eyebrow">{t(locale, 'ceremonyKit.eyebrow')}</p>
       <h2 class="kit__title" id="kit-heading">{t(locale, 'ceremonyKit.title')}</h2>
+      <p class="kit__included">{t(locale, 'ceremonyKit.included')}</p>
       <p class="kit__body">{t(locale, `ceremonyKit.body.${audience}`)}</p>
 
       <ul class="kit__points">
@@ -106,12 +107,21 @@ const points = tp<string[]>(locale, `ceremonyKit.points.${audience}`);
     margin: 0;
   }
 
+  .kit__included {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #8A6420;
+    margin: 10px 0 0;
+  }
+
   .kit__body {
     font-family: 'Nunito Sans', sans-serif;
     font-size: 16.5px;
     line-height: 1.7;
     color: #5C5548;
-    margin: 18px 0 0;
+    margin: 16px 0 0;
     max-width: 540px;
   }
 

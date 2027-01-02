@@ -60,7 +60,7 @@ export const en = {
     legalAria: 'Legal links',
     privacy: 'Privacy',
     terms: 'Terms',
-    affiliate: 'Remoria Creators',
+    affiliate: 'Remoria Ambassadors',
     bookCall: 'Book an introduction',
     pricing: 'Pricing',
     becomePartner: 'Become a partner',
@@ -69,10 +69,10 @@ export const en = {
   },
 
   creators: {
-    eyebrow: 'Remoria Creators',
+    eyebrow: 'Remoria Ambassadors',
     title: 'Share Remoria and earn €20 per plan sold',
     body: 'Know people for whom a place full of memories of a loved one would be valuable? Sign up, get your own link and receive €20 for every plan purchased through it. Paid out monthly.',
-    cta: 'Become a creator →',
+    cta: 'Become an ambassador →',
     stat1Value: '€20',
     stat1Label: 'per paid plan',
     stat2Value: '60 d',
@@ -207,6 +207,7 @@ export const en = {
   ceremonyKit: {
     eyebrow: 'Ceremony kit · For the farewell service',
     title: 'Scan and share your memory',
+    included: 'Included with every memorial',
     body: {
       family:
         "Print-ready posters, table cards and images with the memorial's QR code. Guests scan and share their memory of your loved one right away.",
@@ -218,14 +219,16 @@ export const en = {
       family: [
         'Three styles: Beige, Dark and White',
         'In Dutch, French or English, with your own line next to the QR code',
-        'Optional 3 mm bleed if a print shop trims the poster to size',
-        'Open to guests around the ceremony: for 3, 7 or 14 days anyone who scans gets access right away, without you approving each request',
+        'Optional 3 mm bleed for when a print shop trims the poster to size',
+        'Guests share a photo or memory without an account. You approve it before it appears on the memorial.',
+        'Prefer to open it right away? Open the memorial for 3, 7 or 14 days. Anyone who requests access during that time gets in immediately.',
       ],
       funeral: [
         'Three styles: Beige, Dark and White',
         'In Dutch, French or English, with your own line next to the QR code',
         'Your own logo on it, with optional 3 mm bleed for the print shop',
-        'Open to guests around the ceremony: for 3, 7 or 14 days anyone who scans gets access right away, without each request needing approval',
+        'Guests share a photo or memory without an account. The family approves it before it appears on the memorial.',
+        'Prefer to open it right away? Open the memorial for 3, 7 or 14 days. Anyone who requests access during that time gets in immediately.',
       ],
     },
     formats: [
@@ -309,8 +312,8 @@ export const en = {
       eyebrow: 'Pricing',
       title: 'Pay once, share with everyone',
       gold: 'everyone',
-      sub: 'You pay for the memorial itself. Inviting family and friends and letting them contribute is always free.',
-      note: 'Every plan includes everything. Only the duration and the number of AI credits differ.',
+      sub: 'You pay for the memorial. Inviting family and friends is always free.',
+      note: 'Every plan has the same features. Only the duration and the number of AI credits differ.',
       demoText: 'Rather look around first?',
       demoLink: "Visit Gilbert's memorial",
       sectorText: 'Are you a funeral director?',
@@ -322,7 +325,7 @@ export const en = {
         title: 'Gather together',
         duration: 'Active for 4 months',
         price: '€85',
-        monthlyPrice: 'one-time · no subscription',
+        monthlyPrice: 'no subscription',
         description: 'Plenty of time to invite everyone and gather everything. For the photos you would otherwise never have seen.',
         credits: '<strong>25</strong> AI credits to try',
         featured: false,
@@ -332,8 +335,8 @@ export const en = {
         title: 'Remember together',
         duration: 'Active for 1 year',
         price: '€129',
-        monthlyPrice: 'one-time · ≈ €10.75 per month',
-        description: 'A full year to gather and return: on the birthday, the anniversary, the days that matter.',
+        monthlyPrice: 'no subscription',
+        description: 'A full year to gather memories and return to them: on the birthday, the anniversary, the days that matter.',
         credits: '<strong>500</strong> AI credits included',
         featured: true,
       },
@@ -342,7 +345,7 @@ export const en = {
         title: 'Preserve together',
         duration: 'Active for 3 years',
         price: '€239',
-        monthlyPrice: 'one-time · ≈ €6.64 per month',
+        monthlyPrice: 'no subscription',
         description: 'Three years of peace. The memorial grows with you, also for those who want to know more later.',
         credits: '<strong>1000</strong> AI credits included',
         featured: false,
@@ -358,14 +361,17 @@ export const en = {
     extensions: {
       title: 'Extend? Everyone can contribute',
       subHtml:
-        'The memorial stays online for as long as family and friends want. <strong>Anyone with access</strong> can pay for an extension, not just the person who bought it, from 3 months. The longer you choose, the better the value.',
+        'The memorial stays online for as long as family and friends want. <strong>Anyone with access</strong> can pay for an extension, not just the person who bought it, from 3 months. From one year on, you pay the least per month.',
       note: 'Together we make sure memories are preserved',
       items: [
         { period: '3 months', price: '€6 per month', total: '€18 in total' },
         { period: '6 months', price: '€5.50 per month', total: '€33 in total' },
         { period: '1 year', price: '€5 per month', total: '€60 in total', gift: 'With 500 AI credits as a gift' },
       ],
-      giftNote: 'You can extend for longer too. You get the 500 credits once per memorial, if you started with Gather together and extend by a year or longer during the first 4 months.',
+      notes: [
+        { title: 'Longer than a year?', text: 'You can, at the same €5 per month.' },
+        { title: '500 AI credits as a gift?', text: 'You get them once, if you started with Gather together and extend by at least a year during the first 4 months.' },
+      ],
     },
     features: {
       title: 'Included in every plan',
@@ -374,9 +380,18 @@ export const en = {
       items: [
         { title: 'All photos, videos and audio together', desc: 'Everyone you invite adds what they have kept all these years.' },
         { title: 'A chat just for you', desc: 'Where one person tells what the other never knew.' },
-        { title: 'Putting together a photo book', desc: 'Creating it is part of every plan. You order the printed book separately, and you see the price upfront.' },
         { title: 'Tributes that stay', desc: 'A personal word from family, friends and colleagues, to read in a quiet moment.' },
       ],
+    },
+    book: {
+      eyebrow: 'Ordered separately',
+      title: 'Would you like to hold your memories in your hands too?',
+      gold: 'in your hands',
+      text: 'Turn the most beautiful photos and stories into a printed photo book. The book is not part of the plan: you order it when you are ready, and only if you want to.',
+      price: 'From €34.95',
+      priceMeta: 'for 24 pages, with free shipping in Belgium and the Netherlands',
+      note: 'You put the book together in the memorial, at no extra cost. You see the price before you order.',
+      link: 'How the photo book works',
     },
     faqs: {
       title: 'Frequently asked questions',
@@ -392,9 +407,14 @@ export const en = {
             'No. You pay once for the memorial; everyone you invite can share photos, write stories and read along completely free of charge. Unlimited, without account costs.',
         },
         {
+          question: 'Do I have to approve every photo?',
+          answer:
+            'Only photos from people without access, such as guests who scan the QR code at the service. Once you give someone access, they can add photos and stories themselves.',
+        },
+        {
           question: 'Is there a difference in features between plans?',
           answer:
-            'No, every plan includes everything: the memories, the chat, the tributes and the ability to compile a photo book. The difference is how long the memorial remains active and how many AI credits come with it: 25 to try, 500 with Remember together and 1000 with Preserve together.',
+            'No. Every plan includes the memories, the chat, the tributes, the ceremony kit and the option to put together a photo book. The difference is how long the memorial remains active and how many AI credits come with it: 25 to try, 500 with Remember together and 1000 with Preserve together.',
         },
         {
           question: 'How does the 14-day guarantee work?',
@@ -404,7 +424,7 @@ export const en = {
         {
           question: 'Is the photo book included in the price?',
           answer:
-            'Creating your photo book is included in every plan. The printed copy is ordered separately, whenever you are ready. You see the price upfront, and you decide if and when.',
+            'No. You order the printed book separately, from €34.95 for 24 pages. You can put it together in every plan, at no extra cost. You see the price upfront and decide for yourself if and when to order.',
         },
         {
           question: 'Can only the purchaser extend?',
@@ -427,7 +447,7 @@ export const en = {
       badge: 'Receive €20 as a thank-you',
       title: 'Do you know someone who would find comfort in this?',
       sub: 'Share your personal link. You help another family bring their memories together.',
-      cta: 'Become a creator',
+      cta: 'Request your own link',
     },
   },
 
@@ -517,21 +537,21 @@ export const en = {
             text: ', ready to pass on',
           },
         ],
+        note: 'You order the printed book separately, from €34.95.',
       },
       pricing: {
         eyebrow: 'What does it cost?',
-        title: 'Photos you otherwise never would have seen. For €85.',
-        p1: 'One amount, no subscription that quietly continues. You get <strong>four full months</strong>, plenty of time to invite everyone and gather all the photos and stories, at your own pace.',
-        p2: 'After that you decide: renew if the place is still alive, or wrap up, for example with a photo book as a tangible close. Extending by a year costs €60. Do so during the first 4 months and you get 500 AI credits as a gift, once.',
-        price: '€85',
-        priceMeta: 'one-off · 4 months',
+        title: 'Pay once, from €85',
+        text: 'No subscription, and the people you invite pay nothing. You choose how long the memorial stays active: 4 months, 1 year or 3 years.',
+        amount: 'From €85',
+        amountMeta: 'for 4 months. Longer is possible too: 1 year or 3 years.',
         checks: [
-          'Full memorial with everything above',
-          'Invite as many family and friends as you want',
-          'Renewing is possible, but never required',
+          'Pay once, no subscription',
+          'Invite as many family and friends as you like',
+          'Extending is possible, never required',
           'Not satisfied within 14 days? Money back',
         ],
-        cta: 'Start a memorial →',
+        cta: 'See the prices',
       },
       demoCta: {
         title: 'Prefer to feel it first?',

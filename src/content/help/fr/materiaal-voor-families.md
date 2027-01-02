@@ -1,33 +1,45 @@
 ---
 id: materiaal-voor-families
 slug: materiel-pour-les-familles
-title: "Fiche de prix, carte d'entretien et affiches avec votre logo"
-description: "Pour les pompes funèbres : imprimez de quoi présenter Remoria à une famille, et des affiches pour la cérémonie."
-category: uitvaartondernemers
-order: 4
-updated: 2026-12-23
+title: "Présenter Remoria à une famille"
+description: "Pour les pompes funèbres : une fiche de prix avec votre logo, une carte d'entretien et un exemple à montrer sur votre tablette."
+category: families-informeren
+order: 1
+updated: 2027-01-02
 ---
 
-## Que trouve-t-on sous Matériel ?
+Sous **Matériel**, votre portail propose trois aides pour l'entretien avec une famille. Choisissez d'abord la langue de la famille, puis téléchargez le PDF.
 
-- **Fiche de prix pour les familles** : une page A4 avec une courte explication et les prix que les familles paient chez vous. Votre prix d'achat et votre marge n'y figurent jamais.
-- **Carte d'entretien pour les collaborateurs** : une carte A5 avec Remoria en trois phrases et les questions que les familles posent souvent. Pour vous, pas à remettre.
-- **Espace de démonstration** : un lien et un code QR à montrer sur une tablette.
+![La fiche de prix pour les familles dans le portail, avec le bouton Télécharger le PDF](/help/prijsblad-fr.webp)
 
-Choisissez d'abord la langue de la famille, puis téléchargez le PDF.
+## La fiche de prix
 
-## Ajouter mon logo
+Une page A4 avec une courte explication et les prix que les familles paient chez vous. À remettre ou à poser sur la table.
 
-Allez dans **Paramètres** et ajoutez votre logo : PNG, JPG ou WebP, 2 Mo maximum, de préférence avec un fond transparent. Il figure ensuite sur la fiche de prix, sur le kit cérémonie et dans les e-mails aux familles. Le propriétaire et les managers peuvent le modifier.
+- Votre logo et vos propres prix y figurent automatiquement, tels que vous les avez choisis dans [Paramètres](/help/go/portaal-instellen?lang=fr).
+- Si vous offrez Recueillir ensemble, la fiche indique que c'est un cadeau de votre entreprise.
+- Votre prix d'achat et votre marge n'y figurent jamais.
 
-## Mes propres prix sur la fiche
+Imprimez en couleur, à 100 %.
 
-La fiche reprend les prix choisis dans **Paramètres**. Si vous n'en avez pas choisi, elle affiche les prix conseillés. Si vous offrez Recueillir ensemble, la fiche indique que vous l'offrez.
+## La carte d'entretien
 
-## Une affiche pour la cérémonie
+Une carte A5 pour vous. Au recto, Remoria en trois phrases. Au verso, les questions que les familles posent souvent, avec une courte réponse. Pratique pour un collègue qui ne l'a pas encore souvent expliqué.
 
-C'est le **kit cérémonie**. Vous le trouvez près de chaque espace du souvenir : affiches, cartes de table et images pour un écran, avec le nom, la photo, le code QR et votre logo. Lisez [Le kit cérémonie](/help/go/ceremoniekit?lang=fr).
+## L'exemple
 
-## Comment présenter Remoria à une famille ?
+Un lien et un code QR vers un espace du souvenir déjà rempli. Montrez-le sur une tablette pendant l'entretien. Un regard en dit plus qu'une longue explication.
 
-Calmement et brièvement : « Je peux créer pour vous un espace du souvenir, un lieu privé où la famille et les amis partagent des photos et des souvenirs. C'est vous qui décidez qui y a accès. » Un non ne pose aucun problème. Vous pouvez toujours en reparler plus tard.
+## Comment aborder le sujet ?
+
+Calmement et brièvement. Par exemple :
+
+> « Je peux créer pour vous un espace du souvenir. C'est un lieu privé où la famille et les amis réunissent des photos et des récits. C'est vous qui décidez qui y a accès. »
+
+Un bon moment : quand vous parlez des photos pour la cérémonie. La famille est alors déjà en train de chercher, et les photos arrivent directement chez vous.
+
+Un non ne pose aucun problème. Vous pourrez toujours en reparler plus tard.
+
+## Et pour la cérémonie même ?
+
+Les affiches et les cartes de table se créent par espace du souvenir. Lisez [Affiches et cartes pour la cérémonie](/help/go/ceremoniekit-voor-kantoren?lang=fr).

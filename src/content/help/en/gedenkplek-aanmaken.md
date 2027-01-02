@@ -5,28 +5,26 @@ title: "Creating a memorial yourself"
 description: "How to create a memorial on remoria.eu, which details you need and what the plans cost."
 category: aan-de-slag
 order: 3
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 ## How do I create a memorial?
 
-You create a memorial on [remoria.eu](https://www.remoria.eu/en/), in five steps:
+Go to [remoria.eu](https://www.remoria.eu) and choose **Start a memorial**. There are five steps:
 
-1. You enter the details of the person who died.
-2. You choose the web address.
-3. You enter your own details. You become the administrator.
-4. You choose a plan.
-5. You pay.
+1. **The person who died.** Enter the full name and the date of death. You can already add a date of birth and a photo.
+2. **Web address and QR code.** Remoria suggests an address. You can change it.
+3. **Administrator.** Enter your own name and email address. You become the administrator of the memorial.
+4. **Plan.** Choose how long the memorial stays online.
+5. **Payment.** You pay securely online.
 
-As soon as the payment is complete, the memorial is ready and you can invite others.
+As soon as the payment is complete, the memorial is ready and you can invite others. Everything you filled in can still be changed later.
 
-## Which details do I need?
-
-The full name and the date of death. You can add a date of birth and a photo, but you can also start without them. Everything can be changed later.
+![Step 1: the details of the person who died](/help/zelf-gegevens-en.webp) ![Step 4: choosing a plan](/help/zelf-plan-en.webp)
 
 ## What is the web address?
 
-It is the personal address of the memorial, for example `name.remoria.eu`. Remoria suggests one. You can change it, as long as it has at least three characters and is still available. It comes with a QR code you can share or print.
+It is the personal address of the memorial, for example `app.remoria.eu/m/gilbert-roelandts`. You choose the last part yourself. It needs at least three characters and must still be free. The address comes with a QR code that you can share or print.
 
 ## How much does a memorial cost?
 
@@ -49,3 +47,7 @@ You can withdraw from your purchase up to 14 days after paying, without giving a
 ## Can a funeral home create the memorial for me?
 
 Yes. If your funeral home works with Remoria, it can prepare the memorial for you. You receive an email with a button to begin. You get the same memorial as when you create it yourself.
+
+## The payment didn't go through. What now?
+
+Nothing was charged and you can try again. Was money taken from your account, but you don't see a memorial? Wait a few minutes and log in at [app.remoria.eu](https://app.remoria.eu) with the email address you entered. If it still isn't there, email support@remoria.eu. We'll look into it for you.

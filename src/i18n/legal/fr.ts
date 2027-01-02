@@ -213,7 +213,7 @@ export const privacyFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Si vous arrivez via le lien personnel d'un Remoria Creator, un cookie retient pendant 60 jours qui vous a envoyé. Cette personne reçoit ainsi sa rémunération si vous achetez un espace du souvenir. Quand vous payez dans l'application, ou quand vous y ouvrez Aide & support, nous chargeons Stripe ou AnyChat. Ces services peuvent déposer leurs propres cookies.",
+          text: "Si vous arrivez via le lien personnel d'un ambassadeur Remoria, un cookie retient pendant 60 jours qui vous a envoyé. Cette personne reçoit ainsi sa rémunération si vous achetez un espace du souvenir. Quand vous payez dans l'application, ou quand vous y ouvrez Aide & support, nous chargeons Stripe ou AnyChat. Ces services peuvent déposer leurs propres cookies.",
         },
         {
           type: "p",

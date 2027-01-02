@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import { rename, rm } from 'node:fs/promises';
 import { helpSitemapEntries } from './src/help/sitemap.mjs';
+import { rehypeHelp } from './src/help/rehype-help.mjs';
 import { canonicalSlug, pagePath } from './src/i18n/paths.mjs';
 import { guideSitemapEntries } from './src/guides/config.mjs';
 
@@ -58,6 +59,7 @@ export default defineConfig({
       },
     }),
   ],
+  markdown: { rehypePlugins: [rehypeHelp] },
   vite: {
     plugins: [tailwindcss()]
   }

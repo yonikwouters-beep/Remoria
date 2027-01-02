@@ -1,28 +1,49 @@
 ---
 id: medewerkers-en-rechten
 slug: team-members-and-permissions
-title: "Team members and permissions"
-description: "For funeral homes: inviting colleagues to your portal and deciding what each person can do."
+title: "Inviting colleagues and choosing permissions"
+description: "For funeral homes: invite colleagues to your portal and decide what each person can do."
 category: uitvaartondernemers
-order: 3
-updated: 2026-12-23
+order: 4
+updated: 2027-01-02
 ---
 
-## Can I add colleagues to my portal?
+## Inviting a colleague
 
-Yes. Go to **Team**, choose **Invite team member** and enter the name, email address and role. Your colleague receives an email with a button to begin.
+![The Invite team member window, with name, email address, role and language](/help/collega-uitnodigen-en.webp)
 
-Did the email not arrive? Choose **Resend invitation** in **Team**.
+1. Go to **Team** and choose **Invite team member**.
+2. Enter the name and the email address.
+3. Choose a role. Below the roles you see straight away what that person can do.
+4. Choose the language of the invitation and click **Invite**.
 
-## Roles
+Your colleague receives an email with a button to get started.
 
-- **Owner**: all rights in the portal. For the person in charge.
-- **Manager**: the same rights as the owner, for day-to-day management. Cannot change or remove the owner.
-- **Staff member**: works with memorials and families, without team management, figures or purchase prices.
-- **Read only**: can view everything, but not change or download anything.
+## Which role do you choose?
 
-In **Team**, under **Roles and permissions**, you see side by side what each role can do.
+| | Owner | Manager | Staff member | Read only |
+| --- | --- | --- | --- | --- |
+| View memorials | yes | yes | yes | yes |
+| Create and edit memorials | yes | yes | yes | no |
+| Request and download photos | yes | yes | yes | no |
+| Write messages to families | yes | yes | yes | no |
+| See purchase price and margin | yes | yes | no | no |
+| View statistics | yes | yes | no | no |
+| Manage team and settings | yes | yes | no | no |
 
-## Changing permissions or removing access
+- **Owner** is for the person who runs the business.
+- **Manager** is for someone who also follows the team and the numbers. A manager cannot change or remove the owner.
+- **Staff member** suits most colleagues who support families.
+- **Read only** is for a trainee, or someone who only needs to look.
 
-In **Team** you change a colleague's role or remove their access. This takes effect right away. Your colleague may need to refresh the page.
+## The invitation did not arrive
+
+Go to **Team**, open the menu next to the name and choose **Resend invitation**. Ask your colleague to check the spam folder too. Is there a mistake in the address? Choose **Revoke invitation** and invite again.
+
+## Changing a role or removing someone
+
+In **Team**, open the menu next to the name and choose **Change role** or **Remove**. This takes effect immediately. You can always invite someone again later.
+
+Is a colleague leaving? Remove their access the same day.
+
+![The team in the portal, with the role of each colleague](/help/team-en.webp)

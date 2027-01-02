@@ -101,24 +101,37 @@ uitvaartondernemers:
   audience: partners
   order: 1
   nl:
-    title: Het partnerportaal
-    description: Inloggen, gedenkplekken voor families beheren en medewerkers toevoegen.
+    title: Starten met je portaal
+    description: Inloggen, je eerste gedenkplek aanmaken, je logo en prijzen, en je collega's.
   fr:
-    title: Le portail partenaire
-    description: Se connecter, gérer les espaces du souvenir des familles et ajouter des collaborateurs.
+    title: Bien démarrer avec votre portail
+    description: Se connecter, créer votre premier espace du souvenir, votre logo, vos prix et vos collègues.
   en:
-    title: The partner portal
-    description: Logging in, managing memorials for families and adding team members.
+    title: Getting started with your portal
+    description: Logging in, creating your first memorial, your logo and prices, and your colleagues.
 
 contact-met-families:
   audience: partners
   order: 2
   nl:
-    title: Contact met families
-    description: Berichten en foto's uitwisselen met de beheerders van een gedenkplek.
+    title: Een familie begeleiden
+    description: Foto's voor de dienst, affiches en kaartjes, berichten, en alles na het aanmaken.
   fr:
-    title: Contact avec les familles
-    description: Échanger des messages et des photos avec les gestionnaires d'un espace du souvenir.
+    title: Accompagner une famille
+    description: Les photos pour la cérémonie, les affiches et les cartes, les messages et tout ce qui suit la création.
   en:
-    title: Contact with families
-    description: Exchanging messages and photos with the managers of a memorial.
+    title: Supporting a family
+    description: Photos for the service, posters and cards, messages, and everything after creating a memorial.
+
+families-informeren:
+  audience: partners
+  order: 3
+  nl:
+    title: Uitleg, prijzen en cijfers
+    description: Remoria voorstellen aan een familie, je tarieven en statistieken, en veelgestelde vragen.
+  fr:
+    title: Présentation, prix et chiffres
+    description: Présenter Remoria à une famille, vos tarifs et statistiques, et les questions fréquentes.
+  en:
+    title: Explaining, prices and figures
+    description: Introducing Remoria to a family, your rates and statistics, and frequently asked questions.

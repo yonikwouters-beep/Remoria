@@ -5,27 +5,35 @@ title: "Gérer, supprimer et remettre des souvenirs"
 description: "Qui peut supprimer des souvenirs, comment les remettre dans les 30 jours et comment ranger les photos en double."
 category: fotos-en-herinneringen
 order: 2
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## Supprimer un souvenir
 
-Ouvrez le **menu ⋮** d'une photo et choisissez **Supprimer**. Pour en supprimer plusieurs, choisissez **Sélectionner**. Vous pouvez aussi supprimer un album entier.
+Touchez les trois points d'une photo et choisissez **Supprimer**. Pour en supprimer plusieurs à la fois, choisissez **Sélectionner**, désignez-les et touchez la corbeille. Vous pouvez aussi supprimer un album entier.
+
+![Le menu d'une photo, avec notamment Déplacer vers l'album et Supprimer](/help/foto-menu-fr.webp) ![Des photos sélectionnées, avec les boutons en bas](/help/foto-selecteren-fr.webp)
+
+Sur votre téléphone, **Sélectionner** fait apparaître de petits boutons en bas. De gauche à droite : améliorer, vers un album, télécharger, diaporama, envoyer aux pompes funèbres et supprimer. Vous ne voyez que ce que vous pouvez utiliser.
 
 ## Remettre un souvenir
 
-Une erreur n'est pas grave. Ce qui est supprimé reste encore **30 jours** sous **Récemment supprimés** :
+Une erreur n'est pas grave. Ce qui est supprimé reste encore conservé **30 jours** :
 
-1. Allez dans **Souvenirs** et ouvrez le menu **Plus**.
+1. Allez dans **Souvenirs** et choisissez **Plus** en haut.
 2. Choisissez **Récemment supprimés**.
 3. Choisissez **Remettre**. Les réactions et les cœurs reviennent aussi.
 
-Après 30 jours, la suppression est définitive. Si vous choisissez **Supprimer définitivement**, plus personne ne peut récupérer le souvenir, nous non plus.
+Après 30 jours, c'est définitivement effacé. Si vous touchez ici la corbeille et confirmez, personne ne peut plus le récupérer, nous non plus.
+
+![Récemment supprimés, avec le bouton Remettre](/help/recent-verwijderd-fr.webp)
 
 ## Qui peut supprimer quoi ?
 
 - **Toute personne ayant accès** peut supprimer ce qu'elle a ajouté elle-même.
 - **Les gestionnaires** peuvent tout supprimer, aussi ce que d'autres ont ajouté.
+
+Vous ne voyez pas **Supprimer** pour une photo ? Quelqu'un d'autre l'a alors ajoutée et vous n'êtes pas gestionnaire. Demandez à la personne qui l'a partagée ou à un gestionnaire.
 
 ## Ranger les photos en double
 

@@ -5,16 +5,24 @@ title: "Hommages, bougies et chat"
 description: "Écrire un hommage, allumer une bougie, échanger dans le chat ou recevoir un petit message les jours qui comptent."
 category: fotos-en-herinneringen
 order: 4
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## Écrire un hommage
 
-Allez dans **Hommages** et choisissez **Écrire un hommage**. Quelques phrases suffisent : une histoire, un souvenir, quelque chose que vous auriez encore voulu dire. Toute personne ayant accès à l'espace du souvenir peut le lire.
+1. Allez dans **Hommages** et choisissez **Écrire un hommage**.
+2. Écrivez votre message. Vous cherchez vos mots ? Touchez l'un des débuts de phrase proposés.
+3. Choisissez **Publier l'hommage**.
+
+Quelques phrases suffisent : une histoire, un souvenir, quelque chose que vous auriez encore voulu dire. Toute personne ayant accès à l'espace du souvenir peut le lire.
+
+![Écrire un hommage, avec des débuts de phrase pour vous aider](/help/eerbetoon-schrijven-fr.webp)
 
 ## Allumer une bougie
 
-Sur la page d'accueil, choisissez **Allumer une bougie**. Votre nom l'accompagne, avec une courte phrase si vous le souhaitez. Vous pouvez allumer une bougie chaque jour.
+Allez sur **Accueil** et choisissez **Allumer une bougie**. Votre nom l'accompagne, et si vous le souhaitez une courte phrase. Choisissez ensuite **Allumer**. Vous pouvez allumer une bougie chaque jour.
+
+![Allumer une bougie, avec votre nom et une courte phrase](/help/kaarsje-aansteken-fr.webp) ![Le chat avec des messages de la famille et des amis](/help/chat-fr.webp)
 
 ## Le chat
 
@@ -22,7 +30,9 @@ Dans le **Chat privé**, vous évoquez des souvenirs ensemble et vous vous répo
 
 ## Un message les jours qui comptent
 
-Les gestionnaires peuvent choisir de recevoir un court message le jour de l'anniversaire ou du décès. Certaines personnes apprécient, d'autres préfèrent ne rien recevoir. C'est donc désactivé tant que vous ne l'activez pas vous-même, sous **Paramètres → Message les jours qui comptent**. Vous pouvez toujours le désactiver à nouveau.
+Souhaitez-vous un court message le jour de l'anniversaire ou du décès ? Activez-le dans **Paramètres**, sous **Préférences**. Certaines personnes l'apprécient, d'autres non. C'est pourquoi il reste désactivé tant que vous ne l'activez pas vous-même. Vous pouvez le désactiver à tout moment.
+
+![Les préférences, avec la langue, l'e-mail sur les nouveaux souvenirs et les messages les jours qui comptent](/help/instellingen-voorkeuren-fr.webp)
 
 ## Supprimer quelque chose
 

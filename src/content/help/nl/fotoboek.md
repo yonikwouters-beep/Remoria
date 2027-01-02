@@ -4,7 +4,7 @@ title: Een fotoboek samenstellen en bestellen
 description: Maak van de foto's op de gedenkplek een gedrukt fotoboek. Remoria stelt een eerste versie voor, jij past aan en bestelt.
 category: fotos-en-herinneringen
 order: 5
-updated: 2026-12-24
+updated: 2027-01-02
 ---
 
 ## Wat is het fotoboek?
@@ -13,14 +13,30 @@ Van de foto's op de gedenkplek kun je een gedrukt boek laten maken: een tastbaar
 
 ## Zo maak je een boek
 
-1. Ga naar **Fotoboek** en begin een nieuw boek.
-2. **Kies een stijl.** Je bladert door een voorbeeld met jullie eigen foto's. Later wisselen kan, zonder iets te verliezen.
-3. **Kies een formaat**: Vierkant (21 × 21 cm), Rechthoekig (29,7 × 21 cm) of Layflat (29,7 × 21 cm, ligt helemaal plat open).
-4. **Kies de foto's**: alle foto's, foto's uit bepaalde albums, of zelf aangeduid. Je kiest ook hoe dik het boek wordt en in welke volgorde: van oud naar nieuw, met hoofdstukken per periode of per album.
-5. Wil je de eerbetonen achteraan in het boek? Zet dat aan.
-6. Kies **Boek samenstellen**. Je boek staat klaar om te bekijken en aan te passen.
+Ga naar **Fotoboek** en begin een nieuw boek. Je doorloopt drie korte stappen:
 
-Je werk wordt vanzelf bewaard. Je vindt je ontwerpen terug onder **Mijn boeken**.
+1. **Formaat.** Vierkant (21 × 21 cm), Rechthoekig (29,7 × 21 cm) of Layflat (29,7 × 21 cm, ligt helemaal plat open). Je ziet je eigen foto's op ware verhouding.
+2. **Stijl.** Je bladert door een voorbeeld met jullie eigen foto's. Later wisselen kan, zonder iets te verliezen.
+3. **Foto's.** Kies alle foto's, foto's uit bepaalde albums, of duid ze zelf aan. Je kiest ook de volgorde en hoe dik het boek wordt. Wil je de eerbetonen achteraan in het boek, zet dat dan aan.
+
+Kies daarna **Boek samenstellen**. Je boek staat klaar om te bekijken en aan te passen.
+
+![Stap 1: kies het formaat](/help/boek-formaat-nl.webp) ![Stap 2: kies een stijl](/help/boek-stijl-nl.webp)
+
+## Je boek aanpassen
+
+Op een computer werkt dit het makkelijkst, maar op je telefoon kan het ook.
+
+![Het boek aanpassen op een computer: links de foto's, in het midden de pagina, rechts de stijl](/help/boek-bewerken-nl.webp)
+
+- **Een andere foto.** Sleep een foto van links naar een vak, of klik eerst op de foto en daarna op het vak.
+- **Een tekst.** Klik op de tekst en typ.
+- **Een andere indeling.** Klik op de pagina en kies rechts bij **Deze pagina** een andere indeling.
+- **Een pagina erbij.** Klik onderaan op het plusje tussen twee pagina's.
+- **Iets ongedaan maken.** Gebruik het gebogen pijltje bovenaan.
+- **Rustig bekijken.** Kies **Bekijken** en blader door het boek.
+
+Je werk wordt vanzelf bewaard. Je vindt je ontwerpen terug onder **Mijn boeken**. Je mag dus gerust stoppen en later verdergaan.
 
 ## Wat kost een fotoboek?
 
@@ -37,9 +53,17 @@ Voor je bestelt, controleert Remoria elke foto. Is er een te klein of te wazig, 
 
 ## Bestellen en ontvangen
 
-Reken veilig online af. Je krijgt meteen een bevestiging per mail. Het boek wordt speciaal voor jou gedrukt en is meestal binnen 1 à 2 weken bij je. Zodra het verzonden is, krijg je een mail om je pakket te volgen.
+1. Kies **Controleren & bestellen**. Remoria kijkt na of er geen lege vakken of te kleine foto's zijn, en maakt het drukbestand.
+2. Kies hoeveel exemplaren je wilt en vul je adres in.
+3. Reken veilig online af. Je krijgt meteen een bevestiging per mail.
 
-Omdat het boek speciaal voor jou gedrukt wordt, kun je de bestelling niet meer herroepen. Kijk het dus goed na.
+Het boek wordt speciaal voor jou gedrukt en is meestal binnen 1 à 2 weken bij je. Zodra het verzonden is, krijg je een mail om je pakket te volgen. Bij **Mijn boeken** zie je hoever het staat: betaling bezig, in productie of verzonden.
+
+Omdat het boek speciaal voor jou gedrukt wordt, kun je de bestelling niet meer herroepen. Kijk het dus goed na: de namen, de datums en de teksten bij de foto's.
+
+## Er is iets mis met mijn boek
+
+Kwam het beschadigd aan, of is het slecht gedrukt? Mail naar support@remoria.eu met je naam en een paar foto's van het boek. We lossen het met je op.
 
 ## Waarom staat er een klein codetje op mijn boek?
 

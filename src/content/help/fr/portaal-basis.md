@@ -1,52 +1,64 @@
 ---
 id: portaal-basis
 slug: bases-du-portail
-title: "Les bases du portail Remoria"
-description: "Pour les pompes funèbres : ce qu'est le portail partenaire, comment se connecter et où trouver quoi."
+title: "Premiers pas avec votre portail"
+description: "Pour les pompes funèbres : se connecter, lire votre aperçu et ce qu'il vaut mieux régler la première fois."
 category: uitvaartondernemers
 order: 1
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
-## Qu'est-ce que le portail partenaire ?
+Dans le portail Remoria, vous créez des espaces du souvenir pour les familles que vous accompagnez, vous leur demandez les photos pour la cérémonie et vous suivez tout. Seul, ou avec vos collègues.
 
-Dans le portail Remoria, vous créez et gérez en tant qu'entreprise de pompes funèbres les espaces du souvenir des familles que vous accompagnez. Vous y demandez les photos pour la cérémonie, vous créez des imprimés avec votre logo et vous suivez tout, seul ou en équipe.
+![L'aperçu du portail, avec À faire aujourd'hui et le menu](/help/overzicht-fr.webp)
 
 ## Se connecter
 
-Allez sur [app.remoria.eu](https://app.remoria.eu). Vous pouvez vous connecter avec un code par e-mail, avec Google ou avec un mot de passe. Vous arrivez directement sur l'**Aperçu** de votre portail.
+1. Allez sur [app.remoria.eu](https://app.remoria.eu), sur votre ordinateur, tablette ou téléphone. Il n'y a rien à installer.
+2. Connectez-vous avec un code reçu par e-mail, avec Google ou avec un mot de passe.
+3. Vous arrivez directement sur l'**Aperçu**.
 
-## Votre aperçu
+## À faire aujourd'hui
 
-En haut se trouve **À faire aujourd'hui**. Vous y voyez d'un coup d'œil :
+En haut de votre aperçu, vous voyez ce qui vous attend, avec chaque fois un bouton pour le faire tout de suite :
 
-- les photos d'une famille qui sont prêtes ;
-- les familles qui n'ont pas encore partagé de photos alors que l'échéance approche ;
-- les nouveaux messages des familles ;
-- les familles qui ne se sont pas encore connectées.
+- les photos d'une famille sont prêtes ;
+- une famille n'a encore rien partagé et le jour convenu approche ;
+- il y a de nouveaux messages des familles ;
+- une famille n'est pas encore entrée dans l'espace du souvenir.
 
-Si tout est réglé, rien ne s'affiche. En dessous, vous voyez vos espaces actifs et récents.
+Ce qui est réglé disparaît de la liste.
 
-## Le menu
+## Où trouver quoi ?
 
-- **Aperçu** : ce qu'il y a à faire aujourd'hui.
-- **Espaces du souvenir** : tous les espaces que vous gérez.
-- **Messages** : vos conversations avec les familles.
-- **Équipe** : inviter des collègues et choisir leur rôle.
-- **Statistiques** : formules vendues et crédit (pour le propriétaire et les managers).
-- **Tarifs** : ce que vous payez et ce que la famille paie.
-- **Matériel** : une fiche de prix avec votre logo et une carte d'entretien.
-- **Paramètres** : votre logo, vos prix et vos préférences.
-- **Aide & support** : ces articles et l'assistant.
+| Menu | Ce que vous y faites |
+| --- | --- |
+| **Aperçu** | Voir ce qu'il y a à faire aujourd'hui. |
+| **Espaces du souvenir** | Consulter, modifier et partager tous les espaces. |
+| **Messages** | Écrire avec les familles. |
+| **Équipe** | Inviter des collègues et choisir leur rôle. |
+| **Statistiques** | Suivre vos formules vendues et votre crédit. |
+| **Tarifs** | Vérifier ce que vous payez et ce que paie la famille. |
+| **Paramètres** | Votre logo, vos prix et vos préférences. |
+| **Matériel** | Une fiche de prix avec votre logo et une carte d'entretien. |
+| **Aide & support** | Ces articles et l'assistant. |
 
-## Votre premier espace du souvenir
+Seuls le propriétaire et les managers voient les statistiques.
 
-Vous débutez dans le portail ? Votre aperçu affiche une courte liste : créez un espace du souvenir, demandez les photos à la famille et téléchargez-les. Ajoutez aussi votre logo dans **Paramètres**. Il figure alors sur le kit cérémonie, sur la fiche de prix et dans les e-mails aux familles.
+## Votre premier jour en cinq étapes
 
-## Langue
+1. [Réglez votre logo et vos prix](/help/go/portaal-instellen?lang=fr).
+2. [Créez un espace du souvenir](/help/go/gedenkplek-aanmaken-voor-een-familie?lang=fr). Un petit film d'une minute vous montre comment.
+3. [Demandez les photos pour la cérémonie](/help/go/fotos-vragen-aan-families?lang=fr).
+4. [Invitez un collègue](/help/go/medewerkers-en-rechten?lang=fr), si vous ne travaillez pas seul.
+5. [Imprimez une fiche de prix](/help/go/materiaal-voor-families?lang=fr) pour votre prochain entretien.
 
-Le portail et les e-mails aux familles existent en néerlandais, en français et en anglais. Vous choisissez la langue pour chaque famille.
+Vous voulez d'abord voir ce que reçoit une famille ? Regardez [un exemple d'espace du souvenir](https://app.remoria.eu/voorbeeld).
 
-## Besoin d'aide ?
+## Dans quelle langue fonctionne le portail ?
 
-Posez votre question à l'assistant sous **Aide & support**. S'il ne trouve pas la réponse, un collaborateur reprend la conversation. Vous pouvez aussi écrire à support@remoria.eu.
+En français, en néerlandais et en anglais. Vous choisissez votre propre langue dans **Paramètres**. Pour chaque famille, vous choisissez séparément la langue de ses e-mails.
+
+## Quelque chose ne fonctionne pas ?
+
+Écrivez à [support@remoria.eu](mailto:support@remoria.eu). Indiquez de quel espace du souvenir il s'agit et ce que vous voyez à l'écran. Une capture d'écran aide. Vous pouvez aussi poser votre question à l'assistant, sous **Aide & support**.

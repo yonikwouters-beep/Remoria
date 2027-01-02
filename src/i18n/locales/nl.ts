@@ -60,7 +60,7 @@ export const nl = {
     legalAria: 'Juridische links',
     privacy: 'Privacy',
     terms: 'Voorwaarden',
-    affiliate: 'Remoria Creators',
+    affiliate: 'Remoria Ambassadeurs',
     bookCall: 'Plan een kennismaking',
     pricing: 'Prijzen',
     becomePartner: 'Word partner',
@@ -69,10 +69,10 @@ export const nl = {
   },
 
   creators: {
-    eyebrow: 'Remoria Creators',
+    eyebrow: 'Remoria Ambassadeurs',
     title: 'Deel Remoria en verdien €20 per verkocht plan',
     body: 'Ken je mensen voor wie een plek vol herinneringen aan een dierbare waardevol is? Meld je aan, krijg je eigen link en ontvang €20 voor elk plan dat via jouw link gekocht wordt. Maandelijks uitbetaald.',
-    cta: 'Word creator →',
+    cta: 'Word ambassadeur →',
     stat1Value: '€20',
     stat1Label: 'per betaald plan',
     stat2Value: '60 d',
@@ -207,6 +207,7 @@ export const nl = {
   ceremonyKit: {
     eyebrow: 'Ceremoniekit · Voor de afscheidsdienst',
     title: 'Scan en deel je herinnering',
+    included: 'Inbegrepen in elke gedenkplek',
     body: {
       family:
         'Drukklare affiches, tafelkaartjes en beelden met de QR-code van de gedenkplek. Gasten scannen en delen meteen hun herinnering aan jullie dierbare.',
@@ -218,14 +219,16 @@ export const nl = {
       family: [
         'Drie stijlen: Beige, Donker en Wit',
         'In het Nederlands, Frans of Engels, met een eigen zin bij de QR-code',
-        'Optioneel met 3 mm afloop als een drukkerij de affiche op maat snijdt',
-        'Open voor gasten rond de ceremonie: 3, 7 of 14 dagen krijgt wie scant meteen toegang, zonder dat je elke aanvraag moet goedkeuren',
+        'Optioneel met 3 mm afloop, voor wanneer een drukkerij de affiche op maat snijdt',
+        'Gasten delen een foto of herinnering zonder account. Jij keurt ze goed, pas dan staan ze op de gedenkplek.',
+        'Liever meteen open? Zet de gedenkplek 3, 7 of 14 dagen open. Wie in die tijd toegang vraagt, komt meteen binnen.',
       ],
       funeral: [
         'Drie stijlen: Beige, Donker en Wit',
         'In het Nederlands, Frans of Engels, met een eigen zin bij de QR-code',
         'Jouw eigen logo erop, optioneel met 3 mm afloop voor de drukkerij',
-        'Open voor gasten rond de ceremonie: 3, 7 of 14 dagen krijgt wie scant meteen toegang, zonder dat elke aanvraag goedgekeurd moet worden',
+        'Gasten delen een foto of herinnering zonder account. De familie keurt ze goed, pas dan staan ze op de gedenkplek.',
+        'Liever meteen open? Zet de gedenkplek 3, 7 of 14 dagen open. Wie in die tijd toegang vraagt, komt meteen binnen.',
       ],
     },
     formats: [
@@ -309,8 +312,8 @@ export const nl = {
       eyebrow: 'Prijzen',
       title: 'Eén keer betalen, met iedereen delen',
       gold: 'iedereen',
-      sub: 'Je betaalt voor de gedenkplek zelf. Familie en vrienden uitnodigen en laten bijdragen is altijd kosteloos.',
-      note: 'Elk plan bevat alles. Alleen de looptijd en het aantal AI-credits verschillen.',
+      sub: 'Jij betaalt voor de gedenkplek. Familie en vrienden uitnodigen is altijd kosteloos.',
+      note: 'Elk plan heeft dezelfde mogelijkheden. Alleen de looptijd en het aantal AI-credits verschillen.',
       demoText: 'Liever eerst rondkijken?',
       demoLink: 'Bekijk de gedenkplek van Gilbert',
       sectorText: 'Ben je uitvaartondernemer?',
@@ -322,7 +325,7 @@ export const nl = {
         title: 'Samen verzamelen',
         duration: '4 maanden actief',
         price: '€85',
-        monthlyPrice: 'eenmalig · geen abonnement',
+        monthlyPrice: 'geen abonnement',
         description: "Ruim de tijd om iedereen uit te nodigen en alles te verzamelen. Voor de foto's die je anders nooit had gezien.",
         credits: '<strong>25</strong> AI-credits om te proberen',
         featured: false,
@@ -332,8 +335,8 @@ export const nl = {
         title: 'Samen herdenken',
         duration: '1 jaar actief',
         price: '€129',
-        monthlyPrice: 'eenmalig · ≈ €10,75 per maand',
-        description: 'Een vol jaar om te verzamelen en terug te keren: op de verjaardag, de sterfdag, de dagen die ertoe doen.',
+        monthlyPrice: 'geen abonnement',
+        description: 'Een vol jaar om herinneringen te verzamelen en ernaar terug te keren: op de verjaardag, de sterfdag, de dagen die ertoe doen.',
         credits: '<strong>500</strong> AI-credits inbegrepen',
         featured: true,
       },
@@ -342,7 +345,7 @@ export const nl = {
         title: 'Samen bewaren',
         duration: '3 jaar actief',
         price: '€239',
-        monthlyPrice: 'eenmalig · ≈ €6,64 per maand',
+        monthlyPrice: 'geen abonnement',
         description: 'Drie jaar rust. De gedenkplek groeit met jullie mee, ook voor wie later meer wil weten.',
         credits: '<strong>1000</strong> AI-credits inbegrepen',
         featured: false,
@@ -358,14 +361,17 @@ export const nl = {
     extensions: {
       title: 'Verlengen? Iedereen kan bijdragen',
       subHtml:
-        'De gedenkplek blijft bestaan zolang familie en vrienden dat willen. Niet alleen de koper, maar <strong>iedereen met toegang</strong> kan een verlenging bijdragen, vanaf 3 maanden. Hoe langer je kiest, hoe voordeliger.',
+        'De gedenkplek blijft bestaan zolang familie en vrienden dat willen. Niet alleen de koper, maar <strong>iedereen met toegang</strong> kan een verlenging bijdragen, vanaf 3 maanden. Vanaf een jaar betaal je per maand het minst.',
       note: 'Samen zorgen we dat herinneringen bewaard blijven',
       items: [
         { period: '3 maanden', price: '€6 per maand', total: 'samen €18' },
         { period: '6 maanden', price: '€5,50 per maand', total: 'samen €33' },
         { period: '1 jaar', price: '€5 per maand', total: 'samen €60', gift: 'Met 500 AI-credits cadeau' },
       ],
-      giftNote: 'Langer verlengen kan ook. De 500 credits krijg je één keer per gedenkplek, als je met Samen verzamelen begon en tijdens de eerste 4 maanden met een jaar of langer verlengt.',
+      notes: [
+        { title: 'Langer dan een jaar?', text: 'Dat kan ook, voor dezelfde €5 per maand.' },
+        { title: '500 AI-credits cadeau?', text: 'Die krijg je één keer, als je met Samen verzamelen begon en tijdens de eerste 4 maanden met minstens een jaar verlengt.' },
+      ],
     },
     features: {
       title: 'Dit zit in elk plan',
@@ -374,9 +380,18 @@ export const nl = {
       items: [
         { title: "Alle foto's, video's en audio samen", desc: 'Iedereen die je uitnodigt, voegt toe wat hij of zij al die jaren bewaarde.' },
         { title: 'Een chat voor jullie alleen', desc: 'Waar de ene vertelt wat de andere nog niet wist.' },
-        { title: 'Een fotoboek samenstellen', desc: 'Samenstellen zit in elk plan. Het gedrukte boek bestel je apart, en je ziet de prijs vooraf.' },
         { title: 'Eerbetonen die blijven staan', desc: 'Een persoonlijk woord van familie, vrienden en collega’s, om op een stil moment te lezen.' },
       ],
+    },
+    book: {
+      eyebrow: 'Apart te bestellen',
+      title: 'Wil je ook een tastbare verzameling van jullie herinneringen?',
+      gold: 'tastbare',
+      text: "Maak van de mooiste foto's en verhalen een gedrukt fotoboek. Het boek zit niet in het plan: je bestelt het wanneer jullie er klaar voor zijn, en alleen als je dat wilt.",
+      price: 'Vanaf €34,95',
+      priceMeta: "voor 24 pagina's, met gratis verzending in België en Nederland",
+      note: 'Je stelt het boek samen op de gedenkplek, zonder extra kosten. Je ziet de prijs voor je bestelt.',
+      link: 'Zo werkt het fotoboek',
     },
     faqs: {
       title: 'Veelgestelde vragen',
@@ -392,9 +407,14 @@ export const nl = {
             "Nee. Jij betaalt één keer voor de gedenkplek; iedereen die je uitnodigt kan volledig gratis foto's delen, verhalen schrijven en meelezen. Onbeperkt, zonder account-kosten.",
         },
         {
+          question: 'Moet ik elke foto goedkeuren?',
+          answer:
+            "Enkel foto's van mensen zonder toegang, bijvoorbeeld gasten die op de dienst de QR-code scannen. Wie je één keer toegang geeft, voegt daarna zelf foto's en verhalen toe.",
+        },
+        {
           question: 'Is er verschil in functies tussen de plannen?',
           answer:
-            'Nee, elk plan bevat alles: de herinneringen, de chat, de eerbetonen en de mogelijkheid om een fotoboek samen te stellen. Het verschil zit in hoe lang de gedenkplek actief blijft en hoeveel AI-credits erbij zitten: 25 om te proberen, 500 bij Samen herdenken en 1000 bij Samen bewaren.',
+            'Nee. In elk plan zitten de herinneringen, de chat, de eerbetonen, de ceremoniekit en de mogelijkheid om een fotoboek samen te stellen. Het verschil zit in hoe lang de gedenkplek actief blijft en hoeveel AI-credits erbij zitten: 25 om te proberen, 500 bij Samen herdenken en 1000 bij Samen bewaren.',
         },
         {
           question: 'Hoe werkt de 14-dagen-garantie?',
@@ -404,7 +424,7 @@ export const nl = {
         {
           question: 'Is het fotoboek inbegrepen in de prijs?',
           answer:
-            'Het samenstellen van je fotoboek zit in elk plan. Het gedrukte exemplaar bestel je apart, wanneer jullie er klaar voor zijn. Je ziet de prijs vooraf, en je beslist zelf of en wanneer.',
+            "Nee. Het gedrukte boek bestel je apart, vanaf €34,95 voor 24 pagina's. Samenstellen kan in elk plan, zonder extra kosten. Je ziet de prijs vooraf en beslist zelf of en wanneer je bestelt.",
         },
         {
           question: 'Kan alleen de koper verlengen?',
@@ -427,7 +447,7 @@ export const nl = {
       badge: 'Ontvang €20 als dank',
       title: 'Ken je iemand voor wie dit een troost zou zijn?',
       sub: 'Deel je persoonlijke link. Zo help je een andere familie om herinneringen samen te brengen.',
-      cta: 'Word creator',
+      cta: 'Vraag je eigen link aan',
     },
   },
 
@@ -461,7 +481,7 @@ export const nl = {
         },
         {
           title: 'Deel, verbind en herinner',
-          text: "Zodra je dierbaren zich hebben aangemeld, voegt iedereen zijn eigen foto's, video's en audiofragmenten toe. In de chat en via de eerbetonen ontstaan gesprekken, en komen verhalen boven die je misschien nog nooit had gehoord.",
+          text: "Zodra je dierbaren zich hebben aangemeld, voegt iedereen zijn eigen foto's, video's en audiofragmenten toe. In de chat en via de eerbetonen ontstaan gesprekken en komen verhalen boven die je misschien nog nooit had gehoord.",
         },
       ],
     },
@@ -517,21 +537,21 @@ export const nl = {
             text: ', klaar om door te geven',
           },
         ],
+        note: 'Het gedrukte boek bestel je apart, vanaf €34,95.',
       },
       pricing: {
         eyebrow: 'Wat kost het?',
-        title: "Foto's die je anders nooit had gezien. Voor €85.",
-        p1: 'Eén bedrag, geen abonnement dat stilletjes doorloopt. Je krijgt <strong>vier volle maanden</strong>, ruim de tijd om iedereen uit te nodigen en alle foto\u2019s en verhalen te verzamelen, in jullie eigen tempo.',
-        p2: 'Daarna beslis je zelf: verlengen als de plek nog leeft, of afronden, bijvoorbeeld met een fotoboek als tastbare afsluiting. Een jaar verlengen kost €60. Doe je dat tijdens de eerste 4 maanden, dan krijg je één keer 500 AI-credits cadeau.',
-        price: '€85',
-        priceMeta: 'eenmalig · 4 maanden',
+        title: 'Eén keer betalen, vanaf €85',
+        text: 'Geen abonnement, en wie je uitnodigt, betaalt niets. Je kiest zelf hoe lang de gedenkplek actief blijft: 4 maanden, 1 jaar of 3 jaar.',
+        amount: 'Vanaf €85',
+        amountMeta: 'voor 4 maanden. Langer kan ook: 1 jaar of 3 jaar.',
         checks: [
-          'Volledige gedenkplek met alles hierboven',
-          'Nodig zoveel familie en vrienden uit als je wil',
+          'Eén keer betalen, geen abonnement',
+          'Nodig zoveel familie en vrienden uit als je wilt',
           'Verlengen kan, maar hoeft niet',
           '14 dagen niet tevreden? Geld terug',
         ],
-        cta: 'Start een gedenkplek →',
+        cta: 'Bekijk de prijzen',
       },
       demoCta: {
         title: 'Liever eerst zien hoe het voelt?',

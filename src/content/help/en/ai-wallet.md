@@ -4,7 +4,7 @@ title: "Improving old photos with the AI-wallet"
 description: "Make old photos sharper, colorize black-and-white photos, remove scratches and estimate the year with the credits in your AI-wallet."
 category: ai-hulp
 order: 1
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 ## What is the AI-wallet?
@@ -30,11 +30,15 @@ Every memorial has its own AI-wallet with credits. You use them to make old or s
 ## How it works
 
 1. Go to **Memories**, choose **Select** and tap the photos you want to improve.
-2. Choose **Improve**.
+2. Choose **Improve**. On your phone this is the small star at the bottom.
 3. Tick what you want. You can choose more than one edit. You see right away how many credits it will cost at most and how many you have left.
-4. Choose **Start**. You can keep browsing or close the page: we carry on in the background.
+4. Choose **Start**. Feel free to keep browsing or close the page: we carry on in the background.
 
-Sometimes the memorial suggests which photos could be sharper, which black-and-white photos could be colorized or which photos have no year yet. Nothing ever starts by itself.
+![Photos selected. The small star at the bottom left is Improve](/help/foto-selecteren-en.webp) ![Choosing the edits, with the cost in credits at the bottom](/help/foto-verbeteren-en.webp)
+
+Just one photo? Open it and choose **Improve** there.
+
+Sometimes the memorial itself suggests photos that could be sharper, black-and-white photos that could be colourized or photos without a year. Nothing ever starts on its own.
 
 ## Comparing before and after
 
@@ -56,6 +60,8 @@ Open the colorized photo and choose **Use the color version**. That version then
 
 Only the administrators of the memorial. The credits belong to the family. Even if a funeral home created the memorial for you, it cannot use them.
 
+Are you an administrator and don't see **Improve**? Refresh the page. If you are a guest, ask an administrator to improve the photo for you.
+
 ## Adding credits
 
 Out of credits? Go to **Settings** and choose **Add credits**. You can do this with any plan, as long as the memorial is online:
@@ -66,3 +72,5 @@ Out of credits? Go to **Settings** and choose **Add credits**. You can do this w
 - 1000 credits: €35
 
 The price you see is the price you pay. Added credits stay valid as long as the memorial is online. If you change your mind within 14 days, we refund the credits you have not used yet, via the page [Withdraw from the contract here](https://app.remoria.eu/herroepen?lang=en&wat=credits).
+
+![Adding credits in the settings](/help/credits-bijboeken-en.webp)

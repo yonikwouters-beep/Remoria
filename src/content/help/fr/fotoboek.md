@@ -5,7 +5,7 @@ title: "Composer et commander un livre photo"
 description: "Faites imprimer un livre avec les photos de l'espace du souvenir. Remoria propose une première version, vous l'adaptez et vous commandez."
 category: fotos-en-herinneringen
 order: 5
-updated: 2026-12-24
+updated: 2027-01-02
 ---
 
 ## Qu'est-ce que le livre photo ?
@@ -14,14 +14,30 @@ Avec les photos de l'espace du souvenir, vous pouvez faire imprimer un livre : u
 
 ## Créer un livre
 
-1. Allez dans **Livre photo** et commencez un nouveau livre.
-2. **Choisissez un style.** Vous feuilletez un exemple avec vos propres photos. Vous pourrez en changer plus tard sans rien perdre.
-3. **Choisissez un format** : Carré (21 × 21 cm), Rectangulaire (29,7 × 21 cm) ou Layflat (29,7 × 21 cm, s'ouvre entièrement à plat).
-4. **Choisissez les photos** : toutes, celles de certains albums, ou une sélection personnelle. Vous choisissez aussi l'épaisseur du livre et l'ordre : du plus ancien au plus récent, avec des chapitres par période ou par album.
-5. Vous voulez les hommages à la fin du livre ? Activez cette option.
-6. Choisissez **Composer le livre**. Votre livre est prêt à être regardé et adapté.
+Allez dans **Livre photo** et commencez un nouveau livre. Il y a trois étapes courtes :
 
-Votre travail est enregistré automatiquement. Vous retrouvez vos projets sous **Mes livres**.
+1. **Le format.** Carré (21 × 21 cm), Rectangulaire (29,7 × 21 cm) ou Layflat (29,7 × 21 cm, s'ouvre entièrement à plat). Vous voyez vos propres photos dans les bonnes proportions.
+2. **Le style.** Vous feuilletez un exemple avec vos propres photos. Vous pourrez changer plus tard, sans rien perdre.
+3. **Les photos.** Choisissez toutes les photos, celles de certains albums, ou désignez-les vous-même. Vous choisissez aussi l'ordre et l'épaisseur du livre. Vous voulez les hommages à la fin du livre ? Activez cette option.
+
+Choisissez ensuite **Composer le livre**. Votre livre est prêt à être regardé et modifié.
+
+![Étape 1 : choisir le format](/help/boek-formaat-fr.webp) ![Étape 2 : choisir un style](/help/boek-stijl-fr.webp)
+
+## Modifier votre livre
+
+C'est plus facile sur un ordinateur, mais cela fonctionne aussi sur votre téléphone.
+
+![Modifier le livre sur un ordinateur : les photos à gauche, la page au centre, le style à droite](/help/boek-bewerken-fr.webp)
+
+- **Une autre photo.** Faites glisser une photo de la gauche vers un cadre, ou cliquez d'abord sur la photo, puis sur le cadre.
+- **Un texte.** Cliquez sur le texte et écrivez.
+- **Une autre mise en page.** Cliquez sur la page et choisissez une autre disposition à droite, sous **Cette page**.
+- **Une page en plus.** Cliquez en bas sur le petit plus entre deux pages.
+- **Annuler.** Utilisez la flèche courbée en haut.
+- **Regarder tranquillement.** Choisissez **Aperçu** et feuilletez le livre.
+
+Votre travail est enregistré automatiquement. Vous retrouvez vos projets sous **Mes livres**. Vous pouvez donc vous arrêter et continuer plus tard.
 
 ## Combien coûte un livre photo ?
 
@@ -38,9 +54,17 @@ Avant la commande, Remoria vérifie chaque photo. Si l'une d'elles est trop peti
 
 ## Commander et recevoir
 
-Vous payez en ligne en toute sécurité et vous recevez aussitôt une confirmation par e-mail. Le livre est imprimé spécialement pour vous et arrive généralement en 1 à 2 semaines. Dès son envoi, vous recevez un e-mail pour suivre votre colis.
+1. Choisissez **Vérifier et commander**. Remoria vérifie qu'il n'y a ni cadre vide ni photo trop petite, et prépare le fichier d'impression.
+2. Choisissez le nombre d'exemplaires et indiquez votre adresse.
+3. Payez en ligne, en toute sécurité. Vous recevez aussitôt une confirmation par e-mail.
 
-Comme le livre est imprimé spécialement pour vous, la commande ne peut plus être annulée. Vérifiez-le donc bien.
+Le livre est imprimé spécialement pour vous et arrive en général dans un délai de 1 à 2 semaines. Dès qu'il est expédié, vous recevez un e-mail pour suivre votre colis. Sous **Mes livres**, vous voyez où il en est : paiement en cours, en production ou expédié.
+
+Comme le livre est imprimé spécialement pour vous, vous ne pouvez plus vous rétracter. Vérifiez-le donc bien : les noms, les dates et les textes des photos.
+
+## Il y a un problème avec mon livre
+
+Il est arrivé abîmé, ou l'impression est mauvaise ? Écrivez à support@remoria.eu avec votre nom et quelques photos du livre. Nous trouvons une solution avec vous.
 
 ## Pourquoi y a-t-il un petit code sur mon livre ?
 

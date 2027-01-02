@@ -5,7 +5,7 @@ title: "Sending a message to the funeral home"
 description: "Was your memorial created by a funeral home? This is how you send them a message or a single photo."
 category: contact-uitvaartonderneming
 order: 2
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## What is it?
@@ -20,7 +20,14 @@ Only the administrators of the memorial and the funeral home. Guests don't see i
 
 ## Sending a message
 
-Choose **Funeral home** in the menu. Write your message and add photos if you like with **Add photos**.
+- **On your computer**: choose **Funeral home** on the left.
+- **On your phone**: tap the small arch at the top right, go to **Farewell service** and choose **Open** next to the conversation.
+
+Write your message and tap the paper plane. Use the small photo button on the left to add photos.
+
+![The conversation with the funeral home](/help/familie-gesprek-en.webp)
+
+When you get a reply, you'll see it at the bell and receive an email.
 
 ## Sending photos from Memories
 

@@ -519,6 +519,49 @@
 }
 
 .help-prose img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #E7DFD2;
+}
+
+.help-prose img.help-narrow {
+  max-width: 440px;
+  margin-inline: auto;
+}
+
+.help-prose img.help-phone {
+  max-width: 280px;
+  margin-inline: auto;
+  border-radius: 24px;
+}
+
+.help-prose .help-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 280px));
+  gap: clamp(10px, 3vw, 28px);
+  justify-content: center;
+  align-items: start;
+}
+
+.help-prose .help-pair img {
+  margin-inline: 0;
+}
+
+/* Op een telefoon onder elkaar: naast elkaar zijn de schermen niet meer te lezen. */
+@media (max-width: 480px) {
+  .help-prose .help-pair {
+    grid-template-columns: minmax(0, 280px);
+  }
+}
+
+.help-prose video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #18233A;
   border-radius: 12px;
   border: 1px solid #E7DFD2;
 }
@@ -547,8 +590,32 @@
 .help-prose th,
 .help-prose td {
   text-align: left;
+  vertical-align: top;
   border-bottom: 1px solid #EFE8DB;
   padding: 8px 10px;
+}
+
+.help-prose th {
+  color: #1C2A43;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .help-prose table {
+    font-size: 14px;
+  }
+
+  .help-prose th,
+  .help-prose td {
+    padding: 8px 6px;
+  }
+
+  /* Tabel met veel kolommen (rollen): zijwaarts schuiven in plaats van samenpersen. */
+  .help-prose table:has(th:nth-child(4)) {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 /* Inhoudstafel */

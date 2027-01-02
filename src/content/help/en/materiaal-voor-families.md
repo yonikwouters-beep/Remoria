@@ -1,33 +1,45 @@
 ---
 id: materiaal-voor-families
 slug: materials-for-families
-title: "Price sheet, conversation card and posters with your logo"
-description: "For funeral homes: print material to introduce Remoria to a family, and posters for the service."
-category: uitvaartondernemers
-order: 4
-updated: 2026-12-23
+title: "Introducing Remoria to a family"
+description: "For funeral homes: a price sheet with your logo, a conversation card and an example to show on your tablet."
+category: families-informeren
+order: 1
+updated: 2027-01-02
 ---
 
-## What will I find under Materials?
+Under **Materials** in your portal you find three aids for a conversation with a family. First choose the family's language, then download the PDF.
 
-- **Price sheet for families**: one A4 with a short explanation and the prices families pay with you. Your purchase price and margin are never on it.
-- **Conversation card for staff**: an A5 with Remoria in three sentences and the questions families often ask. For yourself, not to hand out.
-- **Example memorial**: a link and a QR code to show on a tablet.
+![The price sheet for families in the portal, with the Download PDF button](/help/prijsblad-en.webp)
 
-First choose the family's language, then download the PDF.
+## The price sheet
 
-## Adding my logo
+One A4 page with a short explanation and the prices families pay you. To hand over or put on the table.
 
-Go to **Settings** and add your logo: PNG, JPG or WebP, up to 2 MB, ideally with a transparent background. It then appears on the price sheet, on the ceremony kit and in the emails to families. The owner and managers can change the logo.
+- Your logo and your own prices are added automatically, as you chose them in [Settings](/help/go/portaal-instellen?lang=en).
+- If you offer Gather together for free, the sheet says it is a gift from your funeral home.
+- Your purchase price and your margin are never on it.
 
-## My own prices on the price sheet
+Print in colour, at 100%.
 
-The price sheet follows the prices you chose in **Settings**. If you didn't choose any, it shows the recommended prices. If you offer Gather together for free, the sheet says it is a gift from you.
+## The conversation card
 
-## A poster for the service
+An A5 card for yourself. On the front, Remoria in three sentences. On the back, the questions families often ask, each with a short answer. Useful for a colleague who has not explained it often yet.
 
-That is the **ceremony kit**. You'll find it next to each memorial: posters, table cards and images for a screen, with the name, the photo, the QR code and your logo. Read [The ceremony kit](/help/go/ceremoniekit?lang=en).
+## The example
 
-## How do I introduce Remoria to a family?
+A link and a QR code to a memorial that is already filled in. Show it on a tablet during the conversation. One look says more than a long explanation.
 
-Calmly and briefly: "I can create a memorial for you, a private place where family and friends share photos and memories. You decide who can join." A no is perfectly fine. You can always come back to it later.
+## How do you bring it up?
+
+Calmly and briefly. For example:
+
+> "I can create a memorial for you. It is a private place where family and friends bring photos and stories together. You decide who can join."
+
+A good moment is when you discuss the photos for the service. The family is already looking for photos then, and they arrive directly with you.
+
+A no is fine. You can always come back to it later.
+
+## And for the service itself?
+
+You make posters and table cards for each memorial. Read [Posters and cards for the service](/help/go/ceremoniekit-voor-kantoren?lang=en).

@@ -1,52 +1,64 @@
 ---
 id: portaal-basis
 slug: portal-basics
-title: "The basics of the Remoria portal"
-description: "For funeral homes: what the partner portal is, how to log in and where to find everything."
+title: "Getting started with your portal"
+description: "For funeral homes: logging in, reading your overview, and what to set up on your first day."
 category: uitvaartondernemers
 order: 1
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
-## What is the partner portal?
+In the Remoria portal you create memorials for the families you support, ask them for photos for the service and keep track of everything. On your own, or together with your colleagues.
 
-In the Remoria portal, your funeral home creates and manages the memorials for the families you support. You request the photos for the farewell service, make printed material with your logo and keep track of everything, alone or with your team.
+![The portal overview, with To do today and the menu](/help/overzicht-en.webp)
 
 ## Logging in
 
-Go to [app.remoria.eu](https://app.remoria.eu). You can log in with a code by email, with Google or with a password. You arrive straight at the **Overview** of your portal.
+1. Go to [app.remoria.eu](https://app.remoria.eu) on your computer, tablet or phone. There is nothing to install.
+2. Log in with a code sent by email, with Google or with a password.
+3. You arrive straight at the **Overview**.
 
-## Your overview
+## To do today
 
-At the top is **To do today**. You see at a glance:
+At the top of your overview you see what is waiting for you, each with a button to do it right away:
 
-- photos from a family that are ready for you;
-- families that haven't shared photos yet while the deadline is near;
-- new messages from families;
-- families that haven't signed in yet.
+- a family's photos are ready;
+- a family has not shared anything yet and the agreed day is getting closer;
+- there are new messages from families;
+- a family has not entered the memorial yet.
 
-If everything is done, nothing is listed. Below it you see your active and recent memorials.
+Once something is done, it disappears from the list.
 
-## The menu
+## Where do you find what?
 
-- **Overview**: what there is to do today.
-- **Memorials**: all memorials you manage.
-- **Messages**: your conversations with families.
-- **Team**: inviting colleagues and choosing their role.
-- **Statistics**: plans sold and your credit (for the owner and managers).
-- **Rates**: what you pay and what the family pays.
-- **Materials**: a price sheet with your logo and a conversation card.
-- **Settings**: your logo, your prices and your preferences.
-- **Help & support**: these articles and the assistant.
+| Menu | What you do there |
+| --- | --- |
+| **Overview** | See what there is to do today. |
+| **Memorials** | View, edit and share all memorials. |
+| **Messages** | Write with families. |
+| **Team** | Invite colleagues and choose their role. |
+| **Statistics** | Follow the plans you sold and your credit. |
+| **Rates** | Check what you pay and what the family pays. |
+| **Settings** | Your logo, your prices and your preferences. |
+| **Materials** | A price sheet with your logo and a conversation card. |
+| **Help & support** | These articles and the assistant. |
 
-## Your first memorial
+Only the owner and managers see the statistics.
 
-New to the portal? Your overview shows a short list: create a memorial, request the photos from the family and download them. Also add your logo in **Settings**. It then appears on the ceremony kit, on the price sheet and in the emails to families.
+## Your first day in five steps
 
-## Language
+1. [Set up your logo and your prices](/help/go/portaal-instellen?lang=en).
+2. [Create a memorial](/help/go/gedenkplek-aanmaken-voor-een-familie?lang=en). A one-minute video shows you how.
+3. [Request the photos for the service](/help/go/fotos-vragen-aan-families?lang=en).
+4. [Invite a colleague](/help/go/medewerkers-en-rechten?lang=en), if you don't work alone.
+5. [Print a price sheet](/help/go/materiaal-voor-families?lang=en) for your next conversation.
 
-The portal and the emails to families are available in Dutch, French and English. You choose the language for each family.
+Would you like to see what a family receives first? Look at [an example of a memorial](https://app.remoria.eu/voorbeeld).
 
-## Need help?
+## Which languages does the portal support?
 
-Ask the assistant under **Help & support**. If it can't find the answer, a team member takes over the conversation. You can also email support@remoria.eu.
+English, Dutch and French. You choose your own language in **Settings**. For each family you choose separately in which language they receive their emails.
+
+## Something not working?
+
+Email [support@remoria.eu](mailto:support@remoria.eu). Tell us which memorial it is about and what you see on your screen. A screenshot helps. You can also ask the assistant, under **Help & support**.

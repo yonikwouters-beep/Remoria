@@ -213,7 +213,7 @@ export const privacyEn: LegalDoc = {
         },
         {
           type: "p",
-          text: "If you arrive through the personal link of a Remoria Creator, a cookie remembers for 60 days who sent you. That way they receive their fee if you buy a memorial. When you pay in the app, or open Help & support there, we load Stripe or AnyChat. These services may set their own cookies.",
+          text: "If you arrive through the personal link of a Remoria ambassador, a cookie remembers for 60 days who sent you. That way they receive their fee if you buy a memorial. When you pay in the app, or open Help & support there, we load Stripe or AnyChat. These services may set their own cookies.",
         },
         {
           type: "p",

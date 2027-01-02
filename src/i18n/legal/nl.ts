@@ -216,7 +216,7 @@ export const privacyNl: LegalDoc = {
         },
         {
           type: "p",
-          text: "Kom je binnen via de persoonlijke link van een Remoria Creator, dan onthoudt een cookie gedurende 60 dagen via wie je kwam. Zo krijgt die persoon zijn vergoeding als je een gedenkplek koopt. Betaal je in de app, of open je daar Help & support, dan laden we Stripe of AnyChat. Die kunnen eigen cookies plaatsen.",
+          text: "Kom je binnen via de persoonlijke link van een Remoria-ambassadeur, dan onthoudt een cookie gedurende 60 dagen via wie je kwam. Zo krijgt die persoon zijn vergoeding als je een gedenkplek koopt. Betaal je in de app, of open je daar Help & support, dan laden we Stripe of AnyChat. Die kunnen eigen cookies plaatsen.",
         },
         {
           type: "p",

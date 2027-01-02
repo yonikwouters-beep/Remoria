@@ -5,7 +5,7 @@ title: "Envoyer un message aux pompes funèbres"
 description: "Votre espace du souvenir passe par une entreprise de pompes funèbres ? Voici comment lui envoyer un message ou une photo."
 category: contact-uitvaartonderneming
 order: 2
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## De quoi s'agit-il ?
@@ -20,7 +20,14 @@ Uniquement les gestionnaires de l'espace du souvenir et l'entreprise de pompes f
 
 ## Envoyer un message
 
-Choisissez **Pompes funèbres** dans le menu. Écrivez votre message et ajoutez si vous voulez des photos avec **Ajouter des photos**.
+- **Sur votre ordinateur** : choisissez **Pompes funèbres** à gauche.
+- **Sur votre téléphone** : touchez la petite arche en haut à droite, allez à **Cérémonie d'adieu** et choisissez **Ouvrir** près de la conversation.
+
+Écrivez votre message et touchez l'avion en papier. Le petit bouton photo à gauche permet d'ajouter des photos.
+
+![La conversation avec les pompes funèbres](/help/familie-gesprek-fr.webp)
+
+Quand vous recevez une réponse, vous le voyez près de la cloche et vous recevez un e-mail.
 
 ## Envoyer des photos depuis Souvenirs
 

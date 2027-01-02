@@ -5,7 +5,7 @@ title: "Prolonger l'espace du souvenir"
 description: "Ce qui se passe à la fin de la durée, combien coûte une prolongation, comment tout télécharger et comment rouvrir un espace fermé."
 category: looptijd-en-verlengen
 order: 1
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 ## Que se passe-t-il à la fin de la durée ?
@@ -14,7 +14,15 @@ Vous n'êtes pas pris au dépourvu. Environ un mois avant la fin, le gestionnair
 
 ## Comment prolonger, et qui peut le faire ?
 
-Toute personne ayant accès à l'espace du souvenir peut le prolonger, dans **Paramètres**. L'une peut ainsi ajouter 3 mois et une autre une année. Vous payez une seule fois. Rien n'est jamais prolongé automatiquement.
+Toute personne ayant accès à l'espace du souvenir peut le prolonger :
+
+1. Touchez la petite arche en haut à droite pour aller dans **Paramètres**.
+2. En haut, vous voyez jusqu'à quand l'espace est ouvert. Choisissez-y la durée à ajouter.
+3. Payez en ligne, en toute sécurité. La nouvelle date apparaît aussitôt.
+
+L'un peut ainsi ajouter 3 mois et un autre un an. Cette durée s'ajoute à ce qui reste : en prolongeant tôt, vous ne perdez donc aucun jour. Il n'y a jamais de prolongation automatique.
+
+![Prolonger dans les paramètres, avec 3 mois, 6 mois ou 1 an](/help/verlengen-fr.webp)
 
 ## Combien coûte une prolongation ?
 

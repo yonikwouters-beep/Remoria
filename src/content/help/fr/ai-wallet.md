@@ -4,7 +4,7 @@ title: "Améliorer d'anciennes photos avec l'AI-wallet"
 description: "Rendez vos anciennes photos plus nettes, colorisez le noir et blanc, effacez les rayures et estimez l'année, avec les crédits de votre AI-wallet."
 category: ai-hulp
 order: 1
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 ## Qu'est-ce que l'AI-wallet ?
@@ -30,11 +30,15 @@ Chaque espace du souvenir dispose de son propre AI-wallet avec des crédits. Ils
 ## Comment faire
 
 1. Allez dans **Souvenirs**, choisissez **Sélectionner** et touchez les photos à améliorer.
-2. Choisissez **Améliorer**.
-3. Cochez ce que vous souhaitez. Vous pouvez choisir plusieurs retouches. Vous voyez tout de suite le coût maximal en crédits et votre solde.
-4. Choisissez **Démarrer**. Vous pouvez continuer à parcourir l'espace ou fermer la page : nous continuons en arrière-plan.
+2. Choisissez **Améliorer**. Sur votre téléphone, c'est la petite étoile en bas.
+3. Cochez ce que vous voulez. Vous pouvez choisir plusieurs retouches. Vous voyez tout de suite combien de crédits cela coûte au maximum et combien il vous en reste.
+4. Choisissez **Démarrer**. Vous pouvez continuer à regarder ou fermer la page : nous continuons en arrière-plan.
 
-Parfois, l'espace du souvenir propose lui-même des photos à rendre plus nettes, à coloriser ou à dater. Rien ne démarre jamais tout seul.
+![Des photos sélectionnées. La petite étoile en bas à gauche, c'est Améliorer](/help/foto-selecteren-fr.webp) ![Choisir les retouches, avec le coût en crédits en bas](/help/foto-verbeteren-fr.webp)
+
+Il s'agit d'une seule photo ? Ouvrez-la et choisissez-y **Améliorer**.
+
+Parfois, l'espace du souvenir propose lui-même des photos à rendre plus nettes, des photos en noir et blanc à coloriser ou des photos sans année. Rien ne démarre jamais tout seul.
 
 ## Comparer avant et après
 
@@ -56,6 +60,8 @@ Ouvrez la photo colorisée et choisissez **Utiliser la version en couleur**. Cet
 
 Uniquement les gestionnaires de l'espace du souvenir. Les crédits appartiennent à la famille. Même si une entreprise de pompes funèbres a créé l'espace pour vous, elle ne peut pas les utiliser.
 
+Vous êtes gestionnaire et vous ne voyez pas **Améliorer** ? Actualisez la page. Si vous êtes invité, demandez à un gestionnaire d'améliorer la photo pour vous.
+
 ## Ajouter des crédits
 
 Plus de crédits ? Allez dans **Paramètres** et choisissez **Ajouter des crédits**. C'est possible avec chaque formule, tant que l'espace du souvenir est en ligne :
@@ -66,3 +72,5 @@ Plus de crédits ? Allez dans **Paramètres** et choisissez **Ajouter des crédi
 - 1000 crédits : 35 €
 
 Le prix affiché est le prix que vous payez. Les crédits ajoutés restent valables tant que l'espace du souvenir est en ligne. Si vous changez d'avis dans les 14 jours, nous remboursons les crédits que vous n'avez pas encore utilisés, via la page [Renoncer au contrat ici](https://app.remoria.eu/herroepen?lang=fr&wat=credits).
+
+![Ajouter des crédits dans les paramètres](/help/credits-bijboeken-fr.webp)

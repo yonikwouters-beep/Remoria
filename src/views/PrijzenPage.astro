@@ -10,6 +10,7 @@ import SchermHerinneringen from '../components/mock/SchermHerinneringen.astro';
 import SchermChat from '../components/mock/SchermChat.astro';
 import SchermEerbetonen from '../components/mock/SchermEerbetonen.astro';
 import { getLocale, localizePath, t, tp } from '../i18n/utils';
+import { articlePath, getTranslations } from '../help/content';
 
 const locale = getLocale(Astro.currentLocale);
 
@@ -48,9 +49,12 @@ const plans = planData.map((p, i) => ({
 
 const trustItems = tp<string[]>(locale, 'prijzen.trust');
 const extensions = tp<ExtItem[]>(locale, 'prijzen.extensions.items');
+const extNotes = tp<{ title: string; text: string }[]>(locale, 'prijzen.extensions.notes');
 const pricingFaqs = tp<FaqItem[]>(locale, 'prijzen.faqs.items');
 
-const [samen, chat, boek, eerbetoon] = tp<FeatItem[]>(locale, 'prijzen.features.items');
+const [samen, chat, eerbetoon] = tp<FeatItem[]>(locale, 'prijzen.features.items');
+const boekArtikel = (await getTranslations('fotoboek'))[locale];
+const boekHulp = boekArtikel ? articlePath(boekArtikel) : localizePath(locale, '/help');
 const referralUrl = 'https://app.remoria.eu/creators';
 ---
 
@@ -112,13 +116,27 @@ const referralUrl = 'https://app.remoria.eu/creators';
         <div class="alles__in">
           <article class="vak vak--breed"><div class="vak__tekst"><h3>{samen.title}</h3><p>{samen.desc}</p></div><div class="vak__scherm"><SchermHerinneringen /></div></article>
           <article class="vak vak--donker"><div class="vak__tekst"><h3>{chat.title}</h3><p>{chat.desc}</p></div><div class="vak__scherm vak__scherm--gsm"><SchermChat /></div></article>
-          <article class="vak vak--boek"><div class="vak__tekst"><h3>{boek.title}</h3><p>{boek.desc}</p></div><img src={`/mock/fotoboek-${locale}.webp`} width="1080" height="918" alt="" loading="lazy" decoding="async" /></article>
-          <article class="vak vak--breed"><div class="vak__tekst"><h3>{eerbetoon.title}</h3><p>{eerbetoon.desc}</p></div><div class="vak__scherm"><SchermEerbetonen /></div></article>
+          <article class="vak vak--vol"><div class="vak__tekst"><h3>{eerbetoon.title}</h3><p>{eerbetoon.desc}</p></div><div class="vak__scherm"><SchermEerbetonen /></div></article>
         </div>
       </div>
     </section>
 
     <AiWallet showPacks />
+
+    <!-- Het gedrukte boek staat bewust los van 'Dit zit in elk plan' -->
+    <section class="boek" id="fotoboek">
+      <div class="wrap boek__in">
+        <img src={`/mock/fotoboek-${locale}.webp`} width="1400" height="1190" alt={t(locale, 'nabestaanden.features.photobook.alt')} loading="lazy" decoding="async" />
+        <div>
+          <p class="oogje">{t(locale, 'prijzen.book.eyebrow')}</p>
+          <h2 class="titel"><GoudTitel tekst={t(locale, 'prijzen.book.title')} goud={t(locale, 'prijzen.book.gold')} /></h2>
+          <p class="boek__tekst">{t(locale, 'prijzen.book.text')}</p>
+          <p class="boek__prijs"><b>{t(locale, 'prijzen.book.price')}</b><span>{t(locale, 'prijzen.book.priceMeta')}</span></p>
+          <p class="boek__noot">{t(locale, 'prijzen.book.note')}</p>
+          <a class="boek__link" href={boekHulp}>{t(locale, 'prijzen.book.link')}</a>
+        </div>
+      </div>
+    </section>
 
     <section class="verleng">
       <div class="wrap verleng__in">
@@ -137,7 +155,9 @@ const referralUrl = 'https://app.remoria.eu/creators';
               </li>
             ))}
           </ul>
-          <p class="verleng__noot">{t(locale, 'prijzen.extensions.giftNote')}</p>
+          <div class="verleng__noot">
+            {extNotes.map((n) => <p><b>{n.title}</b> {n.text}</p>)}
+          </div>
         </div>
       </div>
     </section>
@@ -202,8 +222,20 @@ const referralUrl = 'https://app.remoria.eu/creators';
   .vak__tekst p { margin-top: 8px; max-width: 31em; font-size: 16px; line-height: 1.6; }
   .vak__scherm { flex: 1; min-height: 0; padding: 0 34px; }
   .vak__scherm :global(.venster) { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
-  .vak--boek { background: #E8DCC4; }
-  .vak--boek img { display: block; flex: 1; min-height: 0; width: 100%; object-fit: cover; object-position: 40% 60%; }
+  .vak--vol { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; height: auto; }
+  .vak--vol .vak__scherm { align-self: end; height: 380px; padding: 34px 34px 0 0; overflow: hidden; }
+
+  /* ── Het gedrukte boek: apart te bestellen ── */
+  .boek { padding: clamp(68px, 8.5vw, 112px) 0; }
+  .boek__in { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .boek__in img { display: block; width: 100%; height: auto; border-radius: 22px; box-shadow: 0 26px 50px -30px rgba(15, 22, 40, 0.65); }
+  .boek .titel { margin-top: 10px; }
+  .boek__tekst { margin-top: 18px !important; font-size: 17px; line-height: 1.65; text-wrap: pretty; }
+  .boek__prijs { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 24px !important; font-size: 15.5px; }
+  .boek__prijs b { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 1.9rem; line-height: 1.2; color: #1C2A43; font-variant-numeric: lining-nums; }
+  .boek__noot { margin-top: 12px !important; font-size: 15.5px; line-height: 1.6; text-wrap: pretty; }
+  .boek__link { display: inline-block; margin-top: 20px; font-size: 15.5px; font-weight: 800; color: #1C2A43; text-decoration: underline; text-decoration-color: #C6A268; text-underline-offset: 5px; }
+  .boek__link:hover { text-decoration-color: currentColor; }
 
   /* ── Verlengen ── */
   .verleng { padding: clamp(68px, 8vw, 104px) 0; background: linear-gradient(180deg, #18233A, #101829); color: #D3D8E2; }
@@ -215,7 +247,8 @@ const referralUrl = 'https://app.remoria.eu/creators';
   .verleng__lijst b { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 1.5rem; color: #FFFDF6; font-variant-numeric: lining-nums; }
   .verleng__totaal { font-weight: 800; color: #EBCB8B; text-align: right; }
   .verleng__gift { grid-column: 1 / -1; font-size: 15px; font-weight: 700; color: #F3DDAE; }
-  .verleng__noot { margin-top: 18px !important; font-size: 14.5px; line-height: 1.6; color: #A9B2C4; }
+  .verleng__noot { display: grid; gap: 8px; margin-top: 20px; font-size: 15.5px; line-height: 1.6; color: #C3CAD8; }
+  .verleng__noot b { color: #FFFDF6; }
 
   /* ── Doorvertellen ── */
   .dank { padding: 0 0 clamp(64px, 8vw, 100px); }
@@ -230,10 +263,12 @@ const referralUrl = 'https://app.remoria.eu/creators';
     .kop__poort { width: min(1100px, 158vw); top: -48px; }
     .plannen__in { grid-template-columns: minmax(0, 1fr); max-width: 460px; gap: 30px; }
     .vak, .vak--breed { grid-column: 1 / -1; }
+    .vak--vol { display: flex; height: 520px; }
+    .vak--vol .vak__scherm { align-self: stretch; height: auto; padding: 0 34px; }
   }
   @media (max-width: 900px) {
     .wrap { padding-inline: 24px; }
-    .verleng__in { grid-template-columns: minmax(0, 1fr); }
+    .verleng__in, .boek__in { grid-template-columns: minmax(0, 1fr); }
     .dank__in { flex-direction: column; align-items: flex-start; }
   }
   @media (max-width: 520px) {
@@ -241,9 +276,9 @@ const referralUrl = 'https://app.remoria.eu/creators';
     .kop__sub { font-size: 17px; }
     .zeker { flex-direction: column; align-items: flex-start; width: max-content; max-width: 100%; margin-inline: auto !important; }
     .plannen__verder { flex-direction: column; }
-    .vak { height: 500px; }
+    .vak, .vak--vol { height: 500px; }
     .vak__tekst { padding: 26px 24px 22px; }
-    .vak__scherm { padding: 0 20px; }
+    .vak__scherm, .vak--vol .vak__scherm { padding: 0 20px; }
     .verleng__lijst li { grid-template-columns: 1fr auto; }
     .verleng__maand { grid-row: 2; }
   }

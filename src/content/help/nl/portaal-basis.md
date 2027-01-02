@@ -1,51 +1,63 @@
 ---
 id: portaal-basis
-title: De basis van het Remoria-portaal
-description: "Voor uitvaartondernemingen: wat het partnerportaal is, hoe je inlogt en wat je waar vindt."
+title: Aan de slag met je portaal
+description: "Voor uitvaartondernemingen: inloggen, je overzicht lezen, en wat je de eerste keer best instelt."
 category: uitvaartondernemers
 order: 1
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
-## Wat is het partnerportaal?
+In het Remoria-portaal maak je gedenkplekken voor de families die je begeleidt, vraag je hun foto's voor de dienst en volg je alles op. Alleen, of samen met je collega's.
 
-In het Remoria-portaal maak en beheer je als uitvaartonderneming de gedenkplekken voor de families die je begeleidt. Je vraagt er de foto's voor de afscheidsdienst, maakt drukwerk met je logo en volgt alles op, alleen of met je team.
+![Het overzicht van het portaal, met Vandaag te doen en het menu](/help/overzicht-nl.webp)
 
 ## Inloggen
 
-Ga naar [app.remoria.eu](https://app.remoria.eu). Je kunt inloggen met een code per mail, met Google of met een wachtwoord. Je komt meteen op het **Overzicht** van je portaal.
+1. Ga naar [app.remoria.eu](https://app.remoria.eu), op je computer, tablet of telefoon. Je hoeft niets te installeren.
+2. Log in met een code die je per mail krijgt, met Google of met een wachtwoord.
+3. Je komt meteen op het **Overzicht**.
 
-## Je overzicht
+## Vandaag te doen
 
-Bovenaan staat **Vandaag te doen**. Daar zie je in één oogopslag:
+Bovenaan je overzicht staat wat er op jou wacht, met telkens een knop om het meteen te doen:
 
-- foto's van een familie die klaarstaan;
-- families die nog geen foto's deelden terwijl de deadline nadert;
-- nieuwe berichten van families;
-- families die zich nog niet aanmeldden.
+- de foto's van een familie staan klaar;
+- een familie deelde nog niets, en de afgesproken dag komt dichterbij;
+- er zijn nieuwe berichten van families;
+- een familie is nog niet binnen op de gedenkplek.
 
-Is alles afgehandeld, dan staat er niets. Eronder zie je je actieve en recente gedenkplekken.
+Is er iets afgehandeld, dan verdwijnt het uit de lijst.
 
-## Het menu
+## Wat vind je waar?
 
-- **Overzicht**: wat er vandaag te doen is.
-- **Gedenkplekken**: alle gedenkplekken die je beheert.
-- **Berichten**: je gesprekken met families.
-- **Team**: collega's uitnodigen en hun rol kiezen.
-- **Statistieken**: verkochte plannen en je tegoed (voor de eigenaar en managers).
-- **Tarieven**: wat je betaalt en wat de familie betaalt.
-- **Materiaal**: een prijsblad met je logo en een gesprekskaart.
-- **Instellingen**: je logo, je prijzen en je voorkeuren.
-- **Hulp en ondersteuning**: deze artikels en de assistent.
+| Menu | Wat je er doet |
+| --- | --- |
+| **Overzicht** | Zien wat er vandaag te doen is. |
+| **Gedenkplekken** | Alle gedenkplekken bekijken, aanpassen en delen. |
+| **Berichten** | Schrijven met families. |
+| **Team** | Collega's uitnodigen en hun rol kiezen. |
+| **Statistieken** | Je verkochte plannen en je tegoed volgen. |
+| **Tarieven** | Nakijken wat je betaalt en wat de familie betaalt. |
+| **Instellingen** | Je logo, je prijzen en je voorkeuren. |
+| **Materiaal** | Een prijsblad met je logo en een gesprekskaart. |
+| **Hulp en ondersteuning** | Deze artikels en de assistent. |
 
-## Je eerste gedenkplek
+Statistieken zie je enkel als eigenaar of manager.
 
-Nieuw in het portaal? Op je overzicht staat een korte lijst: maak een gedenkplek, vraag de foto's aan de familie en download ze. Zet ook je logo in **Instellingen**. Dan staat het op de ceremoniekit, op het prijsblad en in de mails aan families.
+## Je eerste dag in vijf stappen
 
-## Taal
+1. [Zet je logo en je prijzen goed](/help/go/portaal-instellen?lang=nl).
+2. [Maak een gedenkplek aan](/help/go/gedenkplek-aanmaken-voor-een-familie?lang=nl). Er staat een filmpje van één minuut bij.
+3. [Vraag de foto's voor de dienst](/help/go/fotos-vragen-aan-families?lang=nl).
+4. [Nodig een collega uit](/help/go/medewerkers-en-rechten?lang=nl), als je niet alleen werkt.
+5. [Druk een prijsblad af](/help/go/materiaal-voor-families?lang=nl) voor je volgende gesprek.
 
-Het portaal en de mails aan families bestaan in het Nederlands, het Frans en het Engels. Je kiest per familie de taal.
+Wil je eerst zien wat een familie krijgt? Bekijk [een voorbeeld van een gedenkplek](https://app.remoria.eu/voorbeeld).
 
-## Hulp nodig?
+## In welke taal werkt het portaal?
 
-Stel je vraag bij **Hulp en ondersteuning** aan de assistent. Lukt het niet, dan neemt een medewerker het gesprek over. Mailen kan ook: support@remoria.eu.
+In het Nederlands, het Frans en het Engels. Je eigen taal kies je in **Instellingen**. Voor elke familie kies je apart in welke taal ze haar mails krijgt.
+
+## Lukt iets niet?
+
+Mail naar [support@remoria.eu](mailto:support@remoria.eu). Zet erbij om welke gedenkplek het gaat en wat je op je scherm ziet. Een schermfoto helpt. Je kunt je vraag ook aan de assistent stellen, bij **Hulp en ondersteuning**.

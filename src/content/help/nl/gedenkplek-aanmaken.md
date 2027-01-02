@@ -4,28 +4,26 @@ title: Zelf een gedenkplek aanmaken
 description: Zo maak je zelf een gedenkplek aan op remoria.eu, welke gegevens je nodig hebt en wat de plannen kosten.
 category: aan-de-slag
 order: 3
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 ## Hoe maak ik zelf een gedenkplek aan?
 
-Je maakt een gedenkplek aan via [remoria.eu](https://www.remoria.eu), in vijf stappen:
+Ga naar [remoria.eu](https://www.remoria.eu) en kies **Start een gedenkplek**. Je doorloopt vijf stappen:
 
-1. Je vult de gegevens van de overledene in.
-2. Je kiest het webadres.
-3. Je vult je eigen gegevens in. Jij wordt de beheerder.
-4. Je kiest een plan.
-5. Je rekent af.
+1. **Overledene.** Vul de volledige naam en de overlijdensdatum in. Een geboortedatum en een foto mogen er al bij.
+2. **Webadres en QR-code.** Remoria stelt een adres voor. Je mag het aanpassen.
+3. **Beheerder.** Vul je eigen naam en e-mailadres in. Jij wordt de beheerder van de gedenkplek.
+4. **Plan.** Kies hoe lang de gedenkplek online blijft.
+5. **Betalen.** Je rekent veilig online af.
 
-Zodra de betaling rond is, staat de gedenkplek klaar en kun je anderen uitnodigen.
+Zodra de betaling rond is, staat de gedenkplek klaar en kun je anderen uitnodigen. Alles wat je invulde, kun je later nog aanpassen.
 
-## Welke gegevens heb ik nodig?
-
-De volledige naam en de overlijdensdatum. Een geboortedatum en een foto mag je toevoegen, maar je kunt ook zonder beginnen. Alles is later aan te passen.
+![Stap 1: de gegevens van de overledene](/help/zelf-gegevens-nl.webp) ![Stap 4: een plan kiezen](/help/zelf-plan-nl.webp)
 
 ## Wat is het webadres?
 
-Dat is het persoonlijke adres van de gedenkplek, bijvoorbeeld `naam.remoria.eu`. Remoria stelt er een voor. Je kunt het aanpassen, zolang het minstens drie tekens heeft en nog vrij is. Bij het webadres hoort een QR-code die je kunt delen of afdrukken.
+Dat is het persoonlijke adres van de gedenkplek, bijvoorbeeld `app.remoria.eu/m/gilbert-roelandts`. Je kiest zelf het laatste stuk. Het telt minstens drie tekens en moet nog vrij zijn. Bij het adres hoort een QR-code, die je kunt delen of afdrukken.
 
 ## Hoeveel kost een gedenkplek?
 
@@ -48,3 +46,7 @@ Tot 14 dagen na je aankoop kun je ervan afzien, zonder een reden te geven. Je kr
 ## Kan een uitvaartonderneming de gedenkplek voor mij aanmaken?
 
 Ja. Werkt je uitvaartonderneming met Remoria, dan kan zij de gedenkplek voor je klaarzetten. Jij krijgt een mail met een knop om te beginnen. Je krijgt dezelfde gedenkplek als wanneer je ze zelf aanmaakt.
+
+## Het betalen lukte niet. Wat nu?
+
+Er is dan niets aangerekend en je kunt het opnieuw proberen. Ging er wel geld van je rekening, maar zie je geen gedenkplek? Wacht een paar minuten en log in op [app.remoria.eu](https://app.remoria.eu) met het e-mailadres dat je invulde. Staat ze er nog niet, mail dan naar support@remoria.eu. We kijken het voor je na.

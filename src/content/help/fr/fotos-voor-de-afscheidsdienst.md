@@ -5,7 +5,7 @@ title: "Choisir des photos pour la cérémonie d'adieu"
 description: "Pour les gestionnaires : choisissez les photos de la cérémonie, mettez-les dans l'ordre et partagez-les avec les pompes funèbres."
 category: contact-uitvaartonderneming
 order: 1
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## De quoi s'agit-il ?
@@ -16,12 +16,14 @@ Souvent, l'entreprise demande elle-même les photos. Vous recevez alors un e-mai
 
 ## Comment faire ?
 
-1. Ouvrez l'espace du souvenir et choisissez **Choisir des photos** près de **Photos pour la cérémonie d'adieu**.
-2. **Choisir** : touchez les photos à montrer. Vous pouvez en choisir jusqu'à 300.
+1. Allez sur **Accueil** et choisissez **Choisir des photos** sous **Photos pour la cérémonie d'adieu**.
+2. **Choisir** : touchez les photos à montrer pendant la cérémonie, jusqu'à 300.
 3. **Ordre** : faites glisser les photos à leur place, ou utilisez les flèches. Touchez l'étoile pour choisir une **photo principale**. Ce n'est pas obligatoire.
-4. **Partager** : ajoutez si vous voulez un message et partagez les photos avec les pompes funèbres.
+4. **Partager** : ajoutez un message si vous le souhaitez et partagez les photos avec les pompes funèbres.
 
-Vous pouvez aussi ajouter une photo en parcourant les **Souvenirs**, avec le petit plus.
+![Étape 2 : les photos dans l'ordre, avec la photo principale en premier](/help/familie-volgorde-fr.webp) ![Étape 3 : partager, avec un message](/help/familie-deelt-fr.webp)
+
+Vous pouvez aussi ajouter une photo en parcourant **Souvenirs**, avec le petit plus. Une coche signifie que la photo est déjà choisie.
 
 ## Puis-je encore changer quelque chose ?
 
@@ -37,4 +39,10 @@ Une petite photo peut paraître floue sur un grand écran ou à l'impression. Ch
 
 ## Je ne peux plus rien modifier
 
-Environ un mois après la création de l'espace du souvenir, ou une semaine après la cérémonie, le choix est fermé. Contactez alors l'entreprise de pompes funèbres. Elle peut le rouvrir.
+Après la cérémonie, ce choix n'est plus nécessaire et se ferme tout seul :
+
+- Si la date de la cérémonie est indiquée, vous pouvez choisir jusqu'à ce jour inclus.
+- Si l'entreprise a demandé les photos pour une certaine date, sans jour de cérémonie, le choix s'arrête trois jours après cette date.
+- Si aucune date n'est indiquée, il s'arrête trois semaines après le décès.
+
+Les photos elles-mêmes restent dans l'espace du souvenir. Si l'entreprise a encore besoin d'une photo, contactez-la directement.

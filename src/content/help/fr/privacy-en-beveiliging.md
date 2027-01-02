@@ -5,14 +5,14 @@ title: "Confidentialité et sécurité"
 description: "Qui peut voir votre espace du souvenir, ce que deviennent les photos et les données, et ce que voient les pompes funèbres."
 category: account-en-privacy
 order: 2
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## Qui peut voir mon espace du souvenir ?
 
-Uniquement les personnes acceptées par un gestionnaire. Un espace du souvenir est introuvable dans Google et n'affiche aucune publicité. Avec le lien ou le code QR, on peut seulement demander l'accès. La personne n'entre qu'après votre accord.
+Uniquement les personnes qu'un gestionnaire laisse entrer. Un espace du souvenir n'apparaît pas dans Google et n'affiche pas de publicité. Avec le lien, le code QR ou un code d'accès, on peut seulement demander l'accès. La personne n'entre qu'après votre accord. Sous **Inviter**, dans **Membres**, vous voyez toujours qui a accès.
 
-Il y a une exception, et c'est vous qui la choisissez : autour de la cérémonie, vous pouvez ouvrir temporairement l'espace. Les personnes qui scannent le code QR entrent alors directement comme invités. Lisez [Le kit cérémonie](/help/go/ceremoniekit?lang=fr).
+Il y a une seule exception, et c'est vous qui la choisissez : autour de la cérémonie, vous pouvez ouvrir l'espace pendant 3, 7 ou 14 jours. Toute personne qui demande l'accès pendant ces jours entre aussitôt comme invité. Lisez [Le kit cérémonie](/help/go/ceremoniekit?lang=fr).
 
 ## Et les personnes qui envoient des photos sans compte ?
 
@@ -36,4 +36,8 @@ Oui. Les paiements passent par un service de paiement sécurisé. Remoria ne voi
 
 ## Puis-je faire supprimer des données ?
 
-Oui. Vous pouvez supprimer vous-même ce que vous avez ajouté. Les gestionnaires peuvent tout supprimer dans l'espace du souvenir. Pour faire supprimer votre compte ou tout l'espace, posez votre question dans le chat ou écrivez à support@remoria.eu.
+Oui. Vous pouvez supprimer vous-même ce que vous avez ajouté. Les gestionnaires peuvent tout supprimer dans l'espace du souvenir. Vous voulez faire supprimer votre compte ou l'espace entier ? Écrivez à support@remoria.eu, avec l'adresse e-mail que vous utilisez pour vous connecter.
+
+## Je suis sur une photo et je ne le souhaite pas
+
+Demandez d'abord à la personne qui a partagé la photo ou à un gestionnaire. Ils peuvent la supprimer tout de suite. Si cela ne marche pas, écrivez à support@remoria.eu.

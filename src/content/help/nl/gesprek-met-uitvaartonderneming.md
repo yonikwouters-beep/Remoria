@@ -4,7 +4,7 @@ title: Een bericht sturen naar de uitvaartonderneming
 description: Loopt jullie gedenkplek via een uitvaartonderneming? Zo stuur je hun een bericht of een losse foto.
 category: contact-uitvaartonderneming
 order: 2
-updated: 2026-12-23
+updated: 2027-01-02
 ---
 
 ## Wat is het?
@@ -19,7 +19,14 @@ Alleen de beheerders van de gedenkplek en de uitvaartonderneming. Gasten zien di
 
 ## Een bericht sturen
 
-Kies in het menu **Uitvaartonderneming**. Schrijf je bericht en voeg eventueel foto's toe met **Foto's toevoegen**.
+- **Op je computer**: kies links **Uitvaartonderneming**.
+- **Op je telefoon**: tik rechts bovenaan op het poortje, ga naar **Afscheidsdienst** en kies **Openen** bij het gesprek.
+
+Schrijf je bericht en tik op het papieren vliegtuigje. Met het fotoknopje links voeg je foto's toe.
+
+![Het gesprek met de uitvaartonderneming](/help/familie-gesprek-nl.webp)
+
+Krijg je antwoord, dan zie je dat bij het belletje en krijg je een mail.
 
 ## Foto's sturen vanuit Herinneringen
 

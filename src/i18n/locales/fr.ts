@@ -61,7 +61,7 @@ export const fr = {
     legalAria: 'Liens légaux',
     privacy: 'Confidentialité',
     terms: 'Conditions',
-    affiliate: 'Remoria Creators',
+    affiliate: 'Remoria Ambassadeurs',
     bookCall: 'Planifier un échange',
     pricing: 'Tarifs',
     becomePartner: 'Devenir partenaire',
@@ -70,10 +70,10 @@ export const fr = {
   },
 
   creators: {
-    eyebrow: 'Remoria Creators',
+    eyebrow: 'Remoria Ambassadeurs',
     title: 'Partagez Remoria et gagnez 20 € par plan vendu',
     body: "Vous connaissez des personnes pour qui un espace rempli de souvenirs d'un être cher serait précieux ? Inscrivez-vous, obtenez votre propre lien et recevez 20 € pour chaque plan acheté via votre lien. Paiement mensuel.",
-    cta: 'Devenir creator →',
+    cta: 'Devenir ambassadeur →',
     stat1Value: '20 €',
     stat1Label: 'par plan payé',
     stat2Value: '60 j',
@@ -209,6 +209,7 @@ export const fr = {
   ceremonyKit: {
     eyebrow: 'Kit cérémonie · Pour la cérémonie d’adieu',
     title: 'Scannez et partagez votre souvenir',
+    included: 'Compris dans chaque espace du souvenir',
     body: {
       family:
         'Affiches, cartes de table et visuels prêts à imprimer avec le code QR de l’espace du souvenir. Les invités scannent et partagent aussitôt leur souvenir de votre proche.',
@@ -220,14 +221,16 @@ export const fr = {
       family: [
         'Trois styles : Beige, Sombre et Blanc',
         'En néerlandais, français ou anglais, avec votre propre phrase près du code QR',
-        'Fond perdu de 3 mm en option si un imprimeur coupe l’affiche sur mesure',
-        'Ouvert aux invités autour de la cérémonie : pendant 3, 7 ou 14 jours, toute personne qui scanne obtient aussitôt l’accès, sans approuver chaque demande',
+        'Fond perdu de 3 mm en option, pour les affiches coupées sur mesure par un imprimeur',
+        'Les invités partagent une photo ou un souvenir sans compte. Vous les approuvez : ce n’est qu’ensuite qu’ils apparaissent dans l’espace du souvenir.',
+        'Vous préférez ouvrir tout de suite ? Ouvrez l’espace du souvenir pendant 3, 7 ou 14 jours. Toute personne qui demande l’accès pendant ce temps entre aussitôt.',
       ],
       funeral: [
         'Trois styles : Beige, Sombre et Blanc',
         'En néerlandais, français ou anglais, avec votre propre phrase près du code QR',
         'Votre propre logo, avec fond perdu de 3 mm en option pour l’imprimeur',
-        'Ouvert aux invités autour de la cérémonie : pendant 3, 7 ou 14 jours, toute personne qui scanne obtient aussitôt l’accès, sans approbation de chaque demande',
+        'Les invités partagent une photo ou un souvenir sans compte. La famille les approuve : ce n’est qu’ensuite qu’ils apparaissent dans l’espace du souvenir.',
+        'Vous préférez ouvrir tout de suite ? Ouvrez l’espace du souvenir pendant 3, 7 ou 14 jours. Toute personne qui demande l’accès pendant ce temps entre aussitôt.',
       ],
     },
     formats: [
@@ -311,8 +314,8 @@ export const fr = {
       eyebrow: 'Tarifs',
       title: 'Payez une fois, partagez avec tous',
       gold: 'tous',
-      sub: "Vous payez pour l'espace du souvenir lui-même. Inviter famille et amis et les laisser contribuer est toujours gratuit.",
-      note: 'Chaque plan contient tout. Seuls la durée et le nombre de crédits IA diffèrent.',
+      sub: "Vous payez pour l'espace du souvenir. Inviter famille et amis est toujours gratuit.",
+      note: 'Chaque plan offre les mêmes possibilités. Seuls la durée et le nombre de crédits IA diffèrent.',
       demoText: "Envie de regarder d'abord ?",
       demoLink: "Visitez l'espace du souvenir de Gilbert",
       sectorText: 'Vous êtes entrepreneur de pompes funèbres ?',
@@ -324,7 +327,7 @@ export const fr = {
         title: 'Recueillir ensemble',
         duration: 'Actif pendant 4 mois',
         price: '85 €',
-        monthlyPrice: 'paiement unique · sans abonnement',
+        monthlyPrice: 'sans abonnement',
         description: "Largement le temps d'inviter tout le monde et de tout rassembler. Pour les photos que vous n'auriez jamais vues autrement.",
         credits: '<strong>25</strong> crédits IA pour essayer',
         featured: false,
@@ -334,8 +337,8 @@ export const fr = {
         title: 'Commémorer ensemble',
         duration: 'Actif pendant 1 an',
         price: '129 €',
-        monthlyPrice: 'paiement unique · ≈ 10,75 € par mois',
-        description: "Une année complète pour rassembler et revenir : à l'anniversaire, à la date du décès, les jours qui comptent.",
+        monthlyPrice: 'sans abonnement',
+        description: "Une année complète pour rassembler des souvenirs et y revenir : à l'anniversaire, à la date du décès, les jours qui comptent.",
         credits: '<strong>500</strong> crédits IA inclus',
         featured: true,
       },
@@ -344,7 +347,7 @@ export const fr = {
         title: 'Préserver ensemble',
         duration: 'Actif pendant 3 ans',
         price: '239 €',
-        monthlyPrice: 'paiement unique · ≈ 6,64 € par mois',
+        monthlyPrice: 'sans abonnement',
         description: "Trois ans de sérénité. L'espace du souvenir grandit avec vous, aussi pour ceux qui voudront en savoir plus un jour.",
         credits: '<strong>1000</strong> crédits IA inclus',
         featured: false,
@@ -360,14 +363,17 @@ export const fr = {
     extensions: {
       title: 'Prolonger ? Tout le monde peut contribuer',
       subHtml:
-        "L'espace du souvenir reste en ligne aussi longtemps que la famille et les amis le souhaitent. <strong>Toute personne ayant accès</strong> peut offrir une prolongation, pas seulement l'acheteur, à partir de 3 mois. Plus la durée est longue, plus c'est avantageux.",
+        "L'espace du souvenir reste en ligne aussi longtemps que la famille et les amis le souhaitent. <strong>Toute personne ayant accès</strong> peut offrir une prolongation, pas seulement l'acheteur, à partir de 3 mois. À partir d'un an, le prix par mois est le plus bas.",
       note: 'Ensemble, nous veillons à ce que les souvenirs soient préservés',
       items: [
         { period: '3 mois', price: '6 € par mois', total: 'soit 18 €' },
         { period: '6 mois', price: '5,50 € par mois', total: 'soit 33 €' },
         { period: '1 an', price: '5 € par mois', total: 'soit 60 €', gift: 'Avec 500 crédits IA offerts' },
       ],
-      giftNote: 'Vous pouvez aussi prolonger plus longtemps. Les 500 crédits sont offerts une seule fois par espace du souvenir, si vous avez commencé avec Recueillir ensemble et prolongez d’un an ou plus pendant les 4 premiers mois.',
+      notes: [
+        { title: 'Plus d’un an ?', text: 'C’est possible aussi, toujours à 5 € par mois.' },
+        { title: '500 crédits IA offerts ?', text: 'Vous les recevez une seule fois, si vous avez commencé avec Recueillir ensemble et prolongez d’au moins un an pendant les 4 premiers mois.' },
+      ],
     },
     features: {
       title: 'Ceci est compris dans chaque plan',
@@ -376,9 +382,18 @@ export const fr = {
       items: [
         { title: 'Toutes les photos, vidéos et audio réunis', desc: "Chaque personne que vous invitez ajoute ce qu'elle a gardé pendant toutes ces années." },
         { title: 'Un chat rien que pour vous', desc: "Où l'un raconte ce que l'autre ne savait pas encore." },
-        { title: 'Composer un livre photo', desc: 'La composition est comprise dans chaque plan. Le livre imprimé se commande séparément, et vous voyez le prix à l’avance.' },
         { title: 'Des hommages qui restent', desc: 'Un mot personnel de la famille, des amis et des collègues, à lire dans un moment de calme.' },
       ],
+    },
+    book: {
+      eyebrow: 'À commander séparément',
+      title: 'Envie de tenir aussi vos souvenirs entre les mains ?',
+      gold: 'entre les mains',
+      text: "Faites des plus belles photos et histoires un livre photo imprimé. Le livre n'est pas compris dans le plan : vous le commandez quand vous êtes prêts, et seulement si vous le souhaitez.",
+      price: 'Dès 34,95 €',
+      priceMeta: 'pour 24 pages, livraison gratuite en Belgique et aux Pays-Bas',
+      note: "Vous composez le livre dans l'espace du souvenir, sans frais supplémentaires. Vous voyez le prix avant de commander.",
+      link: 'Comment fonctionne le livre photo',
     },
     faqs: {
       title: 'Questions fréquemment posées',
@@ -394,9 +409,14 @@ export const fr = {
             "Non. Vous payez une seule fois pour l'espace du souvenir ; toutes les personnes que vous invitez peuvent partager des photos, écrire des histoires et lire entièrement gratuitement. Sans limite, sans frais de compte.",
         },
         {
+          question: 'Dois-je approuver chaque photo ?',
+          answer:
+            'Uniquement les photos des personnes sans accès, par exemple les invités qui scannent le code QR lors de la cérémonie. Une personne à qui vous donnez accès une fois ajoute ensuite elle-même ses photos et ses récits.',
+        },
+        {
           question: 'Y a-t-il une différence de fonctionnalités entre les plans ?',
           answer:
-            "Non, chaque plan inclut tout : les souvenirs, le chat, les hommages et la possibilité de composer un livre photo. La différence tient à la durée pendant laquelle l'espace du souvenir reste actif et au nombre de crédits IA inclus : 25 pour essayer, 500 avec Commémorer ensemble et 1000 avec Préserver ensemble.",
+            "Non. Chaque plan comprend les souvenirs, le chat, les hommages, le kit cérémonie et la possibilité de composer un livre photo. La différence tient à la durée pendant laquelle l'espace du souvenir reste actif et au nombre de crédits IA inclus : 25 pour essayer, 500 avec Commémorer ensemble et 1000 avec Préserver ensemble.",
         },
         {
           question: 'Comment fonctionne la garantie 14 jours ?',
@@ -406,7 +426,7 @@ export const fr = {
         {
           question: 'Le livre photo est-il inclus dans le prix ?',
           answer:
-            "La composition de votre livre photo est incluse dans chaque plan. L'exemplaire imprimé est commandé séparément, quand vous êtes prêts. Vous voyez le prix à l'avance, et vous décidez si et quand.",
+            "Non. Le livre imprimé se commande séparément, à partir de 34,95 € pour 24 pages. Vous pouvez le composer dans chaque plan, sans frais supplémentaires. Vous voyez le prix à l'avance et vous décidez vous-même si et quand vous commandez.",
         },
         {
           question: "Seul l'acheteur peut-il prolonger ?",
@@ -429,7 +449,7 @@ export const fr = {
       badge: 'Recevez 20 € en remerciement',
       title: "Connaissez-vous quelqu'un pour qui ce serait un réconfort ?",
       sub: "Partagez votre lien personnel. Vous aidez ainsi une autre famille à rassembler ses souvenirs.",
-      cta: 'Devenir creator',
+      cta: 'Demandez votre propre lien',
     },
   },
 
@@ -519,21 +539,21 @@ export const fr = {
             text: ', prêt à être transmis',
           },
         ],
+        note: 'Le livre imprimé se commande séparément, à partir de 34,95 €.',
       },
       pricing: {
         eyebrow: 'Combien ça coûte ?',
-        title: "Des photos que vous n'auriez jamais vues. Pour 85 €.",
-        p1: "Un seul montant, pas d'abonnement qui continue en silence. Vous recevez <strong>quatre mois complets</strong>, largement le temps d'inviter tout le monde et de rassembler toutes les photos et histoires, à votre rythme.",
-        p2: "Ensuite, c'est vous qui décidez : prolonger si l'espace vit encore, ou conclure, par exemple avec un livre photo comme conclusion tangible. Prolonger d'un an coûte 60 €. Si vous le faites pendant les 4 premiers mois, vous recevez une seule fois 500 crédits IA en cadeau.",
-        price: '85 €',
-        priceMeta: 'paiement unique · 4 mois',
+        title: 'Un paiement unique, à partir de 85 €',
+        text: "Pas d'abonnement, et les personnes que vous invitez ne paient rien. Vous choisissez combien de temps l'espace du souvenir reste actif : 4 mois, 1 an ou 3 ans.",
+        amount: 'À partir de 85 €',
+        amountMeta: 'pour 4 mois. Plus long, c’est possible aussi : 1 an ou 3 ans.',
         checks: [
-          "Un espace du souvenir complet avec tout ce qui précède",
-          'Invitez autant de famille et d\'amis que vous voulez',
-          'Prolonger est possible, mais pas obligatoire',
+          'Un seul paiement, sans abonnement',
+          'Invitez autant de proches que vous le souhaitez',
+          'Prolonger est possible, jamais obligatoire',
           'Pas satisfait dans les 14 jours ? Remboursé',
         ],
-        cta: 'Créer un espace du souvenir →',
+        cta: 'Voir les tarifs',
       },
       demoCta: {
         title: "Vous préférez d'abord voir à quoi ça ressemble ?",
