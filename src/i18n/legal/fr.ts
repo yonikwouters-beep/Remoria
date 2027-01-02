@@ -6,7 +6,7 @@ export const privacyFr: LegalDoc = {
     "Comment Remoria traite vos données personnelles : ce que nous traitons, pourquoi, pendant combien de temps et les droits dont vous disposez, rédigé pour être compréhensible même sans formation juridique.",
   title: "Déclaration de confidentialité",
   brand: "Remoria",
-  updated: "Dernière mise à jour le 28 décembre 2026",
+  updated: "Dernière mise à jour le 2 janvier 2027",
   intro:
     "Remoria est conçu pour quelque chose de profondément personnel : les souvenirs de ceux qui vous sont chers. Traiter vos données avec soin n'est donc pas un détail, mais un fondement. Dans cette déclaration, vous découvrez quelles données nous traitons, pourquoi, pendant combien de temps et quels droits vous avez. Nous l'avons rédigée de manière à ce que vous puissiez la comprendre même sans formation juridique.",
   sections: [
@@ -213,7 +213,7 @@ export const privacyFr: LegalDoc = {
         },
         {
           type: "p",
-          text: "Si vous arrivez via le lien personnel d'un ambassadeur Remoria, un cookie retient pendant 60 jours qui vous a envoyé. Cette personne reçoit ainsi sa rémunération si vous achetez un espace du souvenir. Quand vous payez dans l'application, ou quand vous y ouvrez Aide & support, nous chargeons Stripe ou AnyChat. Ces services peuvent déposer leurs propres cookies.",
+          text: "Si vous arrivez via le lien personnel d'un ambassadeur Remoria, nous vous demandons si nous pouvons retenir pendant 60 jours qui vous a envoyé. Nous ne plaçons un cookie à cette fin que si vous l'acceptez. Cette personne reçoit ainsi sa rémunération, même si vous achetez un espace du souvenir plus tard. Sans votre accord, le code vous accompagne uniquement pendant votre visite du site. Quand vous payez dans l'application, ou quand vous y ouvrez Aide & support, nous chargeons Stripe ou AnyChat. Ces services peuvent déposer leurs propres cookies.",
         },
         {
           type: "p",

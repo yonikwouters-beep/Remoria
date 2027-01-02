@@ -9,7 +9,7 @@ export const privacyNl: LegalDoc = {
     "Lees hoe Remoria met jouw persoonsgegevens omgaat: welke gegevens we verwerken, waarom, hoe lang en welke rechten je hebt onder de AVG.",
   title: "Privacyverklaring",
   brand: "Remoria",
-  updated: "Laatst bijgewerkt op 28 december 2026",
+  updated: "Laatst bijgewerkt op 2 januari 2027",
   intro:
     "Remoria is gebouwd voor iets heel persoonlijks: de herinneringen aan wie je dierbaar is. Zorgvuldig omgaan met jouw gegevens is daarom geen bijzaak, maar een fundament. In deze verklaring lees je welke gegevens we verwerken, waarom, hoe lang, en welke rechten je hebt. We hebben ze zo geschreven dat je ze ook zonder juridische achtergrond kunt begrijpen.",
   sections: [
@@ -216,7 +216,7 @@ export const privacyNl: LegalDoc = {
         },
         {
           type: "p",
-          text: "Kom je binnen via de persoonlijke link van een Remoria-ambassadeur, dan onthoudt een cookie gedurende 60 dagen via wie je kwam. Zo krijgt die persoon zijn vergoeding als je een gedenkplek koopt. Betaal je in de app, of open je daar Help & support, dan laden we Stripe of AnyChat. Die kunnen eigen cookies plaatsen.",
+          text: "Kom je binnen via de persoonlijke link van een Remoria-ambassadeur, dan vragen we of we 60 dagen mogen onthouden via wie je kwam. Alleen als je dat toestaat, plaatsen we daarvoor een cookie. Zo krijgt die persoon zijn vergoeding, ook als je later een gedenkplek koopt. Geef je geen toestemming, dan gaat de code enkel mee terwijl je op de website rondkijkt. Betaal je in de app, of open je daar Help & support, dan laden we Stripe of AnyChat. Die kunnen eigen cookies plaatsen.",
         },
         {
           type: "p",

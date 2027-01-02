@@ -7,6 +7,8 @@
  *   window.RemoriaConsent.get()   → { stats: boolean } | null (nog geen keuze)
  *   window.RemoriaConsent.open()  → opent het voorkeurenvenster
  *   event 'remoria-consent' op window, bij elke keuze
+ * Komt iemand via de link van een ambassadeur (?via=code), dan vragen we ook of we dat 60 dagen
+ * mogen onthouden. Zonder toestemming gaat de code enkel mee in de links van deze pagina's.
  * Weigeren is even makkelijk als toestaan (twee gelijkwaardige knoppen).
  */
 import { getLocale, localizePath, t } from '../i18n/utils';
@@ -22,7 +24,7 @@ const privacyUrl = localizePath(locale, '/privacy');
     <div class="cc__body">
       <p class="cc__text">
         <strong class="cc__title cc__title--inline">{c('title')}</strong>
-        {c('text')} <a href={privacyUrl}>{c('privacyLink')}</a>
+        <span data-cc-text>{c('text')}</span><span data-cc-text-via hidden>{c('textVia')}</span> <a href={privacyUrl}>{c('privacyLink')}</a>
       </p>
       <div class="cc__actions">
         <button type="button" class="cc__btn" data-cc="reject">{c('reject')}</button>
@@ -61,6 +63,17 @@ const privacyUrl = localizePath(locale, '/privacy');
       </span>
     </label>
 
+    <label class="cc-modal__row cc-modal__row--toggle">
+      <div>
+        <p class="cc-modal__label">{c('viaTitle')}</p>
+        <p class="cc-modal__desc">{c('viaText')}</p>
+      </div>
+      <span class="cc-switch">
+        <input type="checkbox" id="cc-via" />
+        <span class="cc-switch__track" aria-hidden="true"></span>
+      </span>
+    </label>
+
     <div class="cc-modal__actions cc-modal__actions--grid">
       <button type="button" class="cc__btn" data-cc="reject">{c('reject')}</button>
       <button type="button" class="cc__btn" data-cc="accept">{c('accept')}</button>
@@ -71,7 +84,7 @@ const privacyUrl = localizePath(locale, '/privacy');
 </dialog>
 
 <script>
-  type Consent = { v: number; stats: boolean; at: string };
+  type Consent = { v: number; stats: boolean; via?: boolean; at: string };
   const KEY = 'remoria-consent';
   // 2: de vraag gaat nu over bezoekcijfers. Een oude keuze ging over iets anders en telt niet meer.
   const VERSION = 2;
@@ -79,6 +92,11 @@ const privacyUrl = localizePath(locale, '/privacy');
   const banner = document.getElementById('cc-banner');
   const modal = document.getElementById('cc-modal') as HTMLDialogElement | null;
   const externalBox = document.getElementById('cc-external') as HTMLInputElement | null;
+  const viaBox = document.getElementById('cc-via') as HTMLInputElement | null;
+
+  // Code van de ambassadeur uit de link, zolang de bezoeker op de site blijft.
+  const rawVia = new URLSearchParams(location.search).get('via')?.trim().toLowerCase() ?? '';
+  const via = /^[a-z0-9][a-z0-9-]{2,29}$/.test(rawVia) ? rawVia : '';
 
   function read(): Consent | null {
     try {
@@ -90,8 +108,8 @@ const privacyUrl = localizePath(locale, '/privacy');
     }
   }
 
-  function write(stats: boolean) {
-    const value: Consent = { v: VERSION, stats, at: new Date().toISOString() };
+  function write(stats: boolean, ref: boolean) {
+    const value: Consent = { v: VERSION, stats, via: ref, at: new Date().toISOString() };
     try {
       localStorage.setItem(KEY, JSON.stringify(value));
     } catch {
@@ -99,6 +117,7 @@ const privacyUrl = localizePath(locale, '/privacy');
     }
     current = value;
     telBezoek();
+    onthoudVia();
     if (banner) banner.hidden = true;
     if (modal?.open) modal.close();
     window.dispatchEvent(new CustomEvent('remoria-consent', { detail: { stats } }));
@@ -107,17 +126,18 @@ const privacyUrl = localizePath(locale, '/privacy');
   let current = read();
 
   function openSettings() {
-    if (!modal || !externalBox) return;
+    if (!modal || !externalBox || !viaBox) return;
     externalBox.checked = !!current?.stats;
+    viaBox.checked = !!current?.via;
     modal.showModal();
   }
 
   document.querySelectorAll<HTMLElement>('[data-cc]').forEach((el) => {
     el.addEventListener('click', () => {
       const action = el.dataset.cc;
-      if (action === 'accept') write(true);
-      else if (action === 'reject') write(false);
-      else if (action === 'save') write(!!externalBox?.checked);
+      if (action === 'accept') write(true, true);
+      else if (action === 'reject') write(false, false);
+      else if (action === 'save') write(!!externalBox?.checked, !!viaBox?.checked);
       else if (action === 'settings') openSettings();
     });
   });
@@ -144,12 +164,41 @@ const privacyUrl = localizePath(locale, '/privacy');
   }
   telBezoek();
 
+  function onthoudVia() {
+    if (current && !current.via) {
+      // Geen toestemming (meer): een eerder cookie verdwijnt.
+      const domein = location.hostname.endsWith('remoria.eu') ? '; domain=.remoria.eu' : '';
+      document.cookie = `rm_ref=; path=/; max-age=0${domein}`;
+      return;
+    }
+    // Het cookie komt van de app: Safari bewaart cookies uit JavaScript maar 7 dagen.
+    if (via && current?.via) {
+      fetch(`https://app.remoria.eu/api/via/${via}`, { mode: 'no-cors', credentials: 'include', keepalive: true }).catch(() => undefined);
+    }
+  }
+
+  if (via) {
+    // De code reist mee in de links, zonder iets te bewaren op het toestel.
+    document.querySelectorAll<HTMLAnchorElement>('a[href]').forEach((a) => {
+      const url = new URL(a.href, location.href);
+      const site = url.origin === location.origin && !/\.[a-z0-9]{2,5}$/i.test(url.pathname);
+      const start = url.hostname === 'app.remoria.eu' && url.pathname === '/start';
+      if (!site && !start) return;
+      url.searchParams.set('via', via);
+      a.href = url.href;
+    });
+    document.querySelector<HTMLElement>('[data-cc-text]')!.hidden = true;
+    document.querySelector<HTMLElement>('[data-cc-text-via]')!.hidden = false;
+  }
+  onthoudVia();
+
   (window as unknown as { RemoriaConsent: unknown }).RemoriaConsent = {
     get: () => (current ? { stats: current.stats } : null),
     open: openSettings,
   };
 
-  if (!current && banner) banner.hidden = false;
+  // Wie vroeger koos, kreeg de vraag over de ambassadeur nog niet.
+  if (banner && (!current || (via && current.via === undefined))) banner.hidden = false;
 </script>
 
 <style>

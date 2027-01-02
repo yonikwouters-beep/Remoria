@@ -6,7 +6,7 @@ export const privacyEn: LegalDoc = {
     "How Remoria handles your personal data: what we process, why, for how long, and the rights you have, written to be clear even without a legal background.",
   title: "Privacy Policy",
   brand: "Remoria",
-  updated: "Last updated on 28 December 2026",
+  updated: "Last updated on 2 January 2027",
   intro:
     "Remoria is built for something deeply personal: the memories of those you hold dear. Handling your data with care is therefore not an afterthought, but a foundation. In this policy you can read which data we process, why, for how long, and which rights you have. We've written it so you can understand it even without a legal background.",
   sections: [
@@ -213,7 +213,7 @@ export const privacyEn: LegalDoc = {
         },
         {
           type: "p",
-          text: "If you arrive through the personal link of a Remoria ambassador, a cookie remembers for 60 days who sent you. That way they receive their fee if you buy a memorial. When you pay in the app, or open Help & support there, we load Stripe or AnyChat. These services may set their own cookies.",
+          text: "If you arrive through the personal link of a Remoria ambassador, we ask whether we may remember for 60 days who sent you. We only place a cookie for this if you agree. That way they receive their fee, even if you buy a memorial later. Without your consent, the code only travels along while you browse the website. When you pay in the app, or open Help & support there, we load Stripe or AnyChat. These services may set their own cookies.",
         },
         {
           type: "p",
